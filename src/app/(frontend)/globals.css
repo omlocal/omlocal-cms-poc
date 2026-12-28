@@ -867,3 +867,23 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
     margin-top: 10px;
   }
 }
+
+/* ==========================================================================
+   fix/featureshub: /features/local-pages/ mobil (<=767) auf orig-jina-Hoehe 7421.
+   Live-Original laedt fuer local-pages ein CSS-Bundle ohne 22 Elementor-IDs
+   (s. parity/fix-featuresmob.md §5): weisse Sektionen ohne Band-Padding,
+   Vorteile-Akkordeon ohne graues Band, Wie-Ueberschrift 32 px unter dem
+   Akkordeon, Fazit als helle Karte ohne Bild (33/46 Padding, Inset 10).
+   Anker orig-jina 390: Was-H2 1551, Warum-H2 2044, Wie-H2 4037, Fazit 5355,
+   Footer 5980. Desktop unveraendert. Messung: parity/featureshub/tune_lp.py.
+   ========================================================================== */
+@media (max-width: 767px) {
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] { padding-top: 0; padding-bottom: 0; margin-top: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] > [class*='inner'] { padding-top: 10px; padding-bottom: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] { background: transparent; padding-top: 0; padding-bottom: 0; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 32px; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] { padding: 0 10px; background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='media'] { display: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 33px 25px 46px; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 12px; }
+}
