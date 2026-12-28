@@ -801,3 +801,69 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
     margin-right: auto;
   }
 }
+
+/* fix/testimonial – Startseite Desktop (>= 1025 px): Testimonial-Sektion wie Original a8c7ee0
+   (orig-Mirror 1440: Sektion 1015 px = Ueberschrift-Widget 128 [80 Vorlauf + 48] + 20 gap
+   + Widget 787 [40 + Karte 707 + 40] + 80 Padding unten). Karte: Padding 0/40, Textspalte 393,
+   Avatar-Slot 120x120 rund, Titel 24/36 600 (25/15), Zitat 20/30 zentriert, Name 21 600 (+20),
+   Absatz +14, Rolle 18 500 (+10), 90 px Nachlauf (unteres Zitat-Icon-Feld des Originals). Mobil unberuehrt. */
+@media (min-width: 1025px) {
+  main[data-page-type='start'] .blocks > [data-block='heading']:has(+ [data-block='testimonial']) {
+    margin-top: 80px;
+    margin-bottom: 20px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='heading']:has(+ [data-block='testimonial']) h2 {
+    font-size: 32px;
+    line-height: 38.4px;
+    font-weight: 500;
+    min-height: 48px;
+    margin: 0;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='testimonial'] {
+    margin-bottom: 0;
+    padding: 0 0 80px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] ul {
+    gap: 0;
+    grid-auto-rows: auto;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] li {
+    margin: 40px 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figure {
+    padding: 0 40px 90px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figure > div:first-child {
+    margin-bottom: 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] blockquote p:first-child {
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 600;
+    margin: 25px 0 15px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] blockquote p + p {
+    margin-bottom: 14px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figcaption {
+    margin-top: 0;
+    gap: 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figcaption span:first-child {
+    margin-top: 20px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figcaption span + span {
+    margin-top: 10px;
+  }
+}
