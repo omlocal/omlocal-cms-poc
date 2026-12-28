@@ -1,41 +1,36 @@
-import { LeadForm } from '@/components/forms/LeadForm'
+import { BrevoKontaktForm } from '@/components/forms/BrevoKontaktForm'
 import { TerminChoice } from '@/components/forms/TerminChoice'
-import { createFormToken } from '@/lib/forms/sign'
 
 /**
- * Formular-Insel fuer /kontakt/ (Select "Anzahl Filialen") und /terminbuchen/
- * (Auswahl "Anzahl Filialen" -> Bookings-Kalender ab 20 Standorten bzw. Warteliste).
- * Der POC hat (noch) keinen form-Block; die beiden Seiten werden als Bloecke
- * gerendert und bekommen das bestehende LeadForm hier angehaengt.
- * ts/sig/submissionId werden pro Request erzeugt -> Seitenroute ist fuer diese
- * beiden Slugs dynamisch (connection()).
+ * Formular-Insel fuer /kontakt/ und /terminbuchen/.
+ *
+ * Seit der Umstellung laeuft das Kontaktformular ueber das Brevo-Embed
+ * ("OMlocal! Website-Kontakt", ID 6b325ffffd5fe98dccf68a83, Liste 3) - consent-gated
+ * (Klick-zum-Laden, siehe BrevoKontaktForm.tsx). Das frueher hier gehaengte React-LeadForm
+ * ist stillgelegt; /api/formulare + Brevo-Contacts-Sync bleiben als Fallback bestehen.
+ *
+ * Der POC hat (noch) keinen form-Block; die beiden Seiten werden als Bloecke gerendert
+ * und bekommen das Formular hier angehaengt - an derselben Stelle und in derselben
+ * Breite (section.om-container > div.fp) wie zuvor.
+ *
+ * /terminbuchen/: Auswahl "Anzahl Filialen" (TerminChoice) bleibt: "mehr" -> Bookings,
+ * "weniger" -> Warteliste, seit der Umstellung dasselbe Brevo-Formular.
  */
 export function FormSection({ variant }: { variant: 'kontakt' | 'terminbuchen' }) {
-  const { ts, sig } = createFormToken()
-  const submissionId = crypto.randomUUID()
-  const turnstileSiteKey =
-    process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || process.env.TURNSTILE_SITE_KEY || ''
-
-  const form = (
-    <LeadForm
-      variant={variant}
-      ts={ts}
-      sig={sig}
-      submissionId={submissionId}
-      turnstileSiteKey={turnstileSiteKey}
-    />
-  )
-
   if (variant === 'terminbuchen') {
     return (
       <section
         className="om-container"
         id="formular"
-        data-block="leadForm"
+        data-block="brevoForm"
         data-form-variant="terminbuchen"
         aria-label="Termin buchen"
       >
-        <TerminChoice>{form}</TerminChoice>
+        <TerminChoice>
+          <div className="fp">
+            <BrevoKontaktForm />
+          </div>
+        </TerminChoice>
       </section>
     )
   }
@@ -44,11 +39,13 @@ export function FormSection({ variant }: { variant: 'kontakt' | 'terminbuchen' }
     <section
       className="om-container"
       id="formular"
-      data-block="leadForm"
+      data-block="brevoForm"
       data-form-variant="kontakt"
       aria-label="Kontaktformular"
     >
-      <div className="fp">{form}</div>
+      <div className="fp">
+        <BrevoKontaktForm />
+      </div>
     </section>
   )
 }

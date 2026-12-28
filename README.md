@@ -392,7 +392,7 @@ omlocal-cms-poc/
 │  ├─ blocks/index.ts            10 Blocks
 │  ├─ globals/                   Header.ts, Footer.ts, Settings.ts
 │  ├─ lib/forms/                 schema.ts, sign.ts, rate-limit.ts, turnstile.ts, brevo.ts
-│  ├─ components/forms/LeadForm.tsx  Formular-UI (Client Component)
+│  ├─ components/forms/BrevoKontaktForm.tsx  Kontaktformular als Brevo-Embed (consent-gated)
 │  ├─ seed/                      seed.ts, markdown.ts, mcp-key.ts
 │  └─ app/
 │     ├─ (frontend)/             layout.tsx, formular.css, kontakt/page.tsx, terminbuchen/page.tsx
@@ -412,6 +412,16 @@ Versionsstände aus der npm-Registry (`npm view payload@<v> engines`, `peerDepen
 Grundlage: `omlocal-operativ/website/formulare-zielsystem.md` (§3, §5, §7, §8, §10.2), `website/brevo-leads.md`,
 `website/formulare-spec.md`; Prüfbericht: `omlocal-operativ/website/formular-bau.md`.
 
+> **Kontakt laeuft ueber Brevo-Formular (ID `6b325ffffd5fe98dccf68a83`, „OMlocal! Website-Kontakt", Liste 3),
+> `/api/formulare` nur noch Fallback.** Das Formular wird auf `/kontakt/` und `/terminbuchen/` (Zweig
+> „weniger als 20 Standorte") als **consent-gated Brevo-Embed** gerendert: Platzhalter im Formular-Look,
+> erst Klick auf „Kontaktformular laden" setzt den sibforms.com-iframe in den DOM (kein Drittanbieter-Request
+> vorher, siehe `src/components/forms/BrevoKontaktForm.tsx`). Die fruehere React-Komponente
+> `components/forms/LeadForm.tsx` ist entfernt (Stand vor der Umstellung: Commit `8429ddb`), der Endpoint
+> `POST /api/formulare`, die Collection `leads`, der Brevo-Contacts-Sync, `scripts/formular-test.mjs` und
+> `lib/forms/*` bleiben unveraendert und funktionieren weiter (Fallback bzw. manuelle/API-Nutzung).
+> Details und Messwerte: `omlocal-operativ/_context/parity/brevo-embed.md`.
+
 | Baustein | Datei |
 |---|---|
 | Collection `leads` | `src/collections/Leads.ts` |
@@ -421,7 +431,7 @@ Grundlage: `omlocal-operativ/website/formulare-zielsystem.md` (§3, §5, §7, §
 | Turnstile-Siteverify (optional) | `src/lib/forms/turnstile.ts` |
 | Brevo Contacts (`POST /v3/contacts`, Liste 3) | `src/lib/forms/brevo.ts` |
 | Endpoint `POST /api/formulare` | `src/app/api/formulare/route.ts` |
-| Formular-UI (Client Component) | `src/components/forms/LeadForm.tsx` |
+| Formular-UI (Client Component) | `src/components/forms/BrevoKontaktForm.tsx` (Brevo-Embed, consent-gated) + `FormSection.tsx`; `LeadForm.tsx` entfernt (Fallback-UI: Commit `8429ddb`) |
 | Seiten `/kontakt`, `/terminbuchen` + Layout/CSS | `src/app/(frontend)/**` |
 | Tests | `scripts/formular-test.mjs`, `scripts/formular-turnstile-test.mjs`, `scripts/brevo-cleanup-poc-test.mjs` |
 

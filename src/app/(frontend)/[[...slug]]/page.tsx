@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { connection } from 'next/server'
 import { Blocks } from '@/components/blocks/BlockRenderer'
 import { groupBlocks } from '@/components/blocks/groupBlocks'
 import { planHasH1, planHeadings } from '@/components/blocks/planHeadings'
@@ -47,9 +46,6 @@ export default async function Page({ params }: Params) {
   // imgproxy-Erreichbarkeit (5-min-Data-Cache): nicht erreichbar -> Bilder fallen auf die
   // Original-URLs zurueck (src/lib/images.ts), Seite rendert trotzdem.
   setImgproxyAvailable(await imgproxyEnabled())
-
-  // Formularseiten brauchen pro Request ein frisches Zeitfenster-Token -> dynamisch.
-  if (isFormPage) await connection()
 
   // H1-Fallback: Seiten ganz ohne Hero/Heading (Loop-Hubs /branchen/, /features/, /services/,
   // /use-cases/) bekommen ein sr-only-h1 aus page.title, damit jede Seite genau eine H1 hat.
