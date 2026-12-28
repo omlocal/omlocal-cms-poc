@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Vorschau Terminkalender">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f4f8"/>
+      <stop offset="1" stop-color="#dfe4ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <rect x="150" y="70" width="340" height="230" rx="14" fill="#ffffff" stroke="#c9d0dd" stroke-width="2"/>
+  <rect x="150" y="70" width="340" height="52" rx="14" fill="#e50812"/>
+  <rect x="150" y="104" width="340" height="18" fill="#e50812"/>
+  <circle cx="182" cy="96" r="7" fill="#ffffff" opacity="0.9"/>
+  <circle cx="458" cy="96" r="7" fill="#ffffff" opacity="0.9"/>
+  <rect x="182" y="150" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="252" y="150" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="322" y="150" width="58" height="34" rx="6" fill="#e50812" opacity="0.85"/>
+  <rect x="392" y="150" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="182" y="196" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="252" y="196" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="322" y="196" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="392" y="196" width="58" height="34" rx="6" fill="#eef1f6"/>
+  <rect x="182" y="242" width="120" height="14" rx="7" fill="#c9d0dd"/>
+  <rect x="182" y="264" width="180" height="14" rx="7" fill="#dfe4ee"/>
+  <rect x="404" y="238" width="46" height="40" rx="8" fill="#e50812" opacity="0.15"/>
+</svg>
