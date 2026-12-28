@@ -131,7 +131,8 @@ export function ConsentRoot() {
     const onClick = (ev: MouseEvent) => {
       const el = ev.target instanceof Element ? ev.target.closest('[data-consent-open]') : null
       if (!el) return
-      if (el instanceof HTMLAnchorElement && el.getAttribute('href') === '#') ev.preventDefault()
+      if (el instanceof HTMLAnchorElement && (el.getAttribute('href') ?? '').startsWith('#'))
+        ev.preventDefault()
       openDialog(undefined)
     }
     document.addEventListener('click', onClick)

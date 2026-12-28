@@ -34,6 +34,10 @@ const RAW_FILE = process.env.PAGES_RAW || path.resolve(PROJECT, 'data', 'wp-page
 // Original-H1 + Hero-Bild der 25 Seiten, deren Hero NICHT im WP-REST-content steckt
 // (Elementor-Theme-Builder-Hero). Abgeleitet aus der Live-DOM-Messung + cta__bg (data/parity-hero.json).
 const HERO_FILE = process.env.PARITY_HERO || path.resolve(PROJECT, 'data', 'parity-hero.json')
+// Text-Overrides fuer Rechtstexte (Datenschutz): ersetzt den groessten richText-Block
+// der Seite 1:1 durch data/legal-overrides.json (Generator: scripts/build-legal-overrides.ts).
+const LEGAL_OVERRIDES_FILE =
+  process.env.LEGAL_OVERRIDES || path.resolve(PROJECT, 'data', 'legal-overrides.json')
 const HERO_CTA = { label: 'Jetzt Demo-Termin buchen', url: '/terminbuchen/', variant: 'primary' }
 const REPORT_FILE = path.resolve(PROJECT, 'import-all-report.json')
 
@@ -164,6 +168,29 @@ async function main() {
     : { pages: {} as Record<string, HeroOverride> }
   const heroOverrides = heroFile.pages || {}
 
+  const legalOverrides: Record<string, any> = fs.existsSync(LEGAL_OVERRIDES_FILE)
+    ? ((JSON.parse(fs.readFileSync(LEGAL_OVERRIDES_FILE, 'utf8')) as { pages?: Record<string, any> })
+        .pages ?? {})
+    : {}
+
+  /** Text-Override anwenden: groesster richText-Block wird durch den Override-Inhalt ersetzt. */
+  function applyLegalOverride(blocks: any[], ov: any): { applied: boolean; nodes?: number } {
+    if (!ov?.content?.root?.children) return { applied: false }
+    let best = -1
+    let bestLen = 0
+    blocks.forEach((b, i) => {
+      if (b?.blockType !== 'richText') return
+      const n = b.content?.root?.children?.length ?? 0
+      if (n > bestLen) {
+        best = i
+        bestLen = n
+      }
+    })
+    if (best < 0) throw new Error('Override-Ziel (richText-Block) nicht gefunden')
+    blocks[best] = { blockType: 'richText', content: ov.content }
+    return { applied: true, nodes: ov.content.root.children.length }
+  }
+
   const rawBySlug = new Map<string, RawPage>()
   const rawByLink = new Map<string, RawPage>()
   for (const r of raw) {
@@ -215,6 +242,9 @@ async function main() {
       const html = r.content?.rendered || ''
 
       const conv = elementorHtmlToBlocks(html, { slug, heroMediaId })
+
+      // Rechtstext-Override (data/legal-overrides.json): ersetzt den groessten richText-Block
+      const legalRes = applyLegalOverride(conv.blocks, legalOverrides[slug])
 
       // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
@@ -306,6 +336,7 @@ async function main() {
           heroImageAsImageBlock: heroRes.heroImageAsImageBlock,
           override: heroOverrides[slug] || null,
         },
+        legalOverride: legalRes.applied ? { nodes: legalRes.nodes } : null,
         logoStrip: logoStripBlocks.length
           ? { blocks: logoStripBlocks.length, logos: logoStripBlocks.reduce((n: number, b: any) => n + (b.logos?.length ?? 0), 0) }
           : null,
@@ -334,7 +365,7 @@ async function main() {
 
   const report = {
     generatedAt: new Date().toISOString(),
-    sources: { ist: IST_FILE, raw: RAW_FILE, parityHero: HERO_FILE },
+    sources: { ist: IST_FILE, raw: RAW_FILE, parityHero: HERO_FILE, legalOverrides: LEGAL_OVERRIDES_FILE },
     target: process.env.DATABASE_URI || '(default)',
     pagesExpected: targets.length,
     pagesImported: pagesReport.length,
