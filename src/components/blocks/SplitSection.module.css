@@ -698,3 +698,47 @@
     order: 2;
   }
 }
+
+/* fix/localsea: Prozess-Sektion "Unser Local SEA-Prozess" (live omlocal.de 1440 + 390):
+   Desktop wie die Akkordeon-Zone 40/60 ohne Gap, Bild x10 / 543 breit (Spalten-Padding
+   10 25 10 0), Text 827 ab x603; H2 32/32, Bloecke 20 px Abstand, kein Nachlauf der
+   Checkliste (Sektion 795 px). Mobil: H2 32/32 (3 Zeilen = 96 statt 110), H2 -> erstes Icon
+   20 px, letzte P -> Sektionsende 70 px (60 Padding + 10 Spalte) -> 1795 px. */
+:global(main[data-page-slug='services/local-sea']) .processSection .inner {
+  gap: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+:global(main[data-page-slug='services/local-sea']) .processSection[data-media-side='left'] .media {
+  padding: 10px 25px 10px 0;
+}
+
+:global(main[data-page-slug='services/local-sea']) .processSection[data-media-side='left'] .content {
+  padding: 10px 0 10px 25px;
+}
+
+:global(main[data-page-slug='services/local-sea']) .processSection .content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+:global(main[data-page-slug='services/local-sea']) .processSection .content [data-block] {
+  margin: 0;
+}
+
+:global(main[data-page-slug='services/local-sea']) .processSection .content h2 {
+  line-height: 1;
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-slug='services/local-sea']) .processSection .inner {
+    padding: 0 10px;
+  }
+
+  :global(main[data-page-slug='services/local-sea']) .processSection[data-media-side='left'] .media,
+  :global(main[data-page-slug='services/local-sea']) .processSection[data-media-side='left'] .content {
+    padding: 10px;
+  }
+}

@@ -153,3 +153,9 @@
     max-height: 101px;
   }
 }
+
+/* fix/localsea: live omlocal.de /services/local-sea/ 1440 + 390: Logo-Band volle Breite
+   (x 0, 1440 bzw. 390), kein Abstand zum folgenden dunklen Band (vorher +20 px). */
+:global(main[data-page-slug='services/local-sea']) .section {
+  margin: 0;
+}
