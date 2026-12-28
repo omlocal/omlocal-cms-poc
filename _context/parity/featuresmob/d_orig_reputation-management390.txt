@@ -1,0 +1,61 @@
+SH 8561
+y=   27 h=  45 w= 165 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=  190 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=0px pad=0px open=None | Reputation Management
+y=  508 h= 281 w= 351 x= 20 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Reputation Management
+y=  949 h=  50 w= 370 x= 10 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y= 1029 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1029 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1169 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1184 h=  71 w= 130 x=228 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1310 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1310 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1624 h=  77 w= 370 x= 10 H2       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Was ist Reputation Management?
+y= 1721 h= 420 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Reputation Management umfasst das Monitori
+y= 2559 h=  96 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Warum ist Reputation Management wichtig fü
+y= 2675 h= 510 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | In der heutigen digitalen Welt nutzen über
+y= 2305 h= 234 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Sterne Bewertung
+y= 3438 h= 293 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Sterne Bewertungen
+y= 3751 h=  96 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Vorteile von Reputation Management mit OMl
+y= 4335 h=  96 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie OMlocal! Dein Reputation Management op
+y= 4451 h= 270 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | OMlocal! bietet eine einfache Möglichkeit,
+y= 4820 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Individuelle Standortanalyse
+y= 4854 h= 120 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Verfolge die Leistung jedes Standorts sepa
+y= 5059 h=  67 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Einfacher Umgang mit negativen Bewertungen
+y= 5126 h= 120 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Mit OMlocal! kannst Du negative Bewertunge
+y= 5331 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Automatisierte Prozesse
+y= 5365 h= 120 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Reduziere den manuellen Aufwand durch auto
+y= 5778 h= 115 w= 370 x= 10 H2       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Warum aktives Reputation Management so wic
+y= 5913 h= 300 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Ein gutes Online-Feedback kann den Untersc
+y= 6604 h=  90 w= 296 x= 47 H2       fs=  25px/    30px fw=600 mt=0px mb=15px pad=0px open=None | Fazit: Baue eine starke Online-Reputation 
+y= 7245 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 7434 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Features
+y= 7479 h= 228 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 7479 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Local Listing Management
+y= 7512 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Store Finder
+y= 7545 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Pages
+y= 7578 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Ads
+y= 7611 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Reputation Management
+y= 7644 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Monitoring & Reporting
+y= 7677 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Announcements
+y= 7737 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Use cases
+y= 7782 h= 162 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 7782 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Filial-Marketing
+y= 7815 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Customer Service
+y= 7848 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | News- & Angebots­kommunikation
+y= 7881 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Brand Management
+y= 7914 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local Recruiting
+y= 7974 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Services
+y= 8019 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 8019 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Implementierung
+y= 8052 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Individuelle Anpassung
+y= 8085 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local SEO
+y= 8118 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local SEA
+y= 8228 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 8228 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Über uns
+y= 8261 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Pricing
+y= 8294 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Branchen
+y= 8327 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Kontakt
+y= 8407 h=  54 w= 395 x= -2 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert Impressum Datenschu
+y= 8407 h=  27 w= 184 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert
+y= 8407 h=  27 w=  89 x=219 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 8434 h=  27 w= 100 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz

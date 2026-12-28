@@ -111,13 +111,16 @@ export default async function Page({ params }: Params) {
         blocks={pageBlocks}
         cardsCarousel={pageSlug === ''}
         accordionOpenFirst={
-          // Original-Standardzustand je Use-Cases-Detailseite (orig-jina 1440/390):
-          // Brand Management + Local Recruiting: erster Eintrag offen; Customer Service,
-          // Filial-Marketing, News- und Angebotskommunikation: alle zu.
+          // Original-Standardzustand je Seite (orig-jina 1440/390):
+          // Use-Cases: Brand Management + Local Recruiting: erster Eintrag offen;
+          // Customer Service, Filial-Marketing, News- und Angebotskommunikation: alle zu.
+          // Features: /features/reputation-management/ startet ohne vorbelegt offenen Eintrag,
+          // die uebrigen Feature-Seiten oeffnen Eintrag 1.
           ![
             'use-cases/customer-service',
             'use-cases/filial-marketing',
             'use-cases/news-angebotskommunikation',
+            'features/reputation-management',
           ].includes(pageSlug)
         }
       />

@@ -1,0 +1,124 @@
+SH 9253
+y=   32 h=  36 w= 130 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=   32 h=  37 w= 185 x=195 BUTTON   fs=  16px/  normal fw=400 mt=0px mb=0px pad=0px open=None | Menu
+y=   17 h=  34 w= 115 x=-120 BUTTON   fs=  16px/  normal fw=400 mt=0px mb=0px pad=6px 9px open=None | 
+y=   70 h= 392 w= 332 x=-351 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=   70 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=   70 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  136 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  136 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  202 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  202 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  268 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  268 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  334 h=  64 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  398 h=  64 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  167 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=20px pad=0px open=None | Local Listing Management
+y=  227 h= 150 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Pflege und aktualisiere Deine Standortdate
+y=  498 h= 296 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Local Listings Managemen
+y=  911 h=  50 w= 370 x= 10 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y=  981 h= 403 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  981 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y=  991 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y=  981 h= 121 w= 175 x=200 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y=  991 h= 101 w= 155 x=210 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1122 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1132 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1137 h=  91 w= 150 x=213 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1147 h=  71 w= 130 x=223 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1263 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1273 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1263 h= 121 w= 175 x=200 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1273 h= 101 w= 155 x=210 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1606 h=  72 w= 370 x= 10 H2       fs=  30px/    36px fw=600 mt=0px mb=0px pad=0px open=None | Was ist Local Listing Management?
+y= 1702 h= 300 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=14px pad=0px open=None | Lokales Listing Management bezeichnet den 
+y= 2016 h= 150 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Für Unternehmen mit mehreren Standorten is
+y= 2336 h= 110 w= 370 x= 10 H2       fs=  32px/  36.8px fw=600 mt=0px mb=0px pad=0px open=None | Die Herausforderungen inkonsistenter Onlin
+y= 2461 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | Eine inkonsistente Darstellung der Standor
+y= 2571 h=1068 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Widersprüchliche Informationen Falsche ode
+y= 2571 h= 363 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Widersprüchliche Informationen Falsche ode
+y= 2642 h=  77 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Widersprüchliche Informationen
+y= 2729 h= 180 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Falsche oder uneinheitliche Daten zu Adres
+y= 2954 h= 333 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Schlechtere lokale SEO Ohne konsistente Da
+y= 3025 h=  77 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Schlechtere lokale SEO
+y= 3112 h= 150 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Ohne konsistente Daten wird es schwieriger
+y= 3307 h= 333 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Verpasste Kundeninteraktionen Wenn Bewertu
+y= 3378 h=  77 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Verpasste Kundeninteraktionen
+y= 3465 h= 150 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Wenn Bewertungen oder Feedback nicht zentr
+y= 3745 h= 266 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing
+y= 5041 h= 329 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing - Standorte Übersicht in ein
+y= 4212 h= 110 w= 370 x= 10 H2       fs=  32px/  36.8px fw=600 mt=0px mb=0px pad=0px open=None | Vorteile von Local Listing Management mit 
+y= 4337 h= 210 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | OMlocal! bietet eine zentrale Plattform, u
+y= 4572 h= 275 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=True | Zentrale Verwaltung aller Einträge Mit OMl
+y= 4575 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Zentrale Verwaltung aller Einträge
+y= 4857 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Optimierung der lokalen SEO
+y= 4860 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Optimierung der lokalen SEO
+y= 4915 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Steigerung der Kundenbindung
+y= 4918 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Steigerung der Kundenbindung
+y= 4973 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Vertrauen und Glaubwürdigkeit
+y= 4976 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Vertrauen und Glaubwürdigkeit
+y= 5500 h=  96 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie funktioniert Local Listing Management 
+y= 5616 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | OMlocal! vereinfacht den Prozess der Pfleg
+y= 5726 h= 595 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Zentrale Pflege Alle Standortdaten werden 
+y= 5726 h= 151 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Zentrale Pflege Alle Standortdaten werden 
+y= 5726 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Zentrale Pflege
+y= 5757 h= 120 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Alle Standortdaten werden in einem zentral
+y= 5903 h= 181 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Automatisierte Updates Änderungen wie neue
+y= 5903 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Automatisierte Updates
+y= 5934 h= 150 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Änderungen wie neue Öffnungszeiten, Stando
+y= 6110 h= 211 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Plattformübergreifende Präsenz Deine Stand
+y= 6110 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Plattformübergreifende Präsenz
+y= 6141 h= 180 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Deine Standorte werden auf den wichtigsten
+y= 6493 h=  72 w= 370 x= 10 H2       fs=  30px/    36px fw=600 mt=0px mb=0px pad=0px open=None | Warum ist Local Listing Management so wich
+y= 6589 h= 300 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Konsistente und aktuelle Unternehmensdaten
+y= 7286 h=  60 w= 296 x= 47 H2       fs=  25px/    30px fw=600 mt=0px mb=15px pad=0px open=None | Nutze OMlocal! für Dein Local Listing Mana
+y= 7361 h= 240 w= 296 x= 47 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Verpasse nicht die Chance, Deine Marke opt
+y= 7867 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 8061 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Features
+y= 8116 h= 231 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 8116 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Listing Management
+y= 8149 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Store Finder
+y= 8182 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Pages
+y= 8215 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Ads
+y= 8248 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Reputation Management
+y= 8281 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Monitoring & Reporting
+y= 8314 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Announcements
+y= 8377 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Use cases
+y= 8432 h= 165 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 8432 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Filial-Marketing
+y= 8465 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Customer Service
+y= 8498 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | News- & Angebotskommunikation
+y= 8531 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Brand Management
+y= 8564 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Recruiting
+y= 8627 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Services
+y= 8682 h= 132 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 8682 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Implementierung
+y= 8715 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Individuelle Anpassung
+y= 8748 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local SEO
+y= 8781 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local SEA
+y= 8899 h= 132 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 8899 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Über uns
+y= 8932 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Pricing
+y= 8965 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Branchen
+y= 8998 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Kontakt
+y= 9071 h=  54 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit ♥ im Pott fabriziert Impressum Datensc
+y= 9071 h=  27 w= 182 x= 10 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Mit ♥ im Pott fabriziert
+y= 9071 h=  27 w= 113 x=192 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 9098 h=  27 w= 125 x= 10 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz
+y= 9145 h=  45 w= 172 x= 10 BUTTON   fs=  14px/    14px fw=600 mt=0px mb=0px pad=0px 16px open=None | Cookie Einstellungen
+y=  -59 h=  32 w=  32 x=318 BUTTON   fs=13.3333px/  normal fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  -57 h=  43 w= 310 x= 40 H2       fs=  21px/ 26.25px fw=700 mt=0px mb=0px pad=0px 32px 16px open=None | Cookie-Einstellungen
+y=   11 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Wir benötigen Ihre Einwilligung, bevor Sie
+y=   50 h=  70 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Wir verwenden Cookies und andere Technolog
+y=  124 h=  53 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Personenbezogene Daten können verarbeitet 
+y=  180 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Weitere Informationen über die Verwendung 
+y=  219 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Es besteht keine Verpflichtung, in die Ver
+y=  258 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Sie können Ihre Auswahl jederzeit unter Ei
+y=  258 h=  18 w=  73 x=259 BUTTON   fs=12.25px/  17.5px fw=400 mt=0px mb=0px pad=0px open=None | Einstellungen
+y=  297 h=  53 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Bitte beachten Sie, dass aufgrund individu
+y=  358 h= 153 w= 310 x= 40 P        fs=  11px/    15px fw=400 mt=8px mb=0px pad=8px 0px open=None | Einige Services verarbeiten personenbezoge
+y=  643 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Ich akzeptiere alle
+y=  696 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Einwilligung speichern
+y=  749 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Nur essenzielle Cookies akzeptieren
+y=  802 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Individuelle Datenschutz-Präferenzen
+y=  879 h=  18 w=  66 x= 32 BUTTON   fs=12.25px/  17.5px fw=400 mt=0px mb=0px pad=0px open=None | Präferenzen

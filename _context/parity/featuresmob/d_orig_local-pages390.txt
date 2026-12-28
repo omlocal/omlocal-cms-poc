@@ -1,0 +1,58 @@
+SH 6987
+y=   27 h=  45 w= 165 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=  190 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=0px pad=0px open=None | Local Pages
+y=  478 h= 281 w= 351 x= 20 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Local Pages
+y=  929 h=  50 w= 350 x= 20 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y= 1009 h=  94 w= 145 x= 30 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1009 h=  94 w= 145 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1143 h=  94 w= 145 x= 30 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1154 h=  71 w= 130 x=223 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1277 h=  94 w= 145 x= 30 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1277 h=  94 w= 145 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1551 h=  38 w= 370 x= 10 H2       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Was sind Local Pages?
+y= 1610 h= 390 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Local Pages sind standortspezifische Webse
+y= 2044 h=  96 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Warum sind Local Pages wichtig für Dein Un
+y= 2160 h= 390 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Für Multi-Location-Unternehmen sind Local 
+y= 2667 h= 297 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Pages - Seitenaufbau
+y= 3004 h= 223 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Pages - Seitenaufbau
+y= 3266 h=  64 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Die Vorteile von Local Pages mit OMlocal!
+y= 3646 h=  64 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie OMlocal! Deine Local Pages optimiert
+y= 3730 h= 180 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | OMlocal! erstellt für jede Filiale eine in
+y= 3995 h= 134 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Standortbasierte Informationen (Adresse, Ö
+y= 4199 h=  67 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Interaktive Karten für eine einfache Wegbe
+y= 4336 h=  67 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Kundenbewertungen und Empfehlungen
+y= 4474 h= 134 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Buchungs- oder Kontaktmöglichkeiten für di
+y= 4678 h=  67 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Lokale Sonderangebote und Aktionen
+y= 5000 h=  83 w= 300 x= 45 H2       fs=  23px/  27.6px fw=500 mt=0px mb=15px pad=0px open=None | Fazit: Verbessere die Sichtbarkeit Deiner 
+y= 5671 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 5860 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Features
+y= 5905 h= 228 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 5905 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Local Listing Management
+y= 5938 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Store Finder
+y= 5971 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Pages
+y= 6004 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Ads
+y= 6037 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Reputation Management
+y= 6070 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Monitoring & Reporting
+y= 6103 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Announcements
+y= 6163 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Use cases
+y= 6208 h= 162 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 6208 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Filial-Marketing
+y= 6241 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Customer Service
+y= 6274 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | News- & Angebots­kommunikation
+y= 6307 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Brand Management
+y= 6340 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local Recruiting
+y= 6400 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Services
+y= 6445 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 6445 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Implementierung
+y= 6478 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Individuelle Anpassung
+y= 6511 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local SEO
+y= 6544 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local SEA
+y= 6654 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 6654 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Über uns
+y= 6687 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Pricing
+y= 6720 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Branchen
+y= 6753 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Kontakt
+y= 6833 h=  54 w= 395 x= -2 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert Impressum Datenschu
+y= 6833 h=  27 w= 184 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert
+y= 6833 h=  27 w=  89 x=219 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 6860 h=  27 w= 100 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz

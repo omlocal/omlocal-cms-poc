@@ -92,7 +92,8 @@ export function SplitSection({
   accordionBand?: boolean
   /** Prozess-/Vorteils-Sektion auf hellgrauem Band (folgt auf die Akkordeon-Sektion der /services/-Seiten). */
   processBand?: boolean
-  /** false: Akkordeon-Eintraege initial alle zu (Use-Cases-Detailseiten). */
+  /** false: kein Akkordeon-Eintrag ist im Original vorbelegt offen
+   *  (Use-Cases-Detailseiten, /features/reputation-management/). */
   accordionOpenFirst?: boolean
 }) {
   const media = image ? (

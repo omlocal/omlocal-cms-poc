@@ -123,6 +123,8 @@ function RenderUnit({
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
   priority?: boolean
+  /** false: kein Akkordeon-Eintrag ist im Original vorbelegt offen
+   *  (Use-Cases-Detailseiten, /features/reputation-management/). */
   accordionOpenFirst?: boolean
 }) {
   switch (unit.kind) {
@@ -180,13 +182,13 @@ function RenderUnit({
     case 'block':
       return (
         <Block
+          accordionOpenFirst={accordionOpenFirst}
           block={unit.block}
           level={plan.unitLevel[unit.key]}
           itemLevel={plan.itemLevel[unit.key]}
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
           headingLabel={plan.labelKeys?.[unit.key]}
           priority={priority}
-          accordionOpenFirst={accordionOpenFirst}
         />
       )
     default:
@@ -209,7 +211,8 @@ export function Blocks({
   allowH1Promotion?: boolean
   /** true auf der Startseite: Karten-Lauf als Branchen-Karussell (fix/p1rest). */
   cardsCarousel?: boolean
-  /** false: Akkordeon-Eintraege initial alle zu (Use-Cases-Detailseiten im Original). */
+  /** false: kein Akkordeon-Eintrag ist im Original vorbelegt offen
+   *  (Use-Cases-Detailseiten, /features/reputation-management/). */
   accordionOpenFirst?: boolean
 }) {
   if (!blocks?.length) return null

@@ -16,7 +16,8 @@ export function Accordion({
 }: {
   block: AccordionBlockT
   titleLevel?: 1 | 2 | 3 | 4
-  /** false: alle Eintraege initial zu (Use-Cases-Detailseiten im Original). */
+  /** false: kein Eintrag ist im Original vorbelegt aufgeklappt
+   *  (Use-Cases-Detailseiten, /features/reputation-management/). */
   openFirst?: boolean
 }) {
   const items = (block.items ?? []).filter((i) => i.title?.trim())

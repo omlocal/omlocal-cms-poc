@@ -1,0 +1,11 @@
+ None DIV y=100 h=6382 w=390 rgba(0, 0, 0, 0) pad 0px mt 0px mb 0px | Announcements Informiere Deine Kunden gezielt
+   hero SECTION y=100 h=761 w=390 rgba(0, 0, 0, 0) pad 60px 0px mt 0px mb 0px | Announcements Informiere Deine Kunden gezielt
+   logoStrip SECTION y=861 h=573 w=390 rgb(246, 246, 246) pad 50px 10px mt 0px mb 20px | Erfolgreiches Local Marketing für über 100.00
+   infoBox SECTION y=1454 h=658 w=390 rgb(41, 41, 41) pad 80px 0px mt 0px mb 20px | Was sind Announcements im lokalen Marketing? 
+   split SECTION y=2132 h=1546 w=390 rgb(255, 255, 255) pad 0px mt 0px mb 0px | Warum sind Ankündigungen im lokalen Marketing
+   split SECTION y=3678 h=1134 w=390 rgb(246, 246, 246) pad 60px 0px mt 0px mb 0px | Vorteile von Announcements mit OMlocal! Zentr
+   heading DIV y=4813 h=96 w=390 rgba(0, 0, 0, 0) pad 0px 10px mt 0px mb 20px | Wie OMlocal! Dein Announcement-Management opt
+   richText DIV y=4929 h=240 w=390 rgba(0, 0, 0, 0) pad 0px 10px mt 0px mb 20px | OMlocal! bietet eine intuitive Plattform, auf
+   iconBoxGrid DIV y=5189 h=415 w=390 rgba(0, 0, 0, 0) pad 0px 10px mt 0px mb 20px | Zentralisiertes Dashboard Verwalte alle Ankün
+   ctaBanner SECTION y=5624 h=858 w=390 rgb(102, 102, 102) pad 60px 0px mt 0px mb 0px | Fazit: Informiere Deine Kunden effektiv mit O
+SH 7947

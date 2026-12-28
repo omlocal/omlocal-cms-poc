@@ -1,0 +1,434 @@
+{
+ "/": {
+  "desktop": {
+   "h": 9087,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Loc"
+   ],
+   "imgCount": 33,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 14734,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Loc"
+   ],
+   "imgCount": 33,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  }
+ },
+ "/branchen/apotheken/": {
+  "desktop": {
+   "h": 8912,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Apotheken"
+   ],
+   "imgCount": 17,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 13132,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Apotheken"
+   ],
+   "imgCount": 17,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  }
+ },
+ "/features/local-ads/": {
+  "desktop": {
+   "h": 5249,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Local Ads"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 5,
+   "accordionOpen": 1
+  },
+  "mobile": {
+   "h": 8562,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Local Ads"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 5,
+   "accordionOpen": 1
+  }
+ },
+ "/features/reputation-management/": {
+  "desktop": {
+   "h": 5241,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Reputation Management"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 5,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 8526,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Reputation Management"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 5,
+   "accordionOpen": 0
+  }
+ },
+ "/use-cases/": {
+  "desktop": {
+   "h": 2398,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Use cases"
+   ],
+   "imgCount": 8,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 4190,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Use cases"
+   ],
+   "imgCount": 8,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  }
+ },
+ "/use-cases/brand-management/": {
+  "desktop": {
+   "h": 4902,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Use Case: Brand Management mit OMlocal!"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 5,
+   "accordionOpen": 1
+  },
+  "mobile": {
+   "h": 8663,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "Use Case: Brand Management mit OMlocal!"
+   ],
+   "imgCount": 12,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 5,
+   "accordionOpen": 1
+  }
+ },
+ "/ueber-uns/": {
+  "desktop": {
+   "h": 4761,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! | OMfire!"
+   ],
+   "imgCount": 7,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 7783,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! | OMfire!"
+   ],
+   "imgCount": 7,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  }
+ },
+ "/pricing/": {
+  "desktop": {
+   "h": 4605,
+   "scrollW": 1440,
+   "clientW": 1440,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! – Flexible Preisgestaltung, die überzeugt"
+   ],
+   "imgCount": 11,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -72",
+    "LI. -72",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -72",
+    "svg.[object SVGAnimatedString] -1210"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  },
+  "mobile": {
+   "h": 7223,
+   "scrollW": 390,
+   "clientW": 390,
+   "overflow": false,
+   "h1": 1,
+   "h1text": [
+    "OMlocal! – Flexible Preisgestaltung, die überzeugt"
+   ],
+   "imgCount": 11,
+   "broken": [],
+   "wide": [
+    "A.skip-link -9819",
+    "DIV.Header-module__lnUIdW__drawer  0",
+    "BUTTON.Header-module__lnUIdW__drawerClose -5",
+    "svg.[object SVGAnimatedString] -89",
+    "path.[object SVGAnimatedString] -91",
+    "SPAN. -14",
+    "UL.Header-module__lnUIdW__drawerList -19",
+    "LI. -19",
+    "BUTTON.Header-module__lnUIdW__drawerTrigger  -19",
+    "svg.[object SVGAnimatedString] -265"
+   ],
+   "accordion": 0,
+   "accordionOpen": 0
+  }
+ }
+}

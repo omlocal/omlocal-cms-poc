@@ -499,3 +499,205 @@ main[data-page-slug^='use-cases'] .blocks > [data-block='iconBoxGrid'][data-layo
     padding-right: 0;
   }
 }
+
+
+/* ==========================================================================
+   Feature-Detailseiten (/features/*), orig-Mirror 1440 + 390 gemessen:
+   alle 7 Seiten teilen dasselbe Elementor-Template (Icon-Box-Listen statt
+   Text-Listen, InfoBox-Band 32/38.4 + 20/30, Akkordeon-Sektion ohne
+   doppeltes Padding). Bewusst nur fuer data-page-type="features".
+   ========================================================================== */
+
+/* --- InfoBox-Band („Was sind ...?"): Titel 32/38.4, Absatz 20/30 --- */
+main[data-page-type='features'] [data-block='infoBox'] [class*='bandTitle'] {
+  font-size: 32px;
+  line-height: 38.4px;
+}
+
+main[data-page-type='features'] [data-block='infoBox'] [class*='bandInner'] p {
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 14.4px;
+}
+
+/* --- Splits: H2 32/32, H2->Inhalt 20 --- */
+main[data-page-type='features'] [data-block='split'] h2 {
+  line-height: 1;
+}
+
+main[data-page-type='features'] [data-block='split'] [class*='content'] > [class*='wrap']:has(h2) {
+  margin-bottom: 20px;
+}
+
+/* --- Icon-Box-Listen („Warum …" im Split, „Wie …" als Checkliste):
+   Original = Elementor-Icon-Boxen: Haken 50x50, 15 px Abstand, Titel 28/33.6
+   ohne eigenen Abstand, Text 20/30, 20 px zwischen den Eintraegen;
+   mobil Icon zentriert UEBER dem Text (volle Breite, linksbuendig). --- */
+main[data-page-type='features'] [class*='checklist'] {
+  gap: 20px;
+}
+
+main[data-page-type='features'] [class*='checkItem'] {
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 15px;
+}
+
+main[data-page-type='features'] [class*='checkIcon'] {
+  width: 50px;
+  height: 50px;
+}
+
+main[data-page-type='features'] [class*='checkTitle'] {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  main[data-page-type='features'] [class*='checkItem'] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    justify-items: start;
+  }
+
+  main[data-page-type='features'] [class*='checkIcon'] {
+    justify-self: center;
+  }
+
+  /* Mobil sitzt der Inhalt der Splits 20 px eingerueckt (orig 390: x=20, w=350),
+     Desktop 10 px (orig 1440: x=10). */
+  main[data-page-type='features'] [data-block='split'] > [class*='inner'] > [class*='content'] {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/* === Feature-Detailseiten: Icon-Box-Grids sind im Original Listen aus Icon-Boxen
+   (Icon 50x50 + 15 px, Titel 28/33.6, Text 20/30, 20 px zwischen den Eintraegen),
+   keine Karten. Betrifft die 'cards'-Variante (listing/storefinder „Herausforderungen"). === */
+main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='grid'] {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] {
+  display: grid;
+  grid-template-columns: 50px minmax(0, 1fr);
+  column-gap: 15px;
+  row-gap: 0;
+  align-items: start;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] > [class*='icon'] {
+  grid-area: 1 / 1 / 3 / 2;
+  width: 50px;
+  height: 50px;
+}
+
+main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='itemTitle'] {
+  grid-area: 1 / 2;
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0;
+}
+
+main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] > *:not([class*='icon']):not([class*='itemTitle']) {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+@media (max-width: 767px) {
+  main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0;
+    justify-items: start;
+  }
+
+  main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] > [class*='icon'] {
+    grid-area: auto;
+    justify-self: center;
+    margin-bottom: 15px;
+  }
+
+  main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='itemTitle'],
+  main[data-page-type='features'] [data-block='iconBoxGrid'][data-layout='cards'] [class*='card'] > *:not([class*='icon']):not([class*='itemTitle']) {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+/* --- „Wie OMlocal! …"-Sektion: 140 px Padding oben (Ueberschrift) und unten
+   (nach der Checkliste), wie im Original die Icon-Box-Sektion. --- */
+main[data-page-type='features'] .blocks
+  > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) {
+  margin-top: 140px;
+}
+
+main[data-page-type='features'] .blocks > [data-block='iconBoxGrid'][data-layout='checklist'] {
+  margin-bottom: 0;
+  padding-bottom: 140px;
+}
+
+main[data-page-type='features'] .blocks
+  > [data-block='richText']:has(+ [data-block='iconBoxGrid']) {
+  margin-bottom: 0;
+}
+
+/* --- Akkordeon-Sektion (graues Band): Original hat nur das Sektions-Padding
+   60/60 (kein zweites Padding am Inner-Wrapper), Heading->Akkordeon 20 px,
+   Akkordeon-Eintraege ohne Luecke (3 px Rahmen statt 10 px gap). --- */
+main[data-page-type='features'] [data-block='split'][class*='accordionSection'] > [class*='inner'] {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+main[data-page-type='features'] [data-block='split'][class*='accordionSection'] [class*='section'] {
+  margin-top: 0;
+}
+
+main[data-page-type='features'] [data-block='split'][class*='accordionSection'] [class*='list'] {
+  gap: 0;
+}
+
+/* Bild-Spalte der Akkordeon-Sektion: 10 px zusaetzlicher Rand je Seite
+   (Original-Bild 350 breit, 317 hoch statt 370/335). */
+main[data-page-type='features'] [data-block='split'][class*='accordionSection'] [class*='media'] {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+/* Akkordeon-Sektion Desktop: Original-Spalten 827 (Text) / 543 (Bild) bei 50 px
+   Abstand (orig-Mirror 1440: Inhalt x=603 w=827, Bild x=10 w=543) - nicht 50/50. */
+@media (min-width: 768px) {
+  main[data-page-type='features'] [data-block='split'][class*='accordionSection'] > [class*='inner'] {
+    grid-template-columns: 827fr 543fr;
+    gap: 50px;
+  }
+
+  main[data-page-type='features']
+    [data-block='split'][class*='accordionSection'][data-media-side='left']
+    > [class*='inner'] {
+    grid-template-columns: 543fr 827fr;
+  }
+
+  main[data-page-type='features'] [data-block='split'][class*='accordionSection'] [class*='media'] {
+    padding: 10px 0;
+  }
+
+  /* „Wie OMlocal! …"-Sektion: im Original 1030 px breite, zentrierte Spalte
+     (orig-Mirror 1440: Icon x=205, Titel/Text x=270 w=965) - nicht volle 1420. */
+  main[data-page-type='features'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']),
+  main[data-page-type='features'] .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']),
+  main[data-page-type='features'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']),
+  main[data-page-type='features'] .blocks > [data-block='iconBoxGrid'] {
+    max-width: 1050px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
