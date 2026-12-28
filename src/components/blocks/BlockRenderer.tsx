@@ -17,6 +17,7 @@ import { PriceCalculator } from './PriceCalculator'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { SplitSection } from './SplitSection'
+import { Team } from './Team'
 import { Testimonials } from './Testimonials'
 import type { HeadingBlockT, LogoStripBlockT, PageBlock, Unit } from './types'
 
@@ -122,6 +123,8 @@ function RenderUnit({
       return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
     case 'priceTables':
       return <PriceTables blocks={unit.blocks} />
+    case 'team':
+      return <Team members={unit.members} />
     case 'split':
       return (
         <SplitSection

@@ -100,6 +100,138 @@ function parentPathFromLink(link: string, slug: string): string {
 
 const clean = (s: string) => decodeEntities(s || '').replace(/\s+/g, ' ').trim()
 
+// ---------------------------------------------------------------- Text-Helfer (richText)
+
+/** Reiner Text eines richText-Block-Inhalts (alle text-Knoten, Whitespace normalisiert). */
+function richTextPlain(content: unknown): string {
+  const out: string[] = []
+  const walk = (n: any) => {
+    if (!n || typeof n !== 'object') return
+    if (typeof n.text === 'string') out.push(n.text)
+    if (Array.isArray(n.children)) for (const c of n.children) walk(c)
+  }
+  walk((content as any)?.root ?? content)
+  return clean(out.join(' '))
+}
+
+/** Ein Absatz mit ausschliesslich Text-Knoten? -> reiner Text, sonst null. */
+function richTextPlainParagraph(block: any): string | null {
+  if (block?.blockType !== 'richText') return null
+  const kids = block.content?.root?.children
+  if (!Array.isArray(kids) || kids.length !== 1 || kids[0]?.type !== 'paragraph') return null
+  const ch = kids[0].children ?? []
+  if (!ch.length || ch.some((n: any) => n.type !== 'text' && n.type !== 'linebreak')) return null
+  return clean(ch.map((n: any) => n.text ?? '').join(''))
+}
+
+/** Absatz mit GENAU einem Bild (direkt oder in einem Link) - Elementor-Bild-Widget. */
+function richTextSingleImage(
+  block: any,
+): { src: string; href?: string; alt?: string } | null {
+  if (block?.blockType !== 'richText') return null
+  const kids = block.content?.root?.children
+  if (!Array.isArray(kids) || kids.length !== 1 || kids[0]?.type !== 'paragraph') return null
+  const ch = kids[0].children ?? []
+  if (ch.length !== 1) return null
+  const node = ch[0]
+  const imgNode =
+    node?.type === 'image'
+      ? node
+      : node?.type === 'link' &&
+          (node.children ?? []).length === 1 &&
+          node.children[0]?.type === 'image'
+        ? node.children[0]
+        : null
+  if (!imgNode?.src) return null
+  const href = node?.type === 'link' ? (node.fields?.url ?? node.url ?? undefined) : undefined
+  return { src: String(imgNode.src), href: href ? String(href) : undefined, alt: imgNode.alt }
+}
+
+/**
+ * /ueber-uns/: Gruender-/Team-Sektion (zwei Portraits, zweispaltig, Trennlinie).
+ *
+ * Das Original besteht aus zwei Elementor-Spalten mit je
+ *   Bild-Widget (runder Portrait + figcaption = Name)  ->  Divider  ->  Text-Widget (Bio, beginnt fett mit dem Namen)
+ * Der HTML-Import macht daraus je Mitglied drei richText-Bloecke: [Bild-Link, Name-Zeile, Bio].
+ * Diese Form ist einspaltig, der Name steht doppelt (eigene Zeile + fett am Bio-Anfang) und
+ * die Portraits haengen als Hotlink auf omlocal.de (laden im POC nicht).
+ *
+ * Umbau auf die regulaeren Blocktypen (kein neuer Payload-Blocktyp):
+ *   image  { externalUrl: Vollbild-URL, caption: Name, alt: Name }   (Medien-Import holt das Bild)
+ *   richText { Bio ohne den doppelten Namen am Anfang }
+ * groupBlocks() erkennt die Folge [image mit caption, richText] x >= 2 als Team-Sektion
+ * (kind 'team') und rendert sie zweispaltig mit runden Portraits.
+ */
+function normalizeTeamSection(blocks: any[]): { members: string[] } {
+  const triples: { at: number; name: string; image: { src: string; href?: string; alt?: string } }[] =
+    []
+  for (let i = 0; i + 2 < blocks.length; i++) {
+    const img = richTextSingleImage(blocks[i])
+    if (!img) continue
+    const name = richTextPlainParagraph(blocks[i + 1])
+    if (!name || name.length > 60) continue
+    const bio = blocks[i + 2]
+    const bioPlain = richTextPlain(bio?.content)
+    const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    if (!new RegExp(`^${escaped}\\s*,`).test(bioPlain)) continue
+    triples.push({ at: i, name, image: img })
+    i += 2
+  }
+  // Nur echte Team-Sektionen: mindestens zwei Mitglieder, die direkt aufeinander folgen.
+  const runs: typeof triples[] = []
+  for (const t of triples) {
+    const last = runs[runs.length - 1]
+    if (last && t.at === last[last.length - 1].at + 3) last.push(t)
+    else runs.push([t])
+  }
+  const run = runs.find((r) => r.length >= 2)
+  if (!run) return { members: [] }
+
+  const members = run.map((t) => t.name)
+  const replaced = new Map<number, any[]>()
+  for (const t of run) {
+    const bio = blocks[t.at + 2]
+    // Fuehrenden, fett gesetzten Namen aus der Bio entfernen (der Name steht als Bild-Caption).
+    const para = bio?.content?.root?.children?.[0]
+    const kids: any[] = Array.isArray(para?.children) ? para.children : []
+    if (
+      kids[0]?.type === 'text' &&
+      typeof kids[0].format === 'number' &&
+      (kids[0].format & 1) !== 0 &&
+      clean(kids[0].text ?? '') === t.name
+    ) {
+      kids.shift()
+      const next = kids[0]
+      if (next?.type === 'text' && typeof next.text === 'string') {
+        next.text = next.text.replace(/^[,\s]+/, '')
+      }
+      para.children = kids
+    }
+    replaced.set(t.at, [
+      {
+        blockType: 'image',
+        externalUrl: t.image.href || t.image.src,
+        alt: t.image.alt || t.name,
+        caption: t.name,
+      },
+      bio,
+    ])
+  }
+  const out: any[] = []
+  for (let i = 0; i < blocks.length; i++) {
+    const rep = replaced.get(i)
+    if (rep) {
+      out.push(...rep)
+      i += 2 // Bild-/Namens-/Bio-Triple ersetzt
+      continue
+    }
+    out.push(blocks[i])
+  }
+  blocks.length = 0
+  blocks.push(...out)
+  return { members }
+}
+
 /** Alle Bild-URLs, die ein Block-Output referenziert (image, hero-Bild, logoStrip). */
 function blockImageUrls(blocks: any[], opts: { skipHeroImage?: boolean } = {}): Set<string> {
   const out = new Set<string>()
@@ -155,8 +287,26 @@ function applyHeroOverride(
       existing.imageAlt = ov.heroImageAlt
     }
     // Original-Lead ergaenzen, wenn der bestehende Hero keinen hat (fix/hero-lead).
-    if (ov.subheading?.trim() && !existing.subheading?.trim()) {
-      existing.subheading = ov.subheading.trim()
+    // /terminbuchen/: der Lead-Text ("Damit wir Dir die bestmoegliche Loesung ...") steht im
+    // Original im HELDEN-Container HINTER der grossen Ueberschrift und ist im Content ein
+    // eigener text-editor-Block. Der Import hat beides: Hero ohne subheading + richText-Block
+    // mit genau diesem Text. Ihn zusaetzlich als hero.subheading zu setzen zeigt den Absatz
+    // doppelt (einmal ueber, einmal unter der Ueberschrift) -> nur setzen, wenn derselbe Text
+    // nicht schon als richText-Block auf der Seite steht.
+    const subText = ov.subheading?.trim()
+    if (subText && !existing.subheading?.trim()) {
+      const wanted = clean(subText.replace(/<[^>]+>/g, ' '))
+      const alreadyInContent = blocks.some(
+        (b) => b?.blockType === 'richText' && richTextPlain(b.content) === wanted,
+      )
+      if (alreadyInContent) {
+        return {
+          heroInserted: false,
+          why: 'hero-Block vorhanden, Lead steht schon als richText-Block -> subheading nicht doppelt gesetzt',
+          heroImageAsImageBlock: false,
+        }
+      }
+      existing.subheading = subText
       return {
         heroInserted: false,
         why: 'hero-Block vorhanden, subheading ergaenzt',
@@ -327,6 +477,11 @@ async function main() {
       // Doppeltes Hero-Bild (zusaetzlicher image-Block mit derselben Datei) entfernen
       const heroImageDupesRemoved = dropDuplicateHeroImages(conv.blocks)
 
+      // Team-Sektion (/ueber-uns/): Bild+Name+Bio-Triples -> [image, richText] fuer die
+      // zweispaltige Team-Einheit (groupBlocks kind 'team'). Laeuft VOR dem Medien-Import,
+      // damit die Portraits als image-Bloecke eine Media-Relation bekommen.
+      const teamRes = normalizeTeamSection(conv.blocks)
+
       // Expliziter Hero-Ton (fix/hero): nur die drei hellen Seiten bekommen variant 'light'
       const heroBlock = conv.blocks.find((b: any) => b?.blockType === 'hero')
       if (heroBlock && LIGHT_HERO_SLUGS.has(slug)) heroBlock.variant = 'light'
@@ -424,6 +579,7 @@ async function main() {
           override: heroOverrides[slug] || null,
         },
         legalOverride: legalRes.applied ? { nodes: legalRes.nodes } : null,
+        team: teamRes.members.length ? { members: teamRes.members } : null,
         logoStrip: logoStripBlocks.length
           ? { blocks: logoStripBlocks.length, logos: logoStripBlocks.reduce((n: number, b: any) => n + (b.logos?.length ?? 0), 0) }
           : null,

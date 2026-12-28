@@ -8,6 +8,7 @@ import type {
   PageBlock,
   PriceTableBlockT,
   RichTextBlockT,
+  TeamMemberT,
   TestimonialBlockT,
   Unit,
 } from './types'
@@ -130,6 +131,29 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
 
   while (i < blocks.length) {
     const b = blocks[i]
+
+    // --- Team-/Gruender-Sektion (/ueber-uns/): [image mit caption, richText] x >= 2 ---
+    // Der Import baut die zwei Elementor-Spalten (Portrait + figcaption + Bio) auf image
+    // (caption = Name) + richText (Bio) um. Nur eine Folge von mindestens zwei solchen
+    // Paaren ist eine Team-Sektion; einzelne Bild+Text-Paare bleiben normale Bloecke.
+    if (b.blockType === 'image' && String((b as ImageBlockT).caption ?? '').trim()) {
+      let j = i
+      const members: TeamMemberT[] = []
+      while (j + 1 < blocks.length) {
+        const img = blocks[j]
+        const bio = blocks[j + 1]
+        if (img.blockType !== 'image' || bio.blockType !== 'richText') break
+        const name = String((img as ImageBlockT).caption ?? '').trim()
+        if (!name || name.length > 60) break
+        members.push({ image: img as ImageBlockT, name, bio: bio as RichTextBlockT })
+        j += 2
+      }
+      if (members.length >= 2) {
+        units.push({ kind: 'team', members, key: `team-${keyOf(b, i)}` })
+        i = j
+        continue
+      }
+    }
 
     // --- Hero-Bild-Duplikat (Import legt das Hero-Bild direkt danach nochmal als image ab) ---
     if (

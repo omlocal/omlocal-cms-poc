@@ -1,0 +1,114 @@
+/* Team-/Gruender-Sektion (/ueber-uns/) 1:1 zum Original.
+   Masse aus dem Original-Screenshot (1440 px): Inhalt 1420 + 10 px Rand, zwei Spalten,
+   Trennlinie 3 px bei x = 720, Portrait 150x150 rund, Name 20 px zentriert, rote Linie
+   272 x 3 px, Bio 18/28 linksbuendig, Sektion 810..1455 (56 oben / 60 unten). */
+
+.team {
+  background: var(--om-white);
+}
+
+.grid {
+  width: 100%;
+  margin: 0 auto;
+  padding: 56px 0 60px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.member {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 10px;
+}
+
+/* Vertikale Trennlinie zwischen den Spalten (Original: 3 px, #1f1f1f, volle Spaltenhoehe). */
+.member + .member::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #1f1f1f;
+}
+
+.figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.portrait {
+  display: block;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--om-surface);
+}
+
+.img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+  filter: none;
+}
+
+.name {
+  margin: 14px 0 0;
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--om-ink);
+  text-align: center;
+}
+
+.rule {
+  display: block;
+  width: min(272px, 60%);
+  height: 3px;
+  margin: 24px auto 0;
+  background: var(--om-accent);
+}
+
+.bio {
+  margin-top: 30px;
+  width: 100%;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--om-ink);
+  text-align: left;
+}
+
+.bio p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+@media (max-width: 767px) {
+  .grid {
+    grid-template-columns: 1fr;
+    padding: 40px var(--om-pad);
+    row-gap: 40px;
+  }
+
+  .member {
+    padding: 0;
+  }
+
+  /* Mobil keine vertikale Linie: die Mitglieder stehen untereinander. */
+  .member + .member::before {
+    display: none;
+  }
+
+  .member + .member {
+    border-top: 1px solid var(--om-line-soft);
+    padding-top: 40px;
+  }
+}

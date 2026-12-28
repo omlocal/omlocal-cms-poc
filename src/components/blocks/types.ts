@@ -17,15 +17,23 @@ export type TestimonialBlockT = Extract<PageBlock, { blockType: 'testimonial' }>
 export type IconListBlockT = Extract<PageBlock, { blockType: 'iconList' }>
 export type EmbedBlockT = Extract<PageBlock, { blockType: 'embed' }>
 
+/** Mitglied einer Team-/Gruender-Sektion (/ueber-uns/): rundes Portrait + Name + Bio. */
+export type TeamMemberT = {
+  image: ImageBlockT
+  name: string
+  bio: RichTextBlockT
+}
+
 /**
  * Render-Einheiten nach groupBlocks() (block-renderer-spec §1.8):
- * Einzelblock, Bild+Button-Karten, Testimonial-Gruppe, Preis-Tabellen-Gruppe.
+ * Einzelblock, Bild+Button-Karten, Testimonial-Gruppe, Preis-Tabellen-Gruppe, Team-Sektion.
  */
 export type Unit =
   | { kind: 'block'; block: PageBlock; key: string }
   | { kind: 'cards'; cards: { image: ImageBlockT; button: ButtonBlockT }[]; key: string }
   | { kind: 'testimonials'; blocks: TestimonialBlockT[]; key: string }
   | { kind: 'priceTables'; blocks: PriceTableBlockT[]; key: string }
+  | { kind: 'team'; members: TeamMemberT[]; key: string }
   | {
       kind: 'split'
       blocks: PageBlock[]

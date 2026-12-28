@@ -1,0 +1,143 @@
+{
+  "base": "http://localhost:3066",
+  "pages": {
+    "desktop": {
+      "terminbuchen": {
+        "h1": "Demo-Termin buchen",
+        "h1Top": 170,
+        "h1Idx": 0,
+        "introIdx": 2,
+        "introVisible": 1,
+        "introAll": 1,
+        "order": [
+          "H1: Demo-Termin buchen",
+          "H2: Buche jetzt Deinen Demo-Termin",
+          "P: Damit wir Dir die bestmögliche Lösung anbieten können, teile",
+          "H3: Termin buchen"
+        ],
+        "h1BeforeIntro": true
+      },
+      "ueber_uns": {
+        "found": true,
+        "gridColumns": "720px 720px",
+        "display": "grid",
+        "members": [
+          {
+            "text": "Thorsten Loth\n\nGründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+            "left": 0,
+            "top": 772,
+            "width": 720,
+            "img": {
+              "src": "/api/media/file/thorsten_loth.jpg",
+              "naturalWidth": 1124,
+              "naturalHeight": 749,
+              "complete": true,
+              "w": 150,
+              "h": 150
+            },
+            "name": "Thorsten Loth"
+          },
+          {
+            "text": "Christoph Ehrke\n\nGründer und Geschäftsführer von OMlocal!, kombiniert technische",
+            "left": 720,
+            "top": 772,
+            "width": 720,
+            "img": {
+              "src": "/api/media/file/christoph_ehrke.jpg",
+              "naturalWidth": 1124,
+              "naturalHeight": 749,
+              "complete": true,
+              "w": 150,
+              "h": 150
+            },
+            "name": "Christoph Ehrke"
+          }
+        ],
+        "sideBySide": true,
+        "names": {
+          "thorsten": 4,
+          "christoph": 4
+        },
+        "teamNameCounts": {
+          "thorsten": 1,
+          "christoph": 1
+        },
+        "memberNameCounts": [
+          1,
+          1
+        ],
+        "teamText": "Thorsten Loth Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundiertes Marketingwissen mit einem starken Fokus auf Datenintegrität und -verfügbarkeit. Durch die Integration von Analysetools und Marketingautomatisierungen sorgt er dafür, dass Unternehmen präzise und geziel",
+        "bioBoldLead": false
+      }
+    },
+    "mobile": {
+      "terminbuchen": {
+        "h1": "Demo-Termin buchen",
+        "h1Top": 190,
+        "h1Idx": 0,
+        "introIdx": 2,
+        "introVisible": 1,
+        "introAll": 1,
+        "order": [
+          "H1: Demo-Termin buchen",
+          "H2: Buche jetzt Deinen Demo-Termin",
+          "P: Damit wir Dir die bestmögliche Lösung anbieten können, teile",
+          "H3: Termin buchen"
+        ],
+        "h1BeforeIntro": true
+      },
+      "ueber_uns": {
+        "found": true,
+        "gridColumns": "370px",
+        "display": "grid",
+        "members": [
+          {
+            "text": "Thorsten Loth\n\nGründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+            "left": 10,
+            "top": 901,
+            "width": 370,
+            "img": {
+              "src": "/api/media/file/thorsten_loth.jpg",
+              "naturalWidth": 1124,
+              "naturalHeight": 749,
+              "complete": true,
+              "w": 150,
+              "h": 150
+            },
+            "name": "Thorsten Loth"
+          },
+          {
+            "text": "Christoph Ehrke\n\nGründer und Geschäftsführer von OMlocal!, kombiniert technische",
+            "left": 10,
+            "top": 1578,
+            "width": 370,
+            "img": {
+              "src": "/api/media/file/christoph_ehrke.jpg",
+              "naturalWidth": 1124,
+              "naturalHeight": 749,
+              "complete": true,
+              "w": 150,
+              "h": 150
+            },
+            "name": "Christoph Ehrke"
+          }
+        ],
+        "sideBySide": false,
+        "names": {
+          "thorsten": 4,
+          "christoph": 4
+        },
+        "teamNameCounts": {
+          "thorsten": 1,
+          "christoph": 1
+        },
+        "memberNameCounts": [
+          1,
+          1
+        ],
+        "teamText": "Thorsten Loth Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundiertes Marketingwissen mit einem starken Fokus auf Datenintegrität und -verfügbarkeit. Durch die Integration von Analysetools und Marketingautomatisierungen sorgt er dafür, dass Unternehmen präzise und geziel",
+        "bioBoldLead": false
+      }
+    }
+  }
+}
