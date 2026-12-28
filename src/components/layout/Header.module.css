@@ -13,9 +13,10 @@
   box-shadow: var(--om-shadow-header);
 }
 
+/* Original: Inhalt 1420 px in einem 1440er Rahmen (Logo x=10, Pill rechts 1430) */
 .inner {
   width: 100%;
-  max-width: var(--om-container);
+  max-width: calc(var(--om-container) + 2 * var(--om-pad));
   margin: 0 auto;
   padding: var(--om-pad);
   display: flex;
@@ -52,7 +53,9 @@
   color: var(--om-surface);
 }
 
+/* Positionierungsrahmen des Mega-Panels: rechte Kante = Container-Innenkante */
 .nav {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -71,21 +74,21 @@
 }
 
 .item {
-  position: relative;
+  position: static;
 }
 
 .link,
 .trigger {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   height: 100%;
   padding: 0 30px;
   color: var(--om-white);
   font-family: var(--om-font);
   font-size: 1rem;
   font-weight: 600;
-  line-height: 40px;
+  line-height: 24px;
   background: none;
   border: 0;
   cursor: pointer;
@@ -94,78 +97,114 @@
   white-space: nowrap;
 }
 
+/* Original: Menuepunkt weiss -> #292929 (auch bei offenem Panel) */
 .link:hover,
-.trigger:hover {
-  color: var(--om-surface);
+.trigger:hover,
+.triggerOpen {
+  color: var(--om-ink);
 }
 
+/* Font-Awesome angle-down (hier: angle-right-Pfad, 90 Grad gedreht), Box 10x16 */
 .chevron {
   width: 10px;
-  height: 10px;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: rotate(45deg);
-  margin-top: -4px;
+  height: 16px;
   flex: 0 0 auto;
+  margin-left: 5px;
+  transform: rotate(90deg);
+  color: inherit;
 }
 
-.triggerOpen .chevron {
-  transform: rotate(-135deg);
-  margin-top: 4px;
-}
-
+/* Panel: 720 px, zentriert auf die Nav (Original x=502..1222 bei 1440),
+   y=60 (= 40 px unter Trigger-Oberkante). */
 .panel {
   position: absolute;
-  top: calc(100% + 10px);
-  left: 0;
+  top: 40px;
+  right: 208px;
   width: 720px;
-  max-width: min(720px, calc(100vw - 40px));
+  max-width: calc(100vw - 40px);
   background: var(--om-white);
   border-radius: var(--om-radius-card);
   box-shadow: var(--om-shadow-panel);
-  padding: 20px;
+  padding: 30px;
   z-index: 110;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out 0.1s, visibility 0.5s ease-in-out 0.1s;
+}
+
+.panelOpen {
+  visibility: visible;
+  opacity: 1;
 }
 
 .panelHead {
   display: block;
   font-size: 1rem;
   font-weight: 600;
+  line-height: 16px;
   color: var(--om-ink);
   text-decoration: none;
-  padding: 5px 5px 10px;
+  margin: 0 0 10px;
 }
 
 .panelHead:hover {
   color: var(--om-accent);
 }
 
+/* 2 Spalten a 320 px, Spalten-Gap 20, Zeilen-Gap 10, Zeilen 60 (2-zeilig 70) */
 .panelGrid {
   display: grid;
+  grid-auto-flow: column;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  column-gap: 20px;
+  row-gap: 10px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .panelLink {
-  display: block;
-  padding: 8px 10px;
-  border-radius: var(--om-radius-tile);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 60px;
+  padding: 5px;
   font-size: 20px;
   font-weight: 600;
+  line-height: 30px;
   color: var(--om-ink);
   text-decoration: none;
-  transition: background-color 0.2s;
 }
 
-.panelLink:hover {
-  background: var(--om-surface);
+.panelLabel {
+  min-width: 0;
+}
+
+.panelIcon,
+.panelIconFont {
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
+  color: var(--om-accent);
+  transition: color 0.3s ease-in-out;
+}
+
+.panelIconFont {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 50px;
+  line-height: 1;
+}
+
+/* Hover Eintrag: Icon rot -> #292929, kein Hintergrund */
+.panelLink:hover .panelIcon,
+.panelLink:hover .panelIconFont {
+  color: var(--om-ink);
 }
 
 .ctaItem {
-  margin-left: 10px;
+  margin-left: 0;
 }
 
 .cta,
@@ -200,16 +239,22 @@
   color: var(--om-accent);
 }
 
+/* Burger: Original 185 px breite Spalte, Inhalt zentriert, 16/400 System-Stack */
 .burger {
   display: none;
   align-items: center;
-  gap: 8px;
+  justify-content: center;
+  gap: 0;
+  width: 185px;
+  height: 37px;
+  padding: 0;
+  margin: 0;
   background: none;
   border: 0;
   color: var(--om-surface);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   font-size: 16px;
-  font-weight: 600;
-  padding: 10px;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -217,6 +262,7 @@
   display: inline-block;
   width: 22px;
   height: 2px;
+  margin-right: 2px;
   background: currentColor;
   position: relative;
 }
@@ -239,41 +285,55 @@
   top: 7px;
 }
 
+/* ---------- Mobiler Drawer (<=1024 px) ---------- */
+
 .drawer {
   position: fixed;
-  inset: 0 0 0 auto;
-  width: min(95%, 420px);
-  background: var(--om-white);
-  box-shadow: var(--om-shadow-panel);
-  padding: 5%;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 95%;
+  background: #f7f7f7;
+  box-shadow: none;
+  padding: 69.5px 5% 5%;
   overflow-y: auto;
+  overflow-x: hidden;
   z-index: 200;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  transform: translateX(-100%);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform 0.5s ease, opacity 0.5s ease, visibility 0s linear 0.5s;
 }
 
-.drawerHead {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 12px;
+.drawerOpen {
+  transform: translateX(0);
+  opacity: 1;
+  visibility: visible;
+  transition: transform 0.5s ease, opacity 0.5s ease, visibility 0s;
 }
 
-.drawerTitle {
-  font-size: 20px;
-  font-weight: 600;
-  color: var(--om-ink);
-}
-
+/* Original: kein Panel-Titel, Close frei oben rechts (X 22 px + "Schließen") */
 .drawerClose {
+  position: absolute;
+  top: 16.875px;
+  right: 5px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
   background: none;
   border: 0;
-  color: var(--om-ink);
+  color: #494c4f;
+  font-family: var(--om-font);
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 400;
   cursor: pointer;
-  padding: 8px;
+}
+
+.closeIcon {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
 }
 
 .drawerList {
@@ -284,52 +344,101 @@
 
 .drawerLink,
 .drawerTrigger {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 0;
   width: 100%;
   text-align: left;
-  padding: 15px 10px;
+  padding: 20px 5px;
   color: var(--om-ink);
-  font-size: 20px;
+  font-family: var(--om-font);
+  font-size: 16px;
   font-weight: 600;
+  line-height: 24px;
   background: none;
   border: 0;
-  border-bottom: 1px solid var(--om-line-soft);
   text-decoration: none;
   cursor: pointer;
 }
 
-.drawerSub {
-  list-style: none;
-  margin: 0;
-  padding: 0 0 8px 16px;
+.drawerChevron {
+  width: 10px;
+  height: 16px;
+  flex: 0 0 10px;
+  margin: 5px 0 5px 5px;
+  transform: rotate(90deg);
+  color: var(--om-ink);
+  transition: color 0.3s ease-in-out;
 }
 
-.drawerSub a {
+.drawerTrigger:hover .drawerChevron {
+  color: var(--om-accent);
+}
+
+/* Untermenue = Mega-Karte (weiss, Radius 20, Schatten 0 0 10px rgba(0,0,0,.5)) */
+.subCard {
+  padding: 20px;
+  background: var(--om-white);
+  border-radius: var(--om-radius-card);
+  box-shadow: var(--om-shadow-panel);
+}
+
+.subCard[hidden] {
+  display: none;
+}
+
+.subHead {
   display: block;
-  padding: 10px 10px;
+  margin: 0 10px 10px;
   color: var(--om-ink);
-  font-size: 18px;
-  font-weight: 400;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 16px;
   text-decoration: none;
 }
 
+.subCard .panelGrid {
+  grid-auto-flow: row;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: none !important;
+  row-gap: 10px;
+  column-gap: 0;
+  padding: 0 10px;
+}
+
+.subCard .panelLink {
+  padding: 10px;
+  min-height: 70px;
+  gap: 10px;
+}
+
 .drawerCta {
-  display: block;
-  text-align: center;
-  margin-top: 20px;
-  padding: 15px 20px;
-  border-radius: var(--om-radius-pill);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  margin-top: 0;
+  padding: 20px 5px;
+  border-radius: 50px;
   background: var(--om-ink);
   color: var(--om-white);
+  font-family: var(--om-font);
+  font-size: 16px;
   font-weight: 600;
+  line-height: 24px;
   text-decoration: none;
 }
 
 .overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(0, 0, 0, 0.6);
   z-index: 150;
+  display: none;
+}
+
+.overlayOpen {
+  display: block;
 }
 
 @media (max-width: 1024px) {

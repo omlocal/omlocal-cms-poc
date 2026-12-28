@@ -1,23 +1,32 @@
 import Link from 'next/link'
 import type { Footer as FooterGlobal } from '@/payload-types'
 import { resolveLogo } from './logo'
+import { AngleRightIcon, CalendarCheckIcon, featureIconClass } from './navIcons'
 import s from './Footer.module.css'
 
 /**
+ * Footer (frontend-spec §3) — Paritaet zum Original (siehe _context/parity/footer.md):
+ * #292929, Logo 222 px | CTA 328x60 rechts mit Kalender-Icon, 4 Link-Spalten
+ * (Ueberschriften sind Links auf /features/, /use-cases/, /services/; 4. Spalte
+ * ohne Ueberschrift, bündig zur ersten Link-Zeile), keine Trennlinie ueber der
+ * Bottom-Bar, Legal 18 px links, Cookie-Button 172x45 unten links.
+ * Marker: Spalte 1 icomoon-Icons (7), Spalten 2-4 angle-right-SVG (8x14).
+ *
  * Spaltenkoepfe sind im Original KEINE Ueberschriften, sondern Links
  * (<p class="elementor-heading-title"><a href="/features/">Features</a></p>).
  * Ziel aus dem Label abgeleitet (Features -> /features/, Use cases -> /use-cases/,
- * Services -> /services/).
+ * Services -> /services/) — fix/kopf, Footer 0 H2.
  */
-function headingHref(label: string): string {
-  return `/${label.trim().toLowerCase().replace(/\s+/g, '-')}/`
+const HEADING_URLS: Record<string, string> = {
+  features: '/features/',
+  'use cases': '/use-cases/',
+  services: '/services/',
 }
 
-/**
- * Footer (frontend-spec §3): #292929, Logo 222 px | CTA rechts, Link-Spalten
- * (4. Spalte ohne Ueberschrift mit 30-px-Spacer), Bottom-Bar mit Credit,
- * Rechtslinks und Cookie-Button (Borlabs-Hook: data-consent-open).
- */
+function headingUrl(heading: string): string | null {
+  return HEADING_URLS[heading.trim().toLowerCase()] ?? null
+}
+
 export function Footer({ footer }: { footer: FooterGlobal }) {
   const logo = resolveLogo(footer, 444, 'OMlocal!')
   const columns = footer.columns ?? []
@@ -57,37 +66,50 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
           </Link>
           <div className={s.ctaWrap}>
             <Link href={ctaUrl} className={s.cta}>
-              {ctaLabel}
+              <CalendarCheckIcon className={s.ctaIcon} />
+              <span>{ctaLabel}</span>
             </Link>
           </div>
         </div>
 
         <div className={s.cols}>
-          {columns.map((col, i) => (
-            <div key={col.id ?? i}>
-              {col.heading?.trim() ? (
-                <p className={s.colHeading}>
-                  <Link href={headingHref(col.heading)} className={s.colHeadingLink}>
-                    {col.heading}
-                  </Link>
-                </p>
-              ) : (
-                <div className={s.spacer} aria-hidden="true" />
-              )}
-              <ul className={s.links}>
-                {(col.links ?? []).map((l) => (
-                  <li key={l.id ?? l.url}>
-                    <Link href={l.url} className={s.link}>
-                      <span className={s.bullet} aria-hidden="true">
-                        ›
-                      </span>
-                      {l.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          {columns.map((col, i) => {
+            const heading = col.heading?.trim() ?? ''
+            const href = heading ? headingUrl(heading) : null
+            return (
+              <div key={col.id ?? i}>
+                {heading ? (
+                  // Kein <h2>: Original rendert die Spaltenkoepfe als <p><a> (fix/kopf)
+                  href ? (
+                    <p className={s.colHeading}>
+                      <Link href={href}>{heading}</Link>
+                    </p>
+                  ) : (
+                    <p className={s.colHeading}>{heading}</p>
+                  )
+                ) : (
+                  <div className={s.spacer} aria-hidden="true" />
+                )}
+                <ul className={s.links}>
+                  {(col.links ?? []).map((l) => {
+                    const iconCls = featureIconClass(l.url)
+                    return (
+                      <li key={l.id ?? l.url}>
+                        <Link href={l.url} className={s.link}>
+                          {iconCls ? (
+                            <i className={`icon ${iconCls} ${s.markerFont}`} aria-hidden="true" />
+                          ) : (
+                            <AngleRightIcon className={s.markerSvg} />
+                          )}
+                          <span className={s.linkLabel}>{l.label}</span>
+                        </Link>
+                      </li>
+                    )
+                  })}
+                </ul>
+              </div>
+            )
+          })}
         </div>
       </div>
 
@@ -110,7 +132,7 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
             </li>
             {legalLinks.map((l) => (
               <li key={l.id ?? l.url}>
-                <Link href={l.url} className={s.link}>
+                <Link href={l.url} className={`${s.link} ${s.legalLink}`}>
                   {l.label}
                 </Link>
               </li>
