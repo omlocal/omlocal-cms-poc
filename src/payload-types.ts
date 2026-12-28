@@ -190,7 +190,7 @@ export interface Page {
              */
             imageExternalUrl?: string | null;
             imageAlt?: string | null;
-            variant?: ('home' | 'page' | 'hub' | 'light') | null;
+            variant?: ('home' | 'page' | 'hub' | 'detail' | 'detailBoxed' | 'light') | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'hero';

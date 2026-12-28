@@ -1,0 +1,4207 @@
+{
+ "base": "http://localhost:3081",
+ "pages": {
+  "branchen/apotheken": {
+   "desktop": {
+    "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 379,
+     "w": 560,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Apotheken",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 844,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 544,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 379,
+     "w": 700,
+     "h": 246,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 544,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 544,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fapotheken.png&w=768&q=75",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 575,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 844
+     },
+     {
+      "block": "logoStrip",
+      "top": 924,
+      "h": 300
+     },
+     {
+      "block": "heading",
+      "top": 1334,
+      "h": 32
+     },
+     {
+      "block": "richText",
+      "top": 1386,
+      "h": 120
+     },
+     {
+      "block": "infoBox",
+      "top": 1566,
+      "h": 521
+     },
+     {
+      "block": "richText",
+      "top": 1689,
+      "h": 90
+     },
+     {
+      "block": "split",
+      "top": 2088,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 2244,
+      "h": 60
+     },
+     {
+      "block": "richText",
+      "top": 2324,
+      "h": 0
+     },
+     {
+      "block": "heading",
+      "top": 2324,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 2364,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 2412,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 2552,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2768,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 2924,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 3004,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 3044,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3092,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 3232,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 3447,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 3588,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 3668,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 3708,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3756,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 3926,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 4127,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 4283,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 4363,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 4403,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 4451,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 4591,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 4807,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 4978,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 5058,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5098,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 5146,
+      "h": 90
+     },
+     {
+      "block": "button",
+      "top": 5256,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 5487,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 5643,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 5723,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5763,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 5811,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 5951,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 6167,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 6322,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 6402,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6442,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 6490,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 6630,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 6986,
+      "h": 32
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 7038,
+      "h": 461
+     },
+     {
+      "block": "ctaBanner",
+      "top": 7499,
+      "h": 720
+     }
+    ],
+    "docHeight": 8912,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-branchen_apothekenvorbefore.png"
+   },
+   "mobile": {
+    "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Apotheken",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 776,
+     "padding": "80px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 616,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 508,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 508,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fapotheken.png&w=420&q=75",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 420,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 776
+     },
+     {
+      "block": "logoStrip",
+      "top": 876,
+      "h": 573
+     },
+     {
+      "block": "heading",
+      "top": 1559,
+      "h": 128
+     },
+     {
+      "block": "richText",
+      "top": 1707,
+      "h": 390
+     },
+     {
+      "block": "infoBox",
+      "top": 2171,
+      "h": 799
+     },
+     {
+      "block": "richText",
+      "top": 2422,
+      "h": 240
+     },
+     {
+      "block": "split",
+      "top": 2970,
+      "h": 924
+     },
+     {
+      "block": "iconList",
+      "top": 3040,
+      "h": 58
+     },
+     {
+      "block": "richText",
+      "top": 3118,
+      "h": 0
+     },
+     {
+      "block": "heading",
+      "top": 3118,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 3158,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3206,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 3450,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3894,
+      "h": 924
+     },
+     {
+      "block": "iconList",
+      "top": 3964,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 4042,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 4082,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 4130,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 4374,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 4818,
+      "h": 1012
+     },
+     {
+      "block": "iconList",
+      "top": 4888,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 4966,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5006,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 5082,
+      "h": 270
+     },
+     {
+      "block": "button",
+      "top": 5386,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 5830,
+      "h": 924
+     },
+     {
+      "block": "iconList",
+      "top": 5900,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 5978,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6018,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 6066,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 6310,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 6754,
+      "h": 922
+     },
+     {
+      "block": "iconList",
+      "top": 6824,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 6902,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6942,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 7018,
+      "h": 180
+     },
+     {
+      "block": "button",
+      "top": 7232,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 7676,
+      "h": 952
+     },
+     {
+      "block": "iconList",
+      "top": 7746,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 7824,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 7864,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 7940,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 8184,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 8627,
+      "h": 982
+     },
+     {
+      "block": "iconList",
+      "top": 8697,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 8775,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 8815,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 8891,
+      "h": 240
+     },
+     {
+      "block": "button",
+      "top": 9165,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 9749,
+      "h": 64
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 9833,
+      "h": 993
+     },
+     {
+      "block": "ctaBanner",
+      "top": 10826,
+      "h": 888
+     }
+    ],
+    "docHeight": 13132,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-branchen_apothekenvorbefore.png"
+   }
+  },
+  "branchen/spa-und-beauty-services": {
+   "desktop": {
+    "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 379,
+     "w": 560,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Spa- und Beauty",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 844,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 544,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 379,
+     "w": 700,
+     "h": 246,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 544,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 544,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fspa.png&w=768&q=75",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 575,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 844
+     },
+     {
+      "block": "logoStrip",
+      "top": 924,
+      "h": 300
+     },
+     {
+      "block": "heading",
+      "top": 1334,
+      "h": 32
+     },
+     {
+      "block": "richText",
+      "top": 1386,
+      "h": 120
+     },
+     {
+      "block": "infoBox",
+      "top": 1566,
+      "h": 491
+     },
+     {
+      "block": "richText",
+      "top": 1689,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2058,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 2199,
+      "h": 60
+     },
+     {
+      "block": "richText",
+      "top": 2279,
+      "h": 0
+     },
+     {
+      "block": "heading",
+      "top": 2279,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 2319,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 2367,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 2537,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2738,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 2879,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 2959,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 2999,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3047,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 3217,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 3417,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 3558,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 3638,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 3678,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3726,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 3896,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 4097,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 4238,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 4318,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 4358,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 4406,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 4576,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 4777,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 4933,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 5013,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5053,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 5101,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 5241,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 5457,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 5598,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 5678,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5718,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 5766,
+      "h": 150
+     },
+     {
+      "block": "button",
+      "top": 5936,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 6137,
+      "h": 680
+     },
+     {
+      "block": "iconList",
+      "top": 6292,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 6372,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6412,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 6460,
+      "h": 120
+     },
+     {
+      "block": "button",
+      "top": 6600,
+      "h": 60
+     },
+     {
+      "block": "heading",
+      "top": 6956,
+      "h": 32
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 7008,
+      "h": 461
+     },
+     {
+      "block": "ctaBanner",
+      "top": 7469,
+      "h": 768
+     }
+    ],
+    "docHeight": 8930,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-branchen_spa-und-beauty-servicesvorbefore.png"
+   },
+   "mobile": {
+    "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Spa- und Beauty",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 776,
+     "padding": "80px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 616,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 508,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 508,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fspa.png&w=420&q=75",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 420,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 776
+     },
+     {
+      "block": "logoStrip",
+      "top": 876,
+      "h": 573
+     },
+     {
+      "block": "heading",
+      "top": 1559,
+      "h": 128
+     },
+     {
+      "block": "richText",
+      "top": 1707,
+      "h": 390
+     },
+     {
+      "block": "infoBox",
+      "top": 2171,
+      "h": 755
+     },
+     {
+      "block": "richText",
+      "top": 2358,
+      "h": 240
+     },
+     {
+      "block": "split",
+      "top": 2926,
+      "h": 954
+     },
+     {
+      "block": "iconList",
+      "top": 2996,
+      "h": 58
+     },
+     {
+      "block": "richText",
+      "top": 3074,
+      "h": 0
+     },
+     {
+      "block": "heading",
+      "top": 3074,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 3114,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 3162,
+      "h": 240
+     },
+     {
+      "block": "button",
+      "top": 3436,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3880,
+      "h": 984
+     },
+     {
+      "block": "iconList",
+      "top": 3950,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 4028,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 4068,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 4116,
+      "h": 270
+     },
+     {
+      "block": "button",
+      "top": 4420,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 4864,
+      "h": 982
+     },
+     {
+      "block": "iconList",
+      "top": 4934,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 5012,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 5052,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 5128,
+      "h": 240
+     },
+     {
+      "block": "button",
+      "top": 5402,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 5846,
+      "h": 954
+     },
+     {
+      "block": "iconList",
+      "top": 5916,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 5994,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6034,
+      "h": 28
+     },
+     {
+      "block": "richText",
+      "top": 6082,
+      "h": 240
+     },
+     {
+      "block": "button",
+      "top": 6356,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 6800,
+      "h": 952
+     },
+     {
+      "block": "iconList",
+      "top": 6870,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 6948,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 6988,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 7064,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 7308,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 7752,
+      "h": 982
+     },
+     {
+      "block": "iconList",
+      "top": 7822,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 7900,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 7940,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 8016,
+      "h": 240
+     },
+     {
+      "block": "button",
+      "top": 8290,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 8733,
+      "h": 952
+     },
+     {
+      "block": "iconList",
+      "top": 8803,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 8881,
+      "h": 20
+     },
+     {
+      "block": "heading",
+      "top": 8921,
+      "h": 56
+     },
+     {
+      "block": "richText",
+      "top": 8997,
+      "h": 210
+     },
+     {
+      "block": "button",
+      "top": 9241,
+      "h": 58
+     },
+     {
+      "block": "heading",
+      "top": 9825,
+      "h": 64
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 9909,
+      "h": 1087
+     },
+     {
+      "block": "ctaBanner",
+      "top": 10996,
+      "h": 1008
+     }
+    ],
+    "docHeight": 13422,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-branchen_spa-und-beauty-servicesvorbefore.png"
+   }
+  },
+  "features/local-ads": {
+   "desktop": {
+    "title": "Erfolgreiche Local Ads für Deine Standorte – OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 387,
+     "w": 560,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Local Ads",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 860,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 560,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 387,
+     "w": 700,
+     "h": 246,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 560,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 560,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Loc",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 583,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 860
+     },
+     {
+      "block": "logoStrip",
+      "top": 940,
+      "h": 300
+     },
+     {
+      "block": "infoBox",
+      "top": 1260,
+      "h": 374
+     },
+     {
+      "block": "richText",
+      "top": 1420,
+      "h": 134
+     },
+     {
+      "block": "split",
+      "top": 1634,
+      "h": 940
+     },
+     {
+      "block": "heading",
+      "top": 1674,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 1763,
+      "h": 200
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1983,
+      "h": 466
+     },
+     {
+      "block": "button",
+      "top": 2474,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2574,
+      "h": 727
+     },
+     {
+      "block": "heading",
+      "top": 2670,
+      "h": 37
+     },
+     {
+      "block": "accordion",
+      "top": 2731,
+      "h": 473
+     },
+     {
+      "block": "heading",
+      "top": 3300,
+      "h": 32
+     },
+     {
+      "block": "richText",
+      "top": 3352,
+      "h": 60
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 3432,
+      "h": 235
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3687,
+      "h": 720
+     }
+    ],
+    "docHeight": 5100,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-features_local-adsvorbefore.png"
+   },
+   "mobile": {
+    "title": "Erfolgreiche Local Ads für Deine Standorte – OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 169,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Local Ads",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 761,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 169,
+     "w": 390,
+     "h": 624,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 169,
+     "w": 370,
+     "h": 288,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 497,
+     "w": 370,
+     "h": 296,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 497,
+     "w": 370,
+     "h": 296,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Loc",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 409,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 761
+     },
+     {
+      "block": "logoStrip",
+      "top": 861,
+      "h": 573
+     },
+     {
+      "block": "infoBox",
+      "top": 1454,
+      "h": 726
+     },
+     {
+      "block": "richText",
+      "top": 1665,
+      "h": 434
+     },
+     {
+      "block": "split",
+      "top": 2180,
+      "h": 1678
+     },
+     {
+      "block": "heading",
+      "top": 2250,
+      "h": 110
+     },
+     {
+      "block": "richText",
+      "top": 2375,
+      "h": 350
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2745,
+      "h": 762
+     },
+     {
+      "block": "button",
+      "top": 3533,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3857,
+      "h": 1257
+     },
+     {
+      "block": "heading",
+      "top": 3987,
+      "h": 74
+     },
+     {
+      "block": "accordion",
+      "top": 4086,
+      "h": 543
+     },
+     {
+      "block": "heading",
+      "top": 5114,
+      "h": 64
+     },
+     {
+      "block": "richText",
+      "top": 5198,
+      "h": 180
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5398,
+      "h": 505
+     },
+     {
+      "block": "ctaBanner",
+      "top": 5923,
+      "h": 948
+     }
+    ],
+    "docHeight": 8289,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-features_local-adsvorbefore.png"
+   }
+  },
+  "features/storefinder": {
+   "desktop": {
+    "title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 387,
+     "w": 560,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Store Finder",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 860,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 560,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 387,
+     "w": 700,
+     "h": 246,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 560,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 560,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Sto",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 583,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 860
+     },
+     {
+      "block": "logoStrip",
+      "top": 940,
+      "h": 300
+     },
+     {
+      "block": "infoBox",
+      "top": 1260,
+      "h": 419
+     },
+     {
+      "block": "richText",
+      "top": 1420,
+      "h": 179
+     },
+     {
+      "block": "split",
+      "top": 1679,
+      "h": 907
+     },
+     {
+      "block": "heading",
+      "top": 1719,
+      "h": 37
+     },
+     {
+      "block": "richText",
+      "top": 1770,
+      "h": 90
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1880,
+      "h": 580
+     },
+     {
+      "block": "button",
+      "top": 2485,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2585,
+      "h": 862
+     },
+     {
+      "block": "heading",
+      "top": 2645,
+      "h": 37
+     },
+     {
+      "block": "richText",
+      "top": 2697,
+      "h": 90
+     },
+     {
+      "block": "accordion",
+      "top": 2812,
+      "h": 575
+     },
+     {
+      "block": "heading",
+      "top": 3447,
+      "h": 32
+     },
+     {
+      "block": "richText",
+      "top": 3499,
+      "h": 30
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 3549,
+      "h": 295
+     },
+     {
+      "block": "infoBox",
+      "top": 3864,
+      "h": 344
+     },
+     {
+      "block": "richText",
+      "top": 4024,
+      "h": 104
+     },
+     {
+      "block": "ctaBanner",
+      "top": 4209,
+      "h": 720
+     }
+    ],
+    "docHeight": 5622,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-features_storefindervorbefore.png"
+   },
+   "mobile": {
+    "title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 184,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Store Finder",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 761,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 184,
+     "w": 390,
+     "h": 594,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 184,
+     "w": 370,
+     "h": 258,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 482,
+     "w": 370,
+     "h": 296,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 482,
+     "w": 370,
+     "h": 296,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Sto",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 394,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 761
+     },
+     {
+      "block": "logoStrip",
+      "top": 861,
+      "h": 573
+     },
+     {
+      "block": "infoBox",
+      "top": 1454,
+      "h": 800
+     },
+     {
+      "block": "richText",
+      "top": 1665,
+      "h": 509
+     },
+     {
+      "block": "split",
+      "top": 2254,
+      "h": 1796
+     },
+     {
+      "block": "heading",
+      "top": 2324,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 2413,
+      "h": 150
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2583,
+      "h": 1000
+     },
+     {
+      "block": "button",
+      "top": 3608,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 4050,
+      "h": 1464
+     },
+     {
+      "block": "heading",
+      "top": 4180,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 4269,
+      "h": 150
+     },
+     {
+      "block": "accordion",
+      "top": 4444,
+      "h": 593
+     },
+     {
+      "block": "heading",
+      "top": 5514,
+      "h": 96
+     },
+     {
+      "block": "richText",
+      "top": 5630,
+      "h": 90
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5740,
+      "h": 595
+     },
+     {
+      "block": "infoBox",
+      "top": 6355,
+      "h": 674
+     },
+     {
+      "block": "richText",
+      "top": 6605,
+      "h": 344
+     },
+     {
+      "block": "ctaBanner",
+      "top": 7029,
+      "h": 858
+     }
+    ],
+    "docHeight": 9305,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-features_storefindervorbefore.png"
+   }
+  },
+  "use-cases/brand-management": {
+   "desktop": {
+    "title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 230,
+     "w": 560,
+     "h": 168,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use Case: Brand Management mit OMlocal!",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 838,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 538,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 230,
+     "w": 700,
+     "h": 538,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 300,
+     "w": 700,
+     "h": 397,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 300,
+     "w": 700,
+     "h": 397,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "brand_head.svg",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 718,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 838
+     },
+     {
+      "block": "logoStrip",
+      "top": 918,
+      "h": 300
+     },
+     {
+      "block": "split",
+      "top": 1238,
+      "h": 926
+     },
+     {
+      "block": "heading",
+      "top": 1278,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 1367,
+      "h": 60
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1447,
+      "h": 592
+     },
+     {
+      "block": "button",
+      "top": 2064,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2164,
+      "h": 897
+     },
+     {
+      "block": "heading",
+      "top": 2224,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 2312,
+      "h": 150
+     },
+     {
+      "block": "accordion",
+      "top": 2487,
+      "h": 513
+     },
+     {
+      "block": "heading",
+      "top": 3200,
+      "h": 32
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 3252,
+      "h": 265
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3537,
+      "h": 720
+     }
+    ],
+    "docHeight": 4950,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-use-cases_brand-managementvorbefore.png"
+   },
+   "mobile": {
+    "title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 80,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use Case: Brand Management mit OMlocal!",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 968,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 160,
+     "w": 390,
+     "h": 848,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 598,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 798,
+     "w": 370,
+     "h": 210,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 798,
+     "w": 370,
+     "h": 210,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "brand_head.svg",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 710,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 968
+     },
+     {
+      "block": "logoStrip",
+      "top": 1068,
+      "h": 573
+     },
+     {
+      "block": "split",
+      "top": 1661,
+      "h": 1735
+     },
+     {
+      "block": "heading",
+      "top": 1731,
+      "h": 147
+     },
+     {
+      "block": "richText",
+      "top": 1893,
+      "h": 90
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2003,
+      "h": 882
+     },
+     {
+      "block": "button",
+      "top": 2910,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3396,
+      "h": 1767
+     },
+     {
+      "block": "heading",
+      "top": 3526,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 3615,
+      "h": 300
+     },
+     {
+      "block": "accordion",
+      "top": 3940,
+      "h": 681
+     },
+     {
+      "block": "heading",
+      "top": 5303,
+      "h": 96
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5419,
+      "h": 676
+     },
+     {
+      "block": "ctaBanner",
+      "top": 6115,
+      "h": 918
+     }
+    ],
+    "docHeight": 8451,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-use-cases_brand-managementvorbefore.png"
+   }
+  },
+  "use-cases/news-angebotskommunikation": {
+   "desktop": {
+    "title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 230,
+     "w": 560,
+     "h": 168,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use Case: News- und Angebotskommunikation mit OMlocal!",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 868,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 568,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 230,
+     "w": 700,
+     "h": 568,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 289,
+     "w": 700,
+     "h": 449,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 289,
+     "w": 700,
+     "h": 449,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "news_head.svg",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 748,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 868
+     },
+     {
+      "block": "logoStrip",
+      "top": 948,
+      "h": 300
+     },
+     {
+      "block": "split",
+      "top": 1268,
+      "h": 932
+     },
+     {
+      "block": "heading",
+      "top": 1308,
+      "h": 110
+     },
+     {
+      "block": "richText",
+      "top": 1433,
+      "h": 60
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1513,
+      "h": 562
+     },
+     {
+      "block": "button",
+      "top": 2100,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2200,
+      "h": 897
+     },
+     {
+      "block": "heading",
+      "top": 2260,
+      "h": 74
+     },
+     {
+      "block": "richText",
+      "top": 2349,
+      "h": 150
+     },
+     {
+      "block": "accordion",
+      "top": 2524,
+      "h": 513
+     },
+     {
+      "block": "heading",
+      "top": 3237,
+      "h": 32
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 3289,
+      "h": 265
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3574,
+      "h": 720
+     }
+    ],
+    "docHeight": 4987,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-use-cases_news-angebotskommunikationvorbefore.png"
+   },
+   "mobile": {
+    "title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 120,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use Case: News- und Angebotskommunikation mit OMlocal!",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 1035,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 160,
+     "w": 390,
+     "h": 915,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 638,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 838,
+     "w": 370,
+     "h": 237,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 838,
+     "w": 370,
+     "h": 237,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "news_head.svg",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 750,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 1035
+     },
+     {
+      "block": "logoStrip",
+      "top": 1135,
+      "h": 573
+     },
+     {
+      "block": "split",
+      "top": 1728,
+      "h": 1699
+     },
+     {
+      "block": "heading",
+      "top": 1798,
+      "h": 184
+     },
+     {
+      "block": "richText",
+      "top": 1997,
+      "h": 90
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2107,
+      "h": 861
+     },
+     {
+      "block": "button",
+      "top": 2993,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3427,
+      "h": 1732
+     },
+     {
+      "block": "heading",
+      "top": 3557,
+      "h": 147
+     },
+     {
+      "block": "richText",
+      "top": 3720,
+      "h": 240
+     },
+     {
+      "block": "accordion",
+      "top": 3985,
+      "h": 633
+     },
+     {
+      "block": "heading",
+      "top": 5299,
+      "h": 96
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5415,
+      "h": 649
+     },
+     {
+      "block": "ctaBanner",
+      "top": 6084,
+      "h": 888
+     }
+    ],
+    "docHeight": 8390,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-use-cases_news-angebotskommunikationvorbefore.png"
+   }
+  },
+  "services/local-seo": {
+   "desktop": {
+    "title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 160,
+     "y": 230,
+     "w": 560,
+     "h": 112,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire!",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 752,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 452,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 230,
+     "w": 700,
+     "h": 452,
+     "padding": "0px 0px 0px 140px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 282,
+     "w": 700,
+     "h": 349,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 720,
+     "y": 282,
+     "w": 700,
+     "h": 349,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "local_seo_head.svg",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 160,
+     "y": 632,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 752
+     },
+     {
+      "block": "logoStrip",
+      "top": 832,
+      "h": 300
+     },
+     {
+      "block": "infoBox",
+      "top": 1152,
+      "h": 344
+     },
+     {
+      "block": "richText",
+      "top": 1312,
+      "h": 104
+     },
+     {
+      "block": "split",
+      "top": 1496,
+      "h": 797
+     },
+     {
+      "block": "heading",
+      "top": 1536,
+      "h": 74
+     },
+     {
+      "block": "accordion",
+      "top": 1635,
+      "h": 533
+     },
+     {
+      "block": "button",
+      "top": 2193,
+      "h": 60
+     },
+     {
+      "block": "split",
+      "top": 2293,
+      "h": 916
+     },
+     {
+      "block": "heading",
+      "top": 2363,
+      "h": 37
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2415,
+      "h": 704
+     },
+     {
+      "block": "infoBox",
+      "top": 3209,
+      "h": 374
+     },
+     {
+      "block": "richText",
+      "top": 3369,
+      "h": 134
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3584,
+      "h": 720
+     }
+    ],
+    "docHeight": 4997,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-services_local-seovorbefore.png"
+   },
+   "mobile": {
+    "title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 80,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire!",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 882,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "page",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 160,
+     "w": 390,
+     "h": 762,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 160,
+     "w": 370,
+     "h": 538,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 738,
+     "w": 370,
+     "h": 184,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 738,
+     "w": 370,
+     "h": 184,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "local_seo_head.svg",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 650,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 882
+     },
+     {
+      "block": "logoStrip",
+      "top": 982,
+      "h": 573
+     },
+     {
+      "block": "infoBox",
+      "top": 1575,
+      "h": 713
+     },
+     {
+      "block": "richText",
+      "top": 1864,
+      "h": 344
+     },
+     {
+      "block": "split",
+      "top": 2288,
+      "h": 1477
+     },
+     {
+      "block": "heading",
+      "top": 2358,
+      "h": 110
+     },
+     {
+      "block": "accordion",
+      "top": 2493,
+      "h": 759
+     },
+     {
+      "block": "button",
+      "top": 3277,
+      "h": 58
+     },
+     {
+      "block": "split",
+      "top": 3765,
+      "h": 2260
+     },
+     {
+      "block": "heading",
+      "top": 4182,
+      "h": 74
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 4270,
+      "h": 1665
+     },
+     {
+      "block": "infoBox",
+      "top": 6025,
+      "h": 803
+     },
+     {
+      "block": "richText",
+      "top": 6314,
+      "h": 434
+     },
+     {
+      "block": "ctaBanner",
+      "top": 6828,
+      "h": 858
+     }
+    ],
+    "docHeight": 9104,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-services_local-seovorbefore.png"
+   }
+  },
+  "branchen": {
+   "desktop": {
+    "title": "Branchen - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 285,
+     "y": 372,
+     "w": 435,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Branchen",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 751,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 421,
+     "padding": "0px 10px",
+     "margin": "0px 10px 30px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 372,
+     "w": 700,
+     "h": 136,
+     "padding": "0px 0px 0px 265px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "flow-end"
+    },
+    "img": {
+     "x": 790,
+     "y": 230,
+     "w": 630,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px 0px 0px 20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px 0px 0px 20px"
+    },
+    "cta": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 2362
+     }
+    ],
+    "docHeight": 3886,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-branchenvorbefore.png"
+   },
+   "mobile": {
+    "title": "Branchen - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Branchen",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 582,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "padding": "0px 10px",
+     "margin": "0px 0px 30px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 118,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px -10px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 20,
+     "y": 338,
+     "w": 351,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 250,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 6082
+     }
+    ],
+    "docHeight": 8182,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-branchenvorbefore.png"
+   }
+  },
+  "features": {
+   "desktop": {
+    "title": "Features – OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 285,
+     "y": 372,
+     "w": 435,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Features",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 751,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 421,
+     "padding": "0px 10px",
+     "margin": "0px 10px 30px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 372,
+     "w": 700,
+     "h": 136,
+     "padding": "0px 0px 0px 265px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "flow-end"
+    },
+    "img": {
+     "x": 790,
+     "y": 230,
+     "w": 630,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px 0px 0px 20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px 0px 0px 20px"
+    },
+    "cta": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 1246
+     }
+    ],
+    "docHeight": 2770,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-featuresvorbefore.png"
+   },
+   "mobile": {
+    "title": "Features – OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Features",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 582,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "padding": "0px 10px",
+     "margin": "0px 0px 30px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 118,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px -10px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 20,
+     "y": 338,
+     "w": 351,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 250,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 2734
+     }
+    ],
+    "docHeight": 4834,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-featuresvorbefore.png"
+   }
+  },
+  "use-cases": {
+   "desktop": {
+    "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 285,
+     "y": 372,
+     "w": 435,
+     "h": 56,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use cases",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 751,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 421,
+     "padding": "0px 10px",
+     "margin": "0px 10px 30px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 372,
+     "w": 700,
+     "h": 136,
+     "padding": "0px 0px 0px 265px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 720,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "flow-end"
+    },
+    "img": {
+     "x": 790,
+     "y": 230,
+     "w": 630,
+     "h": 421,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px 0px 0px 20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px 0px 0px 20px"
+    },
+    "cta": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 874
+     }
+    ],
+    "docHeight": 2398,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-use-casesvorbefore.png"
+   },
+   "mobile": {
+    "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 40,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "Use cases",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 582,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "hub",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "padding": "0px 10px",
+     "margin": "0px 0px 30px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 118,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px -10px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 20,
+     "y": 338,
+     "w": 351,
+     "h": 234,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "90%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 250,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 2010
+     }
+    ],
+    "docHeight": 4110,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-use-casesvorbefore.png"
+   }
+  },
+  "home": {
+   "desktop": {
+    "title": "OMlocal! – Zentrales Standortmanagement mit OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 20,
+     "y": 251,
+     "w": 748,
+     "h": 168,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Loc",
+     "fontSize": "48px",
+     "lineHeight": "56px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 80,
+     "w": 1440,
+     "h": 670,
+     "padding": "150px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "home",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 65%)"
+    },
+    "inner": {
+     "x": 10,
+     "y": 230,
+     "w": 1420,
+     "h": 370,
+     "padding": "0px 10px",
+     "margin": "0px 10px",
+     "maxWidth": "1420px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 20,
+     "y": 251,
+     "w": 748,
+     "h": 328,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 808,
+     "y": 230,
+     "w": 612,
+     "h": 370,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 808,
+     "y": 230,
+     "w": 612,
+     "h": 370,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2F2024_OMlocal_Website_Hero_",
+     "radius": "0px"
+    },
+    "cta": {
+     "x": 20,
+     "y": 529,
+     "w": 337,
+     "h": 50,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 670
+     },
+     {
+      "block": "logoStrip",
+      "top": 750,
+      "h": 300
+     },
+     {
+      "block": "heading",
+      "top": 1070,
+      "h": 32
+     },
+     {
+      "block": "heading",
+      "top": 1242,
+      "h": 64
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1326,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 1406,
+      "h": 720
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2126,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 2206,
+      "h": 720
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2926,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3006,
+      "h": 764
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 3770,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3850,
+      "h": 720
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 4570,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 4650,
+      "h": 764
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5414,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 5494,
+      "h": 746
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 6240,
+      "h": 60
+     },
+     {
+      "block": "ctaBanner",
+      "top": 6320,
+      "h": 764
+     },
+     {
+      "block": "cards",
+      "top": 7084,
+      "h": 626
+     },
+     {
+      "block": "heading",
+      "top": 7175,
+      "h": 32
+     },
+     {
+      "block": "heading",
+      "top": 7730,
+      "h": 32
+     },
+     {
+      "block": "testimonial",
+      "top": 7782,
+      "h": 593
+     }
+    ],
+    "docHeight": 9087,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\desktop-homevorbefore.png"
+   },
+   "mobile": {
+    "title": "OMlocal! – Zentrales Standortmanagement mit OMlocal!",
+    "h1Count": 1,
+    "h1": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 120,
+     "padding": "0px",
+     "margin": "0px 0px 20px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "text": "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Loc",
+     "fontSize": "29px",
+     "lineHeight": "40px",
+     "color": "rgb(246, 246, 246)"
+    },
+    "hero": {
+     "x": 0,
+     "y": 100,
+     "w": 390,
+     "h": 761,
+     "padding": "60px 0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal",
+     "variant": "home",
+     "tone": "dark",
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 65%)"
+    },
+    "inner": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 602,
+     "padding": "0px 10px",
+     "margin": "0px",
+     "maxWidth": "767px",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "copy": {
+     "x": 10,
+     "y": 180,
+     "w": 370,
+     "h": 338,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "normal"
+    },
+    "media": {
+     "x": 10,
+     "y": 558,
+     "w": 370,
+     "h": 224,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "0px",
+     "justifyContent": "center"
+    },
+    "img": {
+     "x": 10,
+     "y": 558,
+     "w": 370,
+     "h": 224,
+     "padding": "0px",
+     "margin": "0px",
+     "maxWidth": "100%",
+     "borderRadius": "20px",
+     "justifyContent": "normal",
+     "src": "image?url=%2Fapi%2Fmedia%2Ffile%2F2024_OMlocal_Website_Hero_",
+     "radius": "20px"
+    },
+    "cta": {
+     "x": 10,
+     "y": 470,
+     "w": 311,
+     "h": 48,
+     "padding": "15px 30px",
+     "margin": "0px",
+     "maxWidth": "none",
+     "borderRadius": "50px",
+     "justifyContent": "center",
+     "text": "Jetzt Demo-Termin buchen"
+    },
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 761
+     },
+     {
+      "block": "logoStrip",
+      "top": 861,
+      "h": 573
+     },
+     {
+      "block": "heading",
+      "top": 1514,
+      "h": 50
+     },
+     {
+      "block": "heading",
+      "top": 1573,
+      "h": 125
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 1778,
+      "h": 70
+     },
+     {
+      "block": "ctaBanner",
+      "top": 1898,
+      "h": 890
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 2838,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 3028,
+      "h": 950
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 4028,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 4218,
+      "h": 1010
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 5278,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 5468,
+      "h": 890
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 6408,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 6598,
+      "h": 950
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 7598,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 7788,
+      "h": 1010
+     },
+     {
+      "block": "iconBoxGrid",
+      "top": 8848,
+      "h": 140
+     },
+     {
+      "block": "ctaBanner",
+      "top": 9038,
+      "h": 980
+     },
+     {
+      "block": "cards",
+      "top": 10108,
+      "h": 608
+     },
+     {
+      "block": "heading",
+      "top": 10199,
+      "h": 32
+     },
+     {
+      "block": "heading",
+      "top": 10796,
+      "h": 32
+     },
+     {
+      "block": "testimonial",
+      "top": 10848,
+      "h": 2360
+     }
+    ],
+    "docHeight": 14706,
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-herodetail\\_context\\parity\\shots-herodetail\\mobile-homevorbefore.png"
+   }
+  }
+ }
+}

@@ -14,7 +14,9 @@
 
 /* Detailseiten mit Bild/Sub: roter Verlauf, 60 % (Kit-Wert) */
 .page,
-.hub {
+.hub,
+.detail,
+.detailBoxed {
   background: var(--om-grad-hero-sub);
 }
 
@@ -37,16 +39,27 @@
 /* Ist (Elementor 3f2a91d/d34f159): zwei 50-%-Spalten, kein Gap, Copy vertikal zentriert.
    Gilt auch ohne Bild (Preis-Seiten): die Copy bleibt 50 % breit, nicht volle Breite. */
 .page .inner,
-.hub .inner {
+.hub .inner,
+.detail .inner {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 0;
 }
 
 /* Hub (Elementor-Template 21e02e0): Zeile traegt margin-bottom 30px (Original 3f2a91d),
-   dadurch Hero-Hoehe 150+421+30+150 = 751 px bei 1440 (Live-Messung Original). */
-.hub .inner {
+   dadurch Hero-Hoehe 150+421+30+150 = 751 px bei 1440 (Live-Messung Original).
+   Detailseiten mit demselben Template (branchen/*, features/*) erben die Regel ueber
+   `.detail`: gleiche Zeile, gleiche Bildspalte, Hoehe folgt dem Bild-Seitenverhaeltnis
+   (Original 825 px bei 1024x796-Bildern, 839 px bei 1024x819). */
+.hub .inner,
+.detail .inner {
   margin-bottom: 30px;
+  /* Zeile ist im Original volle Breite (1440, kein 1420er-Container): dadurch laeuft das
+     Bild bis an den Viewport-Rand (Rechts-Bleed, Original x 803..1440 bei 637 px Breite).
+     Spalten 50/50 mit 20 px Spaltenabstand = Original-Spalten 713 / 708. */
+  max-width: none;
+  padding: 0;
+  column-gap: 20px;
 }
 
 /* Startseite: etwas mehr Platz fuer den Text (1.1 : 0.9) */
@@ -68,21 +81,62 @@
   padding-left: 20%;
 }
 
-/* Hubs (Original-Hero 21e02e0): Text bei x=285, Bild 90 % rechtsbuendig mit linkem Radius. */
-.hub .copy {
-  padding-left: calc(40% - 15px);
+/* Hubs (Original-Hero 21e02e0): Text bei x=285/288, Bild 90 % rechtsbuendig mit linkem
+   Radius. Detailseiten mit demselben Template (.detail) haben identische Masse
+   (Live-Messung 1440: copy padding-left 288 = 20 % der Zeile, Bild max-width 90 %,
+   radius 20px 0 0 20px, text-align end). */
+.hub .copy,
+.detail .copy {
+  /* 40 % der Spalte (= 710 px bei 1440) + 4 px = exakt 20 % der Zeile (288 px), weil
+     die Spalte (Zeile - 20 px Gap) / 2 breit ist. */
+  padding-left: calc(40% + 4px);
 }
 
-.hub .media {
+.hub .media,
+.detail .media {
   justify-content: flex-end;
 }
 
-.hub .imgSized {
+.hub .imgSized,
+.detail .imgSized {
   max-width: 90%;
 }
 
-.hub .img {
+.hub .img,
+.detail .img {
   border-radius: 20px 0 0 20px;
+}
+
+/* Detailseiten mit Elementor-Template 2272 (use-cases/*, services/*, pricing):
+   Hero-Container padding 0 10px, Zeile max-width 1420 mit padding 150/0, Spalten 45/55,
+   Textspalte padding-right 40 (H1 bei x=10, Textbreite 599), Bildspalte padding-left 40,
+   Bild 100 % rechtsbuendig, radius 0 (mobil radius 20). Hoehe folgt dem Inhalt
+   (Original 782 / 838 / 752 / 1017 px je Seite, Live-Messung 1440). */
+.hero.detailBoxed {
+  padding: 0 10px;
+}
+
+.detailBoxed .inner {
+  max-width: 100%;
+  padding: 150px 0;
+  grid-template-columns: 45% 55%;
+  align-items: stretch;
+  gap: 0;
+}
+
+/* Textspalte vertikal zentriert (Original 2272: /pricing H1 bei y=409 in einer 717 px
+   hohen Zeile = 359 px Inhalt mittig; /use-cases/* fuellen die Zeile und stehen oben). */
+.detailBoxed .copy {
+  padding-right: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.detailBoxed .media {
+  justify-content: flex-end;
+  align-items: center;
+  padding-left: 40px;
 }
 
 .h1,
@@ -299,28 +353,58 @@
 
   .page .inner,
   .hub .inner,
+  .detail .inner,
+  .detailBoxed .inner,
   .home.withImage .inner {
     grid-template-columns: minmax(0, 1fr);
     gap: 40px;
   }
 
-  .page .copy,
-  .hub .copy {
+  .page .copy {
     padding-left: 10px;
   }
 
-  /* Hub ab Tablet (Original @1024): Bild zentriert, 90 % breit, Radius rundum 20px.
-     Original-Spalte ist volle Breite (390) -> 90 % = 351 px; POC-Inner hat 10px Seitenrand,
-     daher negativer Rand, damit der 90%-Wert dieselbe Breite ergibt. */
-  .hub .media {
-    justify-content: center;
-    margin-left: -10px;
-    margin-right: -10px;
+  /* Hub/Detail 21e02e0: Inner ist seit dem Rechts-Bleed randlos, der Einzug kommt aus der
+     Copy (Original 768/1024: 10 px Zeilen-Padding + 10 px Copy-Padding = Text bei x=20). */
+  .hub .copy,
+  .detail .copy {
+    padding-left: 20px;
   }
 
-  .hub .img {
+  /* Hub/Detail 21e02e0 ab Tablet (Original @1024): Bild zentriert, 90 % breit, Radius
+     rundum 20px. Original-Spalte ist volle Breite (390) -> 90 % = 351 px. */
+  .hub .media,
+  .detail .media {
+    justify-content: center;
+  }
+
+  .hub .img,
+  .detail .img {
     max-width: 90%;
     border-radius: 20px;
+  }
+
+  /* Template 2272 ab Tablet (Original @1024/@768: einspaltig, Text volle Breite,
+     Bild 100 %, Radius 0). */
+  .detailBoxed .inner {
+    align-items: start;
+    padding: 150px 0;
+  }
+
+  .detailBoxed .copy {
+    padding-right: 0;
+  }
+
+  .detailBoxed .media {
+    justify-content: center;
+    padding-left: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .detailBoxed .img {
+    max-width: 100%;
+    border-radius: 0;
   }
 
   .img {
@@ -346,9 +430,39 @@
     min-height: 0;
   }
 
-  .page .copy,
-  .hub .copy {
+  .page .copy {
     padding-left: 0;
+  }
+
+  /* Hub/Detail 21e02e0 mobil: Original 390 Copy-Padding 10 px -> H1 bei x=10, y=190. */
+  .hub .copy,
+  .detail .copy {
+    padding-left: 10px;
+  }
+
+  /* Detail 21e02e0 mobil: Original-Zeile hat 20 px Abstand Copy->Bild und Copy-Padding
+     10 px rundum (H1 y=190, Zeile 601 -> Hero 791 bei branchen/*, 799 bei features/*). */
+  .detail .inner {
+    gap: 20px;
+  }
+
+  .detail .copy {
+    padding: 10px;
+  }
+
+  /* Theme-Builder-Hero 21e02e0 auf Detailseiten: Original 390 hat 80 px Padding
+     (branchen/apotheken, features/local-ads: Hero 791/799, Padding 80px 0). */
+  .hero.detail {
+    padding: 80px 0;
+  }
+
+  /* Template 2272 mobil (Original 390: Zeile padding 80/0, Bild 100 % mit Radius 20). */
+  .detailBoxed .inner {
+    padding: 80px 0;
+  }
+
+  .detailBoxed .img {
+    border-radius: 20px;
   }
 
   .img {
