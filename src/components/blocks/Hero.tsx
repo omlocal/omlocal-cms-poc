@@ -72,9 +72,9 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
               media={block.image}
               externalUrl={block.imageExternalUrl}
               alt={
-                block.imageAlt ||
+                block.imageAlt?.trim() ||
                 (block.image && typeof block.image === 'object' ? block.image.alt : '') ||
-                heading
+                ''
               }
               sizes="(max-width:1024px) 100vw, 50vw"
               priority
