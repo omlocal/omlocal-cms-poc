@@ -2,6 +2,7 @@ import s from './PriceTables.module.css'
 import { LinkOrA } from './LinkOrA'
 import type { PriceTableBlockT } from './types'
 import { normalizeHref } from './url'
+import { initialPriceForId } from '@/lib/priceCalculator'
 
 export function PriceTableCard({ block }: { block: PriceTableBlockT }) {
   const features = (block.features ?? []).map((f) => f.feature?.trim()).filter(Boolean) as string[]
@@ -13,9 +14,12 @@ export function PriceTableCard({ block }: { block: PriceTableBlockT }) {
   const href = normalizeHref(block.buttonUrl)
   const label = block.buttonLabel?.trim()
 
-  // Preisrechner: das Inline-Script schreibt die berechnete Zahl in <span id="…">,
-  // das Waehrungszeichen steht wie im Original in einem eigenen Span daneben.
+  // Preisrechner: die Client-Komponente PriceCalculator schreibt die berechnete
+  // Zahl in <span id="…">. Der Startwert wird fuer die Rechner-Karten schon
+  // serverseitig vorberechnet (Default 10 Standorte -> 145 / 218), damit nie
+  // "0 €" aufblitzt. Waehrungszeichen steht wie im Original in eigenem Span.
   const priceParts = price ? price.match(/^([\d.,]+)\s*€$/) : null
+  const initialPrice = initialPriceForId(priceId)
 
   if (!title && !price) return null
 
@@ -30,7 +34,7 @@ export function PriceTableCard({ block }: { block: PriceTableBlockT }) {
               {/* suppressHydrationWarning: das Original-Inline-Script schreibt den Preis
                   schon vor der Hydration in den Span (SSR zeigt 0, Client z. B. 145). */}
               <span id={priceId} className={s.amount} suppressHydrationWarning>
-                {priceParts[1]}
+                {initialPrice ?? priceParts[1]}
               </span>
               <span className={s.currency}>€</span>
               {period ? <span className={s.period}>{period}</span> : null}
