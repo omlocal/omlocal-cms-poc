@@ -7,7 +7,8 @@
 }
 
 .heading {
-  font-size: var(--fs-section);
+  font-size: var(--fs-h2-token);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   margin: 0 0 20px;

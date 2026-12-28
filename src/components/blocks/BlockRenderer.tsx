@@ -132,7 +132,12 @@ export function Blocks({
   const rendered: ReactNode[] = []
 
   units.forEach((unit) => {
-    if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
+    if (
+      unit.kind === 'block' &&
+      unit.block.blockType === 'heading' &&
+      unit.block.text?.trim() &&
+      !['kicker', 'kicker-ink'].includes(String((unit.block as unknown as { level?: unknown }).level ?? ''))
+    ) {
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
       return

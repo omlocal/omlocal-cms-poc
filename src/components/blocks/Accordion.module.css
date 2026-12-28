@@ -11,7 +11,8 @@
 }
 
 .heading {
-  font-size: var(--fs-section);
+  font-size: var(--fs-h2);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   margin: 0 0 20px;
@@ -19,7 +20,7 @@
 
 .intro {
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   color: var(--om-ink);
   margin: 0 0 20px;
   white-space: pre-line;
@@ -76,7 +77,7 @@
   color: var(--om-ink);
   font-size: var(--fs-body);
   font-weight: 400;
-  line-height: 1.55;
+  line-height: var(--lh-body);
   white-space: pre-line;
 }
 
@@ -85,11 +86,12 @@
   background: var(--om-white);
   padding: 15px 20px;
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
 }
 
 @media (max-width: 767px) {
   .summary {
+    font-size: var(--fs-button);
     padding: 12px 15px;
   }
 
@@ -100,4 +102,9 @@
   .content {
     padding: 7px 15px;
   }
+}
+
+/* Use-Case-Seiten: Accordion-Titel 16/16/600 (N17) */
+:global(main[data-page-slug^='use-cases']) .summary {
+  font-size: 16px;
 }

@@ -85,7 +85,10 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
     if (type === 'heading') {
       const text = headingText(b)
       if (!text) continue
-      const desiredRaw = String((b as unknown as AnyBlock).level ?? 'h2').replace('h', '')
+      const raw = String((b as unknown as AnyBlock).level ?? 'h2')
+      // Kicker (N3): kein h*-Element, zaehlt nicht als Ueberschrift und veraendert kein Level.
+      if (raw === 'kicker' || raw === 'kicker-ink') continue
+      const desiredRaw = raw === 'h2-30' ? '2' : raw.replace('h', '')
       const desired = (Number(desiredRaw) || 2) as 1 | 2 | 3 | 4
       let level: 1 | 2 | 3 | 4
       if (desired === 1) {

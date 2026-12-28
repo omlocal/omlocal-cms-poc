@@ -15,8 +15,8 @@
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
   font-size: var(--fs-button);
-  font-weight: 500;
-  line-height: 1.2;
+  font-weight: 600;
+  line-height: 1;
   background: var(--om-accent);
   color: var(--om-white);
   box-shadow: var(--om-shadow-card);

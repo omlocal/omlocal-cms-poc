@@ -15,16 +15,30 @@
   margin: 0;
 }
 
+/* Abschnitts-H2 (N1): 32/32, mobil unveraendert 32/32 */
 .h2 {
   font-size: var(--fs-h2);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   max-width: 62ch;
   margin: 0;
 }
 
+/* H2-Token 30 (N2, z. B. Logo-Leiste): 30/30, mobil 25/25 */
+.h2token {
+  font-size: var(--fs-h2-token);
+  line-height: 1;
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* H3 (N4): 28/28 in beiden Viewports */
 .h3 {
-  font-size: 24px;
+  font-size: var(--fs-h3);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   max-width: 62ch;
@@ -33,18 +47,32 @@
 
 .h4 {
   font-size: 20px;
+  line-height: 1.2;
   font-weight: 600;
   color: var(--om-ink);
   max-width: 62ch;
   margin: 0;
 }
 
+/* Kicker (N3): kleine Ueberschrift, 20/20/600, kein h*-Tag. Standard rot, Variante ink #292929. */
+.kicker {
+  font-size: var(--fs-kicker);
+  line-height: 1;
+  font-weight: 600;
+  color: var(--om-accent);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.kickerInk {
+  color: var(--om-ink);
+}
+
 .hl {
   color: var(--om-accent);
 }
 
-@media (max-width: 767px) {
-  .h3 {
-    font-size: 20px;
-  }
+.h2token .hl,
+.kickerInk .hl {
+  color: var(--om-accent);
 }
