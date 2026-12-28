@@ -206,48 +206,6 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
       }
     }
 
-    // --- Split: Inhalt + vorangestelltes Bild (Bild links) ---
-    if (b.blockType === 'image' && !isCtaImage(blocks, i)) {
-      const start = i + 1
-      const end = contentRunEnd(blocks, start)
-      if (qualifiesRun(blocks, start, end)) {
-        const runBlocks = blocks.slice(start, end)
-        units.push({
-          kind: 'split',
-          blocks: runBlocks,
-          image: b as ImageBlockT,
-          imageSide: 'left',
-          feature: runBlocks.some((x) => x.blockType === 'iconList'),
-          key: `split-${keyOf(b, i)}`,
-        })
-        i = end
-        continue
-      }
-    }
-
-    // --- Split: Inhalts-Lauf + nachgestelltes Bild (Bild rechts) ---
-    if (isSplitContent(b)) {
-      const end = contentRunEnd(blocks, i)
-      if (
-        qualifiesRun(blocks, i, end) &&
-        end < blocks.length &&
-        blocks[end].blockType === 'image' &&
-        !isCtaImage(blocks, end)
-      ) {
-        const runBlocks = blocks.slice(i, end)
-        units.push({
-          kind: 'split',
-          blocks: runBlocks,
-          image: blocks[end] as ImageBlockT,
-          imageSide: 'right',
-          feature: runBlocks.some((x) => x.blockType === 'iconList'),
-          key: `split-${keyOf(b, i)}`,
-        })
-        i = end + 1
-        continue
-      }
-    }
-
     // --- Info-Box Karte: Label-Heading + Titel-Heading + Absatz (+ Hinweis + Pfeil-Anker)
     if (b.blockType === 'heading' && b.level === 'h2' && isInfoLabel(b.text)) {
       const nh = blocks[i + 1]
@@ -326,6 +284,48 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
           },
         })
         i += 2
+        continue
+      }
+    }
+
+    // --- Split: Inhalt + vorangestelltes Bild (Bild links) ---
+    if (b.blockType === 'image' && !isCtaImage(blocks, i)) {
+      const start = i + 1
+      const end = contentRunEnd(blocks, start)
+      if (qualifiesRun(blocks, start, end)) {
+        const runBlocks = blocks.slice(start, end)
+        units.push({
+          kind: 'split',
+          blocks: runBlocks,
+          image: b as ImageBlockT,
+          imageSide: 'left',
+          feature: runBlocks.some((x) => x.blockType === 'iconList'),
+          key: `split-${keyOf(b, i)}`,
+        })
+        i = end
+        continue
+      }
+    }
+
+    // --- Split: Inhalts-Lauf + nachgestelltes Bild (Bild rechts) ---
+    if (isSplitContent(b)) {
+      const end = contentRunEnd(blocks, i)
+      if (
+        qualifiesRun(blocks, i, end) &&
+        end < blocks.length &&
+        blocks[end].blockType === 'image' &&
+        !isCtaImage(blocks, end)
+      ) {
+        const runBlocks = blocks.slice(i, end)
+        units.push({
+          kind: 'split',
+          blocks: runBlocks,
+          image: blocks[end] as ImageBlockT,
+          imageSide: 'right',
+          feature: runBlocks.some((x) => x.blockType === 'iconList'),
+          key: `split-${keyOf(b, i)}`,
+        })
+        i = end + 1
         continue
       }
     }
