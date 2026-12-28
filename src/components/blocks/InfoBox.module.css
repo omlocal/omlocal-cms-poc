@@ -1,76 +1,73 @@
-/* Info-Box (Original-Masse aus dem Snapshot-Screenshot /branchen/fachhandel/):
-   Karte 1030 px breit, zentriert, #F6F6F6, 1 px #BFBFBF, Radius 15, Padding 32/28. */
+/* Info-Box (Masse aus dem orig-Mirror, /branchen/apotheken/ 1440 + 390):
+   Sektion 10 px Seitenrand, Karte 1030 px breit (mobil 370), zentriert, #F6F6F6,
+   1 px #BFBFBF, Radius 15, Padding 30 rundum, Inhalt mit 20 px Abstand;
+   Sektion endet mit 140 px Padding unten, kein Abstand oben/unten. */
 .cardSection {
   width: 100%;
   max-width: 1050px;
-  margin: 0 auto var(--om-widget-gap);
+  margin: 0 auto;
   padding-left: var(--om-pad);
   padding-right: var(--om-pad);
-}
-
-/* Desktop-Abstand der Info-Box-Karte laut orig-jina 1440 (/branchen/apotheken/):
-   Logo-Ende -> Karte 357 px, Karte -> graues Feature-Band 144 px. */
-@media (min-width: 768px) {
-  .cardSection {
-    margin: 110px auto 190px;
-  }
+  padding-bottom: 140px;
 }
 
 .card {
-  padding: 27px 31px 39px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
   background: var(--om-surface);
   border: 1px solid var(--om-line);
   border-radius: 15px;
 }
 
 .label {
-  margin: 0 0 14px;
+  margin: 0;
   color: var(--om-accent);
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 1.2;
-}
-
-.label {
-  padding-left: 13px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 20px;
 }
 
 .title {
-  margin: 0 0 18px;
+  margin: 0;
   color: var(--om-ink);
-  font-size: 30px;
+  font-size: 32px;
   font-weight: 600;
-  line-height: 36px;
+  line-height: 32px;
   max-width: none;
 }
 
-.card p:not(.label) {
-  margin: 0 0 14px;
+.card .body p {
+  margin: 0 0 14.4px;
   color: var(--om-ink);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 30px;
   white-space: pre-line;
 }
 
-.card p:not(.label):last-child {
-  margin-bottom: 0;
-}
-
 .hintWrap {
-  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
   text-align: center;
 }
 
 .hint {
-  margin: 0 0 8px;
+  margin: 0;
   color: var(--om-ink);
-  font-size: 18px;
-  line-height: 26px;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 20px;
 }
 
 .arrowLink {
   display: inline-flex;
+  align-items: flex-start;
+  height: 58px;
   color: var(--om-accent);
   text-decoration: none;
   line-height: 0;
@@ -78,15 +75,15 @@
 
 .arrowIcon {
   display: inline-flex;
-  width: 48px;
-  height: 48px;
-  font-size: 48px;
+  width: 50px;
+  height: 50px;
+  font-size: 50px;
   line-height: 1;
 }
 
 .arrowIcon svg {
-  width: 48px;
-  height: 48px;
+  width: 50px;
+  height: 50px;
   fill: currentColor;
 }
 
@@ -175,27 +172,6 @@
 }
 
 @media (max-width: 767px) {
-  .card {
-    padding: 20px 18px 26px;
-    border-radius: 12px;
-  }
-
-  .label {
-    padding-left: 0;
-    margin-bottom: 10px;
-  }
-
-  .title {
-    font-size: 24px;
-    line-height: 30px;
-    margin-bottom: 12px;
-  }
-
-  .card p {
-    font-size: 16px;
-    line-height: 26px;
-  }
-
   /* Band mobil (orig-jina 390): Icon 60x60 zentriert ueber dem Titel, Titel 30/36,
      Absatz 18/30 linksbuendig, Padding weiter 80/0. */
   .band {

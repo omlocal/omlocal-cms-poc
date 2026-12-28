@@ -1,7 +1,13 @@
-/* CTA-Sektion: dunkles Band (#666666 im Original) mit heller Karte (#F9FAFA). */
+/* CTA-Sektion: dunkles Band (#666666 im Original) mit heller Karte (#F9FAFA).
+   Original-Masse (orig-Mirror 1440 + 390, /branchen/apotheken/, /features/local-ads/,
+   /services/local-seo/): Band-Padding 60/60, Karte 1420 auf 1440 (10 px Seitenrand),
+   Spalten 60 %/40 % (852/568), Karte min-height 600 (Desktop), Innen-Padding 71/142;
+   Titel 40/48 (mobil 25/30) mb 15, Text 20/30 mb 35 (mobil Padding 37, Karte 370),
+   Button 20/20 500 Padding 15/30 = 54 px hoch. Mobil liegt das Bild (bzw. der leere
+   Bild-Slot) 200 px hoch ueber dem Text. */
 .cta {
   width: 100%;
-  padding: 40px 0;
+  padding: 60px 0;
   background: #666666;
 }
 
@@ -10,7 +16,7 @@
 }
 
 .cardWrap {
-  max-width: var(--om-container);
+  max-width: calc(var(--om-container) + 2 * var(--om-pad));
   margin: 0 auto;
   padding-left: var(--om-pad);
   padding-right: var(--om-pad);
@@ -19,8 +25,9 @@
 
 .card {
   display: grid;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   align-items: stretch;
+  min-height: 600px;
   background: var(--om-price);
   border-radius: 16px;
   overflow: hidden;
@@ -37,7 +44,7 @@
 }
 
 .inner {
-  padding: 70px 140px;
+  padding: 71px 142px;
   min-width: 0;
   align-self: center;
 }
@@ -90,7 +97,7 @@
 }
 
 .btnRow {
-  margin-top: 30px;
+  margin-top: 35px;
 }
 
 /* Sekundaer-Button im Original: #292929, 2 px Border #3F444B, Schatten. */
@@ -105,7 +112,7 @@
   border: 2px solid #3f444b;
   box-shadow: var(--om-shadow-card);
   color: var(--om-white);
-  font-size: var(--fs-button);
+  font-size: 20px;
   font-weight: 500;
   line-height: 1;
   text-decoration: none;
@@ -159,26 +166,28 @@
 
 @media (max-width: 767px) {
   .cta {
-    padding: 20px 0;
+    padding: 60px 0;
   }
 
   .card {
     grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
   }
 
-  .card[data-image-side='left'] .media {
-    order: 0;
+  /* Original: mobil liegt der Bild-Slot (200 px hoch) ueber dem Text; ohne importiertes
+     Bild bleibt die 200-px-Flaeche als leerer Slot in Bandfarbe stehen (wie orig-jina). */
+  .card .media,
+  .card .mediaEmpty {
+    order: -1;
+    height: 200px;
+    min-height: 0;
   }
 
   .inner {
-    padding: 30px 20px;
+    padding: 37px;
   }
 
   .mediaEmpty {
-    display: none;
-  }
-
-  .media {
-    order: 2;
+    display: block;
   }
 }

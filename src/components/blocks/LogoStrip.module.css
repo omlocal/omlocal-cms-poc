@@ -114,12 +114,16 @@
 }
 
 @media (max-width: 767px) {
+  /* Mobil (orig-Mirror 390, /branchen/apotheken/): Band 572 px = Padding 50/10 + H2 25/25 (50)
+     + 20 + Logos 3 Reihen a 121 (2 Spalten a 175, Zelle 10 Padding, Logo 155x101; C&A 130x71,
+     Reihenabstand 20) + 50. */
   .section {
-    padding: 30px 16px;
+    padding: 50px 10px;
   }
 
   .band {
-    padding: 30px 16px;
+    padding: 50px 10px;
+    gap: 20px;
   }
 
   .bandHeading {
@@ -127,7 +131,12 @@
   }
 
   .list {
-    gap: 16px 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 0;
+  }
+
+  .item {
+    padding: 10px;
   }
 
   .logo {
@@ -135,7 +144,7 @@
   }
 
   .logo[src*='CA_logo'] {
-    height: 56px;
+    height: 71px;
   }
 
   .logoAuto {

@@ -72,7 +72,11 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
         <h2 id={titleId} className={s.title}>
           {title}
         </h2>
-        {box.body ? <RichTextBlock block={box.body} bare /> : null}
+        {box.body ? (
+          <div className={s.body}>
+            <RichTextBlock block={box.body} bare />
+          </div>
+        ) : null}
         {box.hint ? (
           <div className={s.hintWrap}>
             <p className={s.hint}>{box.hint}</p>

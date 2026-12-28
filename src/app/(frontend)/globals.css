@@ -279,3 +279,21 @@ main[data-page-type='branchen'] .blocks > [data-block='iconBoxGrid'][data-layout
   margin-bottom: 0;
   padding-bottom: 140px;
 }
+
+/* Branchen-Detailseiten: "Warum lokales ..."-Band zwischen Logo-Leiste und Info-Box
+   (orig-Mirror 1440 + 390, /branchen/apotheken/):
+   - Logo-Leiste endet ohne Abstand zur Folgesektion.
+   - Sektion Padding 60 oben / 50 unten + Inhalts-Wrapper margin-top 40 + Padding 10
+     => 110 px von der Logo-Leiste bis zur H2.
+   - H2 -> Absatz 20 px (Widget-Abstand), Absatz -> Info-Box 10 + 50 = 60 px. */
+main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] {
+  margin-bottom: 0;
+}
+
+main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] {
+  margin-top: 110px;
+}
+
+main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] + [data-block='richText'] {
+  margin-bottom: 60px;
+}

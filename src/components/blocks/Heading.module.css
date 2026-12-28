@@ -15,13 +15,15 @@
   margin: 0;
 }
 
-/* Abschnitts-H2 (N1): 32/32, mobil unveraendert 32/32 */
+/* Abschnitts-H2 (N1): 32/32, mobil unveraendert 32/32.
+   Keine Breitenbegrenzung: im Original (orig-Mirror 1440, /branchen/apotheken/) laeuft die
+   Abschnitts-H2 ueber die volle Containerbreite (1400 px) und bleibt einzeilig. */
 .h2 {
   font-size: var(--fs-h2);
   line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
-  max-width: 62ch;
+  max-width: none;
   margin: 0;
 }
 

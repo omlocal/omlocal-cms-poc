@@ -6,11 +6,55 @@
   max-width: var(--om-container);
 }
 
-/* Branchen-Band im Original: #F6F6F6, Padding 90 oben/unten, volle Breite. */
+/* Branchen-Uebersicht (16 Loop-Karten, orig-Mirror 1920/1440/1280/1024/768/480/390):
+   weisse Sektion (kein graues Band), Padding 80 oben/unten, 10 px Seitenrand, volle Breite,
+   kein Abstand zur Folgesektion. Raster max. 1420 px, gap 30 (3 Spalten, <=1024 2, <=767 1).
+   Karte 453x342 (mobil 370x342): Bild 280 px hoch (object-fit cover, Radius oben 20),
+   1 px Rahmen #292929, Radius 20, Schatten 0 0 10px -5px (Hover 0 0 10px 0);
+   Titelzeile Padding 20/30, Titel 20/20 600 linksbuendig. */
 .branchen {
   max-width: none;
-  padding: 90px max(var(--om-pad), calc((100% - var(--om-container)) / 2 + var(--om-pad)));
-  background: var(--om-surface);
+  margin: 0 auto;
+  padding: 80px var(--om-pad);
+  background: var(--om-white);
+}
+
+.branchen .grid {
+  gap: 30px;
+}
+
+.branchen .card {
+  border: 1px solid var(--om-ink);
+  border-radius: 20px;
+  background: var(--om-white);
+  box-shadow: var(--om-shadow-card);
+  transition: box-shadow 0.3s;
+}
+
+.branchen .card:hover,
+.branchen .card:focus-within {
+  box-shadow: var(--om-shadow-panel);
+}
+
+.branchen .img {
+  height: 280px;
+  aspect-ratio: auto;
+  border-radius: 20px 20px 0 0;
+}
+
+.branchen .caption {
+  display: flex;
+  padding: 20px 30px;
+  text-align: left;
+  line-height: 1;
+}
+
+.branchen .cardBtn {
+  font-size: 20px;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--om-ink);
+  border-bottom: 0;
 }
 
 .grid {
@@ -101,10 +145,6 @@
 @media (max-width: 1024px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .branchen {
-    padding: 50px var(--om-pad);
   }
 }
 
