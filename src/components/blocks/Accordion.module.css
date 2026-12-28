@@ -134,3 +134,9 @@
 :global(main[data-page-slug^='use-cases']) .summary {
   font-size: 16px;
 }
+
+/* Use-Cases-Detailseiten: Akkordeon-Eintraege liegen im Original direkt aneinander
+   (kein 10-px-Abstand; orig-jina /use-cases/* 1440/390). */
+:global(main[data-page-slug^='use-cases']) .list {
+  gap: 0;
+}

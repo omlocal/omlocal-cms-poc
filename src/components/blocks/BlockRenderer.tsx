@@ -39,6 +39,7 @@ function Block({
   headingId,
   headingLabel,
   priority,
+  accordionOpenFirst = true,
 }: {
   block: PageBlock
   level?: 1 | 2 | 3 | 4
@@ -46,6 +47,7 @@ function Block({
   headingId?: string
   headingLabel?: boolean
   priority?: boolean
+  accordionOpenFirst?: boolean
 }) {
   const type = block.blockType as string
 
@@ -78,7 +80,7 @@ function Block({
     case 'iconBoxGrid':
       return <IconBoxGrid block={block} titleLevel={level} itemLevel={itemLevel ?? 3} />
     case 'accordion':
-      return <Accordion block={block} titleLevel={level} />
+      return <Accordion block={block} titleLevel={level} openFirst={accordionOpenFirst} />
     case 'priceTable':
       return <PriceTables blocks={[block]} />
     case 'testimonial':
@@ -113,6 +115,7 @@ function RenderUnit({
   plan,
   labelledBy,
   priority,
+  accordionOpenFirst = true,
 }: {
   unit: Unit
   /** Vorherige Einheit (nur fuer Layoutregeln wie das graue Akkordeon-Band). */
@@ -120,6 +123,7 @@ function RenderUnit({
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
   priority?: boolean
+  accordionOpenFirst?: boolean
 }) {
   switch (unit.kind) {
     case 'cards':
@@ -154,6 +158,7 @@ function RenderUnit({
           feature={unit.feature}
           accordionBand={hasAccordion && !afterDarkBand}
           processBand={processBand}
+          accordionOpenFirst={accordionOpenFirst}
         />
       )
     }
@@ -181,6 +186,7 @@ function RenderUnit({
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
           headingLabel={plan.labelKeys?.[unit.key]}
           priority={priority}
+          accordionOpenFirst={accordionOpenFirst}
         />
       )
     default:
@@ -196,12 +202,15 @@ export function Blocks({
   blocks,
   allowH1Promotion = true,
   cardsCarousel = false,
+  accordionOpenFirst = true,
 }: {
   blocks: PageBlock[] | null | undefined
   /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
   allowH1Promotion?: boolean
   /** true auf der Startseite: Karten-Lauf als Branchen-Karussell (fix/p1rest). */
   cardsCarousel?: boolean
+  /** false: Akkordeon-Eintraege initial alle zu (Use-Cases-Detailseiten im Original). */
+  accordionOpenFirst?: boolean
 }) {
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
@@ -234,14 +243,14 @@ export function Blocks({
       if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
         lastHeadingId = `h-${unit.block.id}`
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} accordionOpenFirst={accordionOpenFirst} />,
         )
       } else if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
-        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} accordionOpenFirst={accordionOpenFirst} />)
         lastHeadingId = undefined
       } else {
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} accordionOpenFirst={accordionOpenFirst} />,
         )
       }
       rendered.push(
@@ -323,18 +332,18 @@ export function Blocks({
 
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(
-        <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+        <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} accordionOpenFirst={accordionOpenFirst} />,
       )
       continue
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
-      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} accordionOpenFirst={accordionOpenFirst} />)
       lastHeadingId = undefined
       continue
     }
     if (unit.kind === 'infoBox' && unit.box.arrow?.url) anchorPending = true
     rendered.push(
-      <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+      <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} accordionOpenFirst={accordionOpenFirst} />,
     )
   }
 

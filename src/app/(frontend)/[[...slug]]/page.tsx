@@ -107,7 +107,20 @@ export default async function Page({ params }: Params) {
         dangerouslySetInnerHTML={{ __html: jsonLdScript(buildJsonLd(pathFromSlug(page.slug))) }}
       />
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
-      <Blocks blocks={pageBlocks} cardsCarousel={pageSlug === ''} />
+      <Blocks
+        blocks={pageBlocks}
+        cardsCarousel={pageSlug === ''}
+        accordionOpenFirst={
+          // Original-Standardzustand je Use-Cases-Detailseite (orig-jina 1440/390):
+          // Brand Management + Local Recruiting: erster Eintrag offen; Customer Service,
+          // Filial-Marketing, News- und Angebotskommunikation: alle zu.
+          ![
+            'use-cases/customer-service',
+            'use-cases/filial-marketing',
+            'use-cases/news-angebotskommunikation',
+          ].includes(pageSlug)
+        }
+      />
       {isFormPage ? (
         <FormSection
           variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'}

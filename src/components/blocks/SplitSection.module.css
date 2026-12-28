@@ -338,3 +338,128 @@
     height: 58px;
   }
 }
+
+/* --- Use-Cases-Detailseiten (orig-Mirror + orig-jina 1440/390 gemessen) ---------------
+   Sektionen "Herausforderungen" (weiss, Bild rechts) und "Wie OMlocal! ..." (grau,
+   Bild links): Padding 60/60, Spalten 60/40 (Text/Bild) bzw. 40/60, Spalten-Padding
+   10/25, kein Spalten-Gap; H2 32/32; Abstaende zwischen den Inhaltsbloecken 20 px.
+   Mobil: Bild ueber dem Text (Original-Reihenfolge), Spalten 10 px Padding. */
+:global(main[data-page-slug^='use-cases']) .split,
+:global(main[data-page-slug^='use-cases']) .split.accordionSection {
+  padding: 60px 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .inner {
+  grid-template-columns: 60% 40%;
+  gap: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .inner {
+  grid-template-columns: 40% 60%;
+}
+
+:global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .content {
+  padding: 10px 25px 10px 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .media {
+  padding: 10px 0 10px 25px;
+}
+
+:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .media {
+  padding: 10px 25px 10px 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .content {
+  padding: 10px 0 10px 25px;
+}
+
+:global(main[data-page-slug^='use-cases']) .content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='heading'],
+:global(main[data-page-slug^='use-cases']) .content [data-block='richText'],
+:global(main[data-page-slug^='use-cases']) .content [data-block='iconBoxGrid'],
+:global(main[data-page-slug^='use-cases']) .content [data-block='accordion'] {
+  margin: 0;
+}
+
+/* Elementor text-editor traegt im Original ~14 px Nachlauf unter dem letzten Absatz
+   (Text-Widget 20/30: 3 Zeilen = 104 statt 90) - gleiche Widget-Hoehe hier.
+   Der POC-Absatz hat 1em margin-bottom; im Flex-Container wuerde der mitzaehlen,
+   darum letztes <p> ohne Margin + 14 px Padding. */
+:global(main[data-page-slug^='use-cases']) .content [data-block='richText'] {
+  padding-bottom: 14px;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='richText'] p:last-child {
+  margin-bottom: 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='heading'] {
+  margin: 0;
+}
+
+:global(main[data-page-slug^='use-cases']) .content h2 {
+  line-height: 1;
+}
+
+:global(main[data-page-slug^='use-cases']) .content h3 {
+  font-size: 28px;
+  line-height: 33.6px;
+}
+
+/* Button-Widget: Spalten-Gap 20 + Widget-Margin 20 = 40 px bis zum Button (Original). */
+:global(main[data-page-slug^='use-cases']) .content [data-block='button'] {
+  margin-top: 20px;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='button'] a {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='button'] a svg {
+  height: 1em;
+}
+
+:global(main[data-page-slug^='use-cases']) .content [data-block='accordion'] {
+  margin-top: 0;
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-slug^='use-cases']) .split,
+  :global(main[data-page-slug^='use-cases']) .split.accordionSection {
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug^='use-cases']) .inner,
+  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0 10px;
+  }
+
+  :global(main[data-page-slug^='use-cases']) .content,
+  :global(main[data-page-slug^='use-cases']) .media,
+  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .content,
+  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .media,
+  :global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .content,
+  :global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .media {
+    padding: 10px;
+  }
+
+  /* Original mobil: Bild steht bei beiden Splits ueber dem Text. */
+  :global(main[data-page-slug^='use-cases']) .media {
+    order: 1;
+  }
+
+  :global(main[data-page-slug^='use-cases']) .content {
+    order: 2;
+  }
+}

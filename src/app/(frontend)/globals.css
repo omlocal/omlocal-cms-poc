@@ -468,3 +468,34 @@ main[data-page-type='branchen'] .blocks > [data-block='hero'] + [data-block='hea
     margin-bottom: 74px;
   }
 }
+
+/* Use-Cases-Detailseiten (orig-jina + orig-Mirror 1440/390):
+   - Logo-Leiste endet ohne Abstand zur Folgesektion (Sektion beginnt direkt).
+   - Vorteils-Sektion "Vorteile ...": Padding 140 oben/unten, Inhalt max. 1030 px
+     zentriert (H2 + Icon-Box-Liste), H2 32/32. */
+main[data-page-slug^='use-cases'] .blocks > [data-block='logoStrip'] {
+  margin-bottom: 0;
+}
+
+main[data-page-slug^='use-cases'] .blocks > [data-block='iconBoxGrid'][data-layout='checklist'] {
+  margin-bottom: 0;
+  padding-bottom: 140px;
+}
+
+@media (min-width: 768px) {
+  main[data-page-slug^='use-cases'] .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']) {
+    max-width: 1030px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  main[data-page-slug^='use-cases'] .blocks > [data-block='iconBoxGrid'][data-layout='checklist'] {
+    max-width: 1030px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

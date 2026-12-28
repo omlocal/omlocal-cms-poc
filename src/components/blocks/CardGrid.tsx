@@ -83,9 +83,9 @@ export function CardGrid({
   // Statisches Loop-Raster (Hub-Seiten /branchen/, /features/, /services/, /use-cases/):
   // das Original nutzt fuer ALLE vier dasselbe Loop-Template (elementor-2717, ece6b44):
   // Karte 342 px hoch, Bild 280 px (object-fit cover), Rahmen/Schatten, gap 30,
-  // Sektion padding 80/10. Die fruehere Bedingung `usable.length > 6` traf nur branchen (16)
-  // und features (7); services (4) und use-cases (5) fielen auf die nackte Kachel zurueck
-  // (Sektion 750/774 statt 874 px). Live-Messung: _context/parity/orig-hubs-cards-1440.json.
+  // Sektion padding 80/10. fix/usecases hat dasselbe Ziel (>= 5 Karten) erreicht, indem
+  // es die Schwelle ganz fallen liess; fix/integration behaelt die generelle Regel.
+  // Live-Messung: _context/parity/orig-hubs-cards-1440.json.
   return (
     <section
       className={`${s.section} ${s.branchen}`}
