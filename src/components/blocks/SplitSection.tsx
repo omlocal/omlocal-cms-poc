@@ -79,6 +79,7 @@ export function SplitSection({
   imageSide,
   feature,
   accordionBand = false,
+  processBand = false,
 }: {
   blocks: PageBlock[]
   image?: ImageBlockT
@@ -86,6 +87,8 @@ export function SplitSection({
   feature: boolean
   /** Akkordeon-Sektion auf hellgrauem Band (Originallayout, siehe BlockRenderer). */
   accordionBand?: boolean
+  /** Prozess-/Vorteils-Sektion auf hellgrauem Band (folgt auf die Akkordeon-Sektion der /services/-Seiten). */
+  processBand?: boolean
 }) {
   const media = image ? (
     <div className={s.media}>
@@ -102,8 +105,8 @@ export function SplitSection({
   return (
     <section
       className={
-        accordionBand
-          ? `${s.split} ${s.accordionSection}`
+        accordionBand || processBand
+          ? `${s.split} ${s.accordionSection}${processBand ? ` ${s.processSection}` : ''}`
           : feature
             ? `${s.split} ${s.feature}`
             : s.split

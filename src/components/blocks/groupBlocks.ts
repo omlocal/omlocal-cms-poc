@@ -74,6 +74,17 @@ function contentRunEnd(blocks: PageBlock[], start: number): number {
     ) {
       break
     }
+    // Prozess-/Vorteils-Sektion endet vor der naechsten Ueberschrift, wenn davor eine
+    // Icon-Box-Gruppe stand: im Original beginnt dann eine eigene Sektion (z. B.
+    // /services/individuelle-anpassung/: grauer Split "Vorteile ..." mit Bild, danach
+    // weisse Sektion "Der Customizing-Prozess" ohne Bild).
+    if (
+      j > start &&
+      t === 'heading' &&
+      blocks[j - 1]?.blockType === 'iconBoxGrid'
+    ) {
+      break
+    }
     if (t === 'heading') hasHeading = true
     j++
   }
@@ -85,7 +96,14 @@ function qualifiesRun(blocks: PageBlock[], start: number, end: number): boolean 
   if (end - start < 2) return false
   const types = blocks.slice(start, end).map((b) => b.blockType as string)
   const hasHeading = types.includes('heading')
-  const hasBody = types.includes('richText') || types.includes('button') || types.includes('accordion')
+  // iconBoxGrid zaehlt als Inhalt: Prozess-/Vorteils-Sektionen auf den /services/-Seiten
+  // bestehen aus Ueberschrift + Icon-Box-Gruppe und stehen im Original zweispaltig
+  // neben dem Bild (z. B. local-seo/local-sea/individuelle-anpassung).
+  const hasBody =
+    types.includes('richText') ||
+    types.includes('button') ||
+    types.includes('accordion') ||
+    types.includes('iconBoxGrid')
   return hasHeading && hasBody
 }
 

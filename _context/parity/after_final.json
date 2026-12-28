@@ -1,0 +1,868 @@
+{
+ "/services/local-seo/@1440": {
+  "h": 5019,
+  "splits": [
+   {
+    "y": 1507,
+    "h": 799,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Vorteile der Local SEO-Dienstleistungen von OMfire!"
+    ]
+   },
+   {
+    "y": 2306,
+    "h": 916,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Unser SEO-Prozess – So arbeiten wir",
+     "Lokale SEO-Analyse"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 80,
+    "h": 755,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 835,
+    "h": 298,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1153,
+    "h": 334,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1507,
+    "h": 799,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2306,
+    "h": 916,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3222,
+    "h": 364,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3606,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 632,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 2203,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 4416,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 2203
+  }
+ },
+ "/services/local-sea/@1440": {
+  "h": 4840,
+  "splits": [
+   {
+    "y": 1609,
+    "h": 703,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Vorteile der Local SEA-Dienstleistungen von OMfire!"
+    ]
+   },
+   {
+    "y": 2312,
+    "h": 791,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Unser Local SEA-Prozess – Schritt für Schritt zum Erfolg",
+     "Initiale Analyse und Strategieentwicklung"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 80,
+    "h": 811,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 891,
+    "h": 298,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1209,
+    "h": 380,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1609,
+    "h": 703,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2312,
+    "h": 791,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3103,
+    "h": 304,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3427,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 688,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 2209,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 4237,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 2209
+  }
+ },
+ "/services/individuelle-anpassung/@1440": {
+  "h": 5465,
+  "splits": [
+   {
+    "y": 1710,
+    "h": 862,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Warum Customizing bei OMlocal!?"
+    ]
+   },
+   {
+    "y": 2572,
+    "h": 826,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Vorteile der individuellen Anpassung mit OMlocal!",
+     "Maximale Effizienz und Skalierbarkeit"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 80,
+    "h": 958,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1038,
+    "h": 298,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1356,
+    "h": 334,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1710,
+    "h": 862,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2572,
+    "h": 826,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 4052,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 715,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 2469,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 4862,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 2469
+  }
+ },
+ "/pricing/@1440": {
+  "h": 4626,
+  "splits": [
+   {
+    "y": 1982,
+    "h": 917,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Dein Budget im Blick – Optimierung ohne Kompromisse",
+     "Unverbindliche Demo-Session buchen"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 80,
+    "h": 977,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1057,
+    "h": 298,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1375,
+    "h": 587,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band InfoBox-module__uzQm2W__bandPri"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1982,
+    "h": 917,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2899,
+    "h": 314,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "InfoBox-module__uzQm2W__band InfoBox-module__uzQm2W__bandMut"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3213,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 696,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 2796,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 4023,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 2796
+  }
+ },
+ "/services/local-seo/@390": {
+  "h": 9130,
+  "splits": [
+   {
+    "y": 2292,
+    "h": 1480,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Vorteile der Local SEO-Dienstleistungen von OMfire!"
+    ]
+   },
+   {
+    "y": 3772,
+    "h": 2260,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Unser SEO-Prozess – So arbeiten wir",
+     "Lokale SEO-Analyse"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 100,
+    "h": 885,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 985,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1578,
+    "h": 694,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2292,
+    "h": 1480,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3772,
+    "h": 2260,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 6032,
+    "h": 754,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 6806,
+    "h": 858,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 650,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 3281,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 7825,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 3281
+  }
+ },
+ "/services/local-sea/@390": {
+  "h": 8447,
+  "splits": [
+   {
+    "y": 2479,
+    "h": 1196,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Vorteile der Local SEA-Dienstleistungen von OMfire!"
+    ]
+   },
+   {
+    "y": 3675,
+    "h": 1824,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Unser Local SEA-Prozess – Schritt für Schritt zum Erfolg",
+     "Initiale Analyse und Strategieentwicklung"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 100,
+    "h": 918,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1018,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1611,
+    "h": 848,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2479,
+    "h": 1196,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3675,
+    "h": 1824,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 5499,
+    "h": 604,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 6123,
+    "h": 858,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 690,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 3290,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 7142,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 3290
+  }
+ },
+ "/services/individuelle-anpassung/@390": {
+  "h": 9768,
+  "splits": [
+   {
+    "y": 2350,
+    "h": 1458,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Warum Customizing bei OMlocal!?"
+    ]
+   },
+   {
+    "y": 3808,
+    "h": 2111,
+    "bg": "rgb(246, 246, 246)",
+    "side": "left",
+    "head": [
+     "Vorteile der individuellen Anpassung mit OMlocal!",
+     "Maximale Effizienz und Skalierbarkeit"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 100,
+    "h": 919,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1019,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1612,
+    "h": 718,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2350,
+    "h": 1458,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 3808,
+    "h": 2111,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "SplitSection-module__AoylUG__split SplitSection-module__Aoyl"
+   },
+   {
+    "tag": "SECTION",
+    "y": 7385,
+    "h": 918,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 520,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 3385,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 8463,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 3385
+  }
+ },
+ "/pricing/@390": {
+  "h": 7296,
+  "splits": [
+   {
+    "y": 2704,
+    "h": 1842,
+    "bg": "rgb(255, 255, 255)",
+    "side": "right",
+    "head": [
+     "Dein Budget im Blick – Optimierung ohne Kompromisse",
+     "Unverbindliche Demo-Session buchen"
+    ]
+   }
+  ],
+  "sections": [
+   {
+    "tag": "SECTION",
+    "y": 100,
+    "h": 858,
+    "bg": "rgba(0, 0, 0, 0)",
+    "cls": "Hero-module__7npE4W__hero Hero-module__7npE4W__page Hero-mod"
+   },
+   {
+    "tag": "SECTION",
+    "y": 958,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "LogoStrip-module__iMzH7a__section LogoStrip-module__iMzH7a__"
+   },
+   {
+    "tag": "SECTION",
+    "y": 1551,
+    "h": 1133,
+    "bg": "rgb(41, 41, 41)",
+    "cls": "InfoBox-module__uzQm2W__band InfoBox-module__uzQm2W__bandPri"
+   },
+   {
+    "tag": "SECTION",
+    "y": 2704,
+    "h": 1842,
+    "bg": "rgb(255, 255, 255)",
+    "cls": "SplitSection-module__AoylUG__split"
+   },
+   {
+    "tag": "SECTION",
+    "y": 4546,
+    "h": 486,
+    "bg": "rgb(246, 246, 246)",
+    "cls": "InfoBox-module__uzQm2W__band InfoBox-module__uzQm2W__bandMut"
+   },
+   {
+    "tag": "SECTION",
+    "y": 5032,
+    "h": 798,
+    "bg": "rgb(102, 102, 102)",
+    "cls": "CtaBanner-module__PNXKga__cta undefined"
+   }
+  ],
+  "buttons": [
+   {
+    "y": 450,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": false,
+    "cls": "Hero-module__7npE4W__btn "
+   },
+   {
+    "y": 4181,
+    "bg": "rgb(24, 24, 24)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 18
+    },
+    "inSplit": true,
+    "cls": "ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark"
+   },
+   {
+    "y": 5991,
+    "bg": "rgb(229, 8, 18)",
+    "color": "rgb(255, 255, 255)",
+    "svg": {
+     "vb": "0 0 448 512",
+     "w": 20
+    },
+    "inSplit": false,
+    "cls": "Footer-module__3hUVsW__cta"
+   }
+  ],
+  "blockButton": {
+   "html": "<div class=\"ButtonBlock-module___cGDDa__wrap\" data-block=\"button\"><a class=\"ButtonBlock-module___cGDDa__btn ButtonBlock-module___cGDDa__dark\" href=\"/terminbuchen/\"><svg class=\"ButtonBlock-module___cGDDa__icon\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M400 64h-48V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H160V12c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v52H48C21.49 64 0 85.49 0 112v352c0 26.51 21.49 48 48 48h352c",
+   "y": 4181
+  }
+ }
+}

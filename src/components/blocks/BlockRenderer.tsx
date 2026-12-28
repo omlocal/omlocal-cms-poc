@@ -136,6 +136,14 @@ function RenderUnit({
       const hasAccordion = unit.blocks.some((b) => b.blockType === 'accordion')
       const afterDarkBand =
         prev?.kind === 'infoBox' && !/^Was sind Local Pages/i.test(prev.box.title ?? '')
+      // Prozess-/Vorteils-Sektion (Ueberschrift + Icon-Box-Gruppe) folgt auf den
+      // /services/-Seiten direkt auf die Akkordeon-Sektion und liegt im Original auf
+      // hellgrauem Band (#F6F6F6, orig-jina services__local-sea|local-seo|
+      // individuelle-anpassung 1440). Datenregel statt Slug-Hardcode.
+      const afterAccordionSplit =
+        prev?.kind === 'split' && prev.blocks.some((b) => b.blockType === 'accordion')
+      const processBand =
+        afterAccordionSplit && unit.blocks.some((b) => b.blockType === 'iconBoxGrid')
       return (
         <SplitSection
           blocks={unit.blocks}
@@ -143,6 +151,7 @@ function RenderUnit({
           imageSide={unit.imageSide}
           feature={unit.feature}
           accordionBand={hasAccordion && !afterDarkBand}
+          processBand={processBand}
         />
       )
     }
