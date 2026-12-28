@@ -165,7 +165,10 @@
      Karten 370x342 (orig-Mirror hub 390, Kartenraster 1.618 = 4x342 + 3x30 + 2x80).
      Die 362 gelten weiter fuer /use-cases/ (Original 2.090 = 5x362 + 4x30 + 2x80),
      /branchen/ und /features/; nur der Hub bekommt seine gemessene Kartenhoehe. */
-  :global(main[data-page-slug='services']) .branchen .card {
+  /* fix/branchenmob2: auch der /branchen/-Hub hat im Original mobil 342er Karten
+     (fix-hubs: 16x342 -> POC 8230 vs. Original 8205; mit 362 waren es 8502). */
+  :global(main[data-page-slug='services']) .branchen .card,
+  :global(main[data-page-slug='branchen']) .branchen .card {
     height: 342px;
   }
 
