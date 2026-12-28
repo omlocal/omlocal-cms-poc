@@ -1,0 +1,123 @@
+{
+  "/": {
+    "status": 200,
+    "images": 33,
+    "counts": {
+      "media": 33
+    },
+    "broken": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": []
+  },
+  "/branchen/": {
+    "status": 200,
+    "images": 20,
+    "counts": {
+      "media": 20
+    },
+    "broken": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": []
+  },
+  "/features/local-ads/": {
+    "status": 200,
+    "images": 12,
+    "counts": {
+      "media": 12
+    },
+    "broken": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": []
+  },
+  "/terminbuchen/": {
+    "status": 200,
+    "images": 2,
+    "counts": {
+      "media": 2
+    },
+    "broken": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": []
+  },
+  "/use-cases/local-recruiting/": {
+    "status": 200,
+    "images": 12,
+    "counts": {
+      "media": 12
+    },
+    "broken": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": []
+  },
+  "parallel": {
+    "n": 10,
+    "ok": 10,
+    "results": [
+      {
+        "url": "/api/media/file/2024_OMlocal_Website_Hero_v3-1024x619.png",
+        "status": 200,
+        "bytes": 304294,
+        "type": "image/png"
+      },
+      {
+        "url": "/api/media/file/CA_logo.png",
+        "status": 200,
+        "bytes": 11575,
+        "type": "image/png"
+      },
+      {
+        "url": "/api/media/file/Nicolas-Sacotte-e1728563682710.jpg",
+        "status": 200,
+        "bytes": 19806,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Announcements_v1.jpg",
+        "status": 200,
+        "bytes": 150291,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Local-Ads_v1.jpg",
+        "status": 200,
+        "bytes": 194536,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Local-Listing-Management_v1.jpg",
+        "status": 200,
+        "bytes": 179952,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Local-Pages_v1.jpg",
+        "status": 200,
+        "bytes": 184205,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1.jpg",
+        "status": 200,
+        "bytes": 165555,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Reputation-Management_v1.jpg",
+        "status": 200,
+        "bytes": 163809,
+        "type": "image/jpeg"
+      },
+      {
+        "url": "/api/media/file/OMlocal_Mockup_Desktop_Storefinder_v1.jpg",
+        "status": 200,
+        "bytes": 170728,
+        "type": "image/jpeg"
+      }
+    ]
+  }
+}

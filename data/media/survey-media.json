@@ -1,0 +1,1437 @@
+{
+  "generatedAt": "2026-12-28T15:26:11.119Z",
+  "media": 82,
+  "headerLogoId": 82,
+  "footerLogoId": 82,
+  "logoStrip": [
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/news-angebotskommunikation",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/local-recruiting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/filial-marketing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/customer-service",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "use-cases/brand-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-seo",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/local-sea",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/individuelle-anpassung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "services/implementierung",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "pricing-rechner",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/reputation-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/monitoring-reporting",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-pages",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-listing-management",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/local-ads",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/announcements",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/zahnaerzte",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/steuerberater",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/spa-und-beauty-services",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/post-und-lieferdienste",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/hotels",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gesundheitsservices",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/gastronomie",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fitnessstudios",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/fachhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/banken-versicherungen",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/autowerkstaetten",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/automobilhandel",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "branchen/apotheken",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "features/storefinder",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref1.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref2.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref3.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/CA_logo.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref4.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    },
+    {
+      "url": "https://omlocal.de/wp-content/uploads/ref6.png",
+      "alt": "Local Marketing Referenz",
+      "link": null,
+      "slug": "startseite",
+      "status": "HAS_MEDIA(sourceUrl)"
+    }
+  ],
+  "richText": []
+}

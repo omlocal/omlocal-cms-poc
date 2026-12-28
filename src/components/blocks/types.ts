@@ -58,7 +58,15 @@ export type HeadingPlan = {
 export type LogoStripBlockT = {
   blockType?: 'logoStrip'
   title?: string | null
-  logos?: { externalUrl?: string | null; alt?: string | null; url?: string | null; id?: string | null }[] | null
+  logos?:
+    | {
+        externalUrl?: string | null
+        media?: MediaRef
+        alt?: string | null
+        url?: string | null
+        id?: string | null
+      }[]
+    | null
   id?: string | null
   blockName?: string | null
 }

@@ -14,6 +14,7 @@ import path from 'node:path'
 import { getPayload } from 'payload'
 
 import config from '../payload.config'
+import { HEADER_LOGO_URL } from '../components/layout/logo'
 import {
   applyBlockMedia,
   collectBlockImageRefs,
@@ -35,14 +36,25 @@ async function main() {
   })
 
   const refs = pages.docs.flatMap((p: any) => collectBlockImageRefs(p.blocks as any[]))
-  const { map, results } = await importMediaForUrls(payload, refs)
+  // Header-/Footer-Logo (Bestands-SVG, bisher nur ueber imgproxy ausgeliefert) mit importieren.
+  const logoRefs = [{ url: HEADER_LOGO_URL, alt: 'OMlocal!' }]
+  const pageImport = await importMediaForUrls(payload, refs)
+  const logoImport = await importMediaForUrls(payload, logoRefs)
+  const map = new Map([...pageImport.map, ...logoImport.map])
+  const results = [...pageImport.results, ...logoImport.results]
 
   const created = results.filter((r) => r.status === 'created')
   const exists = results.filter((r) => r.status === 'exists')
   const failed = results.filter((r) => r.status === 'failed')
 
   let pagesUpdated = 0
-  const totals = { imageBlocks: 0, converted: 0, heroConverted: 0, avatarConverted: 0 }
+  const totals = {
+    imageBlocks: 0,
+    converted: 0,
+    heroConverted: 0,
+    avatarConverted: 0,
+    logoConverted: 0,
+  }
   const perPage: any[] = []
   for (const p of pages.docs as any[]) {
     const blocks = (p.blocks ?? []) as any[]
@@ -51,7 +63,8 @@ async function main() {
     totals.converted += r.converted
     totals.heroConverted += r.heroConverted
     totals.avatarConverted += r.avatarConverted
-    if (r.converted || r.heroConverted || r.avatarConverted) {
+    totals.logoConverted += r.logoConverted
+    if (r.converted || r.heroConverted || r.avatarConverted || r.logoConverted) {
       // payload.update validiert ALLE Felder der Seite. Aeltere Seiten haben seo.title >
       // 70 Zeichen (maxLength im Schema) -> Update wuerde sonst scheitern, obwohl nur die
       // Bild-Relation gemeint ist. Overlaenge auf das Schema-Limit kuerzen.
@@ -73,12 +86,36 @@ async function main() {
     }
   }
 
+  // Header-/Footer-Logo auf das Media-Doc umstellen (nur wenn noch leer, idempotent).
+  const logoId = logoImport.map.get(HEADER_LOGO_URL)
+  const globals: Record<string, { logoSet: boolean; logoId: number | string | null }> = {}
+  for (const slug of ['header', 'footer'] as const) {
+    const cur: any = await payload.findGlobal({ slug, depth: 0, overrideAccess: true })
+    if (cur?.logo) {
+      globals[slug] = { logoSet: false, logoId: (cur.logo?.id ?? cur.logo) as any }
+      continue
+    }
+    if (logoId === undefined) {
+      globals[slug] = { logoSet: false, logoId: null }
+      continue
+    }
+    await payload.updateGlobal({
+      slug,
+      data: { logo: logoId } as any,
+      depth: 0,
+      overrideAccess: true,
+      context: { disableRevalidate: true },
+    })
+    globals[slug] = { logoSet: true, logoId }
+  }
+
   const report = {
     generatedAt: new Date().toISOString(),
     target: process.env.DATABASE_URI || '(default)',
     pages: pages.totalDocs,
     refs: refs.length,
     distinctUrls: new Set(refs.map((r) => r.url)).size,
+    globals,
     media: {
       created: created.length,
       exists: exists.length,
@@ -106,6 +143,7 @@ async function main() {
         mediaFailed: report.media.failed,
         sources: report.media.sources,
         blocks: report.blocks,
+        globals: report.globals,
         report: REPORT_FILE,
       },
       null,
