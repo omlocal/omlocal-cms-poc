@@ -24,10 +24,12 @@ function ContentBlock({
   block,
   nextType,
   prevType,
+  accordionOpenFirst,
 }: {
   block: PageBlock
   nextType?: string
   prevType?: string
+  accordionOpenFirst?: boolean
 }) {
   switch (block.blockType as string) {
     case 'heading': {
@@ -67,7 +69,7 @@ function ContentBlock({
     case 'button':
       return <ButtonBlock block={block as ButtonBlockT} />
     case 'accordion':
-      return <Accordion block={block as AccordionBlockT} />
+      return <Accordion block={block as AccordionBlockT} openFirst={accordionOpenFirst} />
     default:
       return null
   }
@@ -79,6 +81,7 @@ export function SplitSection({
   imageSide,
   feature,
   accordionBand = false,
+  accordionOpenFirst = true,
 }: {
   blocks: PageBlock[]
   image?: ImageBlockT
@@ -86,6 +89,8 @@ export function SplitSection({
   feature: boolean
   /** Akkordeon-Sektion auf hellgrauem Band (Originallayout, siehe BlockRenderer). */
   accordionBand?: boolean
+  /** false: Akkordeon-Eintraege initial alle zu (Use-Cases-Detailseiten). */
+  accordionOpenFirst?: boolean
 }) {
   const media = image ? (
     <div className={s.media}>
@@ -121,6 +126,7 @@ export function SplitSection({
               block={b}
               prevType={idx > 0 ? (blocks[idx - 1].blockType as string) : undefined}
               nextType={idx + 1 < blocks.length ? (blocks[idx + 1].blockType as string) : undefined}
+              accordionOpenFirst={accordionOpenFirst}
             />
           ))}
         </div>

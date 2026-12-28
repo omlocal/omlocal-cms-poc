@@ -80,7 +80,10 @@ export function CardGrid({
     )
   }
 
-  const branchen = usable.length > 6
+  // Statische Karten-Grids mit >= 5 Karten (Branchen 16, Features 7, Use-Cases 5) nutzen
+  // dasselbe Karten-Layout wie /branchen/ (weisse Sektion, Rahmen/Radius, Bild 280,
+  // Titel linksbuendig). Services (4) und Karussell bleiben unveraendert.
+  const branchen = usable.length >= 5
 
   return (
     <section

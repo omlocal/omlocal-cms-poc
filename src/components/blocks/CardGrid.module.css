@@ -24,6 +24,7 @@
 }
 
 .branchen .card {
+  height: 342px;
   border: 1px solid var(--om-ink);
   border-radius: 20px;
   background: var(--om-white);
@@ -151,6 +152,13 @@
 @media (max-width: 767px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Original mobile (orig-jina use-cases 390): Karte 370x362, Bild 280 hoch,
+     Titel linksbuendig mit 20/30 Padding; zweizeiliger Titel (News- und
+     Angebotskommunikation) bleibt in derselben Kartenhoehe. */
+  .branchen .card {
+    height: 362px;
   }
 
   .cardBtn {

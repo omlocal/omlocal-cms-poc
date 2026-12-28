@@ -9,7 +9,16 @@ import type { AccordionBlockT } from './types'
  * Icon wie im Original (Elementor accordion): Chevron LINKS im dunklen Balken,
  * zu = weisses `>` (angle-right), offen = rotes `v` (angle-down).
  */
-export function Accordion({ block, titleLevel }: { block: AccordionBlockT; titleLevel?: 1 | 2 | 3 | 4 }) {
+export function Accordion({
+  block,
+  titleLevel,
+  openFirst = true,
+}: {
+  block: AccordionBlockT
+  titleLevel?: 1 | 2 | 3 | 4
+  /** false: alle Eintraege initial zu (Use-Cases-Detailseiten im Original). */
+  openFirst?: boolean
+}) {
   const items = (block.items ?? []).filter((i) => i.title?.trim())
   if (!items.length) return null
 
@@ -39,7 +48,7 @@ export function Accordion({ block, titleLevel }: { block: AccordionBlockT; title
                 </div>
               )
             }
-            const isOpen = !openedFirst
+            const isOpen = openFirst && !openedFirst
             if (isOpen) openedFirst = true
             return (
               <details key={it.id ?? i} className={s.item} open={isOpen || undefined}>
