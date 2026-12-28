@@ -32,6 +32,16 @@ export const HeroBlock: Block = {
     },
     { name: 'image', type: 'upload', relationTo: 'media', label: 'Bild rechts' },
     {
+      name: 'imageExternalUrl',
+      type: 'text',
+      label: 'Bild rechts (externe URL, POC solange Medien nicht migriert sind)',
+      admin: {
+        description:
+          'Altbestand von omlocal.de (z. B. Mockup/Hero-Foto der Unterseiten). Renderer: an BlockImage als externalUrl geben.',
+      },
+    },
+    { name: 'imageAlt', type: 'text', label: 'Alt-Text des Bildes' },
+    {
       name: 'variant',
       type: 'select',
       defaultValue: 'home',
@@ -96,7 +106,16 @@ export const IconBoxGridBlock: Block = {
       label: 'Icon-Boxen',
       minRows: 1,
       fields: [
-        { name: 'icon', type: 'text', label: 'Icon-Name (omlocal-icon)' },
+        { name: 'icon', type: 'text', label: 'Icon-Name (Icon-Font, z. B. icon-LocaAds--black)' },
+        {
+          name: 'iconSvg',
+          type: 'textarea',
+          label: 'Icon (inline SVG aus dem Original)',
+          admin: {
+            description:
+              'Rohes <svg>...</svg> aus dem Elementor-Icon-Widget. Hat Vorrang vor "icon"; leer, wenn das Original ein Icon-Font-<i> nutzt.',
+          },
+        },
         { name: 'title', type: 'text', required: true, label: 'Titel' },
         { name: 'text', type: 'textarea', label: 'Beschreibung' },
         { name: 'linkLabel', type: 'text', label: 'Link-Text' },
@@ -184,6 +203,31 @@ export const TestimonialBlock: Block = {
     { name: 'name', type: 'text', required: true },
     { name: 'role', type: 'text' },
     { name: 'avatar', type: 'upload', relationTo: 'media' },
+    {
+      name: 'avatarExternalUrl',
+      type: 'text',
+      label: 'Avatar (externe URL, POC)',
+      admin: { description: 'Altbestand von omlocal.de (z. B. /ueber-uns/, Startseite). Renderer: an BlockImage als externalUrl geben.' },
+    },
+  ],
+}
+
+export const LogoStripBlock: Block = {
+  slug: 'logoStrip',
+  labels: { singular: 'Logo-Leiste', plural: 'Logo-Leisten' },
+  fields: [
+    { name: 'title', type: 'text', label: 'Titel (optional)' },
+    {
+      name: 'logos',
+      type: 'array',
+      label: 'Logos',
+      minRows: 1,
+      fields: [
+        { name: 'externalUrl', type: 'text', required: true, label: 'Logo-URL (extern)' },
+        { name: 'alt', type: 'text', label: 'Alt-Text' },
+        { name: 'url', type: 'text', label: 'Link-Ziel (optional)' },
+      ],
+    },
   ],
 }
 
@@ -198,6 +242,7 @@ export const allBlocks: Block[] = [
   AccordionBlock,
   PriceTableBlock,
   TestimonialBlock,
+  LogoStripBlock,
 ]
 
 export const blockSlugs = allBlocks.map((b) => b.slug)

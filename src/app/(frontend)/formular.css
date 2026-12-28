@@ -189,3 +189,70 @@ body {
   outline: 3px solid var(--om-dark);
   outline-offset: 2px;
 }
+
+/* ---------- /terminbuchen/: Auswahl "Anzahl Filialen" + Bookings-Platzhalter ---------- */
+[hidden] {
+  display: none !important;
+}
+
+.fcard {
+  padding: 1.5rem 1rem 1.75rem;
+}
+
+.ff-choice label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.ff-choice select {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.7rem 0.75rem;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid #8a8a8a;
+  border-radius: 3px;
+}
+
+.ff-choice select:focus-visible {
+  outline: 3px solid var(--om-dark);
+  outline-offset: 2px;
+}
+
+.fbook {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.fbook-blocker {
+  border: 1px solid var(--om-light);
+  border-radius: 20px;
+  background: var(--om-light);
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.fbook-note {
+  max-width: 62ch;
+  margin: 0 auto 1rem;
+}
+
+.fbook-btn {
+  cursor: pointer;
+}
+
+.fbook-hint {
+  margin: 0.75rem 0 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.fbook-frame {
+  display: block;
+  width: 100%;
+  min-height: 600px;
+  border: 0;
+}

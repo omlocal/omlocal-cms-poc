@@ -1,24 +1,30 @@
-import type { HeadingBlockT, HeadingPlan, PageBlock, Unit } from './types'
+import type { HeadingPlan, PageBlock, Unit } from './types'
+
+/** Blockfelder, die als Ueberschrift zaehlen (defensiv, fremde/neue Blocktypen inklusive). */
+type AnyBlock = Record<string, unknown>
 
 function headingText(block: PageBlock): string {
-  switch (block.blockType) {
+  const b = block as unknown as AnyBlock
+  switch (block.blockType as string) {
     case 'hero':
-      return block.heading?.trim() ?? ''
+      return String(b.heading ?? '').trim()
     case 'heading':
-      return block.text?.trim() ?? ''
+      return String(b.text ?? '').trim()
     case 'ctaBanner':
-      return block.title?.trim() ?? ''
     case 'iconBoxGrid':
-      return block.title?.trim() ?? ''
     case 'accordion':
-      return block.title?.trim() ?? ''
+    case 'logoStrip':
+      return String(b.title ?? '').trim()
     default:
       return ''
   }
 }
 
 function itemCount(block: PageBlock): number {
-  if (block.blockType === 'iconBoxGrid') return (block.items ?? []).length
+  if ((block.blockType as string) === 'iconBoxGrid') {
+    const items = (block as unknown as AnyBlock).items
+    return Array.isArray(items) ? items.length : 0
+  }
   return 0
 }
 
@@ -27,20 +33,32 @@ export function planHasH1(plan: HeadingPlan): boolean {
   return Object.values(plan.unitLevel).some((l) => l === 1)
 }
 
+export type H1Source = 'hero' | 'heading' | 'none'
+
 /**
- * Heading-Guard, einmal pro Seite (block-renderer-spec §1.7):
- * - genau ein h1 pro Seite (Hero, sonst Promotion des ersten h2-Blocks)
- * - kein Level-Sprung (Kappung auf currentLevel+1, Untergrenze h2)
- * - Block-Titel zaehlen mit (ctaBanner/accordion/iconBoxGrid = h2, Grid-Items h3)
+ * Heading-Guard, einmal pro Seite (block-renderer-spec §1.7, verschaerft):
+ *
+ * 1) Die H1 kommt AUSSCHLIESSLICH aus dem hero-Block. Ein heading-Block mit level "h1"
+ *    wird nie zur Seiten-H1, wenn ein Hero mit Ueberschrift existiert (dann h2).
+ * 2) Gibt es KEINEN Hero mit Ueberschrift, darf der erste h2-heading-Block die H1 stellen
+ *    (Rueckfall wie im Original, wo die Seiten-H1 als erstes h2-Widget im Content steht).
+ * 3) Ein h2 wird NIE zu h1 hochgestuft, wenn ein Hero existiert.
+ * 4) kein Level-Sprung (Kappung auf currentLevel+1, Untergrenze h2)
+ * 5) Block-Titel zaehlen mit (ctaBanner/accordion/iconBoxGrid/logoStrip = h2, Grid-Items h3)
+ * 6) Seiten ganz ohne Ueberschrift (Loop-Hubs) bekommen den sr-only-Fallback aus page.title
  */
 export function planHeadings(units: Unit[]): HeadingPlan {
   const hasHero = units.some(
-    (u) => u.kind === 'block' && u.block.blockType === 'hero' && headingText(u.block) !== '',
+    (u) =>
+      u.kind === 'block' &&
+      (u.block.blockType as string) === 'hero' &&
+      headingText(u.block) !== '',
   )
 
   let h1Taken = false
   let cur = 0
   let promoted = false
+  let h1Source: H1Source = 'none'
   const unitLevel: Record<string, 1 | 2 | 3 | 4> = {}
   const itemLevel: Record<string, 2 | 3 | 4> = {}
 
@@ -49,36 +67,45 @@ export function planHeadings(units: Unit[]): HeadingPlan {
   for (const u of units) {
     if (u.kind !== 'block') continue
     const b = u.block
+    const type = b.blockType as string
 
-    if (b.blockType === 'hero') {
+    if (type === 'hero') {
       if (!headingText(b)) continue
       const level = h1Taken ? 2 : 1
       unitLevel[u.key] = level
-      h1Taken = true
+      if (level === 1) {
+        h1Taken = true
+        h1Source = 'hero'
+      }
       cur = level
       continue
     }
 
-    if (b.blockType === 'heading') {
+    if (type === 'heading') {
       const text = headingText(b)
       if (!text) continue
-      const desired = Number((b.level ?? 'h2').replace('h', '')) as 1 | 2 | 3 | 4
+      const desiredRaw = String((b as unknown as AnyBlock).level ?? 'h2').replace('h', '')
+      const desired = (Number(desiredRaw) || 2) as 1 | 2 | 3 | 4
       let level: 1 | 2 | 3 | 4
       if (desired === 1) {
-        level = h1Taken ? 2 : 1
-      } else if (!h1Taken && desired === 2 && !hasHero && !promoted) {
+        // h1 nur, wenn kein Hero existiert und noch keine H1 vergeben ist.
+        level = h1Taken || hasHero ? 2 : 1
+      } else if (desired === 2 && !hasHero && !h1Taken && !promoted) {
         level = 1
         promoted = true
       } else {
         level = cap(desired)
       }
       unitLevel[u.key] = level
-      if (level === 1) h1Taken = true
+      if (level === 1) {
+        h1Taken = true
+        h1Source = 'heading'
+      }
       cur = level
       continue
     }
 
-    if (b.blockType === 'ctaBanner') {
+    if (type === 'ctaBanner' || type === 'accordion' || type === 'logoStrip') {
       if (headingText(b)) {
         cur = 2
         unitLevel[u.key] = 2
@@ -86,15 +113,7 @@ export function planHeadings(units: Unit[]): HeadingPlan {
       continue
     }
 
-    if (b.blockType === 'accordion') {
-      if (headingText(b)) {
-        cur = 2
-        unitLevel[u.key] = 2
-      }
-      continue
-    }
-
-    if (b.blockType === 'iconBoxGrid') {
+    if (type === 'iconBoxGrid') {
       if (headingText(b)) {
         cur = 2
         unitLevel[u.key] = 2
@@ -108,5 +127,5 @@ export function planHeadings(units: Unit[]): HeadingPlan {
     }
   }
 
-  return { unitLevel, itemLevel, h1Promoted: promoted }
+  return { unitLevel, itemLevel, h1Promoted: promoted, h1Source }
 }

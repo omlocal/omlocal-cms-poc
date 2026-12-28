@@ -11,6 +11,7 @@ export type NavItem = { label: string; url: string; children: NavChild[] }
 type Props = {
   logoSrc: string | null
   logoWidth: number
+  logoHeight?: number
   logoAlt: string
   nav: NavItem[]
   ctaLabel: string
@@ -23,7 +24,7 @@ const norm = (p: string) => (p.endsWith('/') ? p : `${p}/`)
  * Header-Client-Insel: Sticky-Schatten, Mega-Panel (Klick, aria-expanded),
  * mobiles Slide-Out (<=1024 px). Menue-Inhalte kommen serialisierbar vom Server.
  */
-export function SiteHeader({ logoSrc, logoWidth, logoAlt, nav, ctaLabel, ctaUrl }: Props) {
+export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLabel, ctaUrl }: Props) {
   const pathname = usePathname()
   const [stuck, setStuck] = useState(false)
   const [openIdx, setOpenIdx] = useState<number | null>(null)
@@ -74,9 +75,9 @@ export function SiteHeader({ logoSrc, logoWidth, logoAlt, nav, ctaLabel, ctaUrl 
               src={logoSrc}
               alt={logoAlt}
               width={logoWidth}
-              height={44}
+              height={logoHeight ?? 45}
               className={s.logoImg}
-              style={{ width: `${logoWidth}px` }}
+              style={{ ['--logo-w' as string]: `${logoWidth}px` }}
             />
           ) : (
             <span className={s.logoText}>

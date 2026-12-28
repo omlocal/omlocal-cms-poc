@@ -185,6 +185,11 @@ export interface Page {
                 }[]
               | null;
             image?: (number | null) | Media;
+            /**
+             * Altbestand von omlocal.de (z. B. Mockup/Hero-Foto der Unterseiten). Renderer: an BlockImage als externalUrl geben.
+             */
+            imageExternalUrl?: string | null;
+            imageAlt?: string | null;
             variant?: ('home' | 'page') | null;
             id?: string | null;
             blockName?: string | null;
@@ -233,6 +238,10 @@ export interface Page {
             items?:
               | {
                   icon?: string | null;
+                  /**
+                   * Rohes <svg>...</svg> aus dem Elementor-Icon-Widget. Hat Vorrang vor "icon"; leer, wenn das Original ein Icon-Font-<i> nutzt.
+                   */
+                  iconSvg?: string | null;
                   title: string;
                   text?: string | null;
                   linkLabel?: string | null;
@@ -298,9 +307,27 @@ export interface Page {
             name: string;
             role?: string | null;
             avatar?: (number | null) | Media;
+            /**
+             * Altbestand von omlocal.de (z. B. /ueber-uns/, Startseite). Renderer: an BlockImage als externalUrl geben.
+             */
+            avatarExternalUrl?: string | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'testimonial';
+          }
+        | {
+            title?: string | null;
+            logos?:
+              | {
+                  externalUrl: string;
+                  alt?: string | null;
+                  url?: string | null;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'logoStrip';
           }
       )[]
     | null;
@@ -716,6 +743,8 @@ export interface PagesSelect<T extends boolean = true> {
                     id?: T;
                   };
               image?: T;
+              imageExternalUrl?: T;
+              imageAlt?: T;
               variant?: T;
               id?: T;
               blockName?: T;
@@ -755,6 +784,7 @@ export interface PagesSelect<T extends boolean = true> {
                 | T
                 | {
                     icon?: T;
+                    iconSvg?: T;
                     title?: T;
                     text?: T;
                     linkLabel?: T;
@@ -824,6 +854,22 @@ export interface PagesSelect<T extends boolean = true> {
               name?: T;
               role?: T;
               avatar?: T;
+              avatarExternalUrl?: T;
+              id?: T;
+              blockName?: T;
+            };
+        logoStrip?:
+          | T
+          | {
+              title?: T;
+              logos?:
+                | T
+                | {
+                    externalUrl?: T;
+                    alt?: T;
+                    url?: T;
+                    id?: T;
+                  };
               id?: T;
               blockName?: T;
             };

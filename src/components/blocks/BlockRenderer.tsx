@@ -8,13 +8,15 @@ import { Heading } from './Heading'
 import { Hero } from './Hero'
 import { IconBoxGrid } from './IconBoxGrid'
 import { ImageBlock } from './ImageBlock'
+import { LogoStrip } from './LogoStrip'
 import { planHeadings } from './planHeadings'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { Testimonials } from './Testimonials'
-import type { PageBlock, Unit } from './types'
+import type { LogoStripBlockT, PageBlock, Unit } from './types'
 
-function assertNever(x: never): null {
+/** Unbekannter/neuer Blocktyp: nichts rendern, aber nie den Build brechen. */
+function assertNever(_x: unknown): null {
   return null
 }
 
@@ -22,7 +24,24 @@ function assertNever(x: never): null {
  * Zuordnung Block -> Komponente (switch ueber blockType, unbekannter Typ -> null).
  * Alle Renderer sind Server Components, kein 'use client'.
  */
-function Block({ block, level, itemLevel, headingId }: { block: PageBlock; level?: 1 | 2 | 3 | 4; itemLevel?: 2 | 3 | 4; headingId?: string }) {
+function Block({
+  block,
+  level,
+  itemLevel,
+  headingId,
+}: {
+  block: PageBlock
+  level?: 1 | 2 | 3 | 4
+  itemLevel?: 2 | 3 | 4
+  headingId?: string
+}) {
+  const type = block.blockType as string
+
+  // logoStrip liegt evtl. noch nicht in payload-types (Parallel-Worker) -> vor dem switch behandeln.
+  if (type === 'logoStrip') {
+    return <LogoStrip block={block as unknown as LogoStripBlockT} />
+  }
+
   switch (block.blockType) {
     case 'hero':
       return <Hero block={block} level={level === 1 ? 1 : 2} />
@@ -92,6 +111,7 @@ function RenderUnit({
  */
 export function Blocks({ blocks }: { blocks: PageBlock[] | null | undefined }) {
   if (!blocks?.length) return null
+  // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
   const units = groupBlocks(blocks)
   const plan = planHeadings(units)
 
@@ -101,9 +121,7 @@ export function Blocks({ blocks }: { blocks: PageBlock[] | null | undefined }) {
   units.forEach((unit) => {
     if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
       lastHeadingId = `h-${unit.block.id}`
-      rendered.push(
-        <RenderUnit key={unit.key} unit={unit} plan={plan} />,
-      )
+      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
       return
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {

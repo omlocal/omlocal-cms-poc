@@ -343,7 +343,7 @@ export function LeadForm({ variant, ts, sig, submissionId, turnstileSiteKey }: P
           autoComplete="url"
           required
           maxLength={200}
-          placeholder="https://"
+          placeholder="Website Deines Unternehmens"
           value={values.website as string}
           onChange={(e) => setValue('website', e.target.value)}
           {...invalidProps('website')}

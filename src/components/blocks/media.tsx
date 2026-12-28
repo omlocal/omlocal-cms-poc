@@ -82,11 +82,13 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
 
   // Altbestand (externalUrl): imgproxy-srcSet, Masse aus dem WP-Dateinamen (Aspekt).
   const dims = imageDimsFromUrl(img.src)
-  const srcSet = imgproxySrcSet(img.src, IMGPROXY_WIDTHS)
+  // Kleine Quellen (z. B. 150x150-Portraits): eine Groesse genuegt, kein srcSet-Ballast.
+  const small = !!dims && dims.width <= 480
+  const srcSet = small ? undefined : imgproxySrcSet(img.src, IMGPROXY_WIDTHS)
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={imgproxyUrl(img.src, 960)}
+      src={imgproxyUrl(img.src, small && dims ? dims.width : 960)}
       srcSet={srcSet}
       sizes={srcSet ? (sizes ?? '100vw') : undefined}
       width={dims?.width}

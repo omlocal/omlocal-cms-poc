@@ -30,6 +30,10 @@ const IST_FILE =
     ? path.resolve(PROJECT, 'data', 'ist-aufnahme.json')
     : path.resolve(PROJECT, '..', 'omlocal-operativ', 'website', 'ist-aufnahme.json'))
 const RAW_FILE = process.env.PAGES_RAW || path.resolve(PROJECT, 'data', 'wp-pages-raw.json')
+// Original-H1 + Hero-Bild der 25 Seiten, deren Hero NICHT im WP-REST-content steckt
+// (Elementor-Theme-Builder-Hero). Abgeleitet aus der Live-DOM-Messung + cta__bg (data/parity-hero.json).
+const HERO_FILE = process.env.PARITY_HERO || path.resolve(PROJECT, 'data', 'parity-hero.json')
+const HERO_CTA = { label: 'Jetzt Demo-Termin buchen', url: '/terminbuchen/', variant: 'primary' }
 const REPORT_FILE = path.resolve(PROJECT, 'import-all-report.json')
 
 const EXCLUDED = new Set([
@@ -58,6 +62,16 @@ type RawPage = {
   title: { rendered: string }
   content: { rendered: string }
 }
+type HeroOverride = {
+  url?: string
+  h1: string
+  heroImage?: string | null
+  heroImageAlt?: string | null
+  h1Source?: string
+  heroImageSource?: string
+  has924?: boolean
+  measured?: boolean
+}
 
 /** slug = originaler Pfad ohne fuehrende/abschliessende Slashes; Startseite = "startseite". */
 function slugFromLink(link: string): string {
@@ -74,9 +88,80 @@ function parentPathFromLink(link: string, slug: string): string {
 
 const clean = (s: string) => decodeEntities(s || '').replace(/\s+/g, ' ').trim()
 
+/** Alle Bild-URLs, die ein Block-Output referenziert (image, hero-Bild, logoStrip). */
+function blockImageUrls(blocks: any[], opts: { skipHeroImage?: boolean } = {}): Set<string> {
+  const out = new Set<string>()
+  for (const b of blocks) {
+    if (typeof b?.externalUrl === 'string' && b.externalUrl) out.add(b.externalUrl)
+    if (!opts.skipHeroImage && typeof b?.imageExternalUrl === 'string' && b.imageExternalUrl) {
+      out.add(b.imageExternalUrl)
+    }
+    if (b?.blockType === 'logoStrip') {
+      for (const l of b.logos ?? []) if (l?.externalUrl) out.add(l.externalUrl)
+    }
+    if (typeof b?.avatarExternalUrl === 'string' && b.avatarExternalUrl) out.add(b.avatarExternalUrl)
+  }
+  return out
+}
+
+/** Alle Bild-URLs im Elementor-HTML: <img src> + CSS-Hintergruende (elementor-cta__bg). */
+function rawImageUrls(html: string): Set<string> {
+  const out = new Set<string>()
+  const reImg = /<img\b[^>]*\ssrc="([^"]+)"/gi
+  let m: RegExpExecArray | null
+  while ((m = reImg.exec(html))) out.add(decodeEntities(m[1]).trim())
+  const reBg = /background-image:\s*url\(\s*['"]?([^'")]+)['"]?\s*\)/gi
+  while ((m = reBg.exec(html))) out.add(decodeEntities(m[1]).trim())
+  return out
+}
+
+/**
+ * Theme-Builder-Hero ergaenzen: Original-H1 (data/parity-hero.json) an Position 0,
+ * Subheading unbekannt (nicht in den Quellen -> leer), CTA aus den Screenshots belegt,
+ * Hero-Bild als imageExternalUrl. Fehlt die Bild-URL sonst im Block-Output, kommt
+ * direkt hinter dem hero ein image-Block (Renderer-kompatibel).
+ */
+function applyHeroOverride(
+  blocks: any[],
+  ov: HeroOverride | undefined,
+): { heroInserted: boolean; why?: string; heroImageAsImageBlock: boolean } {
+  if (!ov) return { heroInserted: false, heroImageAsImageBlock: false }
+  if (blocks.some((b) => b?.blockType === 'hero')) {
+    return { heroInserted: false, why: 'hero-Block bereits vorhanden', heroImageAsImageBlock: false }
+  }
+  const hero: any = {
+    blockType: 'hero',
+    heading: ov.h1,
+    ctas: [{ ...HERO_CTA }],
+    variant: 'page',
+  }
+  if (ov.heroImage) {
+    hero.imageExternalUrl = ov.heroImage
+    if (ov.heroImageAlt) hero.imageAlt = ov.heroImageAlt
+  }
+  blocks.unshift(hero)
+  // Hero-Bild-URL: steckt sie schon in einem anderen Block (z. B. CTA-Hintergrundbild),
+  // braucht es keinen Extra-Block; sonst image-Block direkt hinter dem hero. Das Feld
+  // hero.imageExternalUrl zaehlt dabei NICHT (der Renderer nutzt es derzeit nicht).
+  const imgBlock =
+    Boolean(ov.heroImage) && !blockImageUrls(blocks, { skipHeroImage: true }).has(ov.heroImage as string)
+  if (imgBlock) {
+    blocks.splice(1, 0, { blockType: 'image', externalUrl: ov.heroImage, alt: ov.heroImageAlt || ov.h1 })
+  }
+  return { heroInserted: true, heroImageAsImageBlock: imgBlock }
+}
+
 async function main() {
   const ist = JSON.parse(fs.readFileSync(IST_FILE, 'utf8')) as { pages: IstPage[] }
   const raw = JSON.parse(fs.readFileSync(RAW_FILE, 'utf8')) as RawPage[]
+  const heroFile = fs.existsSync(HERO_FILE)
+    ? (JSON.parse(fs.readFileSync(HERO_FILE, 'utf8')) as {
+        pages: Record<string, HeroOverride>
+        skipped?: { slug: string; reason: string }[]
+        meta?: Record<string, unknown>
+      })
+    : { pages: {} as Record<string, HeroOverride> }
+  const heroOverrides = heroFile.pages || {}
 
   const rawBySlug = new Map<string, RawPage>()
   const rawByLink = new Map<string, RawPage>()
@@ -125,6 +210,20 @@ async function main() {
       const html = r.content?.rendered || ''
 
       const conv = elementorHtmlToBlocks(html, { slug, heroMediaId })
+
+      // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
+      const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
+
+      // Bild-Abgleich: URLs im Elementor-HTML vs. URLs im Block-Output
+      const rawImgs = rawImageUrls(html)
+      const blockImgs = blockImageUrls(conv.blocks)
+      const missingImgs = [...rawImgs].filter((u) => !blockImgs.has(u)).sort()
+
+      const logoStripBlocks = conv.blocks.filter((b) => b?.blockType === 'logoStrip')
+      const iconSvgItems = conv.blocks
+        .filter((b) => b?.blockType === 'iconBoxGrid')
+        .flatMap((b) => b.items ?? [])
+        .filter((i: any) => typeof i?.iconSvg === 'string' && i.iconSvg.trim().length > 0).length
 
       const meta = p.meta || {}
       const title = clean(p.title)
@@ -179,6 +278,19 @@ async function main() {
         widgetCounts: conv.widgetCounts,
         dropped: conv.dropped,
         gaps: conv.gaps,
+        hero: {
+          inserted: heroRes.heroInserted,
+          ...(heroRes.why ? { why: heroRes.why } : {}),
+          heading: conv.blocks[0]?.blockType === 'hero' ? conv.blocks[0].heading : null,
+          heroImageAsImageBlock: heroRes.heroImageAsImageBlock,
+          override: heroOverrides[slug] || null,
+        },
+        logoStrip: logoStripBlocks.length
+          ? { blocks: logoStripBlocks.length, logos: logoStripBlocks.reduce((n: number, b: any) => n + (b.logos?.length ?? 0), 0) }
+          : null,
+        iconSvgItems,
+        imageBlocks: stats.image || 0,
+        imageUrlsMissingInBlocks: missingImgs,
         seo: { title: seoTitle, hasDescription: Boolean(seoDescription), ogImage: meta['og:image'] || null },
       })
       console.log(`OK  ${slug.padEnd(42)} blocks=${conv.blocks.length}`)
@@ -191,7 +303,7 @@ async function main() {
 
   const report = {
     generatedAt: new Date().toISOString(),
-    sources: { ist: IST_FILE, raw: RAW_FILE },
+    sources: { ist: IST_FILE, raw: RAW_FILE, parityHero: HERO_FILE },
     target: process.env.DATABASE_URI || '(default)',
     pagesExpected: targets.length,
     pagesImported: pagesReport.length,
@@ -204,6 +316,22 @@ async function main() {
     totalBlocks,
     blockTotals,
     widgetTotals,
+    coverage: {
+      pagesWithHero: pagesReport.filter((p) => (p.blockStats.hero || 0) > 0).length,
+      heroInsertedFromParity: pagesReport.filter((p) => p.hero?.inserted).length,
+      pagesWithLogoStrip: pagesReport.filter((p) => Boolean(p.logoStrip)).length,
+      logoStripBlocks: pagesReport.reduce((n, p) => n + (p.logoStrip?.blocks || 0), 0),
+      logoStripLogos: pagesReport.reduce((n, p) => n + (p.logoStrip?.logos || 0), 0),
+      iconBoxItems: pagesReport
+        .flatMap((p) => Object.entries(p.widgetCounts || {}) as [string, number][])
+        .filter(([k]) => k === 'icon-box.default')
+        .reduce((n, [, v]) => n + v, 0),
+      iconSvgItems: pagesReport.reduce((n, p) => n + (p.iconSvgItems || 0), 0),
+      imageBlocks: pagesReport.reduce((n, p) => n + (p.imageBlocks || 0), 0),
+      pagesWithMissingImageUrls: pagesReport.filter((p) => p.imageUrlsMissingInBlocks.length > 0).length,
+      missingImageUrls: pagesReport.reduce((n, p) => n + p.imageUrlsMissingInBlocks.length, 0),
+      parityHeroSkipped: heroFile.skipped || [],
+    },
     gapSummary: summarizeGaps(allGaps),
     pages: pagesReport,
   }
@@ -219,6 +347,7 @@ async function main() {
         errorRate: report.errorRate,
         totalBlocks,
         blockTotals,
+        coverage: report.coverage,
         gaps: report.gapSummary,
         report: REPORT_FILE,
       },

@@ -1,13 +1,35 @@
 import s from './IconBoxGrid.module.css'
 import { LinkOrA } from './LinkOrA'
+import { looksLikeSvg, sanitizeSvg } from './svg'
 import type { IconBoxGridBlockT } from './types'
 import { normalizeHref } from './url'
 
 /**
  * iconBoxGrid (block-renderer-spec §2.7): <ul>/<li>-Karten, Item-Titel h3 (bzw. gekappt).
- * Das Feld `icon` enthaelt im Import immer "icon-box-wrapper" (Parser-Artefakt) und ist
- * kein Icon-Name -> kein Icon-Element, keine leere Box (Whitelist-Lookup greift nicht).
+ *
+ * Icon: das neue optionale Feld `iconSvg` traegt das rohe Original-<svg> aus dem
+ * Elementor-Bestand (Kontrakt mit dem Schema-Worker). Es wird ueber eine Whitelist
+ * bereinigt (svg.ts) und mit dangerouslySetInnerHTML gerendert; Farbe ueber currentColor,
+ * Groesse 36 px, dekorativ (aria-hidden). Fehlt iconSvg, greift der alte Fallback: `icon`
+ * wird nur gerendert, wenn es selbst SVG-Markup ist (das alte Parser-Artefakt
+ * "icon-box-wrapper" ist kein Icon und ergibt nichts).
  */
+type ItemWithIcon = {
+  icon?: string | null
+  iconSvg?: string | null
+  title?: string | null
+  text?: string | null
+  linkLabel?: string | null
+  linkUrl?: string | null
+  id?: string | null
+}
+
+function itemIconSvg(item: ItemWithIcon): string | null {
+  const own = sanitizeSvg(item.iconSvg)
+  if (own) return own
+  return looksLikeSvg(item.icon) ? sanitizeSvg(item.icon) : null
+}
+
 export function IconBoxGrid({
   block,
   titleLevel,
@@ -39,8 +61,16 @@ export function IconBoxGrid({
         {items.map((it, i) => {
           const href = normalizeHref(it.linkUrl)
           const label = it.linkLabel?.trim()
+          const svg = itemIconSvg(it as unknown as ItemWithIcon)
           return (
             <li key={it.id ?? i} className={s.card}>
+              {svg ? (
+                <span
+                  className={s.icon}
+                  aria-hidden="true"
+                  dangerouslySetInnerHTML={{ __html: svg }}
+                />
+              ) : null}
               {it.title?.trim() ? <ItemTag className={s.itemTitle}>{it.title}</ItemTag> : null}
               {it.text?.trim() ? <p className={s.text}>{it.text}</p> : null}
               {href ? (

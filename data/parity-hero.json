@@ -1,0 +1,292 @@
+{
+ "meta": {
+  "zweck": "Original-H1 + Hero-Bild der Seiten, deren Hero im WP-REST-content fehlt (Elementor-Theme-Builder-Hero, Element-ID 21e02e0). Der Import setzt daraus einen hero-Block an Position 0.",
+  "quellen": [
+   "C:/Users/ChristophEhrke/omlocal-operativ/_context/parity/worker-*.jsonl (Live-DOM-Messung 1:1 gegen omlocal.de)",
+   "data/wp-pages-raw.json (CTA-Hintergrundbild = Hero-Foto der Seite)",
+   "data/nav-footer.json (Navigationslabel = H1 der Branchen-/Feature-Seiten)",
+   "data/ist-aufnahme.json (Seitenliste)"
+  ],
+  "regeln": [
+   "Nur Seiten ohne <h1> und ohne Template #2272 im content.rendered (28 Seiten).",
+   "H1: Messwert (missing_headings \"h1: X\") vor Navigationslabel; wo beides vorliegt, stimmen sie ueberein (ausser Soft-Hyphen).",
+   "Hero-Bild: Messwert (missing_images ohne ref-Logos/Header-Logo) vor cta__bg-URL; wo beides vorliegt, identisch.",
+   "Subheading/CTA des Theme-Builder-Heros stehen NICHT in den Quellen (nur im Live-DOM) -> nicht erfunden."
+  ],
+  "unabhaengig_geprueft": "Screenshots _context/parity/shots/0-branchen-orig.png, 0-branchen-banken-versicherungen-orig.png, 0-features-local-ads-orig.png: H1, CTA \"Jetzt Demo-Termin buchen\" -> /terminbuchen/, Hero-Bild rechts.",
+  "heroCta": {
+   "label": "Jetzt Demo-Termin buchen",
+   "url": "/terminbuchen/"
+  },
+  "heroCtaQuelle": "Screenshots der Messung (3 von 3 geprueften Seiten: /, /branchen/, /features/local-ads/, /branchen/banken-versicherungen/); wird im Import auf alle 25 ergaenzten hero-Bloecke gesetzt (import-all.ts HERO_CTA).",
+  "subheading": null,
+  "subheadingHinweis": "Der Theme-Builder-Hero hat je Seite einen eigenen Erklaerungstext (z. B. /features/local-ads/: \"Nutze standortbasierte Anzeigen, ...\"). Dieser Text steht in keiner der Quellen (weder content.rendered noch ist-aufnahme.json) -> subheading bleibt leer statt erfunden.",
+  "nichtTeilDieserDatei": "/branchen/fachhandel, /branchen/fitnessstudios, /branchen/zahnaerzte: gemessen, dort ist der Original-H1 der USP-Claim (POC gibt ihn schon als H1 aus) -> kein neuer hero-Block."
+ },
+ "pages": {
+  "branchen": {
+   "url": "https://omlocal.de/branchen/",
+   "h1": "Branchen",
+   "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
+   "heroImageAlt": null,
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": false,
+   "measured": true
+  },
+  "branchen/apotheken": {
+   "url": "https://omlocal.de/branchen/apotheken/",
+   "h1": "Apotheken",
+   "heroImage": "https://omlocal.de/wp-content/uploads/apotheken-1024x796.png",
+   "heroImageAlt": "Local Marketing für Apotheken",
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "wp-pages-raw.json (cta__bg)",
+   "has924": true,
+   "measured": false
+  },
+  "branchen/automobilhandel": {
+   "url": "https://omlocal.de/branchen/automobilhandel/",
+   "h1": "Automobilhandel",
+   "heroImage": "https://omlocal.de/wp-content/uploads/autohandel-1024x796.png",
+   "heroImageAlt": "Local Marketing für Automobilhandel",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/autowerkstaetten": {
+   "url": "https://omlocal.de/branchen/autowerkstaetten/",
+   "h1": "Autowerkstätten",
+   "heroImage": "https://omlocal.de/wp-content/uploads/autowerkstatt-1024x796.png",
+   "heroImageAlt": "Local Marketing für Autowerkstätten",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/banken-versicherungen": {
+   "url": "https://omlocal.de/branchen/banken-versicherungen/",
+   "h1": "Banken und Versicherungen",
+   "heroImage": "https://omlocal.de/wp-content/uploads/bank-versicherung-1024x796.png",
+   "heroImageAlt": "Local Marketing für Banken & Versicherungen",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/bildungseinrichtungen": {
+   "url": "https://omlocal.de/branchen/bildungseinrichtungen/",
+   "h1": "Bildungseinrichtungen",
+   "heroImage": "https://omlocal.de/wp-content/uploads/bildung-1024x796.png",
+   "heroImageAlt": "Local Marketing für Bildungseinrichtungen",
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "wp-pages-raw.json (cta__bg)",
+   "has924": false,
+   "measured": false
+  },
+  "branchen/fashion-und-bekleidungshandel": {
+   "url": "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
+   "h1": "Fashion- und Bekleidungshandel",
+   "heroImage": "https://omlocal.de/wp-content/uploads/fashion-1024x796.png",
+   "heroImageAlt": "Local Marketing für Fashion- und Bekleidungshandel",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/gastronomie": {
+   "url": "https://omlocal.de/branchen/gastronomie/",
+   "h1": "Gastronomie",
+   "heroImage": "https://omlocal.de/wp-content/uploads/gastro-1024x796.png",
+   "heroImageAlt": "Local Marketing für Gastronomie",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/gesundheitsservices": {
+   "url": "https://omlocal.de/branchen/gesundheitsservices/",
+   "h1": "Gesundheitsservices",
+   "heroImage": "https://omlocal.de/wp-content/uploads/gesundheit-1024x796.png",
+   "heroImageAlt": "Local Marketing für Gesundheitsservices",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/hotels": {
+   "url": "https://omlocal.de/branchen/hotels/",
+   "h1": "Hotels",
+   "heroImage": "https://omlocal.de/wp-content/uploads/hotels-gaeste-1024x683.jpg",
+   "heroImageAlt": "Hotel Rezeption mit Gästen",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/lebensmitteleinzelhandel": {
+   "url": "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
+   "h1": "Lebensmitteleinzelhandel",
+   "heroImage": "https://omlocal.de/wp-content/uploads/lebensmittel-min-1024x796.jpg",
+   "heroImageAlt": "Lebensmittel",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/post-und-lieferdienste": {
+   "url": "https://omlocal.de/branchen/post-und-lieferdienste/",
+   "h1": "Post- und Lieferdienste",
+   "heroImage": "https://omlocal.de/wp-content/uploads/delivery-1024x796.png",
+   "heroImageAlt": "Local Marketing für Post- und Lieferdienste",
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "wp-pages-raw.json (cta__bg)",
+   "has924": true,
+   "measured": false
+  },
+  "branchen/spa-und-beauty-services": {
+   "url": "https://omlocal.de/branchen/spa-und-beauty-services/",
+   "h1": "Spa- und Beauty",
+   "heroImage": "https://omlocal.de/wp-content/uploads/spa-1024x796.png",
+   "heroImageAlt": "Local Marketing für Spa- und Beauty-Services",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "branchen/steuerberater": {
+   "url": "https://omlocal.de/branchen/steuerberater/",
+   "h1": "Steuerberatungs­unternehmen",
+   "heroImage": "https://omlocal.de/wp-content/uploads/steuerberater-1024x796.png",
+   "heroImageAlt": "Local Marketing für Steuerberater",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features": {
+   "url": "https://omlocal.de/features/",
+   "h1": "Features",
+   "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
+   "heroImageAlt": null,
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": false,
+   "measured": true
+  },
+  "features/announcements": {
+   "url": "https://omlocal.de/features/announcements/",
+   "h1": "Announcements",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Announcements_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Announcements",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features/local-ads": {
+   "url": "https://omlocal.de/features/local-ads/",
+   "h1": "Local Ads",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Local-Ads_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Local Ads",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features/local-listing-management": {
+   "url": "https://omlocal.de/features/local-listing-management/",
+   "h1": "Local Listing Management",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Local-Listing-Management_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Local Listings Management",
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "wp-pages-raw.json (cta__bg)",
+   "has924": true,
+   "measured": false
+  },
+  "features/local-pages": {
+   "url": "https://omlocal.de/features/local-pages/",
+   "h1": "Local Pages",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Local-Pages_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Local Pages",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features/monitoring-reporting": {
+   "url": "https://omlocal.de/features/monitoring-reporting/",
+   "h1": "Monitoring & Reporting",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Monitoring und Reporting",
+   "h1Source": "messung(worker-*.jsonl, h1)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features/reputation-management": {
+   "url": "https://omlocal.de/features/reputation-management/",
+   "h1": "Reputation Management",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Reputation-Management_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Reputation Management",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": true,
+   "measured": true
+  },
+  "features/storefinder": {
+   "url": "https://omlocal.de/features/storefinder/",
+   "h1": "Store Finder",
+   "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Storefinder_v1-1024x819.jpg",
+   "heroImageAlt": "OMlocal! Software Storefinder",
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "wp-pages-raw.json (cta__bg)",
+   "has924": true,
+   "measured": false
+  },
+  "services": {
+   "url": "https://omlocal.de/services/",
+   "h1": "Services",
+   "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
+   "heroImageAlt": null,
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": false,
+   "measured": true
+  },
+  "ueber-uns": {
+   "url": "https://omlocal.de/ueber-uns/",
+   "h1": "OMlocal! | OMfire!",
+   "heroImage": "https://omlocal.de/wp-content/uploads/omfire-omlocal-1024x477.jpg",
+   "heroImageAlt": "OMfire! und OMlocal! Büro",
+   "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": false,
+   "measured": true
+  },
+  "use-cases": {
+   "url": "https://omlocal.de/use-cases/",
+   "h1": "Use cases",
+   "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
+   "heroImageAlt": null,
+   "h1Source": "navigationslabel (nav-footer.json)",
+   "heroImageSource": "messung(worker-*.jsonl missing_images)",
+   "has924": false,
+   "measured": true
+  }
+ },
+ "skipped": [
+  {
+   "slug": "branchen/fachhandel",
+   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+  },
+  {
+   "slug": "branchen/fitnessstudios",
+   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+  },
+  {
+   "slug": "branchen/zahnaerzte",
+   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+  }
+ ]
+}

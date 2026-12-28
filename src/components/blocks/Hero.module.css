@@ -7,12 +7,20 @@
   padding: 150px 0;
 }
 
+/* Startseite: eigener Verlauf (65 %) */
 .home {
   background: var(--om-grad-hero);
 }
 
+/* Detailseiten mit Bild/Sub: roter Verlauf, 60 % (Kit-Wert) */
 .page {
   background: var(--om-grad-hero-sub);
+}
+
+/* Helle Hero-Variante (/kontakt/, /terminbuchen/, /impressum/, /datenschutz/) */
+.light {
+  background: var(--om-white);
+  color: var(--om-ink);
 }
 
 .inner {
@@ -25,13 +33,28 @@
   width: 100%;
 }
 
-.withImage .inner {
+/* Ist (Elementor 3f2a91d/d34f159): zwei 50-%-Spalten, kein Gap, Copy vertikal zentriert.
+   Gilt auch ohne Bild (Preis-Seiten): die Copy bleibt 50 % breit, nicht volle Breite. */
+.page .inner {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 0;
+}
+
+/* Startseite: etwas mehr Platz fuer den Text (1.1 : 0.9) */
+.home.withImage .inner {
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
+  gap: 40px;
 }
 
 .copy {
   min-width: 0;
+}
+
+/* Ist: linke Spalte des Verlauf-Heros hat 20 % Innenabstand links (Elementor d34f159). */
+.page .copy {
+  padding-left: 20%;
 }
 
 .h1,
@@ -41,6 +64,12 @@
   line-height: var(--lh-h1);
   font-weight: 600;
   margin: 0 0 20px;
+  overflow-wrap: break-word;
+}
+
+.light .h1,
+.light .h2 {
+  color: var(--om-ink);
 }
 
 .sub {
@@ -49,6 +78,10 @@
   line-height: 1.5;
   max-width: 62ch;
   margin: 0;
+}
+
+.light .sub {
+  color: var(--om-ink);
 }
 
 .ctas {
@@ -89,14 +122,22 @@
 
 .media {
   min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   filter: var(--om-shadow-image);
 }
 
+/* Hero-Bild nie ueberdehnen: max. Spaltenbreite, Hoehe folgt dem Seitenverhaeltnis,
+   object-fit: contain, nie groesser als die natives Masse. */
 .img {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
   max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 
 @media (max-width: 1024px) {
@@ -104,9 +145,18 @@
     min-height: 400px;
   }
 
-  .withImage .inner {
+  .page .inner,
+  .home.withImage .inner {
     grid-template-columns: minmax(0, 1fr);
     gap: 40px;
+  }
+
+  .page .copy {
+    padding-left: 10px;
+  }
+
+  .img {
+    max-width: 100%;
   }
 }
 
@@ -114,6 +164,10 @@
   .hero {
     padding: 80px 0;
     min-height: 0;
+  }
+
+  .page .copy {
+    padding-left: 0;
   }
 
   .img {

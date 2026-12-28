@@ -21,13 +21,19 @@
  *   price-table.default                 -> priceTable
  *   premium-addon-testimonials.default  -> testimonial (je Testimonial-Container)
  *   premium-addon-dual-header.default   -> heading (h2)            [Gap: kein Hero]
- *   template.default #2272              -> ctaBanner               [Gap: Template-Stueck]
- *   template.default #924               -> heading (nur Titel)     [Gap: Referenz-Logos]
+ *   template.default #2272              -> hero (H1+Text+Button+Bild als imageExternalUrl)
+ *   template.default #924               -> heading (USP-Titel) + logoStrip (6 Referenz-Logos)
  *   loop-grid.post / loop-carousel.post -> image + button je Item  [Gap: ListingGrid]
  *   icon.default                        -> nichts                  [Gap L1 iconList]
  *   html.default                        -> nichts                  [Gap L4 embed]
  *   form.default                        -> nichts                  [Gap L5 form]
  *   divider.default                     -> nichts                  [Gap L6, bewusst weg]
+ *
+ * Bilder: call-to-action-Widgets tragen ihr Bild nur als CSS-Hintergrund
+ * (elementor-cta__bg). Damit die URL im Block-Output vorkommt, wird davor ein
+ * `image`-Block mit externalUrl eingefuegt (ctaBanner hat kein Bildfeld).
+ * iconBoxGrid-Items tragen das Icon als rohes <svg> in `iconSvg`; Icon-Font-
+ * Widgets (<i class="icon icon-...">) setzen stattdessen `icon` (Gap-Notiz).
  */
 
 export type Gap = { page: string; widget: string; count: number; note: string }
@@ -181,9 +187,33 @@ function parseIconBox(inner: string): any | null {
   if (!title) return null
   const d = inner.match(/<p[^>]*class="[^"]*elementor-icon-box-description[^"]*"[^>]*>([\s\S]*?)<\/p>/i)
   const text = d ? inlineText(d[1]) : ''
-  // Icon-Name: Font-Icon-Klasse (z. B. e-fas-check) oder <i class="icon icon-...">
-  const ic = inner.match(/class="[^"]*?\b((?:e-fa[srlbd]|e-fab|icon)-[A-Za-z0-9_-]+)\b[^"]*"/)
-  return { icon: ic ? ic[1] : '', title, text }
+  const icon = parseIconBoxIcon(inner)
+  return {
+    ...(icon.iconSvg ? { iconSvg: icon.iconSvg } : {}),
+    ...(icon.iconName ? { icon: icon.iconName } : {}),
+    title,
+    text,
+  }
+}
+
+/**
+ * Icon eines icon-box-Widgets: rohes inline <svg> (Elementor-Font-Icon-SVG) oder
+ * Icon-Font-Klasse (<i class="icon icon-LocaAds--black">).
+ * Achtung: die Wrapper-Klasse "icon-box-wrapper" ist kein Icon-Name (frueheres Parser-Artefakt).
+ */
+function parseIconBoxIcon(inner: string): { iconSvg?: string; iconName?: string } {
+  const box = inner.match(/<div[^>]*class="[^"]*elementor-icon-box-icon[^"]*"[^>]*>([\s\S]*?)<\/div>/i)
+  const scope = box ? box[1] : inner.slice(0, 2000)
+  const svg = scope.match(/<svg[\s\S]*?<\/svg>/i)
+  if (svg) return { iconSvg: svg[0].trim() }
+  const i = scope.match(/<i\b[^>]*class="([^"]*)"[^>]*>/i)
+  if (i) {
+    const cls = i[1]
+      .split(/\s+/)
+      .filter((c) => /^icon-/.test(c) && c !== 'icon-box-wrapper' && !/^icon-box\b/.test(c))
+    if (cls.length) return { iconName: cls[0] }
+  }
+  return {}
 }
 
 function parseButton(inner: string): { label: string; url: string } | null {
@@ -214,6 +244,35 @@ function parseCta(inner: string): any | null {
     ...(buttonUrl ? { buttonUrl } : {}),
     background: 'dark',
   }
+}
+
+/**
+ * CTA-Hintergrundbild (elementor-cta__bg): im Original ein CSS-Hintergrund
+ * (data-elementor-bg) bzw. im Frontend ein Lazy-Background-<img>. ctaBanner hat
+ * kein Bildfeld -> wird als eigener image-Block davor gefuehrt.
+ */
+function parseCtaBg(inner: string): { url: string; alt: string } | null {
+  const bg = inner.match(/class="[^"]*elementor-cta__bg\b[^"]*"[^>]*style="[^"]*background-image:\s*url\(\s*['"]?([^'")]+)['"]?\s*\)[^"]*"[^>]*/i)
+  const any = bg ? null : inner.match(/background-image:\s*url\(\s*['"]?([^'")]+)['"]?\s*\)/i)
+  const url = bg ? bg[1] : any ? any[1] : ''
+  if (!url) return null
+  const tagStart = bg ? bg[0] : ''
+  const aria = tagStart.match(/aria-label="([^"]*)"/i) || inner.match(/aria-label="([^"]*)"/i)
+  return { url: decodeEntities(url).trim(), alt: aria ? decodeEntities(aria[1]) : '' }
+}
+
+/** Referenz-Logos der Logo-Leiste (template.default #924): reine <img>, ohne Link. */
+function parseLogos(inner: string): { externalUrl: string; alt?: string; url?: string }[] {
+  const out: { externalUrl: string; alt?: string; url?: string }[] = []
+  const re = /<img\b[^>]*>/gi
+  let m: RegExpExecArray | null
+  while ((m = re.exec(inner))) {
+    const url = attr(m[0], 'src') || attr(m[0], 'data-src')
+    if (!url) continue
+    const alt = attr(m[0], 'alt')
+    out.push({ externalUrl: url, ...(alt ? { alt } : {}) })
+  }
+  return out
 }
 
 function parseAccordion(inner: string): any[] {
@@ -269,11 +328,15 @@ function parseTestimonials(inner: string): any[] {
     const quote = text ? htmlToText(text[1]) : ''
     const nm = name ? inlineText(name[1]) : ''
     if (!nm || !quote) continue
+    // Avatar liegt nur als externe URL vor (premium-testimonial-img-wrapper <img>)
+    const av = p.match(/class="premium-testimonial-img-wrapper"[^>]*>[\s\S]{0,400}?<img\b[^>]*>/i)
+    const avatarUrl = av ? attr(av[0].slice(av[0].lastIndexOf('<img')), 'src') : ''
     out.push({
       blockType: 'testimonial',
       quote: quote.replace(/^[\u201c\u201e"]\s*/, '').replace(/[\u201c\u201d"]\s*$/, '').trim(),
       name: nm,
       ...(role ? { role: inlineText(role[1]) } : {}),
+      ...(avatarUrl ? { avatarExternalUrl: avatarUrl } : {}),
     })
   }
   return out
@@ -426,8 +489,16 @@ export function elementorHtmlToBlocks(
       }
       case 'icon-box.default': {
         const item = parseIconBox(w.inner)
-        if (item) iconRun.push(item)
-        else drop('iconBox:empty')
+        if (item) {
+          if (!item.iconSvg) {
+            gap(
+              'icon-box.default',
+              1,
+              `Icon-Font statt inline-SVG (icon="${item.icon || '?'}") -> iconSvg leer, Icon-Font im POC nicht vorhanden`,
+            )
+          }
+          iconRun.push(item)
+        } else drop('iconBox:empty')
         break
       }
       case 'button.default': {
@@ -439,6 +510,12 @@ export function elementorHtmlToBlocks(
       case 'call-to-action.default': {
         const c = parseCta(w.inner)
         if (!c) { drop('cta:empty'); break }
+        const bg = parseCtaBg(w.inner)
+        if (bg) {
+          // Bild des CTA-Bandes liegt nur als CSS-Hintergrund vor -> eigener image-Block davor
+          blocks.push({ blockType: 'image', externalUrl: bg.url, alt: bg.alt })
+          gap('call-to-action.default', 1, 'CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)')
+        }
         blocks.push(c)
         break
       }
@@ -501,7 +578,9 @@ export function elementorHtmlToBlocks(
             if (img && opts.heroMediaId && /2024_OMlocal_Website_Hero_v3/.test(img.url)) {
               hero.image = opts.heroMediaId
             } else if (img) {
-              gap('template.default', 1, `Template #2272: Hero-Bild nicht als Media verknuepft (${img.url})`)
+              // Hero-Bild liegt nur extern vor (SVG/Mockup auf omlocal.de) -> externalUrl-Feld
+              hero.imageExternalUrl = img.url
+              if (img.alt) hero.imageAlt = img.alt
             }
             blocks.push(hero)
             gap('template.default', 1, 'Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet')
@@ -512,11 +591,16 @@ export function elementorHtmlToBlocks(
             drop('template2272:empty')
           }
         } else if (id === '924') {
-          // Referenzen-Leiste: Titel + 6 Logos. Titel als heading, Logos nicht importiert.
+          // Referenzen-Leiste: USP-Titel + 6 Logos (ref1/ref2/ref3/CA_logo/ref4/ref6)
           const hw = innerWidgets.find((iw) => iw.type === 'heading.default')
           const h = hw ? parseHeading(hw.inner) : null
           if (h) blocks.push({ blockType: 'heading', level: h.level, text: h.text })
-          gap('template.default', 1, 'Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)')
+          const logos = parseLogos(w.inner)
+          if (logos.length) {
+            blocks.push({ blockType: 'logoStrip', logos })
+          } else {
+            gap('template.default', 1, 'Template #924 (Referenzen-Leiste): keine Logo-Bilder im HTML gefunden')
+          }
         } else {
           gap('template.default', 1, `unbekanntes Template #${id || '?'} nicht importiert`)
           drop('template:unknown')

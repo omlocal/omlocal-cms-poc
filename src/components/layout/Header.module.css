@@ -34,8 +34,9 @@
 
 .logoImg {
   display: block;
-  width: 165px;
+  width: var(--logo-w, 165px);
   height: auto;
+  max-width: 100%;
 }
 
 .logoText {

@@ -51,12 +51,13 @@ export default async function Page({ params }: Params) {
   // Formularseiten brauchen pro Request ein frisches Zeitfenster-Token -> dynamisch.
   if (isFormPage) await connection()
 
-  // H1-Fallback: Seiten ganz ohne Hero/Heading (z. B. die Loop-Hubs /branchen/, /features/,
-  // /services/, /use-cases/) bekommen ein sr-only-h1 aus page.title, damit jede Seite
-  // genau eine H1 hat (Abweichung/Ergaenzung zu block-renderer-spec §1.7).
+  // H1-Fallback: Seiten ganz ohne Hero/Heading (Loop-Hubs /branchen/, /features/, /services/,
+  // /use-cases/) bekommen ein sr-only-h1 aus page.title, damit jede Seite genau eine H1 hat.
+  // Die sichtbare H1 kommt sonst AUSSCHLIESSLICH aus dem hero-Block (ohne Hero: erster
+  // h2-heading-Block) - siehe planHeadings().
   const blocks = page.blocks ?? []
   const plan = planHeadings(groupBlocks(blocks))
-  const needsH1 = !planHasH1(plan)
+  const needsH1 = plan.h1Source === 'none' && !planHasH1(plan)
 
   return (
     <main

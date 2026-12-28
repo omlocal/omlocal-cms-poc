@@ -77,7 +77,7 @@ export default buildConfig({
         pages: {
           enabled: { find: true, create: true, update: true, delete: false },
           description:
-            'Website-Seiten von omlocal.de. Felder: title, slug (Pfad ohne fuehrenden Slash), blocks (Sections: hero, heading, richText, image, iconBoxGrid, button, ctaBanner, accordion, priceTable, testimonial), seo (title, description, ogImage, noindex).',
+            'Website-Seiten von omlocal.de. Felder: title, slug (Pfad ohne fuehrenden Slash), blocks (Sections: hero, heading, richText, image, iconBoxGrid, button, ctaBanner, accordion, priceTable, testimonial, logoStrip), seo (title, description, ogImage, noindex).',
         },
         media: {
           enabled: { find: true, create: true, update: true, delete: false },

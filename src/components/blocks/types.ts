@@ -30,4 +30,15 @@ export type HeadingPlan = {
   unitLevel: Record<string, 1 | 2 | 3 | 4>
   itemLevel: Record<string, 2 | 3 | 4>
   h1Promoted: boolean
+  /** Woher die Seiten-H1 kommt: hero-Block, erster h2-heading-Block (nur ohne Hero) oder keine. */
+  h1Source?: 'hero' | 'heading' | 'none'
+}
+
+/** logoStrip (Referenzen-Leiste) – Felder kommen aus dem Schema des Parallel-Workers, hier lokal typisiert. */
+export type LogoStripBlockT = {
+  blockType?: 'logoStrip'
+  title?: string | null
+  logos?: { externalUrl?: string | null; alt?: string | null; url?: string | null; id?: string | null }[] | null
+  id?: string | null
+  blockName?: string | null
 }

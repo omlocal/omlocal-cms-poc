@@ -7,12 +7,21 @@ import { normalizeHref } from './url'
 /**
  * hero (block-renderer-spec §2.5): ein <section> mit aria-labelledby, H1 (bzw. H2 beim
  * zweiten Hero), Sub, CTAs, optionales Bild (next/image mit priority).
+ *
+ * Ton: das Original hat zwei Hero-Optiken.
+ *  - "dark": roter Verlauf (Kit-Farben), H1 weiss, Mockup rechts -> Startseite und alle
+ *    Detailseiten (features/*, branchen/*, use-cases/*, pricing, services/*)
+ *  - "light": weisser Grund, dunkle Schrift -> /kontakt/, /terminbuchen/, /impressum/,
+ *    /datenschutz/ (dort steht im Original nur eine grosse Ueberschrift ohne Bild/Sub/CTA)
+ * Der Ton kommt aus `variant` ('home' | 'light' | 'white' = hell, sonst dunkel) und sonst
+ * aus dem Inhalt: ein Seiten-Hero ohne Bild, ohne Subheading und ohne CTA ist im Bestand
+ * immer hell (4 Seiten), alles andere traegt den roten Verlauf.
  */
 export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
   const heading = block.heading?.trim()
   if (!heading) return null
 
-  const variant = block.variant ?? 'page'
+  const variant: string = block.variant ?? 'page'
   const ctas = (block.ctas ?? [])
     .map((c) => ({ label: c.label?.trim() ?? '', href: normalizeHref(c.url), variant: c.variant }))
     .filter((c) => c.label && c.href)
@@ -21,11 +30,21 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
   const Tag = (level === 1 ? 'h1' : 'h2') as 'h1' | 'h2'
   const titleId = level === 1 ? 'hero-title' : undefined
 
+  const tone: 'light' | 'dark' =
+    variant === 'home'
+      ? 'dark'
+      : variant === 'light' || variant === 'white' || (!img && !sub && ctas.length === 0)
+        ? 'light'
+        : 'dark'
+
+  const toneClass = tone === 'light' ? s.light : variant === 'home' ? s.home : s.page
+
   return (
     <section
-      className={`${s.hero} ${variant === 'home' ? s.home : s.page} ${img ? s.withImage : ''}`}
+      className={`${s.hero} ${toneClass} ${img ? s.withImage : ''}`}
       data-block="hero"
       data-variant={variant}
+      data-tone={tone}
       aria-labelledby={titleId ?? 'hero-title-2'}
     >
       <div className={s.inner}>

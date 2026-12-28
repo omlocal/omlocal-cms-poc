@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Footer as FooterGlobal } from '@/payload-types'
-import { mediaUrl } from '@/lib/seo/media'
+import { resolveLogo } from './logo'
 import s from './Footer.module.css'
 
 /**
@@ -9,8 +9,7 @@ import s from './Footer.module.css'
  * Rechtslinks und Cookie-Button (Borlabs-Hook: data-consent-open).
  */
 export function Footer({ footer }: { footer: FooterGlobal }) {
-  const logo = footer.logo && typeof footer.logo === 'object' ? footer.logo : null
-  const logoSrc = mediaUrl(logo, { size: 'original' })
+  const logo = resolveLogo(footer, 444, 'OMlocal!')
   const columns = footer.columns ?? []
   const ctaLabel = footer.ctaLabel?.trim() || 'Jetzt Demo-Termin buchen'
   const ctaUrl = footer.ctaUrl?.trim() || '/terminbuchen/'
@@ -24,9 +23,17 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
       <div className={s.inner}>
         <div className={s.top}>
           <Link href="/" className={s.logoLink} aria-label="OMlocal! Startseite">
-            {logoSrc ? (
+            {logo ? (
               // eslint-disable-next-line @next/next/no-img-element
-              <img src={logoSrc} alt={logo?.alt || 'OMlocal! Logo'} className={s.logoImg} />
+              <img
+                src={logo.src}
+                alt={logo.alt}
+                width={logo.width}
+                height={logo.height}
+                className={s.logoImg}
+                loading="lazy"
+                decoding="async"
+              />
             ) : (
               <span className={s.logoText}>OMlocal!</span>
             )}
