@@ -71,6 +71,7 @@ export interface Config {
     pages: Page;
     media: Media;
     redirects: Redirect;
+    leads: Lead;
     users: User;
     'payload-mcp-api-keys': PayloadMcpApiKey;
     'payload-kv': PayloadKv;
@@ -83,6 +84,7 @@ export interface Config {
     pages: PagesSelect<false> | PagesSelect<true>;
     media: MediaSelect<false> | MediaSelect<true>;
     redirects: RedirectsSelect<false> | RedirectsSelect<true>;
+    leads: LeadsSelect<false> | LeadsSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
     'payload-mcp-api-keys': PayloadMcpApiKeysSelect<false> | PayloadMcpApiKeysSelect<true>;
     'payload-kv': PayloadKvSelect<false> | PayloadKvSelect<true>;
@@ -379,6 +381,82 @@ export interface Redirect {
   createdAt: string;
 }
 /**
+ * Formular-Leads. Schreiben nur ueber POST /api/formulare; hier nur lesen/pflegen (Status, Brevo-Sync).
+ *
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "leads".
+ */
+export interface Lead {
+  id: number;
+  form: 'kontakt' | 'terminbuchen';
+  name: string;
+  firma: string;
+  email: string;
+  website: string;
+  telefonnummer?: string | null;
+  /**
+   * Kontakt: Selectwert (1-10 … mehr als 1000); Warteliste: Zahl 1-19 als Text
+   */
+  anzahl_filialen: string;
+  /**
+   * Nur Warteliste: Zahl 1-19 fuer Filter/Sortierung
+   */
+  anzahl_filialen_num?: number | null;
+  message?: string | null;
+  status: 'neu' | 'in_bearbeitung' | 'qualifiziert' | 'abgelehnt' | 'spam';
+  /**
+   * Idempotenzschluessel (UUID v4), einmal pro Formularsitzung
+   */
+  submissionId: string;
+  consent: {
+    given: boolean;
+    /**
+     * Wortlaut der Checkbox zum Zeitpunkt des Absendens
+     */
+    text: string;
+    /**
+     * Version des Wortlauts, z. B. 2026-12-28
+     */
+    version: string;
+    /**
+     * Serverzeit des Absendens
+     */
+    at: string;
+    /**
+     * HMAC-SHA256(IP, IP_HASH_SALT) - kein Klartext-IP
+     */
+    ipHash: string;
+  };
+  source?: {
+    /**
+     * Pfad der Absende-Seite, z. B. /kontakt/
+     */
+    pagePath?: string | null;
+    /**
+     * Nur Host der Referrer-URL
+     */
+    referrerHost?: string | null;
+    utmSource?: string | null;
+    utmMedium?: string | null;
+    utmCampaign?: string | null;
+  };
+  brevo: {
+    status: 'pending' | 'synced' | 'failed';
+    /**
+     * Brevo-Kontakt-ID (Antwort 201)
+     */
+    contactId?: string | null;
+    /**
+     * Letzter Fehler (HTTP-Status + Antworttext, ohne Secrets)
+     */
+    error?: string | null;
+    attempts?: number | null;
+    syncedAt?: string | null;
+  };
+  updatedAt: string;
+  createdAt: string;
+}
+/**
  * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users".
  */
@@ -468,6 +546,12 @@ export interface PayloadMcpApiKey {
      */
     update?: boolean | null;
   };
+  leads?: {
+    /**
+     * Allow clients to find leads.
+     */
+    find?: boolean | null;
+  };
   header?: {
     /**
      * Allow clients to find header global.
@@ -541,6 +625,10 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'redirects';
         value: number | Redirect;
+      } | null)
+    | ({
+        relationTo: 'leads';
+        value: number | Lead;
       } | null)
     | ({
         relationTo: 'users';
@@ -820,6 +908,52 @@ export interface RedirectsSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "leads_select".
+ */
+export interface LeadsSelect<T extends boolean = true> {
+  form?: T;
+  name?: T;
+  firma?: T;
+  email?: T;
+  website?: T;
+  telefonnummer?: T;
+  anzahl_filialen?: T;
+  anzahl_filialen_num?: T;
+  message?: T;
+  status?: T;
+  submissionId?: T;
+  consent?:
+    | T
+    | {
+        given?: T;
+        text?: T;
+        version?: T;
+        at?: T;
+        ipHash?: T;
+      };
+  source?:
+    | T
+    | {
+        pagePath?: T;
+        referrerHost?: T;
+        utmSource?: T;
+        utmMedium?: T;
+        utmCampaign?: T;
+      };
+  brevo?:
+    | T
+    | {
+        status?: T;
+        contactId?: T;
+        error?: T;
+        attempts?: T;
+        syncedAt?: T;
+      };
+  updatedAt?: T;
+  createdAt?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "users_select".
  */
 export interface UsersSelect<T extends boolean = true> {
@@ -871,6 +1005,11 @@ export interface PayloadMcpApiKeysSelect<T extends boolean = true> {
         find?: T;
         create?: T;
         update?: T;
+      };
+  leads?:
+    | T
+    | {
+        find?: T;
       };
   header?:
     | T

@@ -48,6 +48,7 @@ async function main() {
       pages: { find: true, create: true, update: true, delete: false },
       media: { find: true, create: false, update: false, delete: false },
       redirects: { find: true, create: false, update: false, delete: false },
+      leads: { find: true, create: false, update: false, delete: false },
       header: { find: true, update: false },
       footer: { find: true, update: false },
       settings: { find: true, update: false },

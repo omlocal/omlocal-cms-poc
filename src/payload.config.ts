@@ -7,6 +7,7 @@ import { buildConfig } from 'payload'
 import { fileURLToPath } from 'url'
 import sharp from 'sharp'
 
+import { Leads } from './collections/Leads'
 import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Redirects } from './collections/Redirects'
@@ -43,7 +44,7 @@ export default buildConfig({
       titleSuffix: ' – OMlocal! CMS (POC)',
     },
   },
-  collections: [Pages, Media, Redirects, Users],
+  collections: [Pages, Media, Redirects, Leads, Users],
   globals: [Header, Footer, Settings],
   editor: lexicalEditor(),
   secret: PAYLOAD_SECRET,
@@ -62,6 +63,9 @@ export default buildConfig({
         client: {
           url: databaseURI,
         },
+        // Wie bei Postgres: PAYLOAD_DB_PUSH=false verhindert den Drizzle-Push beim Start.
+        // Workaround fuer den bekannten SQLite-Fehler "index ... already exists" (README §9).
+        push: process.env.PAYLOAD_DB_PUSH !== 'false',
       }),
   sharp,
   serverURL: SERVER_URL,
@@ -82,6 +86,12 @@ export default buildConfig({
         redirects: {
           enabled: { find: true, create: true, update: true, delete: false },
           description: 'Weiterleitungen: from (Pfad), to (Ziel), status (301/302/410).',
+        },
+        leads: {
+          // Agenten duerfen Leads lesen, aber nicht anlegen/aendern/loeschen.
+          enabled: { find: true, create: false, update: false, delete: false },
+          description:
+            'Formular-Leads (nur lesen): form (kontakt|terminbuchen), name, firma, email, website, telefonnummer, anzahl_filialen, anzahl_filialen_num, message, status, submissionId, consent{given,text,version,at,ipHash}, source{pagePath,referrerHost,utmSource,utmMedium,utmCampaign}, brevo{status,contactId,error,attempts,syncedAt}, createdAt.',
         },
       },
       globals: {

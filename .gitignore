@@ -55,5 +55,9 @@ node_modules/
 /omlocal-cms.db-*
 /dev-server.log
 /.build-test.log
+/.build-formular.log
 /.prod-smoke.log
+/.prod-formular.log
+/.prod-turnstile.log
+/dev-formular.log
 /.proof-*

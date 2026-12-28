@@ -1,0 +1,351 @@
+{
+  "run": "2026-12-28T11:17:05.774Z",
+  "base": "http://localhost:3062",
+  "brevoKeySet": false,
+  "total": 41,
+  "passed": 41,
+  "failed": 0,
+  "results": [
+    {
+      "id": "T0",
+      "name": "Admin-Login fuer Lead-Gegenpruefung",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "N1",
+      "name": "Pflichtfelder fehlen (name/firma/email/website leer)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "name": "Bitte gib Deinen Namen an.",
+          "firma": "Bitte gib Dein Unternehmen an.",
+          "email": "Bitte gib eine gültige Business-E-Mail-Adresse an.",
+          "website": "Bitte gib eine vollständige Website-Adresse an (mit https://)."
+        }
+      }
+    },
+    {
+      "id": "N2",
+      "name": "Select \"Bitte auswählen\" (Kontakt)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "anzahl_filialen": "Bitte wähle die Anzahl Deiner Filialen aus."
+        }
+      }
+    },
+    {
+      "id": "N3",
+      "name": "Select \"99-100\" (nicht in Whitelist)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "anzahl_filialen": "Bitte wähle die Anzahl Deiner Filialen aus."
+        }
+      }
+    },
+    {
+      "id": "N4",
+      "name": "website=\"javascript:alert(1)\"",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "website": "Bitte gib eine vollständige Website-Adresse an (mit https://)."
+        }
+      }
+    },
+    {
+      "id": "N5",
+      "name": "Unbekanntes Feld role=admin (strict)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "_form": "Unrecognized key(s) in object: 'role'"
+        }
+      }
+    },
+    {
+      "id": "N6",
+      "name": "datenschutz=false",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "datenschutz": "Bitte bestätige die Datenschutzerklärung."
+        }
+      }
+    },
+    {
+      "id": "N7",
+      "name": "Warteliste anzahl_filialen=20 (Grenze)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "anzahl_filialen": "Bitte gib eine Zahl zwischen 1 und 19 ein."
+        }
+      }
+    },
+    {
+      "id": "N8",
+      "name": "Warteliste anzahl_filialen=0",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "anzahl_filialen": "Bitte gib eine Zahl zwischen 1 und 19 ein."
+        }
+      }
+    },
+    {
+      "id": "N9",
+      "name": "Warteliste anzahl_filialen=7.5 (keine Ganzzahl)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true,
+      "extra": {
+        "fieldErrors": {
+          "anzahl_filialen": "Bitte gib eine Zahl zwischen 1 und 19 ein."
+        }
+      }
+    },
+    {
+      "id": "N10",
+      "name": "Honeypot hp=\"x\" gefuellt",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "N11",
+      "name": "ts zu frisch (0 s alt)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "N12",
+      "name": "ts zu alt (3 h)",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "N13",
+      "name": "Signatur manipuliert",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "N14",
+      "name": "unbekanntes Formular \"newsletter\"",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "N15",
+      "name": "submissionId kein UUID",
+      "expected": 422,
+      "actual": 422,
+      "pass": true
+    },
+    {
+      "id": "H1",
+      "name": "Kontakt Happy Path",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "H2",
+      "name": "Lead gespeichert: form=kontakt, status=neu, email kleingeschrieben",
+      "expected": "kontakt/neu",
+      "actual": "kontakt/neu/poc-test-my76mycx@example.test",
+      "pass": true
+    },
+    {
+      "id": "H3",
+      "name": "Brevo-Sync: status=failed, attempts=1, Fehler nennt BREVO_API_KEY",
+      "expected": "failed/1",
+      "actual": "failed/1",
+      "pass": true,
+      "extra": {
+        "error": "BREVO_API_KEY nicht gesetzt (ENV leer) - Kontakt nicht an Brevo uebermittelt"
+      }
+    },
+    {
+      "id": "H4",
+      "name": "Consent-Snapshot (given/text/version/at/ipHash)",
+      "expected": "5 Felder",
+      "actual": 5,
+      "pass": true
+    },
+    {
+      "id": "H5",
+      "name": "Herkunft: source.pagePath=/kontakt/, utmSource=poc-test",
+      "expected": "/kontakt/",
+      "actual": "/kontakt/",
+      "pass": true
+    },
+    {
+      "id": "H6",
+      "name": "anzahl_filialen=11-100, telefonnummer gespeichert",
+      "expected": "11-100",
+      "actual": "11-100",
+      "pass": true
+    },
+    {
+      "id": "H7",
+      "name": "Kein mail.*-Feld am Lead (kein Mailversand)",
+      "expected": "kein mail",
+      "actual": "kein mail",
+      "pass": true
+    },
+    {
+      "id": "H8",
+      "name": "submissionId am Lead = Request",
+      "expected": "f98405de-2b86-4655-b52d-78eba4bda82a",
+      "actual": "f98405de-2b86-4655-b52d-78eba4bda82a",
+      "pass": true
+    },
+    {
+      "id": "H9",
+      "name": "Idempotenz: gleicher Submit erneut",
+      "expected": "200 leadId=1",
+      "actual": "200 leadId=1",
+      "pass": true
+    },
+    {
+      "id": "H10",
+      "name": "Idempotenz: genau 1 Lead zu submissionId",
+      "expected": 1,
+      "actual": 1,
+      "pass": true
+    },
+    {
+      "id": "H11",
+      "name": "Idempotenz: Brevo-Retry erhoeht attempts (Lead bleibt failed ohne Key)",
+      "expected": "attempts=2",
+      "actual": "attempts=2",
+      "pass": true
+    },
+    {
+      "id": "H12",
+      "name": "Warteliste Happy Path (anzahl_filialen=7)",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "H13",
+      "name": "Warteliste: form=terminbuchen, anzahl_filialen=\"7\", anzahl_filialen_num=7",
+      "expected": "terminbuchen/7/7",
+      "actual": "terminbuchen/7/7",
+      "pass": true
+    },
+    {
+      "id": "H14",
+      "name": "Direktes REST-POST /api/leads (auch mit Token) verboten",
+      "expected": 403,
+      "actual": 403,
+      "pass": true
+    },
+    {
+      "id": "H15",
+      "name": "REST-Lesen /api/leads ohne Login verboten",
+      "expected": "401/403",
+      "actual": 403,
+      "pass": true
+    },
+    {
+      "id": "R1",
+      "name": "Rate-Limit: ab 3 akzeptierten Leads je IP-Hash kommt 429 (vorher akzeptiert: 2)",
+      "expected": "200 dann 429",
+      "actual": "200,429,429",
+      "pass": true
+    },
+    {
+      "id": "R2",
+      "name": "Rate-Limit: weitere Anfrage bleibt 429, code=RATE",
+      "expected": "429/RATE",
+      "actual": "429/RATE",
+      "pass": true
+    },
+    {
+      "id": "F1",
+      "name": "GET /kontakt/ 200, Select mit 5 Optionen, Consent-Checkbox, ts/sig/submissionId",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "F2",
+      "name": "GET /terminbuchen/ 200, Warteliste, number 1-19",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "F3",
+      "name": "GET /api/formulare -> 405",
+      "expected": 405,
+      "actual": 405,
+      "pass": true
+    },
+    {
+      "id": "F4",
+      "name": "GET /kontakt/ -> 308 auf /kontakt (Next-Default trailingSlash=false)",
+      "expected": 308,
+      "actual": 308,
+      "pass": true
+    },
+    {
+      "id": "U0",
+      "name": "ts/sig/submissionId aus /kontakt-HTML lesbar",
+      "expected": "3 Werte",
+      "actual": 3,
+      "pass": true
+    },
+    {
+      "id": "U1",
+      "name": "Submit mit Seiten-Token + leeren optionalen Feldern (/kontakt)",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "U2",
+      "name": "Submit mit Seiten-Token, anzahl_filialen als String \"5\" (/terminbuchen)",
+      "expected": 200,
+      "actual": 200,
+      "pass": true
+    },
+    {
+      "id": "S1",
+      "name": "Client-Bundle enthaelt keinen Brevo-Key",
+      "expected": "kein Treffer",
+      "actual": "kein Treffer",
+      "pass": true,
+      "extra": {
+        "geprueftChunks": 8
+      }
+    }
+  ]
+}

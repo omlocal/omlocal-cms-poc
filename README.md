@@ -26,6 +26,7 @@ kein Deploy, kein git push. Alle Schreibzugriffe fanden nur in diesem Ordner und
 | Schreiben per REST mit Login-Token | ✅ | §3 POST 201, §5 PATCH 200 |
 | Schreiben ohne Token abgelehnt | ✅ | §2 POST 403 |
 | Server nach dem Beweis gestoppt | ✅ | Port `[::1]:3000` danach nicht erreichbar |
+| Formulare: Collection `leads`, `POST /api/formulare`, Brevo-Kontakt-Sync (Liste 3, kein Mailversand), UI `/kontakt` + `/terminbuchen` | ✅ | `formular-test-report.json` (41/41), Abschnitt 13 |
 
 ---
 
@@ -95,6 +96,7 @@ verschlüsselt in der Collection `payload-mcp-api-keys` gespeichert.
 | `pages` | `title`, `slug` (unique, Pfad ohne Slash), `parentPath`, `wpId`, `blocks` (10 Blocktypen), `seo{title, description, ogImage→media, noindex, canonical}` | read öffentlich, write nur angemeldet |
 | `media` | Upload mit `alt`, `caption`, `sourceUrl`; Focal Point; Größen `thumbnail` 480×320, `card` 1024×819, `hero` 2048 | read öffentlich, write nur angemeldet |
 | `redirects` | `from` (unique), `to` (Pflicht außer Status 410), `status` 301/302/410, `note` | read öffentlich, write nur angemeldet |
+| `leads` | Formular-Leads: `form`, `name`, `firma`, `email`, `website`, `telefonnummer`, `anzahl_filialen`, `anzahl_filialen_num`, `message`, `status`, `submissionId` (unique), `consent{given,text,version,at,ipHash}`, `source{pagePath,referrerHost,utmSource,utmMedium,utmCampaign}`, `brevo{status,contactId,error,attempts,syncedAt}` | create **nie** per REST (`false`), read/update/delete nur angemeldet; Schreiben nur über `POST /api/formulare` |
 | `users` | Auth (E-Mail + Passwort), `name`, `role` (admin/editor/agent) | nur angemeldet |
 | `payload-mcp-api-keys` | vom MCP-Plugin erzeugt: `user`, `label`, `apiKey`, Capability-Checkboxen je Collection/Global | Plugin-Default (Eigentümer-Rechte) |
 
@@ -187,9 +189,11 @@ curl -s -X POST http://localhost:3000/api/mcp \
 ```
 
 Konfiguriert in `src/payload.config.ts`: `pages` (find/create/update), `media` (find/create/update),
-`redirects` (find/create/update), Globals `header`/`footer`/`settings` (find/update) – `delete` ist
-überall aus. Ergebnis: 8 Tools
-`createPages, updatePages, findPages, findMedia, findRedirects, findHeader, findFooter, findSettings`.
+`redirects` (find/create/update), `leads` (nur find), Globals `header`/`footer`/`settings` (find/update) – `delete` ist
+überall aus. Ergebnis mit dem vorhandenen Key: 9 Tools
+`createPages, updatePages, findPages, findMedia, findRedirects, findLeads, findHeader, findFooter, findSettings`.
+Hinweis: MCP-Tools erscheinen nur, wenn der API-Key die Capability hat (Feld `leads.find` am Key-Dokument in
+`payload-mcp-api-keys`, im POC gesetzt; `src/seed/mcp-key.ts` legt sie mit an).
 Ohne Key antwortet der Endpoint mit 401. Der Key wird zusätzlich über die Payload-Access-Regeln
 des zugehörigen Nutzers geprüft (Agent erbt Nutzerrechte).
 
@@ -217,8 +221,8 @@ GraphQL (`/api/graphql`, `/api/graphql-playground`) ist aus dem Template vorhand
 
 | Thema | Status | Nötig für Produktion |
 |---|---|---|
-| Frontend/Rendering | ❌ kein Frontend-Route-Group; `/` liefert 404. Nur `/admin` und `/api/*` | Next.js-Frontend, das `pages.blocks` rendert |
-| Form-Builder | ❌ Plugin nicht installiert; die 3 Formularseiten (`/kontakt/`, `/terminbuchen/`, `/test-formular/`) sind nicht migriert | `@payloadcms/plugin-form-builder`, Mail-Adapter, Captcha/reCAPTCHA, Consent |
+| Frontend/Rendering | ⚠️ Nur die Formularseiten `/kontakt` und `/terminbuchen` (Route-Group `(frontend)`, Abschnitt 13); `/` liefert 404; `pages.blocks` wird nicht gerendert | Next.js-Frontend, das `pages.blocks` rendert |
+| Form-Builder | ⚠️ Plugin nicht installiert; stattdessen eigener Endpoint `POST /api/formulare` + Collection `leads` + UI `/kontakt` und `/terminbuchen` (nur Wartelisten-Formular, ohne Standort-Weiche/Bookings-iframe) → Abschnitt 13 | Form-Builder-Plugin nur, falls Redaktion Formulare im Admin bauen soll |
 | Redirects ausliefern | ⚠️ Collection + 7 Einträge vorhanden, aber **kein** Enforcement: kein Redirect-Plugin, keine Middleware, kein next.config-Redirect, kein Frontend | Redirect-Plugin oder Middleware + Import der 386 WP-Regeln |
 | i18n / Lokalisierung | ❌ nicht aktiviert (eine Sprache, keine `localization`-Config, keine `locale`-Felder) | `localization` in der Config, falls je mehrsprachig |
 | Versionierung/Drafts/Preview | ❌ kein `versions`, kein Autosave, kein Live-Preview | `versions: { drafts: true }` + Preview-URL |
@@ -269,8 +273,8 @@ GraphQL (`/api/graphql`, `/api/graphql-playground`) ist aus dem Template vorhand
 5. **Port 3000 auf 127.0.0.1 belegt** (fremde Hermes-WhatsApp-Bridge). Next bindet `[::1]:3000`;
    `localhost` funktioniert, `127.0.0.1:3000` liefert 401 von der fremden App. Bei Bedarf anderen
    Port setzen (`PORT=3001`).
-6. **Kein Mail-Adapter** (Log-Warnung `No email adapter provided`) → Passwort-Reset und Formulare
-   funktionieren nicht out of the box.
+6. **Kein Mail-Adapter** (Log-Warnung `No email adapter provided`) → Passwort-Reset schreibt die Mail nur in die
+   Konsole. Die Formulare brauchen keinen Mail-Adapter (Brevo-Kontakt-Sync, Abschnitt 13).
 7. **Kein Frontend** – `GET /` liefert 404. Der POC beweist Admin + API, nicht die Website.
 8. **`select` bei MCP-Tools** muss ein JSON-String sein (siehe Abschnitt 6).
 
@@ -373,21 +377,87 @@ omlocal-cms-poc/
 ├─ .mcp-key.local                MCP-API-Key im Klartext (gitignored)
 ├─ dev-server.log                Dev-Server-Log des Beweis-Laufs (gitignored)
 ├─ media/                        Uploads + generierte Bildgrößen (gitignored)
+├─ formular-test-report.json     Ergebnis des Endpoint-Tests (41 Prüfungen, scripts/formular-test.mjs)
 ├─ scripts/
 │  ├─ proof.sh                   Beweis-Lauf -> poc-beweis.txt
 │  ├─ payload-new-page.json      Request-Body für POST /api/pages
 │  ├─ jget.mjs, sse.mjs          JSON-/SSE-Auslese für die Shell
+│  ├─ formular-test.mjs          Endpoint-Test /api/formulare (41 Prüfungen)
+│  ├─ formular-turnstile-test.mjs  Turnstile fail-closed (Server mit Dummy-TURNSTILE_SECRET)
+│  ├─ brevo-cleanup-poc-test.mjs   löscht POC-Testkontakte aus Brevo + POC-DB
 ├─ src/
 │  ├─ payload.config.ts          Config: SQLite, Collections, Globals, mcpPlugin
 │  ├─ payload-types.ts           generierte Typen
-│  ├─ collections/               Pages.ts, Media.ts, Redirects.ts, Users.ts
+│  ├─ collections/               Pages.ts, Media.ts, Redirects.ts, Leads.ts, Users.ts
 │  ├─ blocks/index.ts            10 Blocks
 │  ├─ globals/                   Header.ts, Footer.ts, Settings.ts
+│  ├─ lib/forms/                 schema.ts, sign.ts, rate-limit.ts, turnstile.ts, brevo.ts
+│  ├─ components/forms/LeadForm.tsx  Formular-UI (Client Component)
 │  ├─ seed/                      seed.ts, markdown.ts, mcp-key.ts
-│  └─ app/(payload)/             Admin-Route, REST-Catch-all, GraphQL, Layout, ImportMap
+│  └─ app/
+│     ├─ (frontend)/             layout.tsx, formular.css, kontakt/page.tsx, terminbuchen/page.tsx
+│     ├─ api/formulare/route.ts  POST /api/formulare
+│     └─ (payload)/              Admin-Route, REST-Catch-all, GraphQL, Layout, ImportMap
 ```
 
 Quellen für die Plattform-Doku (Stand 2026-12-28):
 `https://payloadcms.com/docs/plugins/mcp`, `https://payloadcms.com/docs/fields/blocks`,
 `https://payloadcms.com/docs/fields/upload`, `https://payloadcms.com/docs/plugins/overview`.
 Versionsstände aus der npm-Registry (`npm view payload@<v> engines`, `peerDependencies`).
+
+---
+
+## 13. Formulare: Leads + Brevo-Kontakt-Sync (kein Mailversand)
+
+Grundlage: `omlocal-operativ/website/formulare-zielsystem.md` (§3, §5, §7, §8, §10.2), `website/brevo-leads.md`,
+`website/formulare-spec.md`; Prüfbericht: `omlocal-operativ/website/formular-bau.md`.
+
+| Baustein | Datei |
+|---|---|
+| Collection `leads` | `src/collections/Leads.ts` |
+| Zod-Regeln, Feldnamen, Texte, Consent-Wortlaut | `src/lib/forms/schema.ts` |
+| Zeitfenster-Signatur, IP-Hash, Client-IP | `src/lib/forms/sign.ts` |
+| Rate-Limit (in-memory, per IP-Hash) | `src/lib/forms/rate-limit.ts` |
+| Turnstile-Siteverify (optional) | `src/lib/forms/turnstile.ts` |
+| Brevo Contacts (`POST /v3/contacts`, Liste 3) | `src/lib/forms/brevo.ts` |
+| Endpoint `POST /api/formulare` | `src/app/api/formulare/route.ts` |
+| Formular-UI (Client Component) | `src/components/forms/LeadForm.tsx` |
+| Seiten `/kontakt`, `/terminbuchen` + Layout/CSS | `src/app/(frontend)/**` |
+| Tests | `scripts/formular-test.mjs`, `scripts/formular-turnstile-test.mjs`, `scripts/brevo-cleanup-poc-test.mjs` |
+
+**Ablauf eines Submits:** Größe (≤ 16 KB) + `Content-Type: application/json` → Honeypot `hp` leer → `form`,
+`submissionId` (UUID), `ts`/`sig` (HMAC, 3 s–2 h alt) → Zod (`strict`, Whitelists, Längen, `datenschutz === true`)
+→ Idempotenz über `submissionId` (bestehender Lead: 200 mit gleicher `leadId`, offener Brevo-Sync wird nachgeholt)
+→ Rate-Limit (3 akzeptierte Leads / 10 min / IP-Hash → 429) → Turnstile (nur wenn Secret gesetzt, sonst Warnung im Log)
+→ `payload.create('leads')` mit Consent-Snapshot und `consent.ipHash` → Brevo-Sync (Timeout 8 s, 201/204 = ok,
+sonst `brevo.status='failed'` + `brevo.error` + `attempts++`) → Antwort `200 {ok:true, leadId, message}`.
+Antworten an den Client enthalten keine internen Details.
+
+**ENV** (siehe `.env.example`): `BREVO_API_KEY` (nur serverseitig, nie `NEXT_PUBLIC_*`), `TURNSTILE_SECRET`
+(leer = Prüfung übersprungen), `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `FORM_HMAC_SECRET`, `IP_HASH_SALT`
+(beide mit Fallback auf `PAYLOAD_SECRET`), optional `FORM_RATE_MAX` / `FORM_RATE_WINDOW_MS`.
+
+**Tests (lokal, SQLite):**
+
+```bash
+unset BREVO_API_KEY                                   # leerer Key = Test erwartet brevo failed
+PAYLOAD_DB_PUSH=false PORT=3061 npm run dev           # oder: npm run build && PORT=3062 PAYLOAD_DB_PUSH=false npm start
+BREVO_API_KEY= BASE=http://localhost:3062 node scripts/formular-test.mjs        # 41 Prüfungen -> formular-test-report.json
+# Turnstile-Zweig fail-closed (Server mit Dummy-TURNSTILE_SECRET starten):
+BREVO_API_KEY= TURNSTILE_SECRET=poc-dummy BASE=http://localhost:3062 node scripts/formular-turnstile-test.mjs
+```
+
+**Stolpersteine (beim Bau aufgetreten):**
+
+1. **Exportierter `BREVO_API_KEY` im Shell überschreibt die leere `.env`-Variable** (Next lädt `.env` nur, wenn der
+   Schlüssel nicht gesetzt ist) → der Test würde echte Brevo-Kontakte anlegen. `scripts/formular-test.mjs` bricht in
+   dem Fall ab; vorher `unset BREVO_API_KEY` (oder `BREVO_API_KEY=` beim Aufruf).
+2. **SQLite-Dev-Push (`index already exists`)** bricht den Payload-Init beim Start ab (README §9.4). Seit diesem Bau
+   gilt `PAYLOAD_DB_PUSH=false` auch für SQLite → Server startet mit bestehendem Schema. Neue Collection anlegen:
+   einmal mit Push starten (frische DB) oder DB löschen + `npm run seed`.
+3. **Trailing Slash:** `next.config.ts` setzt kein `trailingSlash` → `GET /kontakt/` antwortet 308 auf `/kontakt`.
+   Für den Livegang mit WP-URLs `trailingSlash: true` prüfen (wirkt auch auf `/api/*`).
+4. **Kein Browser-Klicktest in diesem Lauf:** Der Client-Vertrag wurde über `tokenFromHtml` geprüft (ts/sig/
+   submissionId aus dem gerenderten HTML, optionale Felder als leere Strings) – der Klick selbst nicht.
+5. **`KONTAKT_DATUM`** wird an Brevo als `yyyy-mm-dd` (UTC) gesendet, weil Brevo-Datumsattribute nur dieses Format
+   akzeptieren; der volle ISO-Zeitpunkt steht am Lead (`createdAt`, `consent.at`).
