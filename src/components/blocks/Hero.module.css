@@ -476,4 +476,19 @@
   :global(main[data-page-type='branchen']) .hero.withSub {
     padding: 80px 0;
   }
+
+  /* /branchen/-Hub mobil (orig-Mirror 390, Elementor d34f159/25f4cb2):
+     Copy-Spalte padding 10 px rundum (180..318 = 138 px, H1 y=190 x=10 w=370),
+     Spalten-Gap Copy->Bild 20 px (Zeile bleibt 392), Button volle Breite 370 (y=260). */
+  :global(main[data-page-slug='branchen']) .hub .inner {
+    gap: 20px;
+  }
+
+  :global(main[data-page-slug='branchen']) .hub .copy {
+    padding: 10px;
+  }
+
+  :global(main[data-page-slug='branchen']) .hub .btn {
+    width: 100%;
+  }
 }
