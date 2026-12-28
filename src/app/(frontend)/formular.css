@@ -309,6 +309,18 @@ main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li
   margin: 0 auto 1rem;
 }
 
+/* Platzhalter-Bild aus dem Borlabs-Blocker des Originals (bct-calendly-main.png) */
+.fbook-thumb {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 420px);
+  max-height: 240px;
+  margin: 0 auto 1.25rem;
+  object-fit: contain;
+  border-radius: var(--om-radius-card);
+}
+
 .fbook-btn {
   cursor: pointer;
 }

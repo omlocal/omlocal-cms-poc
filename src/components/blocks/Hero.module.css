@@ -140,6 +140,14 @@
   object-position: center;
 }
 
+/* Native Masse bekannt: Breite folgt der Spalte (max. native Breite), Hoehe aus dem
+   Seitenverhaeltnis der width/height-Attribute -> Platz vor dem Laden reserviert (kein
+   Layout-Sprung im Hero). `width:auto` wuerde die Attribut-Hinweise ueberschreiben. */
+.imgSized {
+  width: 100%;
+  height: auto;
+}
+
 @media (max-width: 1024px) {
   .hero {
     min-height: 400px;

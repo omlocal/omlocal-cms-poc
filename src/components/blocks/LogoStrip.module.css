@@ -1,9 +1,32 @@
+/* Logo-/Referenzleiste (sektions-layout-spec §4, stil-diff §9):
+   Band #f6f6f6 ueber die Inhaltsbreite, Padding 50/50, Logos 5x 198x128 + C&A 130x71,
+   Gap 20, eine Reihe zentriert; mobil 2x3-Raster mit 155x101. */
+
 .section {
   max-width: var(--om-container);
   margin: 0 auto var(--om-widget-gap);
-  padding-left: var(--om-pad);
-  padding-right: var(--om-pad);
+  padding: 50px var(--om-pad);
   width: 100%;
+  background: var(--om-surface);
+}
+
+/* Der Claim steht als eigener heading-Block direkt vor dem logoStrip (Import setzt
+   logoStrip.title nicht). Damit beide wie im Original EIN graues Band bilden, bekommt
+   der vorangehende heading-Block dieselbe Flaeche + zentrierten Titel. */
+:global(.blocks) > [data-block='heading']:has(+ [data-block='logoStrip']) {
+  background: var(--om-surface);
+  margin-bottom: 0;
+  padding: 50px var(--om-pad) 0;
+  text-align: center;
+}
+
+:global(.blocks) > [data-block='heading']:has(+ [data-block='logoStrip']) > :global(*) {
+  max-width: none;
+}
+
+/* Direkt an den Titel anschliessend: kein doppelter 50-px-Abstand oben. */
+:global(.blocks) > [data-block='heading'] + [data-block='logoStrip'] {
+  padding-top: 20px;
 }
 
 .heading {
@@ -19,7 +42,7 @@
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 24px 40px;
+  gap: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -40,22 +63,55 @@
   max-width: 100%;
 }
 
+/* Feste Hoehe statt max-height: nur so ist die Box schon vor dem Laden 198x128
+   (Breite aus dem Seitenverhaeltnis der width/height-Attribute). Mit width:auto/
+   max-height kollabierte das Lazy-Logo auf 0x0 und lud nie. */
 .logo {
   display: block;
-  height: auto;
+  height: 128px;
   width: auto;
-  max-height: 50px;
   max-width: 100%;
   object-fit: contain;
   filter: var(--om-shadow-image);
 }
 
+/* C&A-Logo ist im Original kleiner (130x71) - Sonderfall laut Spec. */
+.logo[src*='CA_logo'] {
+  height: 71px;
+}
+
+/* Keine bekannten Masse (z. B. Raster ohne width/height) -> nicht verzerren. */
+.logoAuto {
+  height: auto;
+  max-height: 128px;
+}
+
 @media (max-width: 767px) {
+  .section {
+    padding: 40px var(--om-pad);
+  }
+
+  :global(.blocks) > [data-block='heading']:has(+ [data-block='logoStrip']) {
+    padding: 40px var(--om-pad) 0;
+  }
+
   .list {
-    gap: 16px 24px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    gap: 20px;
   }
 
   .logo {
-    max-height: 38px;
+    height: 101px;
+  }
+
+  .logo[src*='CA_logo'] {
+    height: 56px;
+  }
+
+  .logoAuto {
+    height: auto;
+    max-height: 101px;
   }
 }

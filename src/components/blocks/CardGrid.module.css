@@ -34,7 +34,9 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 768 / 597;
+  /* Verhaeltnis des eigenen Bildes (--card-ratio, gesetzt in CardGrid); Fallback 768/597.
+     Feste 768/597 beschnitten 3:2-Bilder (hotels-gaeste-768x512) per object-fit:cover. */
+  aspect-ratio: var(--card-ratio, 768 / 597);
   object-fit: cover;
 }
 

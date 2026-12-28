@@ -8,8 +8,10 @@ import type { LogoStripBlockT } from './types'
  * logoStrip (Referenzen-/Kunden-Leiste, Original: 6 Logos x 34 Seiten):
  * { title?: string, logos: [{ externalUrl, alt?, url? }] }
  *
+ * - Graues Band (#f6f6f6, Padding 50/50) wie im Original (sektions-layout-spec §4),
+ *   der vorangehende Claim-heading-Block wird per CSS in dasselbe Band gezogen.
  * - Titel als <h2> nur, wenn vorhanden (Heading-Guard: h2, siehe planHeadings)
- * - <ul>/<li>, flex + wrap, zentriert, Logo max. 50 px hoch, kein Uberdehnen
+ * - <ul>/<li>, flex + wrap, zentriert, Logo 128 px hoch (mobil 101 px, 2x3-Raster), Gap 20
  * - SVG ueber imgproxy-Passthrough (/unsafe/plain/...), Raster mit srcSet
  * - optionaler Link je Logo (extern -> <a rel="noopener noreferrer">)
  */
@@ -38,7 +40,7 @@ export function LogoStrip({ block }: { block: LogoStripBlockT }) {
         const img = (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            className={s.logo}
+            className={dims || svg ? s.logo : `${s.logo} ${s.logoAuto}`}
             src={imgproxyUrl(logo.src, 480)}
             srcSet={srcSet}
             sizes={srcSet ? '(max-width:767px) 45vw, 240px' : undefined}
@@ -47,6 +49,8 @@ export function LogoStrip({ block }: { block: LogoStripBlockT }) {
             alt={logo.alt}
             loading="lazy"
             decoding="async"
+            data-img-retry=""
+            data-img-fallback={logo.src}
           />
         )
         return (

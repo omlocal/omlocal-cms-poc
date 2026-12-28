@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import type { CSSProperties } from 'react'
 import type { Media } from '@/payload-types'
 import { mediaUrl } from '@/lib/seo/media'
 import {
@@ -31,6 +32,8 @@ type BlockImageProps = {
   sizes?: string
   priority?: boolean
   className?: string
+  /** Zusaetzliche Inline-Styles (z. B. `--card-ratio` fuer das Kachel-Verhaeltnis). */
+  style?: CSSProperties
 }
 
 /**
@@ -39,8 +42,10 @@ type BlockImageProps = {
  * <img> fuer den Altbestand (196/196 Bilder sind externalUrl auf omlocal.de, Host nicht in
  * remotePatterns -> next/image wuerde werfen). Diese Altbestands-Bilder laufen ueber imgproxy:
  * srcSet 480/960/1440 (WebP, q65), src = 960er-Variante, Fallback = Original-URL.
+ *
+ * `data-img-retry` markiert imgproxy-Bilder fuer ImgRetry (Wiederholung bei 422/500).
  */
-export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
+export function BlockImage({ media, externalUrl, alt, sizes, priority, className, style }: BlockImageProps) {
   const img = resolveImage(media, externalUrl)
   if (!img) return null
   const altText =
@@ -64,6 +69,7 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
           decoding="async"
           fetchPriority={priority ? 'high' : undefined}
           className={className}
+          style={style}
         />
       )
     }
@@ -76,6 +82,7 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
         sizes={sizes}
         priority={priority}
         className={className}
+        style={style}
       />
     )
   }
@@ -98,6 +105,9 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
       decoding="async"
       fetchPriority={priority ? 'high' : undefined}
       className={className}
+      style={style}
+      data-img-retry=""
+      data-img-fallback={img.src}
     />
   )
 }

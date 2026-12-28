@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, type ReactNode } from 'react'
+import { imgproxyUrl } from '@/lib/images'
 
 /**
  * /terminbuchen/: Auswahl "Anzahl Filialen" wie im Original (Elementor-Widget 67344cf,
@@ -20,6 +21,9 @@ import { useState, type ReactNode } from 'react'
  */
 const BOOKINGS_URL =
   'https://outlook.office365.com/owa/calendar/OMlocalDemoTerminbuchenKopie@omfire.de/bookings/'
+
+/** Thumbnail des Borlabs-Content-Blockers aus dem Original (bct-calendly-main.png). */
+const CALENDLY_THUMB = 'https://omlocal.de/wp-content/uploads/borlabs-cookie/1/bct-calendly-main.png'
 
 export type FilialChoice = '' | 'mehr' | 'weniger'
 
@@ -71,6 +75,19 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
             />
           ) : (
             <div className="fbook-blocker">
+              {/* Borlabs-Platzhalter-Thumbnail des Original-Embeds (bct-calendly-main.png) */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                className="fbook-thumb"
+                src={imgproxyUrl(CALENDLY_THUMB, 480)}
+                width={1081}
+                height={1081}
+                alt=""
+                loading="eager"
+                decoding="async"
+                data-img-retry=""
+                data-img-fallback={CALENDLY_THUMB}
+              />
               <p className="fbook-note">
                 Sie sehen gerade einen Platzhalterinhalt von <strong>Microsoft Bookings</strong>. Um
                 auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten.

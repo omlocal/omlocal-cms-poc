@@ -977,12 +977,16 @@ export function elementorHtmlToBlocks(
             variant: opts.slug === 'startseite' ? 'home' : 'page',
           }
           // Startseite: erstes Bild direkt nach dem H1 wird das Hero-Bild
-          if (opts.slug === 'startseite' && opts.heroMediaId) {
+          if (opts.slug === 'startseite') {
             const next = widgets[i + 1]
             if (next?.type === 'image.default') {
               const img = parseImage(next.inner)
               if (img && /2024_OMlocal_Website_Hero_v3/.test(img.url)) {
-                hero.image = opts.heroMediaId
+                if (opts.heroMediaId) hero.image = opts.heroMediaId
+                // Fallback-URL immer mitfuehren: ohne Media-Doc (frischer Seed) rendert
+                // der Hero sonst gar kein Bild (Hero.tsx nimmt imageExternalUrl).
+                hero.imageExternalUrl = img.url
+                if (img.alt) hero.imageAlt = img.alt
                 i++ // Bild-Widget konsumieren
               }
             }

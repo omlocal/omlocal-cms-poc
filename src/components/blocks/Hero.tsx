@@ -3,6 +3,7 @@ import { LinkOrA } from './LinkOrA'
 import { BlockImage, resolveImage } from './media'
 import type { HeroBlockT } from './types'
 import { normalizeHref } from './url'
+import { imageDimsFromUrl } from '@/lib/images'
 
 /**
  * hero (block-renderer-spec §2.5): ein <section> mit aria-labelledby, H1 (bzw. H2 beim
@@ -25,7 +26,14 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
   const ctas = (block.ctas ?? [])
     .map((c) => ({ label: c.label?.trim() ?? '', href: normalizeHref(c.url), variant: c.variant }))
     .filter((c) => c.label && c.href)
-  const img = resolveImage(block.image)
+  // Bild: Media-Upload, sonst externe Bestands-URL (imageExternalUrl) - sonst fehlte das
+  // Hero-Bild auf allen Seiten, deren Hero nur als externe URL vorliegt (Startseite: Hero-PNG).
+  const img =
+    resolveImage(block.image) ?? resolveImage(undefined, block.imageExternalUrl)
+  const heroDims =
+    block.image && typeof block.image === 'object' && block.image.width && block.image.height
+      ? { width: block.image.width, height: block.image.height }
+      : imageDimsFromUrl(block.imageExternalUrl ?? '')
   const sub = block.subheading?.trim()
   const Tag = (level === 1 ? 'h1' : 'h2') as 'h1' | 'h2'
   const titleId = level === 1 ? 'hero-title' : undefined
@@ -70,11 +78,16 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
         {img ? (
           <div className={s.media}>
             <BlockImage
-              media={block.image}
-              alt={block.image && typeof block.image === 'object' ? block.image.alt : ''}
+              media={block.image && typeof block.image === 'object' ? block.image : undefined}
+              externalUrl={block.image ? undefined : block.imageExternalUrl}
+              alt={
+                (block.image && typeof block.image === 'object' ? block.image.alt : null) ??
+                block.imageAlt ??
+                ''
+              }
               sizes="(max-width:1024px) 100vw, 50vw"
               priority
-              className={s.img}
+              className={heroDims ? `${s.img} ${s.imgSized}` : s.img}
             />
           </div>
         ) : null}

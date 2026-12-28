@@ -28,9 +28,15 @@ export function Testimonials({
         {items.map((b) => (
           <li key={b.id}>
             <figure className={s.figure}>
-              {b.avatar ? (
+              {b.avatar || b.avatarExternalUrl ? (
                 <div className={s.avatar}>
-                  <BlockImage media={b.avatar} alt="" sizes="120px" className={s.avatarImg} />
+                  <BlockImage
+                    media={b.avatar ?? undefined}
+                    externalUrl={b.avatar ? undefined : b.avatarExternalUrl}
+                    alt=""
+                    sizes="120px"
+                    className={s.avatarImg}
+                  />
                 </div>
               ) : null}
               <blockquote className={s.quote}>

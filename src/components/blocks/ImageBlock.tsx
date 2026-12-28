@@ -4,11 +4,13 @@ import { BlockImage, resolveImage } from './media'
 import { imageDimsFromUrl } from '@/lib/images'
 import type { ImageBlockT } from './types'
 
-/** Native Breite: aus dem Media-Upload oder aus dem WP-Dateinamen (`-768x597.`). */
-function naturalWidth(block: ImageBlockT): number | null {
+/** Native Masse: aus dem Media-Upload oder aus dem WP-Dateinamen (`-768x597.`). */
+function naturalDims(block: ImageBlockT): { width: number; height: number } | null {
   const media = block.image
-  if (media && typeof media === 'object' && media.width) return media.width
-  return imageDimsFromUrl(block.externalUrl ?? '')?.width ?? null
+  if (media && typeof media === 'object' && media.width && media.height) {
+    return { width: media.width, height: media.height }
+  }
+  return imageDimsFromUrl(block.externalUrl ?? '')
 }
 
 /**
@@ -17,13 +19,20 @@ function naturalWidth(block: ImageBlockT): number | null {
  * Bilder werden NIE ueber ihre native Groesse hochskaliert: `--img-max` traegt die native
  * Breite in px, das CSS kappt auf min(100%, native Breite). Damit bleibt ein 150x150-Portrait
  * (z. B. /ueber-uns/) 150 px breit statt 1400 px, grosse Bilder fuellen weiter die Spalte.
+ *
+ * Platz-Reservierung (CLS/Lazy-Fix): Sind die nativen Masse bekannt, bekommt das Bild
+ * `imgSized` (width:100%, height:auto). Zusammen mit den width/height-Attributen leitet der
+ * Browser die Hoehe aus dem Seitenverhaeltnis ab, BEVOR das Bild geladen ist. Vorher stand
+ * im CSS `width:auto` — das hat die Praesentations-Hinweise der Attribute ueberschrieben:
+ * nicht geladene Lazy-Bilder hatten 0x0, lagen nie im Viewport und luden deshalb nie.
+ * Bilder ohne bekannte Masse (SVG-Illustrationen) behalten `width:auto` (kein Hochskalieren).
  */
-export function ImageBlock({ block }: { block: ImageBlockT }) {
+export function ImageBlock({ block, priority }: { block: ImageBlockT; priority?: boolean }) {
   if (!resolveImage(block.image, block.externalUrl)) return null
   const caption = block.caption?.trim()
-  const width = naturalWidth(block)
-  const style = width
-    ? ({ ['--img-max' as string]: `${width}px` } as CSSProperties)
+  const dims = naturalDims(block)
+  const style = dims
+    ? ({ ['--img-max' as string]: `${dims.width}px` } as CSSProperties)
     : undefined
   return (
     <div className={s.wrap} data-block="image">
@@ -33,7 +42,8 @@ export function ImageBlock({ block }: { block: ImageBlockT }) {
           externalUrl={block.externalUrl}
           alt={block.alt}
           sizes="(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw"
-          className={s.img}
+          priority={priority}
+          className={dims ? `${s.img} ${s.imgSized}` : s.img}
         />
         {caption ? <figcaption className={s.caption}>{caption}</figcaption> : null}
       </figure>

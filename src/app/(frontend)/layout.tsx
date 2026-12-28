@@ -3,6 +3,7 @@ import localFont from 'next/font/local'
 import type { ReactNode } from 'react'
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
+import { ImgRetry } from '@/components/blocks/ImgRetry'
 import { getGlobals } from '@/lib/cms/getGlobals'
 import './globals.css'
 import './formular.css'
@@ -52,6 +53,7 @@ export default async function FrontendLayout({ children }: { children: ReactNode
         <Header header={header} />
         {children}
         <Footer footer={footer} />
+        <ImgRetry />
       </body>
     </html>
   )

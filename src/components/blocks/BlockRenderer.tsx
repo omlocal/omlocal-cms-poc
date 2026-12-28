@@ -31,11 +31,13 @@ function Block({
   level,
   itemLevel,
   headingId,
+  priority,
 }: {
   block: PageBlock
   level?: 1 | 2 | 3 | 4
   itemLevel?: 2 | 3 | 4
   headingId?: string
+  priority?: boolean
 }) {
   const type = block.blockType as string
 
@@ -59,7 +61,7 @@ function Block({
     case 'richText':
       return <RichTextBlock block={block} />
     case 'image':
-      return <ImageBlock block={block} />
+      return <ImageBlock block={block} priority={priority} />
     case 'button':
       return <ButtonBlock block={block} />
     case 'ctaBanner':
@@ -85,10 +87,12 @@ function RenderUnit({
   unit,
   plan,
   labelledBy,
+  priority,
 }: {
   unit: Unit
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
+  priority?: boolean
 }) {
   switch (unit.kind) {
     case 'cards':
@@ -104,6 +108,7 @@ function RenderUnit({
           level={plan.unitLevel[unit.key]}
           itemLevel={plan.itemLevel[unit.key]}
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
+          priority={priority}
         />
       )
     default:
@@ -131,6 +136,17 @@ export function Blocks({
   let lastHeadingId: string | undefined
   const rendered: ReactNode[] = []
 
+  // Above-the-fold: die ersten beiden image-Bloecke einer Seite laden eager mit
+  // fetchpriority="high" (LCP). Sie stehen direkt nach dem Hero und sind beim ersten
+  // Paint sichtbar; `loading=lazy` verzoegerte dort die Entdeckung (bildauszeichnung B5).
+  const priorityKeys = new Set<string>()
+  if (allowH1Promotion) {
+    for (const u of units) {
+      if (priorityKeys.size >= 2) break
+      if (u.kind === 'block' && u.block.blockType === 'image') priorityKeys.add(u.key)
+    }
+  }
+
   units.forEach((unit) => {
     if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
       lastHeadingId = `h-${unit.block.id}`
@@ -142,7 +158,9 @@ export function Blocks({
       lastHeadingId = undefined
       return
     }
-    rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+    rendered.push(
+      <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+    )
   })
 
   return <div className="blocks">{rendered}</div>
