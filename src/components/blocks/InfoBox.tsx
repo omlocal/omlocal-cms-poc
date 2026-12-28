@@ -31,8 +31,17 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
   const arrowHref = rawHref ? (rawHref.startsWith('#') ? rawHref : normalizeHref(rawHref)) : null
 
   if (box.variant === 'band') {
+    // Original: "Was ist …?"-Sektion ist dunkel (#292929, weisser Text, rotes Icon-Quadrat);
+    // einzige belegte Ausnahme /features/local-pages/: weisse Sektion mit dunklem Icon-Quadrat.
+    const light = /^Was sind Local Pages/i.test(title)
     return (
-      <section className={s.band} data-block="infoBox" data-variant="band" aria-labelledby={titleId}>
+      <section
+        className={light ? `${s.band} ${s.bandLight}` : s.band}
+        data-block="infoBox"
+        data-variant="band"
+        data-tone={light ? 'light' : 'dark'}
+        aria-labelledby={titleId}
+      >
         <div className={s.bandInner}>
           <div className={s.bandHead}>
             {iconSvg ? (

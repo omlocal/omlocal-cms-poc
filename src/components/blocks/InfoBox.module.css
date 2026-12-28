@@ -8,6 +8,14 @@
   padding-right: var(--om-pad);
 }
 
+/* Desktop-Abstand der Info-Box-Karte laut orig-jina 1440 (/branchen/apotheken/):
+   Logo-Ende -> Karte 357 px, Karte -> graues Feature-Band 144 px. */
+@media (min-width: 768px) {
+  .cardSection {
+    margin: 110px auto 190px;
+  }
+}
+
 .card {
   padding: 27px 31px 39px;
   background: var(--om-surface);
@@ -82,12 +90,16 @@
   fill: currentColor;
 }
 
-/* Variante "band": Solo-Icon-Box + Absatz auf hellgrauem Band. */
+/* Variante "band": Solo-Icon-Box ("Was ist ...?") + Absatz.
+   Original (orig-jina 1440, /features/local-ads/): Vollband #292929, Padding 80/0,
+   Icon-Quadrat 60x60 rot #E50812 mit Radius 15, Titel 30/36 weiss, Absatz 18/30 weiss,
+   linksbuendig auf Container 1420 (om-pad 10). Mobil: Icon zentriert ueber dem Titel. */
 .band {
   width: 100%;
   margin: 0 0 var(--om-widget-gap);
-  padding: 60px 0;
-  background: var(--om-surface);
+  padding: 80px 0;
+  background: var(--om-ink);
+  color: var(--om-white);
 }
 
 .bandInner {
@@ -101,8 +113,8 @@
 .bandHead {
   display: flex;
   align-items: center;
-  gap: 20px;
-  margin: 0 0 16px;
+  gap: 10px;
+  margin: 0 0 24px;
 }
 
 .badge {
@@ -110,8 +122,9 @@
   align-items: center;
   justify-content: center;
   flex: 0 0 auto;
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
   background: var(--om-accent);
   color: var(--om-white);
   font-size: 30px;
@@ -119,14 +132,14 @@
 }
 
 .badge svg {
-  width: 30px;
-  height: 30px;
+  width: 34px;
+  height: 34px;
   fill: currentColor;
 }
 
 .bandTitle {
   margin: 0;
-  color: var(--om-ink);
+  color: var(--om-white);
   font-size: 30px;
   font-weight: 600;
   line-height: 36px;
@@ -134,11 +147,31 @@
 
 .bandInner p {
   margin: 0 0 14px;
-  color: var(--om-ink);
+  color: var(--om-white);
   font-size: 18px;
   font-weight: 400;
   line-height: 30px;
   white-space: pre-line;
+}
+
+.bandInner p:last-child {
+  margin-bottom: 0;
+}
+
+/* Belegte Ausnahme /features/local-pages/: weisse Sektion, dunkles Icon-Quadrat, dunkler Text. */
+.bandLight {
+  background: var(--om-white);
+  color: var(--om-ink);
+}
+
+.bandLight .badge {
+  background: var(--om-ink);
+  color: var(--om-white);
+}
+
+.bandLight .bandTitle,
+.bandLight p {
+  color: var(--om-ink);
 }
 
 @media (max-width: 767px) {
@@ -158,18 +191,31 @@
     margin-bottom: 12px;
   }
 
-  .card p,
-  .bandInner p {
+  .card p {
     font-size: 16px;
     line-height: 26px;
   }
 
+  /* Band mobil (orig-jina 390): Icon 60x60 zentriert ueber dem Titel, Titel 30/36,
+     Absatz 18/30 linksbuendig, Padding weiter 80/0. */
   .band {
-    padding: 40px 0;
+    padding: 80px 0;
+  }
+
+  .bandHead {
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+    text-align: center;
   }
 
   .bandTitle {
-    font-size: 24px;
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .bandInner p {
+    font-size: 18px;
     line-height: 30px;
   }
 }

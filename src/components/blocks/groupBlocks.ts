@@ -49,14 +49,16 @@ function contentRunEnd(blocks: PageBlock[], start: number): number {
     ) {
       break
     }
-    // Info-Box-Karte (fix/p1rest) beginnt mit Label-Heading + Titel-Heading + Absatz:
+    // Info-Box-Karte (fix/p1rest) beginnt mit Label-Heading + Titel-Heading (h2) + Absatz:
     // der Lauf endet davor, damit die Karte nicht in einer Split-Sektion verschwindet.
+    // Titel MUSS h2 sein: Branchen-Features haben h3 unter dem Label und bleiben Splits.
     if (
       j > start &&
       t === 'heading' &&
       (blocks[j] as { level?: string | null }).level === 'h2' &&
       isInfoLabel((blocks[j] as { text?: string | null }).text) &&
       blocks[j + 1]?.blockType === 'heading' &&
+      (blocks[j + 1] as { level?: string | null }).level === 'h2' &&
       blocks[j + 2]?.blockType === 'richText'
     ) {
       break
@@ -117,7 +119,9 @@ function isInfoLabel(text?: string | null): boolean {
  *   des Hero-Bildes und wird verworfen.
  * Alles andere bleibt Einzelblock.
  */
-export function groupBlocks(blocks: PageBlock[]): Unit[] {
+export function groupBlocks(input: PageBlock[]): Unit[] {
+  // Lokale Kopie: der Info-Box-Zweig ersetzt ggf. einen iconList-Block durch seinen Rest.
+  const blocks = input.slice()
   const units: Unit[] = []
   let i = 0
   let ctaIndex = 0
@@ -219,14 +223,14 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
     }
 
     // --- Info-Box Karte: Label-Heading + Titel-Heading + Absatz (+ Hinweis + Pfeil-Anker)
+    // Nur echte Karten: der Titel ist h2 (14 Branchenseiten). Branchen-Features haben
+    // unter dem Label eine h3 ("Effizientes Local SEO") und gehoeren in den Split-Zickzack.
     if (b.blockType === 'heading' && b.level === 'h2' && isInfoLabel(b.text)) {
       const nh = blocks[i + 1]
       const nrt = blocks[i + 2]
       if (
         nh?.blockType === 'heading' &&
-        // Titel unter dem Label ist auf Branchenseiten h3 (Label-Heuristik fix/kopf),
-        // auf Feature-/Service-Seiten h2 -> beide akzeptieren (Integration fix/p1rest).
-        (nh.level === 'h2' || nh.level === 'h3') &&
+        nh.level === 'h2' &&
         nrt?.blockType === 'richText' &&
         (nh.text ?? '').trim()
       ) {
@@ -238,7 +242,7 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
           hint = hintBlock.text ?? null
           j++
         }
-        let rest: PageBlock | null = null
+
         const il = blocks[j]
         if (hint && il?.blockType === 'iconList') {
           const items = (il.items ?? []) as NonNullable<IconListBlockT['items']>
@@ -250,10 +254,15 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
               url: link.url as string,
               text: link.text ?? null,
             }
-            // Restliche Items (Icon-Badge der Folge-Sektion) bleiben als eigener iconList-Block.
+            // Restliche Items (Icon-Badge des ersten Features) bleiben im Blockstrom,
+            // damit der Badge mit dem Folge-Feature in einer Split-Sektion landet.
             const remaining = items.filter((it) => it !== link)
-            if (remaining.length) rest = { ...il, items: remaining } as PageBlock
-            j++
+            if (remaining.length) {
+              blocks[j] = { ...il, items: remaining } as PageBlock
+
+            } else {
+              j++
+            }
           }
         }
         units.push({
@@ -269,7 +278,6 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
             arrow,
           },
         })
-        if (rest) units.push({ kind: 'block', block: rest, key: keyOf(rest, j - 1) })
         i = j
         continue
       }

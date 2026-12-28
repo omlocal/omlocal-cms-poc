@@ -263,3 +263,15 @@ header nav button[class*='__trigger']:active {
 .errpage ul a:hover {
   background: var(--om-accent);
 }
+
+/* Original-Abstand vor einer Vorteils-Checkliste ("Vorteile von OMlocal! fuer ..."):
+   nach dem grauen Feature-Band ~150 px Weissraum bis zur Ueberschrift (orig-jina 1440). */
+.blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']) {
+  margin-top: 150px;
+}
+
+@media (max-width: 767px) {
+  .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']) {
+    margin-top: 60px;
+  }
+}

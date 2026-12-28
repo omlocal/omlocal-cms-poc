@@ -5,10 +5,11 @@
   background: var(--om-white);
 }
 
-/* Branchen-Features liegen im Original auf einem hellgrauen Band (#F6F6F6). */
+/* Branchen-Features liegen im Original auf einem hellgrauen Band (#F6F6F6).
+   Sektionshoehe 680 px (7 Zickzack-Sektionen = 4760 px in orig-jina 1440). */
 .feature {
   background: var(--om-surface);
-  padding: 60px 0;
+  padding: 72px 0;
 }
 
 .inner {
