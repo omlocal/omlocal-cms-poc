@@ -99,13 +99,18 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
       //  - h2 gefolgt von iconList (Intro-Zeile ueber der Liste)
       //  - h2 gefolgt von h2-heading und selbst kurz (<= 40 Zeichen, Kicker)
       const next = units[i + 1]
-      if (raw === 'h2' && next?.kind === 'block') {
-        const nt = next.block.blockType as string
-        const nl = String((next.block as unknown as AnyBlock).level ?? 'h2')
+      // fix/sektionen gruppiert Inhalte in 'split'-Einheiten: fuer die Label-Signatur
+      // zaehlt dann der erste Block der Split-Einheit (z. B. Icon-Badge/iconList).
+      const nextBlock =
+        next?.kind === 'block' ? next.block : next?.kind === 'split' ? next.blocks[0] : undefined
+      const nextIsSplit = next?.kind === 'split'
+      if (raw === 'h2' && nextBlock) {
+        const nt = nextBlock.blockType as string
+        const nl = String((nextBlock as unknown as AnyBlock).level ?? 'h2')
         const isLabel =
           (nt === 'heading' && nl === 'h3') ||
           nt === 'iconList' ||
-          (nt === 'heading' && nl === 'h2' && text.length <= 40)
+          (!nextIsSplit && nt === 'heading' && nl === 'h2' && text.length <= 40)
         if (isLabel) {
           labelKeys[u.key] = true
           unitLevel[u.key] = 2

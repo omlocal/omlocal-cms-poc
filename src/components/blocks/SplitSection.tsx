@@ -37,9 +37,13 @@ function ContentBlock({
       const eyebrow = nextType === 'heading'
       // Erste Ueberschrift nach einem Icon-Badge (Branchen-Feature-Label) ebenfalls rot.
       const badgeLabel = !eyebrow && prevType === 'iconList' && nextType === 'heading'
+      // Label-Headings (fix/kopf): im Original <div class="elementor-heading-title">, keine
+      // Ueberschrift. Signatur wie in planHeadings: h2 vor Heading / vor iconList.
+      const introLabel = !eyebrow && !badgeLabel && nextType === 'iconList' && level === 2
+      const asLabel = eyebrow || badgeLabel || introLabel
       return (
         <div className={eyebrow || badgeLabel ? `${s.headingWrap} ${s.eyebrow}` : s.headingWrap}>
-          <Heading block={b} level={level} styleLevel={level} />
+          <Heading block={b} level={level} styleLevel={level} asLabel={asLabel} />
         </div>
       )
     }

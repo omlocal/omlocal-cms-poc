@@ -67,7 +67,8 @@
 }
 
 /* Rotes Label (Feature-Name ueber der H3-Titelzeile) */
-.eyebrow h2 {
+.eyebrow h2,
+.eyebrow [data-heading-label] {
   color: var(--om-accent);
   font-size: 20px;
   font-weight: 600;
