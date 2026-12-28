@@ -1,0 +1,56 @@
+{
+  "title": "POC – per API angelegte Seite",
+  "slug": "poc-api-test",
+  "parentPath": "/",
+  "blocks": [
+    { "blockType": "heading", "level": "h2", "text": "Diese Seite wurde per POST /api/pages angelegt" },
+    {
+      "blockType": "richText",
+      "content": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "direction": "ltr",
+          "children": [
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "direction": "ltr",
+              "textFormat": 0,
+              "children": [
+                {
+                  "type": "text",
+                  "text": "Beweis, dass die Collection pages mit Blocks-Feld und SEO-Gruppe per REST beschreibbar ist.",
+                  "format": 0,
+                  "version": 1,
+                  "detail": 0,
+                  "mode": "normal",
+                  "style": ""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "blockType": "iconBoxGrid",
+      "title": "IconBox-Grid per API",
+      "columns": "3",
+      "items": [
+        { "title": "Block 1", "text": "Erster Eintrag" },
+        { "title": "Block 2", "text": "Zweiter Eintrag" }
+      ]
+    },
+    { "blockType": "button", "label": "Zur Startseite", "url": "/startseite", "variant": "primary" }
+  ],
+  "seo": {
+    "title": "POC per API angelegt",
+    "description": "Testseite fuer den API-Beweis des Payload-POC.",
+    "noindex": true
+  }
+}

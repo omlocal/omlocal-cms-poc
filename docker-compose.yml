@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-omlocal_cms}
+      POSTGRES_USER: ${POSTGRES_USER:-omlocal}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD in .env setzen}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}']
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      # Postgres-Modus: DATABASE_URI beginnt mit postgres:// -> postgresAdapter,
+      # sonst SQLite-Fallback file:./omlocal-cms.db.
+      DATABASE_URI: postgres://${POSTGRES_USER:-omlocal}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-omlocal_cms}
+      DATABASE_SSL: 'false' # internes Compose-Netz, kein TLS
+      PAYLOAD_SECRET: ${PAYLOAD_SECRET:?PAYLOAD_SECRET in .env setzen}
+      NEXT_PUBLIC_SERVER_URL: ${NEXT_PUBLIC_SERVER_URL:-http://localhost:3000}
+    ports:
+      - '${APP_PORT:-3000}:3000'
+    volumes:
+      - media:/app/media
+
+volumes:
+  pgdata:
+  media:

@@ -1,0 +1,82 @@
+================================================================================
+Payload CMS 3 POC - API-Beweis (lokal, SQLite, kein Docker)
+Erzeugt:        2026-12-28T11:18:30+01:00
+Host:           v20.9.0 / npm 10.1.0
+Payload:        3.90.0  (Next.js 16.3.3)
+Server:         http://localhost:3000
+Seed-Seiten:    /startseite, /features/storefinder, /branchen/apotheken
+================================================================================
+
+## 0) Admin-Login (POST /api/users/login) und Aufraeumen der Testseiten
+----------------------------------------------------------------
+HTTP 200 - Login ok. Token-Laenge: 291 Zeichen (JWT, wird nicht geloggt)
+Antwort (ohne Token): Authentication Passed
+  Testseite poc-api-test (id=4) geloescht -> Beweis-Lauf ist wiederholbar
+  Testseite poc-mcp-test (id=5) geloescht -> Beweis-Lauf ist wiederholbar
+
+## 1) GET /api/pages - oeffentlich, ohne Token
+----------------------------------------------------------------
+HTTP-Status: 200, Dauer: 0.014663s
+totalDocs: 3
+{"docs":[{"id":3,"title":"Erfolgreiches lokales Marketing für Apotheken","slug":"branchen/apotheken"},{"id":2,"title":"Dein interaktiver Store Finder für mehr Kundennähe","slug":"features/storefinder"},{"id":1,"title":"OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Location-Marketing","slug":"startseite"}],"hasNextPage":false,"hasPrevPage":false,"limit":10,"nextPage":null,"page":1,"pagingCounter":1,"prevPage":null,"totalDocs":3,"totalPages":1}
+
+## 2) POST /api/pages OHNE Token - muss abgelehnt werden
+----------------------------------------------------------------
+{"errors":[{"message":"You are not allowed to perform this action."}]}
+HTTP-Status: 403
+
+## 3) POST /api/pages MIT Token - Seite anlegen (Blocks + SEO)
+----------------------------------------------------------------
+HTTP-Status: 201
+Neue Seite: id=4 slug=poc-api-test
+Blocks: [{"id":"6b3237778616abab243245b8","text":"Diese Seite wurde per POST /api/pages angelegt","level":"h2","blockName":null,"blockType":"heading"},{"id":"6b3237778616abab243245b9","content":{"root":{"type":"root","format":"","indent":0,"version":1,"direction":"ltr","children":[{"type":"paragraph","format":"","indent":0,"version":1,"direction":"ltr","textFormat":0,"children":[{"type":"text","text":"Beweis, dass die Collection pages mit Blocks-Feld und SEO-Gruppe per REST beschreibbar ist.","format":0,"version":1,"detail":0,"mode":"normal","style":""}]}]}},"blockName":null,"blockType":"richText"},{"id":"6b3237778616abab243245bc","title":"IconBox-Grid per API","intro":null,"columns":"3","blockName":null,"items":[{"id":"6b3237778616abab243245ba","icon":null,"title":"Block 1","text":"Erster Eintrag","linkLabel":null,"linkUrl":null},{"id":"6b3237778616abab243245bb","icon":null,"title":"Block 2","t
+SEO: {"title":"POC per API angelegt","description":"Testseite fuer den API-Beweis des Payload-POC.","ogImage":null,"noindex":true,"canonical":null}
+
+## 4) GET /api/pages/<id> - Seite wieder lesen
+----------------------------------------------------------------
+HTTP-Status: 200
+title=POC – per API angelegte Seite, slug=poc-api-test, blockTypes="blockType":"heading" "blockType":"richText" "blockType":"iconBoxGrid" "blockType":"button" 
+
+## 5) PATCH /api/pages/<id> - Seite aendern
+----------------------------------------------------------------
+HTTP-Status: 200
+title nach PATCH: POC - per API angelegt und geaendert
+
+## 6) Globals + Redirects + Media lesen
+----------------------------------------------------------------
+GET /api/globals/header -> HTTP 200
+  Nav-Labels: "label":"Features" "label":"Use cases" "label":"Branchen" "label":"Services" "label":"Pricing" "label":"Über uns" 
+GET /api/globals/footer -> HTTP 200
+GET /api/globals/settings -> HTTP 200
+GET /api/redirects?limit=20 -> HTTP 200
+  Redirects totalDocs: 7
+  [{"id":7,"from":"/terminbuchen-omlocal/","to":"/terminbuchen/","status":"301","note":"Platzhalter-Seite, Entscheidung Owner offen","updatedAt":"2026-12-28T10:15:16.218Z","createdAt":"2026-12-28T10:15:16.218Z"},{"id":6,"from":"/standorte-seiten-zum-drucken-ohne-text/","to":"","status":"410","note":"Gestrichen (Druckseite)","updatedAt":"2026-12-28T10:15:16.205Z","createdAt":"2026-12-28T10:15:16.205Z"},{"id":5,"from":"/standorte-seiten-zum-drucken/","to":"","status":"410","note":"Gestrichen (Druckseite)","updatedAt":"2026-12-28T10:15:16.197Z","createdAt":"2026-12-28T10:15:16.197Z"},{"id":4,"from":"/standorte-nachschreiben-zum-drucken/","to":"","status":"410","note":"Gestrichen (Druckseite)","updatedAt":"2026-12-28T10:15:16.186Z","createdAt":"2026-12-28T10:15:16.186Z"},{"id":3,"from":"/test-formular/","to":"","status":"410","note":"Gestrichen (Testseite)","updatedAt":"2026-12-28T10:15:16.173
+GET /api/media?limit=5 -> HTTP 200
+  Media totalDocs: 1
+  {"id":1,"alt":"OMlocal! Software Filialen Ansicht","caption":null,"sourceUrl":"https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3-1024x619.png","updatedAt":"2026-12-28T10:15:15.953Z","createdAt":"2026-12-28T10:15:15.953Z","url":"/api/media/file/2024_OMlocal_Website_Hero_v3-1024x619.png","thumbnailURL":null,"filename":"2024_OMlocal_Website_Hero_v3-1024x619.png","mimeType":"image/png","filesize":304294,"width":1024,"height":619,"focalX":50,"focalY":50,"sizes":{"thumbnail":{"url":"/api/media/file/2024_OMlocal_Website_Hero_v3-1024x619-480x320.png","width":480,"height":320,"mimeType":"image/png","filesize":113527,"filename":"2024_OMlocal_Website_Hero_v3-1024x619-480x320.png"},"car
+
+## 7) Admin-Oberflaeche erreichbar
+----------------------------------------------------------------
+GET /admin -> HTTP 200 (Redirect auf Login, wenn nicht eingeloggt)
+
+## 8) MCP-Plugin: POST /api/mcp (JSON-RPC 2.0, Bearer-API-Key)
+----------------------------------------------------------------
+-- ohne Authorization-Header (muss 401 sein)
+HTTP-Status: 401
+-- tools/list mit Bearer-Key
+
+HTTP-Status: 200
+TOOLS (8): createPages, updatePages, findPages, findMedia, findRedirects, findHeader, findFooter, findSettings
+-- tools/call findPages (liest die 3 Seed-Seiten ueber MCP)
+HTTP-Status: 200
+RESULT: Collection: "pages" | Total: 4 documents | Page: 1 of 2 |  | ```json | {"id":4,"title":"POC - per API angelegt und geaendert","slug":"poc-api-test"} | ``` | ```json | {"id":3,"title":"Erfolgreiches lokales Marketing für Apotheken","slug":"branchen/apotheken"} | ``` | ```json | {"id":2,"title":"Dein interaktiver Store Finder für mehr Kundennähe","slug":"features/storefinder"} | ```
+-- tools/call createPages (legt Seite poc-mcp-test an)
+HTTP-Status: 200
+RESULT: Resource created successfully in collection "pages"! | Created resource: | ```json | {"id":5,"title":"POC - per MCP angelegt","slug":"poc-mcp-test","parentPath":null,"wpId":null,"blocks":[{"id":"6b3237798616abab243245be","text":"Per MCP erzeugt","level":"h2","blockName":null,"blockType":"heading"}],"seo":{"title":null,"description":null,"ogImage":null,"noindex":false,"canonical":null},"updatedAt":"2026-12-28T10:18:33.609Z","createdAt":"2026-12-28T10:18:33.609Z"} | ```
+-- Gegenprobe per REST: GET /api/pages?where[slug][equals]=poc-mcp-test
+HTTP-Status: 200
+  totalDocs=1 id=5 title=POC - per MCP angelegt
+
+================================================================================
+Ende des Beweis-Laufs
+================================================================================
