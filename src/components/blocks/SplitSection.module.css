@@ -394,6 +394,54 @@
     width: 58px;
     height: 58px;
   }
+
+  /* fix/branchenoffset: im Original (orig-Mirror 390 + orig-jina mobil) steht auf den
+     Branchen-Detailseiten in ALLEN 7 Feature-Splits die Bildspalte (316 px) UEBER dem Text
+     (z. B. apotheken: Bild 3045, Text 3361). Der POC stapelte Text zuerst -> jede
+     Feature-Zeile um ~316 px versetzt (schlechteste Baender). Nur Slug branchen/... */
+  :global(main[data-page-slug^='branchen/']) .media {
+    order: 0;
+  }
+}
+
+/* fix/branchenoffset Desktop (orig-Mirror 1440, apotheken/zahnaerzte/fachhandel, Split 1):
+   Original-Textspalte = Icon 58 + 20 + Label 20 + 20 + H3 28 + 20 + Absatz 120 + 14,4 p-Rand
+   + 20 + Button 60 = 380 px, vertikal zentriert (Icon 2233, H3 2351, Button 2553).
+   POC hatte Badge 60 und keinen p-Rand (368 px) -> Text je Split 6-9 px zu tief.
+   Gleiche Werte wie mobil, nur Slug branchen/... */
+@media (min-width: 768px) {
+  :global(main[data-page-slug^='branchen/']) .content [data-block='richText']:has(p) {
+    margin-bottom: 34px;
+  }
+
+  :global(main[data-page-slug^='branchen/']) .badgeWrap [data-block='iconList'] li > span,
+  :global(main[data-page-slug^='branchen/']) .badgeWrap [data-block='iconList'] li a > span {
+    width: 58px;
+    height: 58px;
+  }
+
+  /* Spaltenraster wie Original (Elementor b950b76/ae27328): Sektion 60/60, kein Gap,
+     zwei 710-px-Spalten mit Padding 10 + 25 px Innenrand -> Text 675 px breit (POC 670,
+     dadurch einzelne Absaetze eine Zeile laenger = -14 px), Bild 675x540, Sektion 680. */
+  :global(main[data-page-slug^='branchen/']) .feature {
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug^='branchen/']) .feature .inner {
+    gap: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  :global(main[data-page-slug^='branchen/']) .feature[data-media-side='right'] .content,
+  :global(main[data-page-slug^='branchen/']) .feature[data-media-side='left'] .media {
+    padding: 10px 25px 10px 10px;
+  }
+
+  :global(main[data-page-slug^='branchen/']) .feature[data-media-side='left'] .content,
+  :global(main[data-page-slug^='branchen/']) .feature[data-media-side='right'] .media {
+    padding: 10px 10px 10px 25px;
+  }
 }
 
 /* --- Use-Cases-Detailseiten (orig-Mirror + orig-jina 1440/390 gemessen) ---------------

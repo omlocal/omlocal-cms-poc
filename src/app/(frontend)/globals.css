@@ -569,6 +569,18 @@ main[data-page-type='branchen'] .blocks > [data-block='hero'] + [data-block='hea
   }
 }
 
+/* fix/branchenoffset: auch Desktop traegt der "Warum ..."-Absatz im Original den 14,4-px-p-Rand
+   (orig-Mirror 1440, /branchen/apotheken|zahnaerzte|fachhandel/: Container adacc70 1305-1511,
+   H2 1315, Absatz 4 Zeilen 1367-1487 + 14,4 p + 10 Padding, Sektion-Padding unten 50
+   => Absatz -> Info-Box 74 px; POC hatte 60 -> alle 16 Detailseiten ab der Info-Box -12 px).
+   Nur Detailseiten (Slug branchen/...), der Hub /branchen/ bleibt unveraendert. */
+@media (min-width: 768px) {
+  main[data-page-slug^='branchen/'] .blocks > [data-block='logoStrip'] + [data-block='heading'] + [data-block='richText'],
+  main[data-page-slug^='branchen/'] .blocks > [data-block='hero'] + [data-block='heading'] + [data-block='richText'] {
+    margin-bottom: 74px;
+  }
+}
+
 /* Use-Cases-Detailseiten (orig-jina + orig-Mirror 1440/390):
    - Logo-Leiste endet ohne Abstand zur Folgesektion (Sektion beginnt direkt).
    - Vorteils-Sektion "Vorteile ...": Padding 140 oben/unten, Inhalt max. 1030 px

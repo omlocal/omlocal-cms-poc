@@ -1,0 +1,4262 @@
+{
+ "orig:apotheken@1440": {
+  "sh": 8881,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2083,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2143,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     2153,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     2553,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-2a4b",
+      "r": [
+       2233,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-fab9",
+      "r": [
+       2311,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-5bc5",
+      "r": [
+       2351,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-83f0",
+      "r": [
+       2399,
+       134,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Sicherstellen, dass Deine"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-69c0",
+      "r": [
+       2553,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2763,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2823,
+     560,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "20px",
+    "img": [
+     2833,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3233,
+     60,
+     745,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3837",
+      "r": [
+       2913,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-cb6e",
+      "r": [
+       2991,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-1daa",
+      "r": [
+       3031,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-b59d",
+      "r": [
+       3079,
+       134,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Unterstütze Deine Kunden "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-bd73",
+      "r": [
+       3233,
+       60,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6163,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     6223,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     6233,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     6633,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-90a1",
+      "r": [
+       6313,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-196f",
+      "r": [
+       6391,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3d53",
+      "r": [
+       6431,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-95e1",
+      "r": [
+       6479,
+       134,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Veröffentliche wichtige M"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-579a",
+      "r": [
+       6633,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "orig:apotheken@390": {
+  "sh": 13128,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2985,
+     924,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3361,
+     488,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     3055,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3781,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-2a4b",
+      "r": [
+       3371,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-fab9",
+      "r": [
+       3449,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-5bc5",
+      "r": [
+       3489,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-83f0",
+      "r": [
+       3537,
+       224,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Sicherstellen, dass Deine"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-69c0",
+      "r": [
+       3781,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3909,
+     924,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4285,
+     488,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     3979,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     4706,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3837",
+      "r": [
+       4295,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-cb6e",
+      "r": [
+       4373,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-1daa",
+      "r": [
+       4413,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-b59d",
+      "r": [
+       4461,
+       224,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Unterstütze Deine Kunden "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-bd73",
+      "r": [
+       4706,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8645,
+     982,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9021,
+     546,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     8715,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     9500,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-90a1",
+      "r": [
+       9031,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-196f",
+      "r": [
+       9109,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-3d53",
+      "r": [
+       9149,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-95e1",
+      "r": [
+       9225,
+       254,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Veröffentliche wichtige M"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-579a",
+      "r": [
+       9500,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "orig:zahnaerzte@1440": {
+  "sh": 8881,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2083,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2143,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     2153,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     2553,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-ebc4",
+      "r": [
+       2233,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-952f",
+      "r": [
+       2311,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c6d0",
+      "r": [
+       2351,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-e723",
+      "r": [
+       2399,
+       134,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Stelle sicher, dass alle "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-81a2",
+      "r": [
+       2553,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2763,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2823,
+     560,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "20px",
+    "img": [
+     2833,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3248,
+     60,
+     745,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-6f59",
+      "r": [
+       2898,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-ea2f",
+      "r": [
+       2976,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c4be",
+      "r": [
+       3016,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d57a",
+      "r": [
+       3064,
+       164,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Biete Deinen Patienten di"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d83c",
+      "r": [
+       3248,
+       60,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6163,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     6223,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     6233,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     6648,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-1a3a",
+      "r": [
+       6298,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-f61a",
+      "r": [
+       6376,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-6b57",
+      "r": [
+       6416,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-57a1",
+      "r": [
+       6464,
+       164,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Veröffentliche schnell un"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-4e57",
+      "r": [
+       6648,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "orig:zahnaerzte@390": {
+  "sh": 13456,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2983,
+     984,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3359,
+     548,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     3053,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3839,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-ebc4",
+      "r": [
+       3369,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-952f",
+      "r": [
+       3447,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c6d0",
+      "r": [
+       3487,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-e723",
+      "r": [
+       3535,
+       284,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Stelle sicher, dass alle "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-81a2",
+      "r": [
+       3839,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3967,
+     984,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4343,
+     548,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     4037,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     4824,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-6f59",
+      "r": [
+       4353,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-ea2f",
+      "r": [
+       4431,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c4be",
+      "r": [
+       4471,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d57a",
+      "r": [
+       4519,
+       284,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Biete Deinen Patienten di"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d83c",
+      "r": [
+       4824,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8793,
+     1012,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9169,
+     576,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     8863,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     9678,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-1a3a",
+      "r": [
+       9179,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-f61a",
+      "r": [
+       9257,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-6b57",
+      "r": [
+       9297,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-57a1",
+      "r": [
+       9373,
+       284,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Veröffentliche schnell un"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-4e57",
+      "r": [
+       9678,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "orig:fachhandel@1440": {
+  "sh": 8881,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2053,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2113,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     2123,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     2523,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-680a",
+      "r": [
+       2203,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-523c",
+      "r": [
+       2281,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c9ef",
+      "r": [
+       2321,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-2965",
+      "r": [
+       2369,
+       134,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Sorge dafür, dass all Dei"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-dfc1",
+      "r": [
+       2523,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2733,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     2793,
+     560,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "20px",
+    "img": [
+     2803,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3203,
+     60,
+     745,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-e69d",
+      "r": [
+       2883,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-f271",
+      "r": [
+       2961,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-131e",
+      "r": [
+       3001,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-b632",
+      "r": [
+       3049,
+       134,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Hilf Deinen Kunden, die n"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-991c",
+      "r": [
+       3203,
+       60,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6133,
+     680,
+     10,
+     1420
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     6193,
+     560,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "20px",
+    "img": [
+     6203,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "20px",
+    "btn": [
+     6603,
+     60,
+     20,
+     216
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d13c",
+      "r": [
+       6283,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-a631",
+      "r": [
+       6361,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-0f8c",
+      "r": [
+       6401,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-0cd2",
+      "r": [
+       6449,
+       134,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Kommuniziere schnell und "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-893d",
+      "r": [
+       6603,
+       60,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "orig:fachhandel@390": {
+  "sh": 13336,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2919,
+     954,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3295,
+     518,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     2989,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     3745,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-680a",
+      "r": [
+       3305,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-523c",
+      "r": [
+       3383,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-c9ef",
+      "r": [
+       3423,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-2965",
+      "r": [
+       3471,
+       254,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Sorge dafür, dass all Dei"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-dfc1",
+      "r": [
+       3745,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3873,
+     954,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4249,
+     518,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     3943,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     4700,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-e69d",
+      "r": [
+       4259,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-f271",
+      "r": [
+       4337,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-131e",
+      "r": [
+       4377,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-b632",
+      "r": [
+       4425,
+       254,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Hilf Deinen Kunden, die n"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-991c",
+      "r": [
+       4700,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8669,
+     952,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9045,
+     516,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "20px",
+    "img": [
+     8739,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "20px",
+    "btn": [
+     9494,
+     58,
+     10,
+     201
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-d13c",
+      "r": [
+       9055,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-a631",
+      "r": [
+       9133,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-0f8c",
+      "r": [
+       9173,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-0cd2",
+      "r": [
+       9249,
+       224,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Kommuniziere schnell und "
+     },
+     {
+      "tag": "DIV",
+      "cls": "elementor-element elementor-element-893d",
+      "r": [
+       9494,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "20px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:apotheken@1440": {
+  "sh": 8909,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2144,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2224,
+     400,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     2154,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     2554,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2234,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       2312,
+       0,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2312,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       2352,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       2400,
+       120,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Sicherstellen, dass Deine"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       2554,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2824,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2904,
+     400,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "normal",
+    "img": [
+     2834,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3234,
+     60,
+     745,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2914,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2992,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3032,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3080,
+       120,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Unterstütze Deine Kunden "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3234,
+       60,
+       745,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6223,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     6303,
+     400,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     6233,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     6633,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       6313,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       6391,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       6431,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       6479,
+       120,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Veröffentliche wichtige M"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       6633,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:apotheken@390": {
+  "sh": 13147,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2985,
+     924,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3361,
+     488,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     3055,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3781,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       3371,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       3449,
+       0,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       3449,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3489,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3537,
+       210,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Sicherstellen, dass Deine"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3781,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3909,
+     924,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4285,
+     488,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     3979,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     4705,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       4295,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       4373,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       4413,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       4461,
+       210,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Unterstütze Deine Kunden "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       4705,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8643,
+     982,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9019,
+     546,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     8713,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     9497,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       9029,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       9107,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       9147,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       9223,
+       240,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Veröffentliche wichtige M"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       9497,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:zahnaerzte@1440": {
+  "sh": 8909,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2144,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2224,
+     400,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     2154,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     2554,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2234,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       2312,
+       0,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2312,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       2352,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       2400,
+       120,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Stelle sicher, dass alle "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       2554,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2824,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2889,
+     430,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "normal",
+    "img": [
+     2834,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3249,
+     60,
+     745,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2899,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2977,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3017,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3065,
+       150,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Biete Deinen Patienten di"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3249,
+       60,
+       745,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6223,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     6288,
+     430,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     6233,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     6648,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       6298,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       6376,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       6416,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       6464,
+       150,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Veröffentliche schnell un"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       6648,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:zahnaerzte@390": {
+  "sh": 13475,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2983,
+     984,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3359,
+     548,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     3053,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3839,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       3369,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       3447,
+       0,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       3447,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3487,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3535,
+       270,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Stelle sicher, dass alle "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3839,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3967,
+     984,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4343,
+     548,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     4037,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     4823,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       4353,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       4431,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       4471,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       4519,
+       270,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Biete Deinen Patienten di"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       4823,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8791,
+     1012,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9167,
+     576,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     8861,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     9675,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       9177,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       9255,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       9295,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       9371,
+       270,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Veröffentliche schnell un"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       9675,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:fachhandel@1440": {
+  "sh": 8909,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2114,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2194,
+     400,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     2124,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     2524,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2204,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       2282,
+       0,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2282,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       2322,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       2370,
+       120,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Sorge dafür, dass all Dei"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       2524,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     2794,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     2874,
+     400,
+     720,
+     710
+    ],
+    "colPad": "10px 10px 10px 25px",
+    "colGap": "normal",
+    "img": [
+     2804,
+     540,
+     20,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3204,
+     60,
+     745,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       2884,
+       58,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       2962,
+       20,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3002,
+       28,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3050,
+       120,
+       745,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Hilf Deinen Kunden, die n"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3204,
+       60,
+       745,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     6193,
+     560,
+     10,
+     1420
+    ],
+    "rowPad": "0px",
+    "rowGap": "0px",
+    "col": [
+     6273,
+     400,
+     10,
+     710
+    ],
+    "colPad": "10px 25px 10px 10px",
+    "colGap": "normal",
+    "img": [
+     6203,
+     540,
+     745,
+     675
+    ],
+    "imgRad": "0px",
+    "btn": [
+     6603,
+     60,
+     20,
+     226
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       6283,
+       58,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       6361,
+       20,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       6401,
+       28,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       6449,
+       120,
+       20,
+       675
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Kommuniziere schnell und "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       6603,
+       60,
+       20,
+       675
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ },
+ "poc:fachhandel@390": {
+  "sh": 13355,
+  "rows": [
+   {
+    "t": "Effizientes Local SEO",
+    "row": [
+     2919,
+     954,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     3295,
+     518,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     2989,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     3745,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       3305,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_anchorOnly__t_nrt",
+      "r": [
+       3383,
+       0,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       3383,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Local Listing Management"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       3423,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effizientes Local SEO"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       3471,
+       240,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Sorge dafür, dass all Dei"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       3745,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Intuitiver Store Finder",
+    "row": [
+     3873,
+     954,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     4249,
+     518,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     3943,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     4699,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       4259,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       4337,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       4377,
+       28,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Intuitiver Store Finder"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       4425,
+       240,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Hilf Deinen Kunden, die n"
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       4699,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   },
+   {
+    "t": "Effektive Ankündigungen an Dei",
+    "row": [
+     8667,
+     952,
+     0,
+     390
+    ],
+    "rowPad": "60px 0px",
+    "rowGap": "0px",
+    "col": [
+     9043,
+     516,
+     0,
+     390
+    ],
+    "colPad": "10px",
+    "colGap": "normal",
+    "img": [
+     8737,
+     296,
+     10,
+     370
+    ],
+    "imgRad": "0px",
+    "btn": [
+     9491,
+     58,
+     10,
+     211
+    ],
+    "kids": [
+     {
+      "tag": "DIV",
+      "cls": "SplitSection_badgeWrap__K81OC",
+      "r": [
+       9053,
+       58,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": ""
+     },
+     {
+      "tag": "DIV",
+      "cls": "undefined SplitSection_eyebrow__gm1RF",
+      "r": [
+       9131,
+       20,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "20px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Announcements"
+     },
+     {
+      "tag": "DIV",
+      "cls": "",
+      "r": [
+       9171,
+       56,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Effektive Ankündigungen a"
+     },
+     {
+      "tag": "DIV",
+      "cls": "RichText_rt__bALld",
+      "r": [
+       9247,
+       210,
+       10,
+       370
+      ],
+      "mt": "0px",
+      "mb": "34px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Kommuniziere schnell und "
+     },
+     {
+      "tag": "DIV",
+      "cls": "ButtonBlock_wrap__5xZ0b",
+      "r": [
+       9491,
+       58,
+       10,
+       370
+      ],
+      "mt": "20px",
+      "mb": "0px",
+      "pt": "0px",
+      "pb": "0px",
+      "fs": "16px",
+      "txt": "Mehr erfahren"
+     }
+    ]
+   }
+  ]
+ }
+}
