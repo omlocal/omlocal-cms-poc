@@ -6,8 +6,9 @@ import { normalizeHref } from './url'
 
 /**
  * Lexical -> JSX. Eigener, kleiner Konverter statt @payloadcms/richtext-lexical/react:
- * die Importdaten enthalten nur paragraph/text/linebreak; list/listitem/link/heading/quote
- * sind Vorsorge fuer den Editor. Kein dangerouslySetInnerHTML, alles React-Text.
+ * der Import erzeugt paragraph/text/linebreak/heading/quote/link/list/listitem/image
+ * und (fuer Scroll-Anker wie #weiterlesen) anchor-Knoten. Kein dangerouslySetInnerHTML,
+ * alles React-Text.
  */
 
 type LexicalNode = {
@@ -18,7 +19,36 @@ type LexicalNode = {
   url?: string
   fields?: { url?: string; newTab?: boolean }
   listType?: string
+  listTag?: string
+  src?: string
+  alt?: string
+  width?: number | string
+  height?: number | string
+  anchorId?: string
   children?: LexicalNode[]
+}
+
+/** href fuer einen Link-Knoten: #anker bleibt Anker, externe URLs bleiben exakt wie im
+ *  Original (kein Trailing-Slash-Umbau), self-host wird interner Pfad (next/link),
+ *  Media-Dateien bleiben absolut; tel:/mailto: ohne Leerzeichen (Payload-Validierung). */
+function linkHref(node: LexicalNode): string | null {
+  const raw = (node.fields?.url ?? node.url ?? '').trim()
+  if (!raw) return null
+  if (raw.startsWith('#')) return raw
+  if (/^(?:tel|mailto|sms):/i.test(raw)) return raw.replace(/\s+/g, '')
+  if (/^https?:\/\//i.test(raw)) {
+    try {
+      const u = new URL(raw)
+      if (['omlocal.de', 'www.omlocal.de'].includes(u.hostname)) {
+        if (u.pathname.startsWith('/wp-content/')) return raw
+        return `${u.pathname}${u.search}${u.hash}`
+      }
+    } catch {
+      /* fallthrough */
+    }
+    return raw
+  }
+  return normalizeHref(raw)
 }
 
 function renderText(node: LexicalNode, key: string): ReactNode {
@@ -57,12 +87,13 @@ function renderNode(node: LexicalNode, key: string): ReactNode {
     }
     case 'list': {
       const children = renderChildren(node.children, key)
-      return node.listType === 'number' ? <ol key={key}>{children}</ol> : <ul key={key}>{children}</ul>
+      const ordered = node.listType === 'number' || node.listType === 'ordered'
+      return ordered ? <ol key={key}>{children}</ol> : <ul key={key}>{children}</ul>
     }
     case 'listitem':
       return <li key={key}>{renderChildren(node.children, key)}</li>
     case 'link': {
-      const href = normalizeHref(node.fields?.url ?? node.url ?? null)
+      const href = linkHref(node)
       const children = renderChildren(node.children, key)
       if (!href) return <span key={key}>{children}</span>
       return (
@@ -73,12 +104,34 @@ function renderNode(node: LexicalNode, key: string): ReactNode {
     }
     case 'heading': {
       const children = renderChildren(node.children, key)
-      const tag = node.tag === 'h4' ? 'h4' : 'h3'
-      const Tag = tag as 'h3' | 'h4'
+      const tag = /^h[2-6]$/.test(node.tag ?? '') ? (node.tag as string) : 'h3'
+      const Tag = tag as 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
       return <Tag key={key}>{children}</Tag>
     }
     case 'quote':
       return <blockquote key={key}>{renderChildren(node.children, key)}</blockquote>
+    case 'image': {
+      const src = (node.src ?? '').trim()
+      if (!src) return null
+      const width = node.width ? Number(node.width) : undefined
+      const height = node.height ? Number(node.height) : undefined
+      return (
+        <img
+          key={key}
+          src={src}
+          alt={node.alt ?? ''}
+          width={width && Number.isFinite(width) ? width : undefined}
+          height={height && Number.isFinite(height) ? height : undefined}
+          loading="lazy"
+          decoding="async"
+        />
+      )
+    }
+    case 'anchor': {
+      const id = (node.anchorId ?? '').trim()
+      if (!id) return null
+      return <span key={key} id={id} className={s.anchor} />
+    }
     default: {
       const children = node.children?.length ? renderChildren(node.children, key) : null
       if (children) return <div key={key}>{children}</div>
@@ -92,8 +145,10 @@ export function RichTextBlock({ block }: { block: RichTextBlockT }) {
   const root = (block.content as { root?: LexicalNode } | undefined)?.root
   const children = root?.children
   if (!children?.length) return null
+  // Reiner Anker-Block (nur anchor-Knoten): kein sichtbarer Inhalt, kein Abstand.
+  const anchorOnly = children.every((n) => n?.type === 'anchor')
   return (
-    <div className={s.rt} data-block="richText">
+    <div className={anchorOnly ? s.anchorOnly : s.rt} data-block="richText">
       {renderChildren(children, 'rt')}
     </div>
   )

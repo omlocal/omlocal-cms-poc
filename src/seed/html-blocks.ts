@@ -40,7 +40,7 @@ import { ICON_FONT_CLASSES } from '../lib/iconFont'
 
 export type Gap = { page: string; widget: string; count: number; note: string }
 
-export type Widget = { type: string; inner: string }
+export type Widget = { type: string; inner: string; start: number }
 
 const NAMED: Record<string, string> = {
   amp: '&',
@@ -127,7 +127,7 @@ export function findWidgets(html: string): Widget[] {
     if (!m) break
     const start = m.index + m[0].length
     const end = findDivEnd(html, start)
-    out.push({ type: m[1].trim(), inner: html.slice(start, end) })
+    out.push({ type: m[1].trim(), inner: html.slice(start, end), start: m.index })
     pos = end
   }
   return out
@@ -164,6 +164,324 @@ export function richText(paragraphs: string[]) {
   }
 }
 
+/* ------------------------------------------------------------------------- *
+ * HTML -> Lexical (text-editor.default)
+ *
+ * Der fruehere Weg (htmlToText -> Absaetze) hat <a href> zu Text verflacht und
+ * <li> zu "• "-Absaetzen gemacht. Dieser Parser baut aus dem Widget-HTML echte
+ * Lexical-Knoten: paragraph, text (mit bold/italic/underline/strike-Bits),
+ * linebreak, link (href bleibt erhalten: tel:, mailto:, https, /pfad, #anker),
+ * list/listitem (ul/ol) und image. Der sichtbare Text bleibt zeichengleich zu
+ * htmlToText(), nur die "• "-Praefixe entfallen (Listen sind jetzt Listen).
+ * ------------------------------------------------------------------------- */
+
+type HtmlEl = { tag: string; attrs: string; children: Array<HtmlEl | string> }
+
+const VOID_TAGS = new Set(['br', 'img', 'hr', 'input', 'meta', 'link', 'source', 'base', 'col', 'embed', 'param', 'track', 'wbr'])
+const INLINE_FORMAT: Record<string, number> = { strong: 1, b: 1, em: 2, i: 2, s: 4, strike: 4, del: 4, u: 8 }
+const BLOCK_TAGS = new Set([
+  'p', 'div', 'blockquote', 'section', 'article', 'figure', 'figcaption',
+  'table', 'thead', 'tbody', 'tr', 'td', 'th', 'pre', 'hr',
+])
+
+const attrIn = (attrs: string, name: string): string => {
+  const m = attrs.match(new RegExp(`(?:^|\\s)${name}\\s*=\\s*(?:"([^"]*)"|'([^']*)')`, 'i'))
+  return m ? decodeEntities(m[1] ?? m[2] ?? '').trim() : ''
+}
+
+const lexText = (text: string, format = 0) => ({
+  type: 'text', text, format, version: 1, detail: 0, mode: 'normal', style: '',
+})
+const lexLinebreak = () => ({ type: 'linebreak', version: 1 })
+
+/** href fuer Lexical/Payload: tel:/mailto: duerfen keine Leerzeichen enthalten
+ *  (Payload-Link-Validierung), Original "tel:+49 2036001610" -> "tel:+492036001610". */
+const cleanHref = (href: string): string => {
+  const h = decodeEntities(href).trim()
+  if (/^(?:tel|mailto|sms):/i.test(h)) return h.replace(/\s+/g, '')
+  return h.replace(/ /g, '%20')
+}
+
+/** Deterministische 24-Hex-ID (Lexical LinkNode v3 erwartet eine Knoten-ID). */
+function lexNodeId(seed: string): string {
+  let out = ''
+  for (let round = 0; round < 3; round++) {
+    let h = 0x811c9dc5 ^ (round * 0x9e3779b9)
+    for (let i = 0; i < seed.length; i++) {
+      h ^= seed.charCodeAt(i)
+      h = Math.imul(h, 0x01000193) >>> 0
+    }
+    out += h.toString(16).padStart(8, '0')
+  }
+  return out.slice(0, 24)
+}
+
+const lexLink = (url: string, children: any[]) => {
+  const href = cleanHref(url)
+  return {
+    type: 'link',
+    id: lexNodeId(`${href}|${children.map((c) => c.text ?? '').join('')}`),
+    fields: { url: href, newTab: false, linkType: 'custom' },
+    format: '', indent: 0, version: 3, direction: 'ltr',
+    children,
+  }
+}
+const lexParagraph = (children: any[]) => ({
+  type: 'paragraph', format: '', indent: 0, version: 1, direction: 'ltr', textFormat: 0, children,
+})
+const lexHeading = (tag: string, children: any[]) => ({
+  type: 'heading', tag, format: '', indent: 0, version: 1, direction: 'ltr', children,
+})
+const lexImage = (src: string, alt: string, width?: string, height?: string) => ({
+  type: 'image', version: 1, src, alt, ...(width ? { width } : {}), ...(height ? { height } : {}),
+})
+
+/** Toleranter Mini-HTML-Parser (Kommentare weg, unbalancierte Tags abgefangen). */
+function parseHtmlTree(html: string): HtmlEl {
+  const root: HtmlEl = { tag: '#root', attrs: '', children: [] }
+  const stack: HtmlEl[] = [root]
+  const re = /<!--[\s\S]*?-->|<\/?([a-zA-Z][a-zA-Z0-9]*)\b([^>]*)>|[^<]+/g
+  let m: RegExpExecArray | null
+  while ((m = re.exec(html))) {
+    const tok = m[0]
+    if (tok.startsWith('<!--')) continue
+    if (tok[0] === '<') {
+      const tag = (m[1] || '').toLowerCase()
+      if (!tag) continue
+      if (tok.startsWith('</')) {
+        for (let i = stack.length - 1; i >= 1; i--) {
+          if (stack[i].tag === tag) { stack.length = i; break }
+        }
+      } else {
+        const el: HtmlEl = { tag, attrs: m[2] || '', children: [] }
+        stack[stack.length - 1].children.push(el)
+        if (!VOID_TAGS.has(tag) && !/\/\s*>$/.test(tok)) stack.push(el)
+      }
+    } else {
+      stack[stack.length - 1].children.push(decodeEntities(tok))
+    }
+  }
+  return root
+}
+
+/** Text anhaengen: Whitespace wie in htmlToText() auf ein Leerzeichen normalisieren, gleiche Formate mergen. */
+function pushLexText(out: any[], text: string, format: number) {
+  const t = text.replace(/[ \t\r\n\f\v]+/g, ' ')
+  if (!t) return
+  const last = out[out.length - 1]
+  if (last && last.type === 'text' && (last.format ?? 0) === format) last.text += t
+  else out.push(lexText(t, format))
+}
+
+function appendLex(out: any[], nodes: any[]) {
+  for (const n of nodes) {
+    if (n.type === 'text') pushLexText(out, n.text, n.format ?? 0)
+    else out.push(n)
+  }
+}
+
+/** Inline-Inhalt (Text, Links, strong/em, <br>, <img>) -> Lexical-Inline-Knoten. */
+function inlineToLex(el: HtmlEl, format = 0): any[] {
+  const out: any[] = []
+  for (const ch of el.children) {
+    if (typeof ch === 'string') { pushLexText(out, ch, format); continue }
+    if (ch.tag === 'br') { out.push(lexLinebreak()); continue }
+    if (ch.tag === 'a') {
+      const href = attrIn(ch.attrs, 'href')
+      const kids = inlineToLex(ch, format)
+      if (href && kids.length) appendLex(out, [lexLink(href, kids)])
+      else appendLex(out, kids)
+      continue
+    }
+    if (ch.tag === 'img') {
+      const src = attrIn(ch.attrs, 'src') || attrIn(ch.attrs, 'data-src')
+      if (src) out.push(lexImage(src, attrIn(ch.attrs, 'alt'), attrIn(ch.attrs, 'width') || undefined, attrIn(ch.attrs, 'height') || undefined))
+      continue
+    }
+    const fmt = INLINE_FORMAT[ch.tag]
+    appendLex(out, inlineToLex(ch, fmt !== undefined ? format | fmt : format))
+  }
+  return out
+}
+
+/** Fuehrende Leerzeichen entfernen; false = Knoten ist leer und kann weg. */
+function ltrimLex(node: any): boolean {
+  if (node.type === 'text') {
+    node.text = node.text.replace(/^ +/, '')
+    return node.text.length > 0
+  }
+  if (node.type === 'link') {
+    while (node.children.length) {
+      if (ltrimLex(node.children[0])) return true
+      node.children.shift()
+    }
+    return false
+  }
+  return true
+}
+
+/** Nachgestellte Leerzeichen entfernen; false = Knoten ist leer und kann weg. */
+function rtrimLex(node: any): boolean {
+  if (node.type === 'text') {
+    node.text = node.text.replace(/ +$/, '')
+    return node.text.length > 0
+  }
+  if (node.type === 'link') {
+    while (node.children.length) {
+      if (rtrimLex(node.children[node.children.length - 1])) return true
+      node.children.pop()
+    }
+    return false
+  }
+  return true
+}
+
+/** Absatz aus Inline-Knoten: Raender trimmen, Leerraum um <br> entfernen (wie htmlToText). */
+function buildParagraph(input: any[]): any | null {
+  const nodes = [...input]
+  while (nodes.length) {
+    const n = nodes[0]
+    if (n.type === 'linebreak') { nodes.shift(); continue }
+    if (!ltrimLex(n)) { nodes.shift(); continue }
+    break
+  }
+  while (nodes.length) {
+    const n = nodes[nodes.length - 1]
+    if (n.type === 'linebreak') { nodes.pop(); continue }
+    if (!rtrimLex(n)) { nodes.pop(); continue }
+    break
+  }
+  const cleaned: any[] = []
+  for (let i = 0; i < nodes.length; i++) {
+    const n = nodes[i]
+    if (n.type === 'linebreak') {
+      if (cleaned.length) rtrimLex(cleaned[cleaned.length - 1])
+      if (nodes[i + 1]) ltrimLex(nodes[i + 1])
+    }
+    cleaned.push(n)
+  }
+  const flat = cleaned.filter(
+    (n) => !(n.type === 'text' && !n.text) && !(n.type === 'link' && !n.children.length),
+  )
+  if (!flat.length) return null
+  return lexParagraph(flat)
+}
+
+function buildList(el: HtmlEl): any | null {
+  const ordered = el.tag === 'ol'
+  const items: any[] = []
+  for (const ch of el.children) {
+    if (typeof ch === 'string') continue
+    if (ch.tag === 'li') {
+      const parts: any[] = []
+      blockChildrenToLex(ch.children, parts)
+      // Original-DOM ist <li>Text</li> (ohne <p>): einzelner Absatz -> Inline-Kinder direkt.
+      const itemChildren = parts.length === 1 && parts[0].type === 'paragraph' ? parts[0].children : parts
+      if (!itemChildren.length) continue
+      items.push({
+        type: 'listitem', value: items.length + 1, format: '', indent: 0, version: 1, direction: 'ltr',
+        children: itemChildren,
+      })
+    } else if (ch.tag === 'ul' || ch.tag === 'ol') {
+      const nested = buildList(ch)
+      if (nested) {
+        if (items.length) items[items.length - 1].children.push(nested)
+        else items.push(...nested.children)
+      }
+    }
+  }
+  if (!items.length) return null
+  return {
+    type: 'list',
+    listType: ordered ? 'number' : 'bullet',
+    tag: ordered ? 'ol' : 'ul',
+    start: 1,
+    format: '', indent: 0, version: 1, direction: 'ltr',
+    children: items,
+  }
+}
+
+/** Blockinhalt (Absaetze, Listen, Ueberschriften) rekursiv -> Lexical-Knoten. */
+function blockChildrenToLex(children: Array<HtmlEl | string>, out: any[], format = 0): void {
+  let buf: any[] = []
+  const flush = () => {
+    if (!buf.length) return
+    const p = buildParagraph(buf)
+    if (p) out.push(p)
+    buf = []
+  }
+  for (const ch of children) {
+    if (typeof ch === 'string') { pushLexText(buf, ch, format); continue }
+    if (ch.tag === 'br') { buf.push(lexLinebreak()); continue }
+    if (ch.tag === 'a') {
+      const href = attrIn(ch.attrs, 'href')
+      const kids = inlineToLex(ch, format)
+      if (href && kids.length) appendLex(buf, [lexLink(href, kids)])
+      else appendLex(buf, kids)
+      continue
+    }
+    if (ch.tag === 'img') {
+      const src = attrIn(ch.attrs, 'src') || attrIn(ch.attrs, 'data-src')
+      if (src) buf.push(lexImage(src, attrIn(ch.attrs, 'alt'), attrIn(ch.attrs, 'width') || undefined, attrIn(ch.attrs, 'height') || undefined))
+      continue
+    }
+    if (ch.tag === 'ul' || ch.tag === 'ol') {
+      flush()
+      const list = buildList(ch)
+      if (list) out.push(list)
+      continue
+    }
+    if (/^h[1-6]$/.test(ch.tag)) {
+      flush()
+      const p = buildParagraph(inlineToLex(ch, format))
+      if (p) out.push(lexHeading(ch.tag === 'h1' ? 'h2' : ch.tag, p.children))
+      continue
+    }
+    if (BLOCK_TAGS.has(ch.tag)) {
+      flush()
+      blockChildrenToLex(ch.children, out, format)
+      continue
+    }
+    const fmt = INLINE_FORMAT[ch.tag]
+    appendLex(buf, inlineToLex(ch, fmt !== undefined ? format | fmt : format))
+  }
+  flush()
+}
+
+/** text-editor-Widget-HTML -> Lexical-Dokument (Links, Listen, Auszeichnung erhalten). */
+export function htmlToLexical(html: string): any {
+  const src = html
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
+  const tree = parseHtmlTree(src)
+  const children: any[] = []
+  blockChildrenToLex(tree.children, children)
+  return {
+    root: { type: 'root', format: '', indent: 0, version: 1, direction: 'ltr', children },
+  }
+}
+
+/** Anker-Block (#weiterlesen & Co.): RichText nur mit anchor-Knoten, ohne sichtbaren Text. */
+function anchorRichText(ids: string[]): any {
+  return {
+    root: {
+      type: 'root', format: '', indent: 0, version: 1, direction: 'ltr',
+      children: ids.map((id) => ({ type: 'anchor', anchorId: id, version: 1 })),
+    },
+  }
+}
+
+/** Eine Zeile Link-Text (fuer Links, die in CTA-Beschreibungen standen) als eigener richText-Absatz. */
+function linksRichText(links: { label: string; url: string }[]): any {
+  return {
+    root: {
+      type: 'root', format: '', indent: 0, version: 1, direction: 'ltr',
+      children: links.map((l) => lexParagraph([lexLink(l.url, [lexText(l.label, 0)])])),
+    },
+  }
+}
+
 function parseHeading(inner: string): { level: string; text: string; highlight?: string } | null {
   const m = inner.match(
     /<(h[1-6]|div|p|span)\b[^>]*class="[^"]*elementor-heading-title[^"]*"[^>]*>([\s\S]*?)<\/\1>/i,
@@ -194,12 +512,23 @@ function parseHeading(inner: string): { level: string; text: string; highlight?:
   }
 }
 
-function parseImage(inner: string): { url: string; alt: string } | null {
+function parseImage(inner: string): { url: string; alt: string; link?: string; width?: string; height?: string } | null {
   const m = inner.match(/<img\b[^>]*>/i)
   if (!m) return null
   const url = attr(m[0], 'src') || attr(m[0], 'data-src')
   if (!url) return null
-  return { url, alt: attr(m[0], 'alt') }
+  // Bild-Link (z.B. Elementor-Lightbox auf /ueber-uns: <a href="...jpg"><img></a>)
+  const a = inner.match(/<a\b([^>]*)>\s*<img\b/i)
+  const link = a ? attrIn(a[1], 'href') : ''
+  const width = attr(m[0], 'width')
+  const height = attr(m[0], 'height')
+  return {
+    url,
+    alt: attr(m[0], 'alt'),
+    ...(link ? { link } : {}),
+    ...(width ? { width } : {}),
+    ...(height ? { height } : {}),
+  }
 }
 
 function parseIconBox(inner: string): any | null {
@@ -247,23 +576,37 @@ function parseButton(inner: string): { label: string; url: string } | null {
   return { label, url }
 }
 
-function parseCta(inner: string): any | null {
+function parseCta(inner: string): { block: any; links: { label: string; url: string }[] } | null {
   const t = inner.match(/<(h[1-6]|div|p|span)[^>]*class="[^"]*elementor-cta__title[^"]*"[^>]*>([\s\S]*?)<\/\1>/i)
   let title = t ? inlineText(t[2]) : ''
   const d = inner.match(/<div[^>]*class="[^"]*elementor-cta__description[^"]*"[^>]*>([\s\S]*?)<\/div>/i)
-  const text = d ? inlineText(d[1]) : ''
+  const descHtml = d ? d[1] : ''
+  // Textlinks in der CTA-Beschreibung (z.B. /ueber-uns: "Mehr über unsere Services erfahren")
+  // gehen in ctaBanner.text verloren -> als eigene richText-Bloecke hinter dem Banner fuehren.
+  const links: { label: string; url: string }[] = []
+  const linkRe = /<a\b[^>]*\bhref="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi
+  let lm: RegExpExecArray | null
+  while ((lm = linkRe.exec(descHtml))) {
+    const label = inlineText(lm[2])
+    const url = decodeEntities(lm[1]).trim()
+    if (label && url) links.push({ label, url })
+  }
+  const text = inlineText(links.length ? descHtml.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi, ' ') : descHtml)
   const b = inner.match(/<a\b[^>]*class="[^"]*elementor-cta__button[^"]*"[^>]*>([\s\S]*?)<\/a>/i)
   const buttonUrl = b ? attr(b[0].slice(0, b[0].indexOf('>') + 1), 'href') : ''
   const buttonLabel = b ? inlineText(b[1]) : ''
   if (!title && !text) return null
   if (!title) title = (buttonLabel || text).slice(0, 80)
   return {
-    blockType: 'ctaBanner',
-    title,
-    text,
-    ...(buttonLabel ? { buttonLabel } : {}),
-    ...(buttonUrl ? { buttonUrl } : {}),
-    background: 'dark',
+    block: {
+      blockType: 'ctaBanner',
+      title,
+      text,
+      ...(buttonLabel ? { buttonLabel } : {}),
+      ...(buttonUrl ? { buttonUrl } : {}),
+      background: 'dark',
+    },
+    links,
   }
 }
 
@@ -547,6 +890,26 @@ export function elementorHtmlToBlocks(
   opts: { slug: string; heroMediaId?: number | string | null },
 ): ConversionResult {
   const widgets = findWidgets(html)
+  // Scroll-Anker: ein Element mit id="X", auf das ein href="#X" zeigt (z.B. #weiterlesen
+  // auf den Branchenseiten), wird als eigener Anker-RichText vor dem ersten Widget im
+  // Container ausgegeben, damit die id im HTML steht.
+  const anchorAt = new Map<number, string[]>()
+  {
+    const hashTargets = new Set<string>()
+    for (const m of html.matchAll(/href="#([^"\s]+)"/g)) hashTargets.add(decodeEntities(m[1]))
+    if (hashTargets.size) {
+      for (const m of html.matchAll(/\sid="([^"]+)"/g)) {
+        const id = decodeEntities(m[1])
+        if (!hashTargets.has(id)) continue
+        const pos = m.index ?? 0
+        const idx = widgets.findIndex((w) => w.start > pos)
+        if (idx < 0) continue
+        const cur = anchorAt.get(idx) || []
+        if (!cur.includes(id)) cur.push(id)
+        anchorAt.set(idx, cur)
+      }
+    }
+  }
   const blocks: any[] = []
   const gaps: Gap[] = []
   void gaps
@@ -577,6 +940,11 @@ export function elementorHtmlToBlocks(
 
   // icon.default: aufeinanderfolgende Icon-Widgets -> ein iconList-Block
   let iconListRun: any[] = []
+  // Anker, die noch auf das Ende des laufenden iconList-Blocks warten (nicht zerreissen)
+  let pendingAnchors: string[] = []
+  const pushAnchorBlock = (ids: string[]) => {
+    if (ids.length) blocks.push({ blockType: 'richText', content: anchorRichText(ids) })
+  }
   const flushIconList = () => {
     if (!iconListRun.length) return
     blocks.push({ blockType: 'iconList', align: 'center', items: iconListRun })
@@ -587,7 +955,14 @@ export function elementorHtmlToBlocks(
     const w = widgets[i]
     widgetCounts[w.type] = (widgetCounts[w.type] || 0) + 1
     if (w.type !== 'icon-box.default') flushIcons()
-    if (w.type !== 'icon.default') flushIconList()
+    const anchorsHere = anchorAt.get(i) || []
+    if (w.type !== 'icon.default') {
+      flushIconList()
+      if (pendingAnchors.length) { pushAnchorBlock(pendingAnchors); pendingAnchors = [] }
+      if (anchorsHere.length) pushAnchorBlock(anchorsHere)
+    } else if (anchorsHere.length) {
+      pendingAnchors.push(...anchorsHere)
+    }
 
     switch (w.type) {
       case 'heading.default': {
@@ -619,16 +994,33 @@ export function elementorHtmlToBlocks(
         break
       }
       case 'text-editor.default': {
-        const txt = htmlToText(w.inner)
-        if (!txt) { drop('richText:empty'); break }
-        const paras = txt.split(/\n{2,}/).map((p) => p.trim()).filter(Boolean)
-        blocks.push({ blockType: 'richText', content: richText(paras) })
+        const content = htmlToLexical(w.inner)
+        if (!content.root.children.length) { drop('richText:empty'); break }
+        blocks.push({ blockType: 'richText', content })
         break
       }
       case 'image.default': {
         const img = parseImage(w.inner)
         if (!img) { drop('image:empty'); break }
-        blocks.push({ blockType: 'image', externalUrl: img.url, alt: img.alt })
+        if (img.link) {
+          // Bild-Link (Lightbox: <a href="..."><img></a>): image-Block kann keine Links,
+          // daher als richText mit link > image ausgeben (Original-<a href> bleibt erhalten).
+          blocks.push({
+            blockType: 'richText',
+            content: {
+              root: {
+                type: 'root', format: '', indent: 0, version: 1, direction: 'ltr',
+                children: [
+                  lexParagraph([
+                    lexLink(img.link, [lexImage(img.url, img.alt, img.width, img.height)]),
+                  ]),
+                ],
+              },
+            },
+          })
+        } else {
+          blocks.push({ blockType: 'image', externalUrl: img.url, alt: img.alt })
+        }
         break
       }
       case 'icon-box.default': {
@@ -648,15 +1040,20 @@ export function elementorHtmlToBlocks(
         break
       }
       case 'call-to-action.default': {
-        const c = parseCta(w.inner)
-        if (!c) { drop('cta:empty'); break }
+        const parsed = parseCta(w.inner)
+        if (!parsed) { drop('cta:empty'); break }
         const bg = parseCtaBg(w.inner)
         if (bg) {
           // Bild des CTA-Bandes liegt nur als CSS-Hintergrund vor -> eigener image-Block davor
           blocks.push({ blockType: 'image', externalUrl: bg.url, alt: bg.alt })
           gap('call-to-action.default', 1, 'CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)')
         }
-        blocks.push(c)
+        blocks.push(parsed.block)
+        if (parsed.links.length) {
+          // Textlink aus der CTA-Beschreibung als eigener richText-Block hinter dem Banner
+          blocks.push({ blockType: 'richText', content: linksRichText(parsed.links) })
+          gap('call-to-action.default', 1, 'Textlink in der CTA-Beschreibung als richText-Block hinter dem Banner gefuehrt')
+        }
         break
       }
       case 'accordion.default': {
@@ -830,6 +1227,7 @@ export function elementorHtmlToBlocks(
   }
   flushIcons()
   flushIconList()
+  if (pendingAnchors.length) { pushAnchorBlock(pendingAnchors); pendingAnchors = [] }
 
   return { blocks, gaps: [...gapMap.values()], widgetCounts, dropped }
 }
