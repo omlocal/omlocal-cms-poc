@@ -100,19 +100,24 @@
   justify-content: center;
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
+  /* Original (CTA-Button): #292929, Border 2px #3F444B, Schatten, transition all .3s */
   background: var(--om-ink);
+  border: 2px solid #3f444b;
+  box-shadow: var(--om-shadow-card);
   color: var(--om-white);
   font-size: var(--fs-button);
   font-weight: 500;
   line-height: 1;
   text-decoration: none;
-  border: 2px solid #3f444b;
-  box-shadow: 0 0 10px -5px rgba(0, 0, 0, 0.5);
-  transition: background-color 0.3s, color 0.3s;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
 }
 
-.btn:hover {
+.btn:hover,
+.btn:focus,
+.btnOnDark:hover,
+.btnOnDark:focus {
   background: var(--om-accent);
+  border-color: var(--om-accent);
   color: var(--om-white);
 }
 

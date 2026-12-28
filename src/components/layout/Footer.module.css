@@ -4,6 +4,11 @@
   margin-top: auto;
 }
 
+/* Fokus-Ring im dunklen Footer sichtbar (heller Ring statt #292929 auf #292929). */
+.footer :focus-visible {
+  outline-color: var(--om-white);
+}
+
 /* Original: Inhalt 1420 px in 1440er Rahmen (x=10..1430) */
 .inner {
   max-width: calc(var(--om-container) + 2 * var(--om-pad));
@@ -133,8 +138,9 @@
 }
 
 .link:hover {
-  color: var(--om-surface);
-  text-decoration: underline;
+  /* Original: Footer-Link-Hover #292929, ohne Unterstreichung */
+  color: var(--om-ink);
+  text-decoration: none;
 }
 
 .markerFont {
@@ -211,7 +217,8 @@
 }
 
 .legal a:hover {
-  text-decoration: underline;
+  color: var(--om-ink);
+  text-decoration: none;
 }
 
 .creditLink {

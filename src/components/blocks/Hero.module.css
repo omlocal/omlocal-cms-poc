@@ -104,12 +104,16 @@
   color: var(--om-white);
   box-shadow: var(--om-shadow-card);
   text-decoration: none;
-  transition: background-color 0.3s;
+  /* Original (Elementor animation-shrink): transition: transform .3s;
+     die Farbe wechselt sofort. */
+  transition: transform 0.3s;
 }
 
-.btn:hover {
+.btn:hover,
+.btn:focus {
   background: var(--om-ink);
   color: var(--om-white);
+  transform: scale(0.9);
 }
 
 .btnSecondary {

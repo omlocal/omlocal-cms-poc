@@ -170,6 +170,17 @@ button {
   outline-offset: 2px;
 }
 
+/* ---------- Nav-Link / Trigger: Hover + Aktiv #292929 ----------
+   Original: globales a:hover,a:active{color:#292929}. Die Header-CSS liegt in
+   layout/ (eigener Worktree) -> Zustandsregel hier, hoehere Spezifitaet als
+   .link:hover/.trigger:hover. Gilt nur fuer die Desktop-Navigation. */
+header nav a[class*='__link']:hover,
+header nav a[class*='__link']:active,
+header nav button[class*='__trigger']:hover,
+header nav button[class*='__trigger']:active {
+  color: var(--om-ink);
+}
+
 /* ---------- Skip-Link ---------- */
 .skip-link {
   position: absolute;

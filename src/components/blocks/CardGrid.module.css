@@ -24,11 +24,14 @@
 }
 
 .card {
+  /* Kachel-Look aus fix/sektionen (Original: transparente Kachel im grauen Band),
+     position/overflow aus fix/interaktion (Link-Flaeche ::after + Bild-Zoom). */
+  position: relative;
   background: transparent;
   border: 0;
   border-radius: 0;
   box-shadow: none;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .figure {
@@ -44,6 +47,13 @@
   height: auto;
   aspect-ratio: 768 / 466;
   object-fit: cover;
+  /* Original: .elementor-cta:hover .elementor-cta__bg { transform: scale(1.2) }, transition all .5s */
+  transition: transform 0.5s;
+}
+
+.card:hover .img,
+.card:focus-within .img {
+  transform: scale(1.2);
 }
 
 .caption {
@@ -58,10 +68,32 @@
   font-weight: 600;
   color: var(--om-ink);
   text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: color 0.5s, border-bottom-color 0.5s;
 }
 
+/* Ganze Kachel ist der Link (Original: a.elementor-cta ueber die volle Flaeche). */
+.cardBtn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+/* Fokus-Ring auf der Kachel-Flaeche statt nur um den Titel. */
+.cardBtn:focus-visible {
+  outline: none;
+}
+
+.cardBtn:focus-visible::after {
+  outline: 3px solid var(--om-ink);
+  outline-offset: 2px;
+}
+
+/* Titel bleibt beim Hover dunkel (Original zoomt nur das Bild, Titel-H2 unveraendert). */
+.card:hover .cardBtn,
 .cardBtn:hover {
-  color: var(--om-accent);
+  color: var(--om-ink);
+  border-bottom-color: transparent;
 }
 
 @media (max-width: 1024px) {
