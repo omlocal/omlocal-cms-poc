@@ -110,6 +110,59 @@
   text-decoration: underline;
 }
 
+/* "So funktioniert es:"-Schritte (Original /pricing/, orig-Mirror 1440 gemessen):
+   einspaltige Liste, Abstand 20, Icon 50x50 rot (Kreis-Pfeil-Glyph), 15 px zum Text,
+   Titel 28/33.6 600 #292929, Absatz 20/30 #292929, keine Karten/Rahmen. */
+.stepList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stepItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.stepIcon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: 50px;
+  height: 50px;
+  color: var(--om-accent);
+}
+
+.stepIcon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.stepBody {
+  min-width: 0;
+}
+
+.stepTitle {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--om-ink);
+  margin: 0;
+}
+
+.stepText {
+  font-size: 20px;
+  line-height: 30px;
+  color: var(--om-ink);
+  margin: 0;
+  white-space: pre-line;
+}
+
 .checklist {
   list-style: none;
   margin: 0;
@@ -150,6 +203,22 @@
   color: var(--om-ink);
   margin: 0 0 4px;
   line-height: 1.35;
+}
+
+/* Mobil (orig-Mirror 390, /pricing/): Elementor mobile-position-block-start -> Icon ueber
+   Titel/Absatz, zentriert, 15 px Abstand. */
+@media (max-width: 767px) {
+  .stepItem {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .stepTitle,
+  .stepText {
+    text-align: center;
+  }
 }
 
 /* Branchen-Detailseiten: Vorteils-Hakenliste = Original-Elementor-Icon-Boxen

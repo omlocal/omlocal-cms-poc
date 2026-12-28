@@ -106,11 +106,14 @@ function renderEmbed(block: Extract<PageBlock, { blockType: 'embed' }>) {
 
 function RenderUnit({
   unit,
+  prev,
   plan,
   labelledBy,
   priority,
 }: {
   unit: Unit
+  /** Vorherige Einheit (nur fuer Layoutregeln wie das graue Akkordeon-Band). */
+  prev?: Unit
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
   priority?: boolean
@@ -122,15 +125,24 @@ function RenderUnit({
       return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
     case 'priceTables':
       return <PriceTables blocks={unit.blocks} />
-    case 'split':
+    case 'split': {
+      // Akkordeon-Sektion liegt im Original auf hellgrauem Band (#F6F6F6) - ausser sie folgt
+      // direkt auf das dunkle Info-Band: dann ist sie weiss und erst die Prozess-Sektion grau
+      // (orig-jina 1440 gemessen: /services/local-sea|local-seo|individuelle-anpassung/,
+      // 13 der 16 Akkordeon-Seiten dagegen grau).
+      const hasAccordion = unit.blocks.some((b) => b.blockType === 'accordion')
+      const afterDarkBand =
+        prev?.kind === 'infoBox' && !/^Was sind Local Pages/i.test(prev.box.title ?? '')
       return (
         <SplitSection
           blocks={unit.blocks}
           image={unit.image}
           imageSide={unit.imageSide}
           feature={unit.feature}
+          accordionBand={hasAccordion && !afterDarkBand}
         />
       )
+    }
     case 'cta':
       return <CtaBanner block={unit.block} image={unit.image} imageSide={unit.imageSide} />
     case 'infoBox':
@@ -197,14 +209,14 @@ export function Blocks({
       if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
         lastHeadingId = `h-${unit.block.id}`
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
         )
       } else if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
         inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
         lastHeadingId = undefined
       } else {
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
         )
       }
       rendered.push(
@@ -286,7 +298,7 @@ export function Blocks({
 
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(
-        <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+        <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
       )
       continue
     }
@@ -297,7 +309,7 @@ export function Blocks({
     }
     if (unit.kind === 'infoBox' && unit.box.arrow?.url) anchorPending = true
     rendered.push(
-      <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+      <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
     )
   }
 

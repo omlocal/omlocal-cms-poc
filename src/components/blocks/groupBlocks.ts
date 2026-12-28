@@ -49,6 +49,16 @@ function contentRunEnd(blocks: PageBlock[], start: number): number {
     ) {
       break
     }
+    // Accordion-Sektion endet vor der naechsten Ueberschrift: im Original folgt nach
+    // dem Akkordeon eine eigene (weisse) Sektion (z. B. "Wie OMlocal! ..." auf
+    // /features/announcements/, orig-jina), keine Fortsetzung der grauen Split-Sektion.
+    if (
+      j > start &&
+      t === 'heading' &&
+      blocks.slice(start, j).some((x) => x.blockType === 'accordion')
+    ) {
+      break
+    }
     // Info-Box-Karte (fix/p1rest) beginnt mit Label-Heading + Titel-Heading (h2) + Absatz:
     // der Lauf endet davor, damit die Karte nicht in einer Split-Sektion verschwindet.
     // Titel MUSS h2 sein: Branchen-Features haben h3 unter dem Label und bleiben Splits.
@@ -294,6 +304,35 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
         nrt?.blockType === 'richText'
       ) {
         const full = (b.items ?? [])[0] as unknown as InfoBoxIcon
+        // Preis-Band /pricing/ (Original 2d2dfc0): im selben dunklen Band folgen unter dem
+        // Absatz eine zentrierte Check-Liste (weisse Kreis-Icons, roter Haken) und eine
+        // Fussnote (* Zzgl. MwSt.). Beides nur uebernehmen, wenn wirklich eine reine
+        // Check-Liste ohne eigene Ueberschrift und direkt danach ein Absatz steht.
+        const nb = blocks[i + 2]
+        const nfb = blocks[i + 3]
+        let checks: (InfoBoxIcon & { title: string })[] | undefined
+        let footnote: RichTextBlockT | undefined
+        if (
+          nb?.blockType === 'iconBoxGrid' &&
+          !(nb.title ?? '').trim() &&
+          !(nb.intro ?? '').trim() &&
+          nfb?.blockType === 'richText'
+        ) {
+          const cItems = ((nb.items ?? []) as { title?: string | null; iconSvg?: string | null; icon?: string | null }[]).filter(
+            (it) => (it.title ?? '').trim(),
+          )
+          const allChecks =
+            cItems.length >= 2 &&
+            cItems.every((it) => /check/i.test(`${it.icon ?? ''}`) || /M173\.898\s+439\.404/.test(`${it.iconSvg ?? ''}`))
+          if (allChecks) {
+            checks = cItems.map((it) => ({
+              title: (it.title ?? '').trim(),
+              iconSvg: it.iconSvg ?? null,
+              icon: it.icon ?? null,
+            }))
+            footnote = nfb as RichTextBlockT
+          }
+        }
         units.push({
           kind: 'infoBox',
           key: `infoband-${keyOf(b, i)}`,
@@ -303,9 +342,11 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
             title: (items[0].title ?? '').trim(),
             body: nrt as RichTextBlockT,
             icon: { iconSvg: full.iconSvg ?? null, icon: full.icon ?? null },
+            checks,
+            footnote,
           },
         })
-        i += 2
+        i += checks ? 4 : 2
         continue
       }
     }

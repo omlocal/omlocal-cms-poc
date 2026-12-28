@@ -56,6 +56,10 @@ export type InfoBoxT = {
   hint?: string | null
   arrow?: (InfoBoxIcon & { url: string; text?: string | null }) | null
   icon?: InfoBoxIcon | null
+  /** Dunkles Preis-Band (/pricing/): zentrierte Check-Zeilen mit weissem Kreis-Icon. */
+  checks?: (InfoBoxIcon & { title: string })[]
+  /** Fussnote unter den Check-Zeilen (z. B. "* Zzgl. MwSt. ..."), 12 px #CBCBCB zentriert. */
+  footnote?: RichTextBlockT
 }
 
 /** Heading-Plan je Einheit: einmal pro Seite berechnet (H1-Guard, kein Level-Sprung). */
