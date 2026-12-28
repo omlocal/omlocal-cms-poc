@@ -40,7 +40,15 @@ import { ICON_FONT_CLASSES } from '../lib/iconFont'
 
 export type Gap = { page: string; widget: string; count: number; note: string }
 
-export type Widget = { type: string; inner: string; start: number }
+export type Widget = { type: string; inner: string; start: number; end: number }
+
+/**
+ * Grenze zwischen zwei Elementor-Containern im HTML zwischen zwei Widgets
+ * (z. B. `e-con e-parent`). Aufeinanderfolgende icon-box-Widgets gehoeren nur
+ * dann zu EINEM iconBoxGrid, wenn sie im selben Container stehen.
+ */
+const CONTAINER_BREAK_RE =
+  /class="[^"]*\be-con\b[^"]*\be-parent\b|class="[^"]*elementor-top-section\b|data-element_type="container"/i
 
 const NAMED: Record<string, string> = {
   amp: '&',
@@ -127,7 +135,7 @@ export function findWidgets(html: string): Widget[] {
     if (!m) break
     const start = m.index + m[0].length
     const end = findDivEnd(html, start)
-    out.push({ type: m[1].trim(), inner: html.slice(start, end), start: m.index })
+    out.push({ type: m[1].trim(), inner: html.slice(start, end), start: m.index, end })
     pos = end
   }
   return out
@@ -970,6 +978,12 @@ export function elementorHtmlToBlocks(
   for (let i = 0; i < widgets.length; i++) {
     const w = widgets[i]
     widgetCounts[w.type] = (widgetCounts[w.type] || 0) + 1
+    // Container-Grenze zwischen zwei icon-boxen beendet das laufende Grid:
+    // im Original ist ein 1-Item-Grid im Nachbar-Container ein eigener iconBoxGrid.
+    if (w.type === 'icon-box.default' && i > 0 && widgets[i - 1].type === 'icon-box.default') {
+      const gap = html.slice(widgets[i - 1].end, w.start)
+      if (CONTAINER_BREAK_RE.test(gap)) flushIcons()
+    }
     if (w.type !== 'icon-box.default') flushIcons()
     const anchorsHere = anchorAt.get(i) || []
     if (w.type !== 'icon.default') {

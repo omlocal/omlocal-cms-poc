@@ -126,11 +126,12 @@ function rawImageUrls(html: string): Set<string> {
 /**
  * Theme-Builder-Hero ergaenzen: Original-H1 (data/parity-hero.json) an Position 0,
  * Subheading aus dem Original (1:1, inkl. Inline-Markup), CTA aus den Screenshots belegt,
- * Hero-Bild als imageExternalUrl. Fehlt die Bild-URL sonst im Block-Output, kommt
- * direkt hinter dem hero ein image-Block (Renderer-kompatibel).
+ * Hero-Bild als imageExternalUrl. KEIN zusaetzlicher image-Block hinter dem hero:
+ * der Medien-Import setzt hero.image aus imageExternalUrl, der Hero rendert das Bild
+ * selbst (sonst steht dasselbe Bild zweimal auf der Seite, s. Struktur-Paritaet).
  * Steht bereits ein hero-Block (Seiten-Hero aus dem Elementor-HTML, z. B. /kontakt/,
- * /terminbuchen/), wird NUR der leere subheading ergaenzt - H1/CTA/Bild bleiben, wie
- * die Konvertierung sie erzeugt hat.
+ * /terminbuchen/), wird NUR der leere subheading (und ggf. der Alt-Text) ergaenzt -
+ * H1/CTA/Bild bleiben, wie die Konvertierung sie erzeugt hat.
  */
 function applyHeroOverride(
   blocks: any[],
@@ -187,20 +188,37 @@ function applyHeroOverride(
     if (ov.heroImageAlt) hero.imageAlt = ov.heroImageAlt
   }
   blocks.unshift(hero)
-  // Hero-Bild-URL: steckt sie schon in einem anderen Block (z. B. CTA-Hintergrundbild),
-  // braucht es keinen Extra-Block; sonst image-Block direkt hinter dem hero. Das Feld
-  // hero.imageExternalUrl zaehlt dabei NICHT (der Renderer nutzt es derzeit nicht).
-  const imgBlock =
-    Boolean(ov.heroImage) && !blockImageUrls(blocks, { skipHeroImage: true }).has(ov.heroImage as string)
-  if (imgBlock) {
-    blocks.splice(1, 0, { blockType: 'image', externalUrl: ov.heroImage, alt: ov.heroImageAlt || ov.h1 })
-  }
   return {
     heroInserted: true,
-    heroImageAsImageBlock: imgBlock,
+    heroImageAsImageBlock: false,
     soloHeadingRemoved,
     ...(hero.subheading ? { subheading: 'set' as const } : {}),
   }
+}
+
+/**
+ * Hero-Bild-Doubletten entfernen: ein image-Block mit derselben Datei-URL wie
+ * hero.imageExternalUrl zeigt das Hero-Bild ein zweites Mal (Struktur-Paritaet
+ * 2026-12-28: 35 Seiten, Detailseiten vor ctaBanner + 4 Uebersichtsseiten nach Hero,
+ * dazu pricing-rechner ohne Original-Snapshot). Seiten ohne Hero (z. B.
+ * branchen/fachhandel) und andere Bilder bleiben unberuehrt.
+ */
+function dropDuplicateHeroImages(blocks: any[]): number {
+  const heroUrls = new Set(
+    blocks
+      .filter((b) => b?.blockType === 'hero' && typeof b?.imageExternalUrl === 'string')
+      .map((b) => (b.imageExternalUrl as string).trim()),
+  )
+  if (!heroUrls.size) return 0
+  let removed = 0
+  for (let i = blocks.length - 1; i >= 0; i--) {
+    const b = blocks[i]
+    if (b?.blockType === 'image' && typeof b?.externalUrl === 'string' && heroUrls.has(b.externalUrl.trim())) {
+      blocks.splice(i, 1)
+      removed++
+    }
+  }
+  return removed
 }
 
 /**
@@ -276,6 +294,8 @@ async function main() {
 
       // Theme-Builder-Hero (Original-H1 + Hero-Bild + Lead) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
+      // Doppeltes Hero-Bild (zusaetzlicher image-Block mit derselben Datei) entfernen
+      const heroImageDupesRemoved = dropDuplicateHeroImages(conv.blocks)
 
       // Expliziter Hero-Ton (fix/hero): nur die drei hellen Seiten bekommen variant 'light'
       const heroBlock = conv.blocks.find((b: any) => b?.blockType === 'hero')
@@ -370,6 +390,7 @@ async function main() {
           tone: conv.blocks[0]?.blockType === 'hero' ? (conv.blocks[0].variant ?? 'page') : null,
           subheading: conv.blocks.find((b: any) => b?.blockType === 'hero')?.subheading ?? null,
           subheadingFromParity: heroRes.subheading === 'set',
+          duplicateImageBlocksRemoved: heroImageDupesRemoved,
           override: heroOverrides[slug] || null,
         },
         logoStrip: logoStripBlocks.length
@@ -417,6 +438,7 @@ async function main() {
       pagesWithHero: pagesReport.filter((p) => (p.blockStats.hero || 0) > 0).length,
       heroInsertedFromParity: pagesReport.filter((p) => p.hero?.inserted).length,
       heroSubheadingFromParity: pagesReport.filter((p) => p.hero?.subheadingFromParity).length,
+      heroDuplicateImagesRemoved: pagesReport.reduce((n, p) => n + (p.hero?.duplicateImageBlocksRemoved || 0), 0),
       pagesWithLogoStrip: pagesReport.filter((p) => Boolean(p.logoStrip)).length,
       logoStripBlocks: pagesReport.reduce((n, p) => n + (p.logoStrip?.blocks || 0), 0),
       logoStripLogos: pagesReport.reduce((n, p) => n + (p.logoStrip?.logos || 0), 0),
