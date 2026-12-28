@@ -20,6 +20,7 @@ import { getPayload } from 'payload'
 
 import config from '../payload.config'
 import { decodeEntities, elementorHtmlToBlocks, type Gap } from './html-blocks'
+import { createMediaImporter } from './media-import'
 
 const PROJECT = process.cwd()
 // Seitenliste (slug, link, title, meta[description/og:*]) + content.rendered-HTML liegen als Kopie im Repo,
@@ -193,6 +194,10 @@ async function main() {
   })
   if (heroMedia.totalDocs > 0) heroMediaId = heroMedia.docs[0].id
 
+  // Medien-Import: externe Bild-URLs -> Payload-Media (idempotent ueber Dateiname),
+  // danach zeigen die Bloecke auf die Media-Relation (externalUrl bleibt Fallback).
+  const mediaImporter = createMediaImporter(payload)
+
   const pagesReport: any[] = []
   const errors: { slug: string; error: string }[] = []
   const allGaps: Gap[] = []
@@ -213,6 +218,9 @@ async function main() {
 
       // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
+
+      // Bilder nach Media holen + Bloecke auf die Relation umstellen
+      const mediaRes = await mediaImporter.apply(conv.blocks)
 
       // Bild-Abgleich: URLs im Elementor-HTML vs. URLs im Block-Output
       const rawImgs = rawImageUrls(html)
@@ -238,7 +246,9 @@ async function main() {
 
       const meta = p.meta || {}
       const title = clean(p.title)
-      const seoTitle = clean(meta['og:title'] || title).slice(0, 70)
+      // KEIN 70-Zeichen-Cut: die Original-Titles sind bis 73 Zeichen lang und werden
+      // 1:1 gebraucht (sonst wird aus "OMlocal!" ein "OMloc", s. _context/parity/seo-meta.md).
+      const seoTitle = clean(meta['og:title'] || title)
       const seoDescription = clean(meta['description'] || meta['og:description'] || '').slice(0, 200)
 
       const data: Record<string, any> = {
@@ -248,7 +258,7 @@ async function main() {
         wpId: p.id,
         blocks: conv.blocks,
         seo: {
-          title: seoTitle || title.slice(0, 70),
+          title: seoTitle || title,
           description: seoDescription,
           canonical: p.link,
           // Pflicht-noindex laut frontend-routes.md §6.2 (Ist: noindex, follow)
@@ -310,6 +320,7 @@ async function main() {
             }
           : null,
         imageBlocks: stats.image || 0,
+        media: mediaRes,
         imageUrlsMissingInBlocks: missingImgs,
         seo: { title: seoTitle, hasDescription: Boolean(seoDescription), ogImage: meta['og:image'] || null },
       })
@@ -356,6 +367,12 @@ async function main() {
       embedIframes: pagesReport.reduce((n, p) => n + (p.embed?.iframes || 0), 0),
       pagesWithEmbed: pagesReport.filter((p) => (p.blockStats.embed || 0) > 0).length,
       imageBlocks: pagesReport.reduce((n, p) => n + (p.imageBlocks || 0), 0),
+      imageBlocksWithMedia: pagesReport.reduce((n, p) => n + (p.media?.converted || 0), 0),
+      heroWithMedia: pagesReport.reduce((n, p) => n + (p.media?.heroConverted || 0), 0),
+      avatarWithMedia: pagesReport.reduce((n, p) => n + (p.media?.avatarConverted || 0), 0),
+      mediaDocsCreated: mediaImporter.results.filter((m) => m.status === 'created').length,
+      mediaDocsExisting: mediaImporter.results.filter((m) => m.status === 'exists').length,
+      mediaDocsFailed: mediaImporter.results.filter((m) => m.status === 'failed').length,
       pagesWithMissingImageUrls: pagesReport.filter((p) => p.imageUrlsMissingInBlocks.length > 0).length,
       missingImageUrls: pagesReport.reduce((n, p) => n + p.imageUrlsMissingInBlocks.length, 0),
       parityHeroSkipped: heroFile.skipped || [],

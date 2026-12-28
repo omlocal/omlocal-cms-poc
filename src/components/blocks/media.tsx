@@ -35,10 +35,13 @@ type BlockImageProps = {
 
 /**
  * ZENTRALE Bildkomponente fuer alle Bloecke (image, CardGrid, hero, testimonial).
- * next/image nur fuer Media-Uploads (width/height bekannt, same-origin /api/media/file/...),
- * <img> fuer den Altbestand (196/196 Bilder sind externalUrl auf omlocal.de, Host nicht in
- * remotePatterns -> next/image wuerde werfen). Diese Altbestands-Bilder laufen ueber imgproxy:
- * srcSet 480/960/1440 (WebP, q65), src = 960er-Variante, Fallback = Original-URL.
+ *
+ * 1) Media-Relation (Regelfall, seit Medien-Import): next/image auf die eigene
+ *    /api/media/file/...-URL (same-origin, next/image erzeugt AVIF/WebP-srcSet).
+ *    SVG oder Media ohne Masse -> <img> (Vektor, kein Resize).
+ * 2) externalUrl NUR noch Fallback, wenn (noch) keine Media-Relation am Block steht:
+ *    Raster-Bilder ueber imgproxy (srcSet 480/960/1440, WebP q65), SVG via
+ *    imgproxy /unsafe/plain (bleibt Vektor). Kein Hotlink auf omlocal.de im Browser.
  */
 export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
   const img = resolveImage(media, externalUrl)

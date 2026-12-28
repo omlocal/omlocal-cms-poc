@@ -1,0 +1,308 @@
+{
+  "/": {
+    "status": 200,
+    "images": 33,
+    "visibleImages": 33,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 7,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref2.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref3.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref6.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref4.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/CA_logo.png@webp"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2F2024_OMlocal_Website_Hero_v3-1024x619.png&w=768&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2F2024_OMlocal_Website_Hero_v3-1024x619.png&w=2048&q=75",
+        "naturalWidth": 959,
+        "naturalHeight": 580,
+        "complete": true,
+        "alt": "OMlocal! Software Filialen Ansicht",
+        "w": 612,
+        "visible": true
+      },
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:480:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "naturalWidth": 200,
+        "naturalHeight": 130,
+        "complete": true,
+        "alt": "Local Marketing Referenz",
+        "w": 77,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 25,
+    "nextImageSrc": 25
+  },
+  "/branchen/": {
+    "status": 200,
+    "images": 20,
+    "visibleImages": 20,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 1,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=768&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=2048&q=75",
+        "naturalWidth": 1799,
+        "naturalHeight": 1201,
+        "complete": true,
+        "alt": "Use cases",
+        "w": 700,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=480&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=2048&q=75",
+        "naturalWidth": 1900,
+        "naturalHeight": 1269,
+        "complete": true,
+        "alt": "Branchen",
+        "w": 1400,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 18,
+    "nextImageSrc": 18
+  },
+  "/ueber-uns/": {
+    "status": 200,
+    "images": 7,
+    "visibleImages": 7,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 1,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fomfire-omlocal.jpg&w=768&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fomfire-omlocal.jpg&w=2048&q=75",
+        "naturalWidth": 1164,
+        "naturalHeight": 541,
+        "complete": true,
+        "alt": "OMfire! und OMlocal! Büro",
+        "w": 700,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fthorsten_loth.jpg&w=480&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fthorsten_loth.jpg&w=2048&q=75",
+        "naturalWidth": 1188,
+        "naturalHeight": 792,
+        "complete": true,
+        "alt": "Thorsten Loth",
+        "w": 1188,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 5,
+    "nextImageSrc": 5
+  },
+  "/features/local-ads/": {
+    "status": 200,
+    "images": 12,
+    "visibleImages": 12,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 7,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref2.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref3.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref4.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref6.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/CA_logo.png@webp"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Local-Ads_v1.jpg&w=768&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2FOMlocal_Mockup_Desktop_Local-Ads_v1.jpg&w=2048&q=75",
+        "naturalWidth": 2344,
+        "naturalHeight": 1874,
+        "complete": true,
+        "alt": "OMlocal! Software Local Ads",
+        "w": 700,
+        "visible": true
+      },
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:480:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "naturalWidth": 200,
+        "naturalHeight": 130,
+        "complete": true,
+        "alt": "Local Marketing Referenz",
+        "w": 77,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 4,
+    "nextImageSrc": 2
+  },
+  "/services/local-sea/": {
+    "status": 200,
+    "images": 12,
+    "visibleImages": 12,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 7,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref2.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref3.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref4.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref6.png@webp",
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/CA_logo.png@webp"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/api/media/file/sea_head.svg",
+        "attr": "/api/media/file/sea_head.svg",
+        "naturalWidth": 1061,
+        "naturalHeight": 507,
+        "complete": true,
+        "alt": "Local Ads",
+        "w": 700,
+        "visible": true
+      },
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:240:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/rs:fit:480:0/q:65/plain/https://omlocal.de/wp-content/uploads/ref1.png@webp",
+        "naturalWidth": 200,
+        "naturalHeight": 130,
+        "complete": true,
+        "alt": "Local Marketing Referenz",
+        "w": 77,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 4,
+    "nextImageSrc": 0
+  },
+  "/kontakt/": {
+    "status": 200,
+    "images": 3,
+    "visibleImages": 3,
+    "broken": [],
+    "notComplete": [],
+    "failedRequests": [],
+    "consoleErrors": [],
+    "imgproxyRequests": 1,
+    "omlocalDirectRequests": [
+      "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg"
+    ],
+    "iconLink": "/favicon.ico",
+    "sampleSrc": [
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 165,
+        "visible": true
+      },
+      {
+        "src": "http://127.0.0.1:3233/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fthorsten_loth.jpg&w=480&q=75",
+        "attr": "/_next/image/?url=%2Fapi%2Fmedia%2Ffile%2Fthorsten_loth.jpg&w=2048&q=75",
+        "naturalWidth": 1188,
+        "naturalHeight": 792,
+        "complete": true,
+        "alt": "Thorsten Loth",
+        "w": 1188,
+        "visible": true
+      },
+      {
+        "src": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "attr": "https://yccx1ect9tplpuu5isnbfn3m.coolify-host-0.omx.services/unsafe/plain/https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+        "naturalWidth": 241,
+        "naturalHeight": 66,
+        "complete": true,
+        "alt": "OMlocal!",
+        "w": 222,
+        "visible": true
+      }
+    ],
+    "localMediaSrc": 1,
+    "nextImageSrc": 1
+  }
+}

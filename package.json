@@ -16,6 +16,7 @@
     "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
     "seed": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/seed.ts",
     "seed:all": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/import-all.ts",
+    "seed:media": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/import-media.ts",
     "seed:globals": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/seed-globals.ts"
   },
   "dependencies": {
