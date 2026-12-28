@@ -50,6 +50,16 @@
   filter: var(--om-shadow-image);
 }
 
+@media (max-width: 1024px) {
+  /* Original: Logo-Strip 6 Spalten -> 3 Spalten ab <=1024 (Breakpoint-Paritaet §2/§3 E) */
+  .list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 24px;
+    justify-items: center;
+  }
+}
+
 @media (max-width: 767px) {
   .list {
     gap: 16px 24px;

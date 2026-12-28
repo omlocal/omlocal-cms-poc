@@ -80,8 +80,9 @@
 }
 
 @media (max-width: 1024px) {
+  /* Original springt bei <=1024 direkt von 3 auf 1 Spalte (Breakpoint-Paritaet §2/§3 C) */
   .grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

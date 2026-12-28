@@ -12,7 +12,9 @@
 
 .top {
   display: grid;
-  grid-template-columns: 50% 50%;
+  /* minmax(0,1fr) statt 50%/50%: zwei 50%-Spalten + 20px Gap ergaben 100% + 20px
+     und damit 10px Seiten-Ueberlauf bei Viewports <= 1440 (Breakpoint-Paritaet §3 A). */
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 20px;
   margin-bottom: 40px;
@@ -194,7 +196,7 @@
   }
 
   .top {
-    grid-template-columns: 50% 50%;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 
   .colHeading {
