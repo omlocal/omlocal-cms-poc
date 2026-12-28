@@ -6,6 +6,13 @@
   width: 100%;
 }
 
+/* Lange Komposita (z. B. "Steuerberatungsunternehmen" auf /branchen/steuerberater/)
+   duerfen die Zeile nicht sprengen: 32-px-Wort = 432 px > 370 px bei 390-px-Viewport.
+   overflow-wrap greift nur, wenn ein Wort allein nicht in die Zeile passt. */
+.wrap > * {
+  overflow-wrap: break-word;
+}
+
 .h1 {
   font-size: var(--fs-h1);
   line-height: var(--lh-h1);
