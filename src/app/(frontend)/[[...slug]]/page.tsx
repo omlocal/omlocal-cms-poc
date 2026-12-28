@@ -15,7 +15,9 @@ import { sectionOf } from '@/lib/routing/slug'
 type Params = { params: Promise<{ slug?: string[] }> }
 
 export const revalidate = 3600
-export const dynamicParams = true
+// false: unbekannte Pfade matchen die Route nicht -> global-not-found (vollstaendiges SSR-404,
+// umgeht den Next-16-Fehlerpfad notFound() -> leere __next_error__-Schale). Neue Seiten brauchen Rebuild.
+export const dynamicParams = false
 
 const FORM_SLUGS = new Set(['kontakt', 'terminbuchen'])
 

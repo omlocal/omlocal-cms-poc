@@ -42,7 +42,11 @@ export default async function proxy(request: NextRequest) {
     // Location manuell setzen: NextResponse.redirect entfernt bei trailingSlash:true
     // den Slash wieder aus dem Location-Header (waere eine Redirect-Schleife).
     const target = new URL(`${canonical.to}${request.nextUrl.search}`, request.nextUrl.origin).toString()
-    return new Response(null, { status: 308, headers: { location: target } })
+    // Pfad-Kanonisierung (Slash, Case, //, /startseite) = 301 laut redirects.md §4/§7.
+    // Nicht-GET/HEAD behalten 308, damit Methode/Body erhalten bleiben.
+    const method = request.method.toUpperCase()
+    const status = method === 'GET' || method === 'HEAD' ? 301 : 308
+    return new Response(null, { status, headers: { location: target } })
   }
 
   // 2) Redirect-Tabelle (301/302/410) aus Payload
@@ -67,6 +71,8 @@ export default async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    '/((?!_next/static|_next/image|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|webp|avif|ico|woff2|txt|xml)$).*)',
+    // Statische Dateien ausnehmen, ABER wp-*.xml (z. B. /wp-sitemap.xml) durchlassen:
+    // die muessen in den Proxy, damit die WordPress-410-Regel greift.
+    '/((?!_next/static|_next/image|favicon.ico|(?!wp-).*\\.(?:svg|png|jpg|jpeg|webp|avif|ico|woff2|txt|xml)$).*)',
   ],
 }

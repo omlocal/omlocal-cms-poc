@@ -1,0 +1,6 @@
+from,to,status,grund
+"/terminbuchen-omlocal/","/terminbuchen/",301,"OFFEN (E): Microsoft-Bookings-Platzhalter; 0 interne Links. Option A = 301 auf /terminbuchen/ (diese Zeile). Option B = 410 (status auf 410; to leeren). Owner-Entscheid."
+"/test-formular/","",410,"Gestrichen (Testseite). 0 interne Links. Vor Livegang GSC + Server-Logs pruefen; bei Treffern stattdessen 301 auf /kontakt/ (Owner)."
+"/standorte-nachschreiben-zum-drucken/","",410,"Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner)."
+"/standorte-seiten-zum-drucken-ohne-text/","",410,"Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner)."
+"/standorte-seiten-zum-drucken/","",410,"Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner)."

@@ -15,6 +15,13 @@ const nextConfig: NextConfig = {
   // proxy.ts bekommt den Pfad roh (sonst normalisiert Next ihn vorher auf "/x/",
   // und ein 308 von Next landet als Selbst-Redirect "/x" -> "/x").
   skipProxyUrlNormalize: true,
+  experimental: {
+    // 404 als vollstaendige SSR-Seite (src/app/global-not-found.tsx): Next 16 rendert
+    // notFound() aus einer gematchten dynamischen Route sonst als leere __next_error__-Schale.
+    // Mit dynamicParams=false auf der Catch-all-Route sind unbekannte Pfade echte
+    // unmatched Routes -> global-not-found (vollstaendiges SSR-Dokument).
+    globalNotFound: true,
+  },
   poweredByHeader: false,
   images: {
     localPatterns: [
