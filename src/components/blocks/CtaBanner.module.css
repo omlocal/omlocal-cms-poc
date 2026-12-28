@@ -62,6 +62,11 @@
   color: var(--om-ink);
 }
 
+/* Akzentfarbener Titelteil ("OMlocal!" / "OMfire!"), 1:1 wie im Original. */
+.hl {
+  color: var(--om-accent);
+}
+
 .text {
   font-size: var(--fs-body);
   line-height: var(--lh-body);

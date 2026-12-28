@@ -1,6 +1,7 @@
 import s from './Hero.module.css'
 import { renderInlineMarkup } from './inlineMarkup'
 import { LinkOrA } from './LinkOrA'
+import { CalendarCheckIcon } from '@/components/layout/navIcons'
 import { BlockImage, resolveImage } from './media'
 import type { HeroBlockT } from './types'
 import { normalizeHref } from './url'
@@ -76,6 +77,7 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
                   href={c.href!}
                   className={`${s.btn} ${c.variant === 'secondary' ? s.btnSecondary : ''}`}
                 >
+                  <CalendarCheckIcon className={s.btnIcon} />
                   {c.label}
                 </LinkOrA>
               ))}

@@ -21,6 +21,21 @@ export function CtaBanner({
   imageSide?: 'left' | 'right'
 }) {
   const title = block.title?.trim()
+  // Akzentfarbener Titelteil (Original: <span style="color: var(--e-global-color-accent)">).
+  const hl = block.highlight?.trim()
+  const hlIdx = title && hl ? title.indexOf(hl) : -1
+  const titleContent =
+    title && hl && hlIdx >= 0 ? (
+      <>
+        {title.slice(0, hlIdx)}
+        <span className={s.hl} data-highlight>
+          {hl}
+        </span>
+        {title.slice(hlIdx + hl.length)}
+      </>
+    ) : (
+      title
+    )
   const raw = block.text?.trim()
   if (!title && !raw) return null
 
@@ -37,7 +52,7 @@ export function CtaBanner({
         <div className={s.inner}>
           {title ? (
             <h2 id={titleId} className={s.title}>
-              {title}
+              {titleContent}
             </h2>
           ) : null}
           {lead ? <p className={s.text}>{lead}</p> : null}

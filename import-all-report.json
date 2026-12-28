@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T15:41:18.975Z",
+  "generatedAt": "2026-12-28T19:38:36.466Z",
   "sources": {
-    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\ist-aufnahme.json",
-    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\wp-pages-raw.json",
-    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\parity-hero.json",
-    "legalOverrides": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\legal-overrides.json"
+    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\ist-aufnahme.json",
+    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\wp-pages-raw.json",
+    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\parity-hero.json",
+    "legalOverrides": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\legal-overrides.json"
   },
   "target": "file:./omlocal-cms.db",
   "pagesExpected": 44,

@@ -228,6 +228,7 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
           {nav.map((item, i) => {
             const hasChildren = item.children.length > 0
             const openSub = drawerSub === i
+            const isActive = currentPath === norm(item.url)
             return (
               <li key={`m-${item.label}-${i}`}>
                 {hasChildren ? (
@@ -237,6 +238,7 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
                       className={`${s.drawerTrigger} ${openSub ? s.drawerTriggerOpen : ''}`}
                       aria-expanded={openSub}
                       aria-controls={`mega-m-${i}`}
+                      aria-current={isActive ? 'page' : undefined}
                       onClick={() => setDrawerSub(openSub ? null : i)}
                     >
                       {item.label}
@@ -250,7 +252,7 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
                     </div>
                   </>
                 ) : (
-                  <Link href={item.url} className={s.drawerLink} onClick={closeDrawer}>
+                  <Link href={item.url} className={s.drawerLink} aria-current={isActive ? 'page' : undefined} onClick={closeDrawer}>
                     {item.label}
                   </Link>
                 )}

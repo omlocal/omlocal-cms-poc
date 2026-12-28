@@ -110,6 +110,18 @@
   color: var(--om-ink);
 }
 
+/* Aktiver Menuepunkt (aria-current="page"): Original faerbt den Punkt der aktuellen
+   Seite schwarz (#292929) ein (Branchen, Ueber uns, Pricing im orig-jina-Shot). */
+.link[aria-current='page'],
+.trigger[aria-current='page'] {
+  color: var(--om-ink);
+}
+
+/* Im Original bleibt der Chevron des aktiven Punkts weiss (nur der Text wird dunkel). */
+.trigger[aria-current='page'] .chevron {
+  color: var(--om-white);
+}
+
 /* Font-Awesome angle-down (hier: angle-right-Pfad, 90 Grad gedreht), Box 10x16 */
 .chevron {
   width: 10px;

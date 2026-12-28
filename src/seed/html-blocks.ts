@@ -490,6 +490,26 @@ function linksRichText(links: { label: string; url: string }[]): any {
   }
 }
 
+/**
+ * Akzentfarbene Textteile (style="...e-global-color-accent", als <span>, <b> oder <strong>)
+ * aus rohem Elementor-HTML als `highlight`-Teilstring, sofern er im Gesamttext vorkommt.
+ * Wird fuer headings UND ctaBanner-Titel genutzt (Original faerbt z. B. "OMlocal!" rot).
+ */
+function accentHighlight(html: string, text: string): string | undefined {
+  const re = /<(span|b|strong)\b[^>]*style="[^"]*e-global-color-accent[^"]*"[^>]*>([\s\S]*?)<\/\1>/gi
+  const parts: string[] = []
+  let sm: RegExpExecArray | null
+  while ((sm = re.exec(html))) {
+    const t = inlineText(sm[2])
+    if (t) parts.push(t)
+  }
+  if (!parts.length) return undefined
+  const joined = parts.join(' ')
+  if (text.includes(joined)) return joined
+  if (parts.length === 1 && text.includes(parts[0])) return parts[0]
+  return parts.find((p) => text.includes(p))
+}
+
 function parseHeading(inner: string): { level: string; text: string; highlight?: string } | null {
   const m = inner.match(
     /<(h[1-6]|div|p|span)\b[^>]*class="[^"]*elementor-heading-title[^"]*"[^>]*>([\s\S]*?)<\/\1>/i,
@@ -499,20 +519,8 @@ function parseHeading(inner: string): { level: string; text: string; highlight?:
   const text = inlineText(m[2])
   if (!text) return null
   // Elementor-Farbspan (--e-global-color-accent) wie im Original zweifarbig erhalten:
-  // der/her die Akzent-Teile werden als `highlight` gespeichert, sofern sie im Text vorkommen.
-  let highlight: string | undefined
-  const spanRe = /<span\b[^>]*style="[^"]*e-global-color-accent[^"]*"[^>]*>([\s\S]*?)<\/span>/gi
-  const parts: string[] = []
-  let sm: RegExpExecArray | null
-  while ((sm = spanRe.exec(m[2]))) {
-    const t = inlineText(sm[1])
-    if (t) parts.push(t)
-  }
-  if (parts.length) {
-    const joined = parts.join(' ')
-    if (text.includes(joined)) highlight = joined
-    else if (parts.length === 1 && text.includes(parts[0])) highlight = parts[0]
-  }
+  // der/die Akzent-Teile werden als `highlight` gespeichert, sofern sie im Text vorkommen.
+  const highlight = accentHighlight(m[2], text)
   return {
     level: /^h[1-6]$/.test(tag) ? tag : 'h2',
     text,
@@ -599,6 +607,9 @@ function parseButton(inner: string): { label: string; url: string } | null {
 function parseCta(inner: string): { block: any; links: { label: string; url: string }[] } | null {
   const t = inner.match(/<(h[1-6]|div|p|span)[^>]*class="[^"]*elementor-cta__title[^"]*"[^>]*>([\s\S]*?)<\/\1>/i)
   let title = t ? inlineText(t[2]) : ''
+  // Akzentfarbener Titelteil (z. B. "OMlocal!"/"OMfire!" in "Fazit: ... mit <span accent>OMlocal!</span>",
+  // oder das <b>-Segment der Branchen-CTAs) bleibt erhalten.
+  const titleHighlight = t ? accentHighlight(t[2], title) : undefined
   const d = inner.match(/<div[^>]*class="[^"]*elementor-cta__description[^"]*"[^>]*>([\s\S]*?)<\/div>/i)
   const descHtml = d ? d[1] : ''
   // Textlinks in der CTA-Beschreibung (z.B. /ueber-uns: "Mehr über unsere Services erfahren")
@@ -622,6 +633,7 @@ function parseCta(inner: string): { block: any; links: { label: string; url: str
       blockType: 'ctaBanner',
       title,
       text,
+      ...(titleHighlight ? { highlight: titleHighlight } : {}),
       ...(buttonLabel ? { buttonLabel } : {}),
       ...(buttonUrl ? { buttonUrl } : {}),
       background: 'dark',
@@ -1077,7 +1089,11 @@ export function elementorHtmlToBlocks(
       case 'button.default': {
         const b = parseButton(w.inner)
         if (!b) { drop('button:empty'); break }
-        blocks.push({ blockType: 'button', ...b, variant: 'primary' })
+        // Inline-CTA = globales Button-Widget 1184: im Original #181818 (nicht Akzent-Rot),
+        // Hover rot. Die "Mehr erfahren"-Buttons (Branchen) bleiben primary (rot).
+        const openTag = html.slice(w.start, w.start + 500)
+        const isInlineCta = /elementor-global-1184\b/.test(openTag) || b.label === 'Jetzt Demo-Termin buchen'
+        blocks.push({ blockType: 'button', ...b, variant: isInlineCta ? 'dark' : 'primary' })
         break
       }
       case 'call-to-action.default': {

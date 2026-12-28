@@ -201,7 +201,7 @@ export interface Page {
              * Optionaler Teilstring von "text", der farbig (Akzent-Rot) gerendert wird. Fuer zweifarbige Ueberschriften (z. B. "Alle Branchen" -> highlight "Branchen").
              */
             highlight?: string | null;
-            level?: ('h1' | 'h2' | 'h3' | 'h4' | 'h2-30' | 'kicker' | 'kicker-ink') | null;
+            level?: ('h1' | 'h2' | 'h2-30' | 'h3' | 'h4' | 'kicker' | 'kicker-ink') | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'heading';
@@ -260,13 +260,17 @@ export interface Page {
         | {
             label: string;
             url: string;
-            variant?: ('primary' | 'secondary') | null;
+            variant?: ('primary' | 'secondary' | 'dark') | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'button';
           }
         | {
             title: string;
+            /**
+             * Optionaler Teilstring von "title", der im Akzent-Rot gerendert wird (z. B. "OMlocal!" in "Fazit: ... mit OMlocal!").
+             */
+            highlight?: string | null;
             text?: string | null;
             buttonLabel?: string | null;
             buttonUrl?: string | null;
@@ -859,6 +863,7 @@ export interface PagesSelect<T extends boolean = true> {
           | T
           | {
               title?: T;
+              highlight?: T;
               text?: T;
               buttonLabel?: T;
               buttonUrl?: T;

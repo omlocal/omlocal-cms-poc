@@ -156,6 +156,7 @@ export const ButtonBlock: Block = {
       options: [
         { label: 'Primär (rot)', value: 'primary' },
         { label: 'Sekundär (schwarz)', value: 'secondary' },
+        { label: 'Inline-CTA (schwarz #181818)', value: 'dark' },
       ],
     },
   ],
@@ -166,6 +167,15 @@ export const CtaBannerBlock: Block = {
   labels: { singular: 'CTA-Band', plural: 'CTA-Bänder' },
   fields: [
     { name: 'title', type: 'text', required: true },
+    {
+      name: 'highlight',
+      type: 'text',
+      label: 'Hervorgehobener Titelteil (Akzentfarbe)',
+      admin: {
+        description:
+          'Optionaler Teilstring von "title", der im Akzent-Rot gerendert wird (z. B. "OMlocal!" in "Fazit: ... mit OMlocal!").',
+      },
+    },
     { name: 'text', type: 'textarea' },
     { name: 'buttonLabel', type: 'text', label: 'Button-Text' },
     { name: 'buttonUrl', type: 'text', label: 'Button-Ziel' },
