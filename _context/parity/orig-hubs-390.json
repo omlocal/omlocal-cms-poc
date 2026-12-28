@@ -1,0 +1,458 @@
+{
+ "branchen": {
+  "h1count": 1,
+  "h1": {
+   "t": "Branchen",
+   "r": {
+    "x": 10,
+    "y": 190,
+    "w": 370,
+    "h": 40,
+    "bottom": 230,
+    "right": 380
+   },
+   "fs": "29px",
+   "lh": "40px"
+  },
+  "hero": {
+   "r": {
+    "x": 0,
+    "y": 100,
+    "w": 390,
+    "h": 582,
+    "bottom": 682,
+    "right": 390
+   },
+   "minH": "400px",
+   "pad": "80px 0px",
+   "justify": "center"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 138,
+     "bottom": 318,
+     "right": 390
+    },
+    "pad": [
+     "10px",
+     "10px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "r": {
+    "x": 20,
+    "y": 338,
+    "w": 351,
+    "h": 234,
+    "bottom": 572,
+    "right": 371
+   },
+   "radius": "20px",
+   "maxW": "90%",
+   "align": "center"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "r": {
+     "x": 10,
+     "y": 260,
+     "w": 370,
+     "h": 48,
+     "bottom": 308,
+     "right": 380
+    }
+   }
+  ],
+  "header": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 100,
+   "bottom": 100,
+   "right": 390
+  },
+  "docH": 8205
+ },
+ "features": {
+  "h1count": 1,
+  "h1": {
+   "t": "Features",
+   "r": {
+    "x": 10,
+    "y": 190,
+    "w": 370,
+    "h": 40,
+    "bottom": 230,
+    "right": 380
+   },
+   "fs": "29px",
+   "lh": "40px"
+  },
+  "hero": {
+   "r": {
+    "x": 0,
+    "y": 100,
+    "w": 390,
+    "h": 582,
+    "bottom": 682,
+    "right": 390
+   },
+   "minH": "400px",
+   "pad": "80px 0px",
+   "justify": "center"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 138,
+     "bottom": 318,
+     "right": 390
+    },
+    "pad": [
+     "10px",
+     "10px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "r": {
+    "x": 20,
+    "y": 338,
+    "w": 351,
+    "h": 234,
+    "bottom": 572,
+    "right": 371
+   },
+   "radius": "20px",
+   "maxW": "90%",
+   "align": "center"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "r": {
+     "x": 10,
+     "y": 260,
+     "w": 370,
+     "h": 48,
+     "bottom": 308,
+     "right": 380
+    }
+   }
+  ],
+  "header": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 100,
+   "bottom": 100,
+   "right": 390
+  },
+  "docH": 4857
+ },
+ "services": {
+  "h1count": 1,
+  "h1": {
+   "t": "Services",
+   "r": {
+    "x": 10,
+    "y": 190,
+    "w": 370,
+    "h": 40,
+    "bottom": 230,
+    "right": 380
+   },
+   "fs": "29px",
+   "lh": "40px"
+  },
+  "hero": {
+   "r": {
+    "x": 0,
+    "y": 100,
+    "w": 390,
+    "h": 582,
+    "bottom": 682,
+    "right": 390
+   },
+   "minH": "400px",
+   "pad": "80px 0px",
+   "justify": "center"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 138,
+     "bottom": 318,
+     "right": 390
+    },
+    "pad": [
+     "10px",
+     "10px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "r": {
+    "x": 20,
+    "y": 338,
+    "w": 351,
+    "h": 234,
+    "bottom": 572,
+    "right": 371
+   },
+   "radius": "20px",
+   "maxW": "90%",
+   "align": "center"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "r": {
+     "x": 10,
+     "y": 260,
+     "w": 370,
+     "h": 48,
+     "bottom": 308,
+     "right": 380
+    }
+   }
+  ],
+  "header": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 100,
+   "bottom": 100,
+   "right": 390
+  },
+  "docH": 3696
+ },
+ "use-cases": {
+  "h1count": 1,
+  "h1": {
+   "t": "Use cases",
+   "r": {
+    "x": 10,
+    "y": 190,
+    "w": 370,
+    "h": 40,
+    "bottom": 230,
+    "right": 380
+   },
+   "fs": "29px",
+   "lh": "40px"
+  },
+  "hero": {
+   "r": {
+    "x": 0,
+    "y": 100,
+    "w": 390,
+    "h": 582,
+    "bottom": 682,
+    "right": 390
+   },
+   "minH": "400px",
+   "pad": "80px 0px",
+   "justify": "center"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 392,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 180,
+     "w": 390,
+     "h": 138,
+     "bottom": 318,
+     "right": 390
+    },
+    "pad": [
+     "10px",
+     "10px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 0,
+     "y": 338,
+     "w": 390,
+     "h": 234,
+     "bottom": 572,
+     "right": 390
+    },
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "r": {
+    "x": 20,
+    "y": 338,
+    "w": 351,
+    "h": 234,
+    "bottom": 572,
+    "right": 371
+   },
+   "radius": "20px",
+   "maxW": "90%",
+   "align": "center"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "r": {
+     "x": 10,
+     "y": 260,
+     "w": 370,
+     "h": 48,
+     "bottom": 308,
+     "right": 380
+    }
+   }
+  ],
+  "header": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 100,
+   "bottom": 100,
+   "right": 390
+  },
+  "docH": 4213
+ }
+}

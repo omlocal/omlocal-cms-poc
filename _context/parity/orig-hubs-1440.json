@@ -1,0 +1,638 @@
+{
+ "branchen": {
+  "h1count": 1,
+  "h1": {
+   "t": "Branchen",
+   "r": {
+    "x": 285,
+    "y": 372,
+    "w": 420,
+    "h": 56,
+    "bottom": 428,
+    "right": 705
+   },
+   "fs": "48px",
+   "lh": "56px",
+   "fw": "600",
+   "ml": "0px"
+  },
+  "hero": {
+   "id": "21e02e0",
+   "r": {
+    "x": 0,
+    "y": 80,
+    "w": 1425,
+    "h": 751,
+    "bottom": 831,
+    "right": 1425
+   },
+   "minH": "540px",
+   "pad": "150px 0px",
+   "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+   "justify": "center",
+   "maxW": "100%"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 230,
+     "w": 1425,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "1425px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "row"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 372,
+     "w": 705,
+     "h": 136,
+     "bottom": 508,
+     "right": 705
+    },
+    "w": "705px",
+    "pad": [
+     "0px",
+     "285px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 725,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "700px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "src": "digital-marketing-1433427_1920-1024x684.jpg",
+   "r": {
+    "x": 795,
+    "y": 230,
+    "w": 630,
+    "h": 421,
+    "bottom": 651,
+    "right": 1425
+   },
+   "radius": "20px 0px 0px 20px",
+   "maxW": "90%",
+   "nw": 800,
+   "align": "end"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "href": "/terminbuchen/",
+    "r": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "bottom": 508,
+     "right": 622
+    },
+    "bg": "rgb(229, 8, 18)",
+    "fs": "20px",
+    "fw": "500",
+    "pad": "15px 30px"
+   }
+  ],
+  "header": {
+   "r": {
+    "x": 0,
+    "y": 0,
+    "w": 1425,
+    "h": 80,
+    "bottom": 80,
+    "right": 1425
+   },
+   "pos": "static",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "docH": 3903,
+  "secs": [
+   {
+    "id": "21e02e0",
+    "r": {
+     "x": 0,
+     "y": 80,
+     "w": 1425,
+     "h": 751,
+     "bottom": 831,
+     "right": 1425
+    },
+    "first": "Branchen"
+   },
+   {
+    "id": "ece6b44",
+    "r": {
+     "x": 0,
+     "y": 831,
+     "w": 1425,
+     "h": 2362,
+     "bottom": 3193,
+     "right": 1425
+    },
+    "first": ""
+   }
+  ]
+ },
+ "features": {
+  "h1count": 1,
+  "h1": {
+   "t": "Features",
+   "r": {
+    "x": 285,
+    "y": 372,
+    "w": 420,
+    "h": 56,
+    "bottom": 428,
+    "right": 705
+   },
+   "fs": "48px",
+   "lh": "56px",
+   "fw": "600",
+   "ml": "0px"
+  },
+  "hero": {
+   "id": "21e02e0",
+   "r": {
+    "x": 0,
+    "y": 80,
+    "w": 1425,
+    "h": 751,
+    "bottom": 831,
+    "right": 1425
+   },
+   "minH": "540px",
+   "pad": "150px 0px",
+   "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+   "justify": "center",
+   "maxW": "100%"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 230,
+     "w": 1425,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "1425px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "row"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 372,
+     "w": 705,
+     "h": 136,
+     "bottom": 508,
+     "right": 705
+    },
+    "w": "705px",
+    "pad": [
+     "0px",
+     "285px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 725,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "700px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "src": "digital-marketing-1433427_1920-1024x684.jpg",
+   "r": {
+    "x": 795,
+    "y": 230,
+    "w": 630,
+    "h": 421,
+    "bottom": 651,
+    "right": 1425
+   },
+   "radius": "20px 0px 0px 20px",
+   "maxW": "90%",
+   "nw": 800,
+   "align": "end"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "href": "/terminbuchen/",
+    "r": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "bottom": 508,
+     "right": 622
+    },
+    "bg": "rgb(229, 8, 18)",
+    "fs": "20px",
+    "fw": "500",
+    "pad": "15px 30px"
+   }
+  ],
+  "header": {
+   "r": {
+    "x": 0,
+    "y": 0,
+    "w": 1425,
+    "h": 80,
+    "bottom": 80,
+    "right": 1425
+   },
+   "pos": "static",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "docH": 2787,
+  "secs": [
+   {
+    "id": "21e02e0",
+    "r": {
+     "x": 0,
+     "y": 80,
+     "w": 1425,
+     "h": 751,
+     "bottom": 831,
+     "right": 1425
+    },
+    "first": "Features"
+   },
+   {
+    "id": "ece6b44",
+    "r": {
+     "x": 0,
+     "y": 831,
+     "w": 1425,
+     "h": 1246,
+     "bottom": 2077,
+     "right": 1425
+    },
+    "first": ""
+   }
+  ]
+ },
+ "services": {
+  "h1count": 1,
+  "h1": {
+   "t": "Services",
+   "r": {
+    "x": 285,
+    "y": 372,
+    "w": 420,
+    "h": 56,
+    "bottom": 428,
+    "right": 705
+   },
+   "fs": "48px",
+   "lh": "56px",
+   "fw": "600",
+   "ml": "0px"
+  },
+  "hero": {
+   "id": "21e02e0",
+   "r": {
+    "x": 0,
+    "y": 80,
+    "w": 1425,
+    "h": 751,
+    "bottom": 831,
+    "right": 1425
+   },
+   "minH": "540px",
+   "pad": "150px 0px",
+   "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+   "justify": "center",
+   "maxW": "100%"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 230,
+     "w": 1425,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "1425px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "row"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 372,
+     "w": 705,
+     "h": 136,
+     "bottom": 508,
+     "right": 705
+    },
+    "w": "705px",
+    "pad": [
+     "0px",
+     "285px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 725,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "700px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "src": "digital-marketing-1433427_1920-1024x684.jpg",
+   "r": {
+    "x": 795,
+    "y": 230,
+    "w": 630,
+    "h": 421,
+    "bottom": 651,
+    "right": 1425
+   },
+   "radius": "20px 0px 0px 20px",
+   "maxW": "90%",
+   "nw": 800,
+   "align": "end"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "href": "/terminbuchen/",
+    "r": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "bottom": 508,
+     "right": 622
+    },
+    "bg": "rgb(229, 8, 18)",
+    "fs": "20px",
+    "fw": "500",
+    "pad": "15px 30px"
+   }
+  ],
+  "header": {
+   "r": {
+    "x": 0,
+    "y": 0,
+    "w": 1425,
+    "h": 80,
+    "bottom": 80,
+    "right": 1425
+   },
+   "pos": "static",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "docH": 2370,
+  "secs": [
+   {
+    "id": "21e02e0",
+    "r": {
+     "x": 0,
+     "y": 80,
+     "w": 1425,
+     "h": 751,
+     "bottom": 831,
+     "right": 1425
+    },
+    "first": "Services"
+   },
+   {
+    "id": "ece6b44",
+    "r": {
+     "x": 0,
+     "y": 831,
+     "w": 1425,
+     "h": 874,
+     "bottom": 1705,
+     "right": 1425
+    },
+    "first": ""
+   }
+  ]
+ },
+ "use-cases": {
+  "h1count": 1,
+  "h1": {
+   "t": "Use cases",
+   "r": {
+    "x": 285,
+    "y": 372,
+    "w": 420,
+    "h": 56,
+    "bottom": 428,
+    "right": 705
+   },
+   "fs": "48px",
+   "lh": "56px",
+   "fw": "600",
+   "ml": "0px"
+  },
+  "hero": {
+   "id": "21e02e0",
+   "r": {
+    "x": 0,
+    "y": 80,
+    "w": 1425,
+    "h": 751,
+    "bottom": 831,
+    "right": 1425
+   },
+   "minH": "540px",
+   "pad": "150px 0px",
+   "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+   "justify": "center",
+   "maxW": "100%"
+  },
+  "rows": [
+   {
+    "id": "3f2a91d",
+    "r": {
+     "x": 0,
+     "y": 230,
+     "w": 1425,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "1425px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "row"
+   },
+   {
+    "id": "d34f159",
+    "r": {
+     "x": 0,
+     "y": 372,
+     "w": 705,
+     "h": 136,
+     "bottom": 508,
+     "right": 705
+    },
+    "w": "705px",
+    "pad": [
+     "0px",
+     "285px"
+    ],
+    "dir": "column"
+   },
+   {
+    "id": "515397c",
+    "r": {
+     "x": 725,
+     "y": 230,
+     "w": 700,
+     "h": 421,
+     "bottom": 651,
+     "right": 1425
+    },
+    "w": "700px",
+    "pad": [
+     "0px",
+     "0px"
+    ],
+    "dir": "column"
+   }
+  ],
+  "img": {
+   "src": "digital-marketing-1433427_1920-1024x684.jpg",
+   "r": {
+    "x": 795,
+    "y": 230,
+    "w": 630,
+    "h": 421,
+    "bottom": 651,
+    "right": 1425
+   },
+   "radius": "20px 0px 0px 20px",
+   "maxW": "90%",
+   "nw": 800,
+   "align": "end"
+  },
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "href": "/terminbuchen/",
+    "r": {
+     "x": 285,
+     "y": 458,
+     "w": 337,
+     "h": 50,
+     "bottom": 508,
+     "right": 622
+    },
+    "bg": "rgb(229, 8, 18)",
+    "fs": "20px",
+    "fw": "500",
+    "pad": "15px 30px"
+   }
+  ],
+  "header": {
+   "r": {
+    "x": 0,
+    "y": 0,
+    "w": 1425,
+    "h": 80,
+    "bottom": 80,
+    "right": 1425
+   },
+   "pos": "static",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "docH": 2415,
+  "secs": [
+   {
+    "id": "21e02e0",
+    "r": {
+     "x": 0,
+     "y": 80,
+     "w": 1425,
+     "h": 751,
+     "bottom": 831,
+     "right": 1425
+    },
+    "first": "Use cases"
+   },
+   {
+    "id": "ece6b44",
+    "r": {
+     "x": 0,
+     "y": 831,
+     "w": 1425,
+     "h": 874,
+     "bottom": 1705,
+     "right": 1425
+    },
+    "first": ""
+   }
+  ]
+ }
+}

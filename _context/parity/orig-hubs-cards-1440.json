@@ -1,0 +1,849 @@
+{
+ "services": {
+  "sec": {
+   "r": {
+    "x": 0,
+    "y": 831,
+    "w": 1425,
+    "h": 874,
+    "right": 1425
+   },
+   "id": "ece6b44",
+   "pad": "0px",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "grid": {
+   "r": {
+    "x": 10,
+    "y": 911,
+    "w": 1405,
+    "h": 714,
+    "right": 1415
+   },
+   "gtc": "none",
+   "gap": "20px"
+  },
+  "items": [
+   {
+    "r": {
+     "x": 10,
+     "y": 911,
+     "w": 448,
+     "h": 342,
+     "right": 458
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 488,
+     "y": 911,
+     "w": 448,
+     "h": 342,
+     "right": 937
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 967,
+     "y": 911,
+     "w": 448,
+     "h": 342,
+     "right": 1415
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-5"
+   },
+   {
+    "r": {
+     "x": 10,
+     "y": 1283,
+     "w": 448,
+     "h": 342,
+     "right": 458
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-5"
+   }
+  ],
+  "imgs": [
+   {
+    "r": {
+     "x": 11,
+     "y": 912,
+     "w": 446,
+     "h": 280,
+     "right": 457
+    },
+    "src": "",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 489,
+     "y": 912,
+     "w": 446,
+     "h": 280,
+     "right": 936
+    },
+    "src": "",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 968,
+     "y": 912,
+     "w": 446,
+     "h": 280,
+     "right": 1414
+    },
+    "src": "",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 11,
+     "y": 1284,
+     "w": 446,
+     "h": 280,
+     "right": 457
+    },
+    "src": "",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   }
+  ],
+  "titles": [
+   {
+    "t": "Implementierung",
+    "r": {
+     "x": 41,
+     "y": 1209,
+     "w": 153,
+     "h": 26,
+     "right": 194
+    }
+   },
+   {
+    "t": "Individuellen Anpassung",
+    "r": {
+     "x": 519,
+     "y": 1209,
+     "w": 218,
+     "h": 26,
+     "right": 738
+    }
+   },
+   {
+    "t": "Local SEA",
+    "r": {
+     "x": 998,
+     "y": 1209,
+     "w": 90,
+     "h": 26,
+     "right": 1087
+    }
+   },
+   {
+    "t": "Local SEO",
+    "r": {
+     "x": 41,
+     "y": 1581,
+     "w": 91,
+     "h": 26,
+     "right": 132
+    }
+   }
+  ]
+ },
+ "use-cases": {
+  "sec": {
+   "r": {
+    "x": 0,
+    "y": 835,
+    "w": 1440,
+    "h": 874,
+    "right": 1440
+   },
+   "id": "ece6b44",
+   "pad": "0px",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "grid": {
+   "r": {
+    "x": 10,
+    "y": 915,
+    "w": 1420,
+    "h": 714,
+    "right": 1430
+   },
+   "gtc": "none",
+   "gap": "20px"
+  },
+  "items": [
+   {
+    "r": {
+     "x": 10,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-3"
+   },
+   {
+    "r": {
+     "x": 977,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 1430
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-3"
+   },
+   {
+    "r": {
+     "x": 10,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-6"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   }
+  ],
+  "imgs": [
+   {
+    "r": {
+     "x": 11,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "brand_head.svg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "customer_service_head.svg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 978,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 1429
+    },
+    "src": "filialmarketing_v2.svg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 11,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "recruiting_head.svg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "news_head.svg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   }
+  ],
+  "titles": [
+   {
+    "t": "Brand Management",
+    "r": {
+     "x": 41,
+     "y": 1213,
+     "w": 176,
+     "h": 26,
+     "right": 217
+    }
+   },
+   {
+    "t": "Customer Service",
+    "r": {
+     "x": 524,
+     "y": 1213,
+     "w": 162,
+     "h": 26,
+     "right": 686
+    }
+   },
+   {
+    "t": "Filial-Marketing",
+    "r": {
+     "x": 1008,
+     "y": 1213,
+     "w": 140,
+     "h": 26,
+     "right": 1148
+    }
+   },
+   {
+    "t": "Local Recruiting",
+    "r": {
+     "x": 41,
+     "y": 1585,
+     "w": 144,
+     "h": 26,
+     "right": 185
+    }
+   },
+   {
+    "t": "News- und Angebotskommunikatio",
+    "r": {
+     "x": 524,
+     "y": 1585,
+     "w": 324,
+     "h": 26,
+     "right": 848
+    }
+   }
+  ]
+ },
+ "features": {
+  "sec": {
+   "r": {
+    "x": 0,
+    "y": 835,
+    "w": 1440,
+    "h": 1246,
+    "right": 1440
+   },
+   "id": "ece6b44",
+   "pad": "0px",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "grid": {
+   "r": {
+    "x": 10,
+    "y": 915,
+    "w": 1420,
+    "h": 1086,
+    "right": 1430
+   },
+   "gtc": "none",
+   "gap": "20px"
+  },
+  "items": [
+   {
+    "r": {
+     "x": 10,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-3"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-2"
+   },
+   {
+    "r": {
+     "x": 977,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 1430
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-1"
+   },
+   {
+    "r": {
+     "x": 10,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-2"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-2"
+   },
+   {
+    "r": {
+     "x": 977,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 1430
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-2"
+   }
+  ],
+  "imgs": [
+   {
+    "r": {
+     "x": 11,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "OMlocal_Mockup_Desktop_Announcements_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "OMlocal_Mockup_Desktop_Local-Ads_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 978,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 1429
+    },
+    "src": "OMlocal_Mockup_Desktop_Local-Listing-Management_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 11,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "OMlocal_Mockup_Desktop_Local-Pages_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "OMlocal_Mockup_Desktop_Monitoring-Reporting_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 978,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 1429
+    },
+    "src": "OMlocal_Mockup_Desktop_Reputation-Management_v1-768x614.jpg",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   }
+  ],
+  "titles": [
+   {
+    "t": "Announcements",
+    "r": {
+     "x": 41,
+     "y": 1213,
+     "w": 146,
+     "h": 26,
+     "right": 187
+    }
+   },
+   {
+    "t": "Local Ads",
+    "r": {
+     "x": 524,
+     "y": 1213,
+     "w": 88,
+     "h": 26,
+     "right": 612
+    }
+   },
+   {
+    "t": "Local Listing Management",
+    "r": {
+     "x": 1008,
+     "y": 1213,
+     "w": 233,
+     "h": 26,
+     "right": 1241
+    }
+   },
+   {
+    "t": "Local Pages",
+    "r": {
+     "x": 41,
+     "y": 1585,
+     "w": 106,
+     "h": 26,
+     "right": 147
+    }
+   },
+   {
+    "t": "Monitoring & Reporting",
+    "r": {
+     "x": 524,
+     "y": 1585,
+     "w": 210,
+     "h": 26,
+     "right": 734
+    }
+   },
+   {
+    "t": "Reputation Management",
+    "r": {
+     "x": 1008,
+     "y": 1585,
+     "w": 220,
+     "h": 26,
+     "right": 1228
+    }
+   },
+   {
+    "t": "Store Finder",
+    "r": {
+     "x": 41,
+     "y": 1957,
+     "w": 111,
+     "h": 26,
+     "right": 152
+    }
+   }
+  ]
+ },
+ "branchen": {
+  "sec": {
+   "r": {
+    "x": 0,
+    "y": 835,
+    "w": 1440,
+    "h": 2362,
+    "right": 1440
+   },
+   "id": "ece6b44",
+   "pad": "0px",
+   "bg": "rgba(0, 0, 0, 0)"
+  },
+  "grid": {
+   "r": {
+    "x": 10,
+    "y": 915,
+    "w": 1420,
+    "h": 2202,
+    "right": 1430
+   },
+   "gtc": "none",
+   "gap": "20px"
+  },
+  "items": [
+   {
+    "r": {
+     "x": 10,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 977,
+     "y": 915,
+     "w": 453,
+     "h": 342,
+     "right": 1430
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 10,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 463
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 493,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 947
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-4"
+   },
+   {
+    "r": {
+     "x": 977,
+     "y": 1287,
+     "w": 453,
+     "h": 342,
+     "right": 1430
+    },
+    "cls": "elementor elementor-2717 e-loop-item e-loop-item-1"
+   }
+  ],
+  "imgs": [
+   {
+    "r": {
+     "x": 11,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "apotheken-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "autohandel-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 978,
+     "y": 916,
+     "w": 451,
+     "h": 280,
+     "right": 1429
+    },
+    "src": "autowerkstatt-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 11,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 462
+    },
+    "src": "bank-versicherung-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 494,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 946
+    },
+    "src": "bildung-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   },
+   {
+    "r": {
+     "x": 978,
+     "y": 1288,
+     "w": 451,
+     "h": 280,
+     "right": 1429
+    },
+    "src": "fachhandel-768x597.png",
+    "fit": "cover",
+    "ar": "auto",
+    "ph": "0px"
+   }
+  ],
+  "titles": [
+   {
+    "t": "Apotheken",
+    "r": {
+     "x": 41,
+     "y": 1213,
+     "w": 98,
+     "h": 26,
+     "right": 139
+    }
+   },
+   {
+    "t": "Automobilhandel",
+    "r": {
+     "x": 524,
+     "y": 1213,
+     "w": 154,
+     "h": 26,
+     "right": 678
+    }
+   },
+   {
+    "t": "Autowerkstätten",
+    "r": {
+     "x": 1008,
+     "y": 1213,
+     "w": 152,
+     "h": 26,
+     "right": 1159
+    }
+   },
+   {
+    "t": "Banken und Versicherungen",
+    "r": {
+     "x": 41,
+     "y": 1585,
+     "w": 251,
+     "h": 26,
+     "right": 292
+    }
+   },
+   {
+    "t": "Bildungseinrichtungen",
+    "r": {
+     "x": 524,
+     "y": 1585,
+     "w": 199,
+     "h": 26,
+     "right": 723
+    }
+   },
+   {
+    "t": "Fachhandel",
+    "r": {
+     "x": 1008,
+     "y": 1585,
+     "w": 104,
+     "h": 26,
+     "right": 1112
+    }
+   },
+   {
+    "t": "Fashion- und Bekleidungshandel",
+    "r": {
+     "x": 41,
+     "y": 1957,
+     "w": 289,
+     "h": 26,
+     "right": 330
+    }
+   },
+   {
+    "t": "Fitnessstudios",
+    "r": {
+     "x": 524,
+     "y": 1957,
+     "w": 129,
+     "h": 26,
+     "right": 653
+    }
+   }
+  ]
+ }
+}

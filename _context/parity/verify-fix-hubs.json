@@ -1,0 +1,653 @@
+{
+ "base": "http://localhost:3072",
+ "pages": {
+  "branchen": {
+   "desktop": {
+    "title": "Branchen - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Branchen",
+      "visible": true,
+      "rect": {
+       "x": 285,
+       "y": 371,
+       "w": 435,
+       "h": 56
+      },
+      "fontSize": "48px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 80
+    },
+    "hero": {
+     "top": 80,
+     "bottom": 831,
+     "height": 751,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=768&q=75",
+       "nw": 1764
+      }
+     ],
+     "img": {
+      "x": 790,
+      "y": 230,
+      "w": 630,
+      "h": 421,
+      "radius": "20px 0px 0px 20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 285,
+      "y": 457,
+      "w": 337,
+      "h": 53,
+      "fontSize": "20px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 20,
+      "y": 371,
+      "w": 700,
+      "h": 139,
+      "paddingLeft": "265px"
+     }
+    },
+    "main": {
+     "h": 3113
+    },
+    "docHeight": 3886,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 2362
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\desktop-branchen.png"
+   },
+   "mobile": {
+    "title": "Branchen - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Branchen",
+      "visible": true,
+      "rect": {
+       "x": 10,
+       "y": 179,
+       "w": 370,
+       "h": 40
+      },
+      "fontSize": "29px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 100
+    },
+    "hero": {
+     "top": 100,
+     "bottom": 682,
+     "height": 582,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=420&q=75",
+       "nw": 1782
+      }
+     ],
+     "img": {
+      "x": 20,
+      "y": 339,
+      "w": 351,
+      "h": 234,
+      "radius": "20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 10,
+      "y": 249,
+      "w": 311,
+      "h": 51,
+      "fontSize": "18px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 10,
+      "y": 179,
+      "w": 370,
+      "h": 121,
+      "paddingLeft": "0px"
+     }
+    },
+    "main": {
+     "h": 6664
+    },
+    "docHeight": 8230,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 6082
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\mobile-branchen.png"
+   }
+  },
+  "features": {
+   "desktop": {
+    "title": "Features – OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Features",
+      "visible": true,
+      "rect": {
+       "x": 285,
+       "y": 371,
+       "w": 435,
+       "h": 56
+      },
+      "fontSize": "48px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 80
+    },
+    "hero": {
+     "top": 80,
+     "bottom": 831,
+     "height": 751,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=768&q=75",
+       "nw": 1764
+      }
+     ],
+     "img": {
+      "x": 790,
+      "y": 230,
+      "w": 630,
+      "h": 421,
+      "radius": "20px 0px 0px 20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 285,
+      "y": 457,
+      "w": 337,
+      "h": 53,
+      "fontSize": "20px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 20,
+      "y": 371,
+      "w": 700,
+      "h": 139,
+      "paddingLeft": "265px"
+     }
+    },
+    "main": {
+     "h": 1997
+    },
+    "docHeight": 2770,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 1246
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\desktop-features.png"
+   },
+   "mobile": {
+    "title": "Features – OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Features",
+      "visible": true,
+      "rect": {
+       "x": 10,
+       "y": 179,
+       "w": 370,
+       "h": 40
+      },
+      "fontSize": "29px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 100
+    },
+    "hero": {
+     "top": 100,
+     "bottom": 682,
+     "height": 582,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=420&q=75",
+       "nw": 1782
+      }
+     ],
+     "img": {
+      "x": 20,
+      "y": 339,
+      "w": 351,
+      "h": 234,
+      "radius": "20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 10,
+      "y": 249,
+      "w": 311,
+      "h": 51,
+      "fontSize": "18px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 10,
+      "y": 179,
+      "w": 370,
+      "h": 121,
+      "paddingLeft": "0px"
+     }
+    },
+    "main": {
+     "h": 3316
+    },
+    "docHeight": 4882,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 2734
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\mobile-features.png"
+   }
+  },
+  "services": {
+   "desktop": {
+    "title": "Services - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Services",
+      "visible": true,
+      "rect": {
+       "x": 285,
+       "y": 371,
+       "w": 435,
+       "h": 56
+      },
+      "fontSize": "48px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 80
+    },
+    "hero": {
+     "top": 80,
+     "bottom": 831,
+     "height": 751,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=768&q=75",
+       "nw": 1764
+      }
+     ],
+     "img": {
+      "x": 790,
+      "y": 230,
+      "w": 630,
+      "h": 421,
+      "radius": "20px 0px 0px 20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 285,
+      "y": 457,
+      "w": 337,
+      "h": 53,
+      "fontSize": "20px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 20,
+      "y": 371,
+      "w": 700,
+      "h": 139,
+      "paddingLeft": "265px"
+     }
+    },
+    "main": {
+     "h": 1625
+    },
+    "docHeight": 2398,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 874
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\desktop-services.png"
+   },
+   "mobile": {
+    "title": "Services - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Services",
+      "visible": true,
+      "rect": {
+       "x": 10,
+       "y": 179,
+       "w": 370,
+       "h": 40
+      },
+      "fontSize": "29px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 100
+    },
+    "hero": {
+     "top": 100,
+     "bottom": 682,
+     "height": 582,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=420&q=75",
+       "nw": 1782
+      }
+     ],
+     "img": {
+      "x": 20,
+      "y": 339,
+      "w": 351,
+      "h": 234,
+      "radius": "20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 10,
+      "y": 249,
+      "w": 311,
+      "h": 51,
+      "fontSize": "18px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 10,
+      "y": 179,
+      "w": 370,
+      "h": 121,
+      "paddingLeft": "0px"
+     }
+    },
+    "main": {
+     "h": 2200
+    },
+    "docHeight": 3766,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 1618
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\mobile-services.png"
+   }
+  },
+  "use-cases": {
+   "desktop": {
+    "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Use cases",
+      "visible": true,
+      "rect": {
+       "x": 285,
+       "y": 371,
+       "w": 435,
+       "h": 56
+      },
+      "fontSize": "48px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 80
+    },
+    "hero": {
+     "top": 80,
+     "bottom": 831,
+     "height": 751,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 60%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=768&q=75",
+       "nw": 1764
+      }
+     ],
+     "img": {
+      "x": 790,
+      "y": 230,
+      "w": 630,
+      "h": 421,
+      "radius": "20px 0px 0px 20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 285,
+      "y": 457,
+      "w": 337,
+      "h": 53,
+      "fontSize": "20px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 20,
+      "y": 371,
+      "w": 700,
+      "h": 139,
+      "paddingLeft": "265px"
+     }
+    },
+    "main": {
+     "h": 1625
+    },
+    "docHeight": 2398,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 80,
+      "h": 751
+     },
+     {
+      "block": "cards",
+      "top": 831,
+      "h": 874
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\desktop-use-cases.png"
+   },
+   "mobile": {
+    "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+    "h1Count": 1,
+    "h1s": [
+     {
+      "text": "Use cases",
+      "visible": true,
+      "rect": {
+       "x": 10,
+       "y": 179,
+       "w": 370,
+       "h": 40
+      },
+      "fontSize": "29px",
+      "color": "rgb(246, 246, 246)"
+     }
+    ],
+    "header": {
+     "h": 100
+    },
+    "hero": {
+     "top": 100,
+     "bottom": 682,
+     "height": 582,
+     "bg": "radial-gradient(at 0% 100%, rgb(41, 41, 41) 0%, rgb(229, 8, 18) 70%)",
+     "bgColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "variant": "hub",
+     "tone": "dark",
+     "cta": [
+      "Jetzt Demo-Termin buchen"
+     ],
+     "imgs": [
+      {
+       "src": "http://localhost:3072/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fdigital-marketing-1433427_1920.jpg&w=420&q=75",
+       "nw": 1782
+      }
+     ],
+     "img": {
+      "x": 20,
+      "y": 339,
+      "w": 351,
+      "h": 234,
+      "radius": "20px",
+      "maxWidth": "90%"
+     },
+     "ctaRect": {
+      "x": 10,
+      "y": 249,
+      "w": 311,
+      "h": 51,
+      "fontSize": "18px",
+      "bg": "rgb(229, 8, 18)"
+     },
+     "copy": {
+      "x": 10,
+      "y": 179,
+      "w": 370,
+      "h": 121,
+      "paddingLeft": "0px"
+     }
+    },
+    "main": {
+     "h": 2592
+    },
+    "docHeight": 4158,
+    "blocks": [
+     {
+      "block": "hero",
+      "top": 100,
+      "h": 582
+     },
+     {
+      "block": "cards",
+      "top": 682,
+      "h": 2010
+     }
+    ],
+    "screenshot": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hubs\\_context\\parity\\shots-hubs\\mobile-use-cases.png"
+   }
+  }
+ }
+}
