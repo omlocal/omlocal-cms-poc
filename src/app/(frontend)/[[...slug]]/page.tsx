@@ -123,6 +123,8 @@ export default async function Page({ params }: Params) {
             'features/reputation-management',
           ].includes(pageSlug)
         }
+        framedCards={pageSlug === 'services'}
+        textSection={pageSlug === 'services/implementierung'}
       />
       {isFormPage ? (
         <FormSection

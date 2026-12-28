@@ -176,7 +176,10 @@ function richTextSingleLink(b: PageBlock | undefined): { label: string; url: str
  *   des Hero-Bildes und wird verworfen.
  * Alles andere bleibt Einzelblock.
  */
-export function groupBlocks(input: PageBlock[]): Unit[] {
+export function groupBlocks(
+  input: PageBlock[],
+  opts: { textSection?: boolean } = {},
+): Unit[] {
   // Lokale Kopie: der Info-Box-Zweig ersetzt ggf. einen iconList-Block durch seinen Rest.
   const blocks = input.slice()
   const units: Unit[] = []
@@ -335,6 +338,36 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
           key: `priceTables-${keyOf(b, i)}`,
         })
         i = j
+        continue
+      }
+    }
+
+    // --- Textsektion: Ueberschrift (h2) + Absatz + Icon-Box-Liste (alle Items mit Text) ---
+    // Original /services/implementierung/ (Elementor-Container 64501c5): "Umfassender Support ..."
+    // steht in einer eigenen Sektion, 1030 px zentriert, Padding 140/140, Abstand 20.
+    if (opts.textSection && b.blockType === 'heading' && (b as { level?: string | null }).level === 'h2') {
+      const nrt = blocks[i + 1]
+      const ng = blocks[i + 2]
+      const gItems = ng?.blockType === 'iconBoxGrid'
+        ? ((ng as { items?: { text?: string | null }[] }).items ?? [])
+        : []
+      if (
+        nrt?.blockType === 'richText' &&
+        ng?.blockType === 'iconBoxGrid' &&
+        gItems.length >= 2 &&
+        gItems.every((it) => (it.text ?? '').trim() !== '') &&
+        // Kein Split-Inhalt: direkt davor/danach ein Bild und/oder ein weiterer Absatz ->
+        // gehoert zur Zickzack-Sektion, nicht in die schmale Textsektion.
+        blocks[i - 1]?.blockType !== 'image' &&
+        blocks[i + 3]?.blockType !== 'image' &&
+        blocks[i + 3]?.blockType !== 'richText'
+      ) {
+        units.push({
+          kind: 'textSection',
+          blocks: blocks.slice(i, i + 3),
+          key: `textsection-${keyOf(b, i)}`,
+        })
+        i += 3
         continue
       }
     }

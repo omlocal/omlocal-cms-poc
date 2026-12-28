@@ -422,6 +422,37 @@
   margin-bottom: 14.4px;
 }
 
+/* /services/implementierung/: das dunkle Band ist im Original eine Elementor-Icon-Box-Sektion
+   (f999f92 / 95e1b6f, orig-Mirror 1440 + 390): Padding 80/80, 20 px zwischen Titelblock und
+   Absatz, Absatz 20/30 mit 14.4 margin-bottom (auch als letztes Kind), Titel 32/38.4 - in
+   beiden Viewports gleich; kein Abstand zur Folgesektion. */
+:global(main[data-page-slug='services/implementierung']) .band {
+  margin-bottom: 0;
+}
+
+/* Merge-Aufloesung fix/servimpl: der Abstand Titelblock -> Absatz kommt hier bereits
+   ueber .bandInner (gap: 20px, fix/vision). Ein zusaetzliches margin-bottom: 20px am
+   .bandHead ergab 40 px und machte das dunkle Band 364 statt 344 px hoch. */
+:global(main[data-page-slug='services/implementierung']) .bandHead {
+  margin-bottom: 0;
+}
+
+:global(main[data-page-slug='services/implementierung']) .bandTitle {
+  font-size: 32px;
+  line-height: 38.4px;
+}
+
+:global(main[data-page-slug='services/implementierung']) .bandMuted .bandHead {
+  margin-bottom: 0;
+}
+
+:global(main[data-page-slug='services/implementierung']) .bandInner p,
+:global(main[data-page-slug='services/implementierung']) .bandInner p:last-child {
+  margin-bottom: 14.4px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
 @media (max-width: 767px) {
   /* Band mobil (Original 390): Icon 60x60 zentriert ueber dem Titel, Gap 13,
      Titel 32/38.4, Absatz 20/30 linksbuendig, Padding weiter 80/0. */

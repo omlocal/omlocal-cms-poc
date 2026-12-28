@@ -161,6 +161,14 @@
     height: 362px;
   }
 
+  /* Merge-Aufloesung fix/servimpl: der /services/-Hub hat im Original mobil
+     Karten 370x342 (orig-Mirror hub 390, Kartenraster 1.618 = 4x342 + 3x30 + 2x80).
+     Die 362 gelten weiter fuer /use-cases/ (Original 2.090 = 5x362 + 4x30 + 2x80),
+     /branchen/ und /features/; nur der Hub bekommt seine gemessene Kartenhoehe. */
+  :global(main[data-page-slug='services']) .branchen .card {
+    height: 342px;
+  }
+
   .cardBtn {
     font-size: 20px;
   }

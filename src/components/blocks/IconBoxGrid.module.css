@@ -221,12 +221,13 @@
   }
 }
 
-/* Branchen-Detailseiten: Vorteils-Hakenliste = Original-Elementor-Icon-Boxen
-   (omlocal.de/branchen/apotheken, orig-Mirror 1440 + 390 gemessen):
-   Abstand 20 px zwischen den Eintraegen, Icon 50x50, 15 px Abstand zum Text,
-   Titel 28/33.6 (--fs-h3) ohne eigenen Abstand, Text 20/30.
-   Bewusst nur fuer data-page-type="branchen" - andere Seitentypen sind nicht vermessen. */
-:global(main[data-page-type='branchen']) .checklist {
+/* Branchen-Detailseiten + /services/implementierung/ (orig-Mirror 1440 + 390):
+   Vorteils-Hakenliste = Original-Elementor-Icon-Boxen: Abstand 20 px zwischen den
+   Eintraegen, Icon 50x50 rot, 15 px Abstand zum Text, Titel 28/33.6 (--fs-h3) ohne
+   eigenen Abstand, Text 20/30. Bewusst nur fuer diese Seiten - andere Seitentypen
+   sind nicht vermessen. */
+:global(main[data-page-type='branchen']) .checklist,
+:global(main[data-page-slug='services/implementierung']) .checklist {
   gap: 20px;
 }
 
@@ -241,17 +242,20 @@
   }
 }
 
-:global(main[data-page-type='branchen']) .checkItem {
+:global(main[data-page-type='branchen']) .checkItem,
+:global(main[data-page-slug='services/implementierung']) .checkItem {
   grid-template-columns: 50px minmax(0, 1fr);
   gap: 15px;
 }
 
-:global(main[data-page-type='branchen']) .checkIcon {
+:global(main[data-page-type='branchen']) .checkIcon,
+:global(main[data-page-slug='services/implementierung']) .checkIcon {
   width: 50px;
   height: 50px;
 }
 
-:global(main[data-page-type='branchen']) .checkTitle {
+:global(main[data-page-type='branchen']) .checkTitle,
+:global(main[data-page-slug='services/implementierung']) .checkTitle {
   font-size: var(--fs-h3);
   line-height: 1.2;
   margin: 0;

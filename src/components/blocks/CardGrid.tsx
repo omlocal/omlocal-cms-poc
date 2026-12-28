@@ -19,12 +19,15 @@ export function CardGrid({
   cards,
   labelledBy,
   carousel = false,
+  framed = false,
   headingBlock,
   headingId,
 }: {
   cards: { image: ImageBlockT; button: ButtonBlockT }[]
   labelledBy?: string
   carousel?: boolean
+  /** Gerahmte Kacheln (453x342, Bild 280, 1-px-Rahmen, Titel linksbuendig) auch unter 7 Karten. */
+  framed?: boolean
   headingBlock?: HeadingBlockT | null
   headingId?: string
 }) {
@@ -86,6 +89,9 @@ export function CardGrid({
   // Sektion padding 80/10. fix/usecases hat dasselbe Ziel (>= 5 Karten) erreicht, indem
   // es die Schwelle ganz fallen liess; fix/integration behaelt die generelle Regel.
   // Live-Messung: _context/parity/orig-hubs-cards-1440.json.
+  // fix/servimpl ergaenzt die Prop `framed` (u. a. /services/ mit 4 Karten): die Optik ist
+  // hier ohnehin immer aktiv, die Prop bleibt als expliziter Schalter in der API.
+  void framed
   return (
     <section
       className={`${s.section} ${s.branchen}`}

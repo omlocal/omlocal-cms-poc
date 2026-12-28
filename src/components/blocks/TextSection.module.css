@@ -1,0 +1,50 @@
+/* Textsektion (Original /services/implementierung/, Elementor-Container 64501c5,
+   orig-Mirror 1440 + 390 gemessen): weisse Sektion, Inhalt 1030 px zentriert (mobil 370),
+   Padding 140 oben/unten, 20 px Abstand zwischen Ueberschrift, Absatz und Icon-Box-Liste. */
+.section {
+  width: 100%;
+  margin: 0;
+  padding: 140px 0;
+  background: var(--om-white);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: calc(1030px + 2 * var(--om-pad));
+  margin: 0 auto;
+  padding: 0 var(--om-pad);
+}
+
+.heading h2 {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  margin: 0;
+}
+
+/* Die enthaltenen Bloecke (Heading/RichText/IconBoxGrid) bringen eigene Seitenraender
+   (10 px Padding) und Abstaende (20 px Margin) mit: in dieser Sektion gibt es nur den
+   20-px-Flex-Abstand, Inhalt 1030 px (orig-Mirror 1440 + 390). */
+.heading {
+  margin: 0;
+}
+
+.heading > * {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.inner > * {
+  margin: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+.inner p {
+  margin: 0 0 14.4px;
+  color: var(--om-ink);
+  font-size: 20px;
+  line-height: 30px;
+}

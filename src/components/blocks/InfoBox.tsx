@@ -35,11 +35,12 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
   if (box.variant === 'band') {
     // Original: "Was ist …?"-Sektion ist dunkel (#292929, weisser Text, rotes Icon-Quadrat);
     // belegte Ausnahmen: /features/local-pages/ weiss mit dunklem Quadrat,
-    // /pricing/ "Warum OMlocal!?" hellgrau (#F6F6F6) mit schwarzem Kreis-Icon,
+    // /pricing/ "Warum OMlocal!?" und /services/implementierung/ "Schneller Erfolg" hellgrau
+    // (#F6F6F6) mit schwarzem Kreis-Icon;
     // /ueber-uns/ "Unsere Vision" weiss mit rotem Quadrat und dunklem Text (+ CTA).
     const light = /^Was sind Local Pages/i.test(title)
     const vision = /^Unsere Vision/i.test(title)
-    const muted = /^Warum OMlocal!\?*$/i.test(title)
+    const muted = /^Warum OMlocal!\?*$/i.test(title) || /^Schneller Erfolg/i.test(title)
     const pricing = !!box.checks?.length
     const ctaHref = box.cta?.url ? normalizeHref(box.cta.url) : ''
     return (
