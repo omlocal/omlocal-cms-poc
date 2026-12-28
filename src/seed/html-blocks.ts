@@ -717,7 +717,8 @@ function parseTestimonials(inner: string): any[] {
     out.push({
       blockType: 'testimonial',
       ...(heading ? { heading } : {}),
-      quote: quote.replace(/^[\u201c\u201e"]\s*/, '').replace(/[\u201c\u201d"]\s*$/, '').trim(),
+      // Anfuehrungszeichen bleiben erhalten (fix/titel): das Original liefert sie im Text
+      quote: quote.trim(),
       name: nm,
       ...(role ? { role: inlineText(role[1]) } : {}),
       ...(avatarUrl ? { avatarExternalUrl: avatarUrl } : {}),
