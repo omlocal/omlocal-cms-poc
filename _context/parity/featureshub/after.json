@@ -1,0 +1,571 @@
+{
+ "/features/@1440": {
+  "H": 2776,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 80,
+    "h": 2003
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1661,
+    342,
+    453
+   ]
+  ],
+  "foot": 693
+ },
+ "/features/local-pages/@1440": {
+  "H": 4949,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 80,
+    "h": 4176
+   }
+  ],
+  "cards": [],
+  "foot": 693
+ },
+ "/use-cases/@1440": {
+  "H": 2404,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 80,
+    "h": 1631
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ]
+  ],
+  "foot": 693
+ },
+ "/branchen/apotheken/@1440": {
+  "H": 8895,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 80,
+    "h": 8122
+   }
+  ],
+  "cards": [],
+  "foot": 693
+ },
+ "/branchen/@1440": {
+  "H": 3892,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 80,
+    "h": 3119
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    917,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1289,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1661,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1661,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1661,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2033,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2033,
+    342,
+    453
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2033,
+    342,
+    453
+   ]
+  ],
+  "foot": 693
+ },
+ "/features/@390": {
+  "H": 4834,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 100,
+    "h": 3316
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    762,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1134,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1506,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1878,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2250,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2622,
+    342,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2994,
+    342,
+    370
+   ]
+  ],
+  "foot": 1418
+ },
+ "/features/local-pages/@390": {
+  "H": 7426,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 100,
+    "h": 5908
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "IconBoxGrid_checkItem__34_Tx",
+    4353,
+    199,
+    370
+   ],
+   [
+    "LI",
+    "IconBoxGrid_checkItem__34_Tx",
+    4877,
+    199,
+    370
+   ]
+  ],
+  "foot": 1418
+ },
+ "/use-cases/@390": {
+  "H": 4190,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 100,
+    "h": 2672
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    762,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1154,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1546,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1938,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2330,
+    362,
+    370
+   ]
+  ],
+  "foot": 1418
+ },
+ "/branchen/apotheken/@390": {
+  "H": 13147,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 100,
+    "h": 11629
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "IconBoxGrid_checkItem__34_Tx",
+    9849,
+    252,
+    370
+   ],
+   [
+    "LI",
+    "IconBoxGrid_checkItem__34_Tx",
+    10121,
+    282,
+    370
+   ],
+   [
+    "LI",
+    "IconBoxGrid_checkItem__34_Tx",
+    10423,
+    279,
+    370
+   ]
+  ],
+  "foot": 1418
+ },
+ "/branchen/@390": {
+  "H": 8502,
+  "secs": [
+   {
+    "tag": "SCRIPT",
+    "cls": "",
+    "y": 0,
+    "h": 0
+   },
+   {
+    "tag": "DIV",
+    "cls": "blocks",
+    "y": 100,
+    "h": 6984
+   }
+  ],
+  "cards": [
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    762,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1154,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1546,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    1938,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2330,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    2722,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    3114,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    3506,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    3898,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    4290,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    4682,
+    362,
+    370
+   ],
+   [
+    "LI",
+    "CardGrid_card__zKsnL",
+    5074,
+    362,
+    370
+   ]
+  ],
+  "foot": 1418
+ }
+}

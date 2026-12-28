@@ -169,6 +169,14 @@
     height: 342px;
   }
 
+  /* fix/featureshub: /features/-Hub im Original mobil ebenfalls 370x342
+     (orig-Mirror features 390: Loop-Item 342 = 1+280+60+1, Raster-gap 30;
+     7 Karten x 20 px = die +140 px Ueberhoehe aus diff-v4). Nur der Hub (Slug),
+     Feature-Detailseiten haben kein Kartenraster. */
+  :global(main[data-page-type='features'][data-page-slug='features']) .branchen .card {
+    height: 342px;
+  }
+
   .cardBtn {
     font-size: 20px;
   }
