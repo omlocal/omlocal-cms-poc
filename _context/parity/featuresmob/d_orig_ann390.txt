@@ -1,0 +1,65 @@
+SH 8202
+y=   27 h=  45 w= 165 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=  190 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=0px pad=0px open=None | Announcements
+y=  448 h= 281 w= 351 x= 20 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Announcements
+y=  889 h=  50 w= 370 x= 10 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y=  969 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y=  969 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1109 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1124 h=  71 w= 130 x=228 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1250 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1250 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1564 h= 115 w= 370 x= 10 H2       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Was sind Announcements im lokalen Marketin
+y= 1699 h= 390 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Das Announcements-Feature ermöglicht es Di
+y= 2497 h= 128 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Warum sind Ankündigungen im lokalen Market
+y= 2645 h= 180 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Kunden erwarten aktuelle und relevante Inf
+y= 2924 h=  67 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Kunden auf dem Laufenden halten
+y= 2991 h= 150 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Ob es um Sonderaktionen, neue Produkte ode
+y= 3226 h=  34 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Lokale Relevanz schaffen
+y= 3260 h= 150 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Ankündigungen, die speziell auf den Stando
+y= 3495 h=  67 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Kundenzufriedenheit steigern
+y= 3562 h= 120 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Wenn Kunden wissen, dass sie aktuelle Info
+y= 2253 h= 223 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Announcement
+y= 3920 h= 295 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Announcement
+y= 4235 h=  96 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Vorteile von Announcements mit OMlocal!
+y= 4812 h=  96 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie OMlocal! Dein Announcement-Management 
+y= 4928 h= 240 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | OMlocal! bietet eine intuitive Plattform, 
+y= 5268 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Zentralisiertes Dashboard
+y= 5301 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Verwalte alle Ankündigungen von einem einz
+y= 5476 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Automatisierte Planung
+y= 5510 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Veröffentliche Ankündigungen automatisch z
+y= 5685 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Individuelle Anpassung
+y= 5718 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Passe jede Ankündigung an die lokalen Bedü
+y= 6245 h=  90 w= 296 x= 47 H2       fs=  25px/    30px fw=600 mt=0px mb=15px pad=0px open=None | Fazit: Informiere Deine Kunden effektiv mi
+y= 6886 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 7075 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Features
+y= 7120 h= 228 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 7120 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Local Listing Management
+y= 7153 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Store Finder
+y= 7186 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Pages
+y= 7219 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Ads
+y= 7252 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Reputation Management
+y= 7285 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Monitoring & Reporting
+y= 7318 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Announcements
+y= 7378 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Use cases
+y= 7423 h= 162 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 7423 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Filial-Marketing
+y= 7456 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Customer Service
+y= 7489 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | News- & Angebots­kommunikation
+y= 7522 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Brand Management
+y= 7555 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local Recruiting
+y= 7615 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Services
+y= 7660 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 7660 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Implementierung
+y= 7693 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Individuelle Anpassung
+y= 7726 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local SEO
+y= 7759 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local SEA
+y= 7869 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 7869 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Über uns
+y= 7902 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Pricing
+y= 7935 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Branchen
+y= 7968 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Kontakt
+y= 8048 h=  54 w= 395 x= -2 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert Impressum Datenschu
+y= 8048 h=  27 w= 184 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert
+y= 8048 h=  27 w=  89 x=219 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 8075 h=  27 w= 100 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz

@@ -1,0 +1,130 @@
+SH 9275
+y=   32 h=  36 w= 130 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=   32 h=  37 w= 185 x=195 BUTTON   fs=  16px/  normal fw=400 mt=0px mb=0px pad=0px open=None | Menu
+y=   17 h=  34 w= 115 x=-120 BUTTON   fs=  16px/  normal fw=400 mt=0px mb=0px pad=6px 9px open=None | 
+y=   70 h= 392 w= 332 x=-351 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=   70 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=   70 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  136 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  136 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  202 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  202 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  268 h=  66 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  268 h=  66 w= 332 x=-351 BUTTON   fs=  16px/    24px fw=600 mt=0px mb=0px pad=20px 5px open=None | 
+y=  334 h=  64 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  398 h=  64 w= 332 x=-351 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  182 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=20px pad=0px open=None | Store Finder
+y=  242 h= 120 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Führe Deine Kunden direkt zu Deinen Stando
+y=  483 h= 296 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Storefinder
+y=  911 h=  50 w= 370 x= 10 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y=  981 h= 403 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  981 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y=  991 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y=  981 h= 121 w= 175 x=200 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y=  991 h= 101 w= 155 x=210 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1122 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1132 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1137 h=  91 w= 150 x=213 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1147 h=  71 w= 130 x=223 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1263 h= 121 w= 175 x= 15 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1273 h= 101 w= 155 x= 25 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1263 h= 121 w= 175 x=200 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=10px open=None | 
+y= 1273 h= 101 w= 155 x=210 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1606 h=  36 w= 342 x= 24 H2       fs=  30px/    36px fw=600 mt=0px mb=0px pad=0px open=None | Was ist der Store Finder?
+y= 1666 h= 270 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=14px pad=0px open=None | Der Store Finder ist ein leistungsstarkes 
+y= 1950 h= 180 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Durch die Implementierung eines Store Find
+y= 2300 h=  74 w= 370 x= 10 H2       fs=  32px/  36.8px fw=600 mt=0px mb=0px pad=0px open=None | Herausforderungen ohne einen Store Finder
+y= 2389 h= 150 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | Ohne einen Store Finder müssen Kunden häuf
+y= 2559 h=1000 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Verpasste Chancen Kunden, die Schwierigkei
+y= 2559 h= 294 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Verpasste Chancen Kunden, die Schwierigkei
+y= 2630 h=  38 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Verpasste Chancen
+y= 2678 h= 150 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Kunden, die Schwierigkeiten haben, den näc
+y= 2873 h= 333 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Zeitaufwand für Kunden Ohne klare Navigati
+y= 2944 h=  77 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Zeitaufwand für Kunden
+y= 3031 h= 150 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Ohne klare Navigationshilfen oder Standort
+y= 3226 h= 333 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=24px open=None | Unzureichende Kundenbindung Unternehmen ve
+y= 3297 h=  77 w= 320 x= 35 H3       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Unzureichende Kundenbindung
+y= 3384 h= 150 w= 320 x= 35 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Unternehmen verpassen die Chance, durch ge
+y= 3664 h= 295 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Storefinder
+y= 5035 h= 327 w= 370 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Storefinder
+y= 4159 h=  74 w= 370 x= 10 H2       fs=  32px/  36.8px fw=600 mt=0px mb=0px pad=0px open=None | Vorteile des Store Finders mit OMlocal!
+y= 4247 h= 150 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | OMlocal! bietet einen integrierten Store F
+y= 4422 h= 245 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=True | Einfache Auffindbarkeit Deiner Filialen Ku
+y= 4425 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Einfache Auffindbarkeit Deiner Filialen
+y= 4677 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Mobile-Optimierung
+y= 4680 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Mobile-Optimierung
+y= 4735 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Erhöhte Kundenfrequenz
+y= 4738 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Erhöhte Kundenfrequenz
+y= 4793 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Verbesserung der SEO
+y= 4796 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Verbesserung der SEO
+y= 4851 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Wertvolle Dateninsights
+y= 4854 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Wertvolle Dateninsights
+y= 4909 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | Steigerung der Markenbindung
+y= 4912 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | Steigerung der Markenbindung
+y= 4967 h=  48 w= 370 x= 10 DETAILS  fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=False | IT-unabhängig
+y= 4970 h=  42 w= 364 x= 13 SUMMARY  fs=  18px/    18px fw=600 mt=0px mb=0px pad=12px 15px open=None | IT-unabhängig
+y= 5492 h=  96 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie funktioniert der Store Finder mit OMlo
+y= 5608 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=20px pad=0px open=None | OMlocal! stellt sicher, dass der Store Fin
+y= 5718 h= 595 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Automatische Standortsuche Basierend auf d
+y= 5718 h= 151 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Automatische Standortsuche Basierend auf d
+y= 5718 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Automatische Standortsuche
+y= 5749 h= 120 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Basierend auf der Geolocation der Kunden o
+y= 5895 h= 211 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Interaktive Karten Kunden können Kartenans
+y= 5895 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Interaktive Karten
+y= 5926 h= 180 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Kunden können Kartenansichten nutzen, um S
+y= 6132 h= 181 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Optimierte Benutzererfahrung Der Store Fin
+y= 6132 h=  27 w= 312 x= 68 H3       fs=  20px/    27px fw=600 mt=0px mb=4px pad=0px open=None | Optimierte Benutzererfahrung
+y= 6163 h= 150 w= 312 x= 68 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Der Store Finder ist einfach zu bedienen u
+y= 6485 h=  72 w= 370 x= 10 H2       fs=  30px/    36px fw=600 mt=0px mb=0px pad=0px open=None | Warum ist der Store Finder so wichtig?
+y= 6581 h= 270 w= 370 x= 10 P        fs=  18px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Mehr als 75 % der Kunden recherchieren onl
+y= 7248 h=  90 w= 296 x= 47 H2       fs=  25px/    30px fw=600 mt=0px mb=15px pad=0px open=None | Erhöhe die Sichtbarkeit Deiner Standorte m
+y= 7353 h= 270 w= 296 x= 47 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Nutze den OMlocal! Store Finder, um Deinen
+y= 7889 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 8083 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Features
+y= 8138 h= 231 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 8138 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Listing Management
+y= 8171 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Store Finder
+y= 8204 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Pages
+y= 8237 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Ads
+y= 8270 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Reputation Management
+y= 8303 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Monitoring & Reporting
+y= 8336 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Announcements
+y= 8399 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Use cases
+y= 8454 h= 165 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 8454 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Filial-Marketing
+y= 8487 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Customer Service
+y= 8520 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | News- & Angebotskommunikation
+y= 8553 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Brand Management
+y= 8586 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local Recruiting
+y= 8649 h=  39 w= 370 x= 10 P        fs=  25px/    39px fw=600 mt=0px mb=16px pad=0px open=None | Services
+y= 8704 h= 132 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 8704 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Implementierung
+y= 8737 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Individuelle Anpassung
+y= 8770 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local SEO
+y= 8803 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Local SEA
+y= 8921 h= 132 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 8921 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Über uns
+y= 8954 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Pricing
+y= 8987 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Branchen
+y= 9020 h=  33 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 3px open=None | Kontakt
+y= 9093 h=  54 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit ♥ im Pott fabriziert Impressum Datensc
+y= 9093 h=  27 w= 182 x= 10 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Mit ♥ im Pott fabriziert
+y= 9093 h=  27 w= 113 x=192 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 9120 h=  27 w= 125 x= 10 LI       fs=  18px/    27px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz
+y= 9167 h=  45 w= 172 x= 10 BUTTON   fs=  14px/    14px fw=600 mt=0px mb=0px pad=0px 16px open=None | Cookie Einstellungen
+y=  -59 h=  32 w=  32 x=318 BUTTON   fs=13.3333px/  normal fw=400 mt=0px mb=0px pad=0px open=None | 
+y=  -57 h=  43 w= 310 x= 40 H2       fs=  21px/ 26.25px fw=700 mt=0px mb=0px pad=0px 32px 16px open=None | Cookie-Einstellungen
+y=   11 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Wir benötigen Ihre Einwilligung, bevor Sie
+y=   50 h=  70 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Wir verwenden Cookies und andere Technolog
+y=  124 h=  53 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Personenbezogene Daten können verarbeitet 
+y=  180 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Weitere Informationen über die Verwendung 
+y=  219 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Es besteht keine Verpflichtung, in die Ver
+y=  258 h=  35 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Sie können Ihre Auswahl jederzeit unter Ei
+y=  258 h=  18 w=  73 x=259 BUTTON   fs=12.25px/  17.5px fw=400 mt=0px mb=0px pad=0px open=None | Einstellungen
+y=  297 h=  53 w= 310 x= 40 P        fs=12.25px/  17.5px fw=400 mt=0px mb=4px pad=0px open=None | Bitte beachten Sie, dass aufgrund individu
+y=  358 h= 153 w= 310 x= 40 P        fs=  11px/    15px fw=400 mt=8px mb=0px pad=8px 0px open=None | Einige Services verarbeiten personenbezoge
+y=  643 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Ich akzeptiere alle
+y=  696 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Einwilligung speichern
+y=  749 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Nur essenzielle Cookies akzeptieren
+y=  802 h=  45 w= 310 x= 40 BUTTON   fs=  14px/    21px fw=600 mt=0px mb=0px pad=12px 20px open=None | Individuelle Datenschutz-Präferenzen
+y=  879 h=  18 w=  66 x= 32 BUTTON   fs=12.25px/  17.5px fw=400 mt=0px mb=0px pad=0px open=None | Präferenzen

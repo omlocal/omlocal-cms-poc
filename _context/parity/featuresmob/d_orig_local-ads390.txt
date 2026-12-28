@@ -1,0 +1,66 @@
+SH 8390
+y=   27 h=  45 w= 165 x= 10 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y=  190 h=  40 w= 370 x= 10 H1       fs=  29px/    40px fw=600 mt=0px mb=0px pad=0px open=None | Local Ads
+y=  508 h= 281 w= 351 x= 20 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Software Local Ads
+y=  949 h=  50 w= 370 x= 10 H2       fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgreiches Local Marketing für über 100
+y= 1029 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1029 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1169 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1184 h=  71 w= 130 x=228 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1310 h= 101 w= 155 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1310 h= 101 w= 155 x=215 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Marketing Referenz
+y= 1624 h=  38 w= 370 x= 10 H2       fs=  32px/  38.4px fw=600 mt=0px mb=0px pad=0px open=None | Was sind Local Ads?
+y= 1682 h= 420 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Local Ads sind standortbasierte Werbeanzei
+y= 2454 h=  96 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Die Bedeutung von Local Ads für Multi-Loca
+y= 2570 h= 300 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Für Unternehmen mit mehreren Standorten is
+y= 2884 h=  30 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | Mit Local Ads kannst Du:
+y= 3014 h=  67 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Geografisch zielgerichtet werben
+y= 3081 h= 150 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Schalte Anzeigen für ein klar definiertes 
+y= 3316 h=  34 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Lokale Angebote bewerben
+y= 3350 h= 120 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Bewerbe lokale Aktionen und Events spezifi
+y= 3555 h=  67 w= 350 x= 20 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Mehr Kundenkontakt generieren
+y= 3622 h= 180 w= 350 x= 20 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Kunden können über klickbare Anzeigenerwei
+y= 2267 h= 167 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Ads
+y= 4040 h= 317 w= 350 x= 20 IMG      fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Local Ads
+y= 4377 h=  64 w= 350 x= 20 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Vorteile von Local Ads mit OMlocal!
+y= 4969 h=  64 w= 370 x= 10 H2       fs=  32px/    32px fw=600 mt=0px mb=0px pad=0px open=None | Wie OMlocal! Deine Local Ads optimiert
+y= 5053 h= 180 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=14.4px pad=0px open=None | OMlocal! ermöglicht es Dir, alle Deine lok
+y= 5332 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Zentrale Verwaltung
+y= 5366 h=  60 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Schalte und überwache alle Anzeigen für me
+y= 5511 h=  67 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Automatisierte Standortdaten
+y= 5578 h= 120 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Nutze Standorterweiterungen wie Wegbeschre
+y= 5783 h=  34 w= 370 x= 10 H3       fs=  28px/  33.6px fw=600 mt=0px mb=0px pad=0px open=None | Erfolgsmessung in Echtzeit
+y= 5816 h=  90 w= 370 x= 10 P        fs=  20px/    30px fw=400 mt=0px mb=0px pad=0px open=None | Verfolge die Leistung Deiner Kampagnen dur
+y= 6343 h=  90 w= 296 x= 47 H2       fs=  25px/    30px fw=600 mt=0px mb=15px pad=0px open=None | Fazit: Steigere Deinen lokalen Erfolg mit 
+y= 7074 h=  61 w= 222 x= 84 IMG      fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | OMlocal! Logo weiß
+y= 7263 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Features
+y= 7308 h= 228 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Local Listing Management Store Finder Loca
+y= 7308 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Local Listing Management
+y= 7341 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Store Finder
+y= 7374 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Pages
+y= 7407 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local Ads
+y= 7440 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Reputation Management
+y= 7473 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Monitoring & Reporting
+y= 7506 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Announcements
+y= 7566 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Use cases
+y= 7611 h= 162 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Filial-Marketing Customer Service News- & 
+y= 7611 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Filial-Marketing
+y= 7644 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Customer Service
+y= 7677 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | News- & Angebots­kommunikation
+y= 7710 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Brand Management
+y= 7743 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local Recruiting
+y= 7803 h=  25 w= 370 x= 10 P        fs=  25px/    25px fw=600 mt=0px mb=0px pad=0px open=None | Services
+y= 7848 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Implementierung Individuelle Anpassung Loc
+y= 7848 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Implementierung
+y= 7881 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Individuelle Anpassung
+y= 7914 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Local SEO
+y= 7947 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Local SEA
+y= 8057 h= 129 w= 370 x= 10 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Über uns Pricing Branchen Kontakt
+y= 8057 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px 0px 1.5px open=None | Über uns
+y= 8090 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Pricing
+y= 8123 h=  32 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px 0px 1.5px open=None | Branchen
+y= 8156 h=  30 w= 370 x= 10 LI       fs=  16px/    24px fw=400 mt=1.5px mb=0px pad=0px open=None | Kontakt
+y= 8236 h=  54 w= 395 x= -2 UL       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert Impressum Datenschu
+y= 8236 h=  27 w= 184 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Mit im Pott fabriziert
+y= 8236 h=  27 w=  89 x=219 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Impressum
+y= 8263 h=  27 w= 100 x= 10 LI       fs=  16px/    24px fw=400 mt=0px mb=0px pad=0px open=None | Datenschutz

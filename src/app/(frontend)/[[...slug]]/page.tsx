@@ -107,7 +107,13 @@ export default async function Page({ params }: Params) {
         dangerouslySetInnerHTML={{ __html: jsonLdScript(buildJsonLd(pathFromSlug(page.slug))) }}
       />
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
-      <Blocks blocks={pageBlocks} cardsCarousel={pageSlug === ''} />
+      <Blocks
+        blocks={pageBlocks}
+        cardsCarousel={pageSlug === ''}
+        // Original /features/reputation-management/: Akkordeon startet ohne vorbelegt offenen Eintrag
+        // (orig-jina 1440 + 390: alle Eintraege zu; die uebrigen Feature-Seiten oeffnen Eintrag 1).
+        accordionOpenFirst={pageSlug !== 'features/reputation-management'}
+      />
       {isFormPage ? (
         <FormSection
           variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'}
