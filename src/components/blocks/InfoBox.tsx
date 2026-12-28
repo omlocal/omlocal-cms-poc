@@ -1,5 +1,7 @@
 import s from './InfoBox.module.css'
+import { LinkOrA } from './LinkOrA'
 import { RichTextBlock } from './RichText'
+import { CalendarCheckIcon } from '@/components/layout/navIcons'
 import { iconFontClass } from './iconFont'
 import { looksLikeSvg, sanitizeSvg } from './svg'
 import type { InfoBoxT } from './types'
@@ -33,24 +35,29 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
   if (box.variant === 'band') {
     // Original: "Was ist …?"-Sektion ist dunkel (#292929, weisser Text, rotes Icon-Quadrat);
     // belegte Ausnahmen: /features/local-pages/ weiss mit dunklem Quadrat,
-    // /pricing/ "Warum OMlocal!?" hellgrau (#F6F6F6) mit schwarzem Kreis-Icon.
+    // /pricing/ "Warum OMlocal!?" hellgrau (#F6F6F6) mit schwarzem Kreis-Icon,
+    // /ueber-uns/ "Unsere Vision" weiss mit rotem Quadrat und dunklem Text (+ CTA).
     const light = /^Was sind Local Pages/i.test(title)
+    const vision = /^Unsere Vision/i.test(title)
     const muted = /^Warum OMlocal!\?*$/i.test(title)
     const pricing = !!box.checks?.length
+    const ctaHref = box.cta?.url ? normalizeHref(box.cta.url) : ''
     return (
       <section
         className={
           light
             ? `${s.band} ${s.bandLight}`
-            : muted
-              ? `${s.band} ${s.bandMuted}`
-              : pricing
-                ? `${s.band} ${s.bandPricing}`
-                : s.band
+            : vision
+              ? `${s.band} ${s.bandVision}`
+              : muted
+                ? `${s.band} ${s.bandMuted}`
+                : pricing
+                  ? `${s.band} ${s.bandPricing}`
+                  : s.band
         }
         data-block="infoBox"
         data-variant="band"
-        data-tone={light || muted ? 'light' : 'dark'}
+        data-tone={light || vision || muted ? 'light' : 'dark'}
         aria-labelledby={titleId}
       >
         <div className={s.bandInner}>
@@ -71,6 +78,16 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
             </h2>
           </div>
           {box.body ? <RichTextBlock block={box.body} bare /> : null}
+          {box.cta && ctaHref ? (
+            <div className={s.bandCta}>
+              <LinkOrA href={ctaHref} className={s.bandCtaBtn}>
+                {/^Jetzt Demo-Termin buchen$/i.test(box.cta.label ?? '') ? (
+                  <CalendarCheckIcon className={s.bandCtaIcon} />
+                ) : null}
+                {box.cta.label}
+              </LinkOrA>
+            </div>
+          ) : null}
           {pricing ? (
             <div className={s.bandChecks}>
               <ul className={s.checkList}>

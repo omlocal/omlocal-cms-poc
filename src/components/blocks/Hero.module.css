@@ -142,8 +142,44 @@
 .btnIcon {
   flex: 0 0 auto;
   width: 1em;
-  height: auto;
+  height: 1em;
   display: block;
+}
+
+/* /ueber-uns/ (Original 1440 + 390, Elementor 21e02e0/3f2a91d/d34f159):
+   Hero-Reihe hat 30 px Margin unten, Textspalte 288 px links eingerueckt (1440),
+   Button volle Breite (390), Bildspalte 20 px Gap. */
+:global(main[data-page-type='ueber-uns']) .inner {
+  margin-bottom: 30px;
+}
+
+@media (min-width: 768px) {
+  :global(main[data-page-type='ueber-uns']) .copy {
+    padding-left: 278px;
+  }
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-type='ueber-uns']) .hero {
+    padding: 80px 0;
+    min-height: 0;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .inner {
+    gap: 20px;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .copy {
+    padding: 10px 0;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .btn {
+    width: 100%;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .media {
+    padding: 0 5%;
+  }
 }
 
 .btn:hover,

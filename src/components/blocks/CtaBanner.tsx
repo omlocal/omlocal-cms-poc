@@ -15,10 +15,13 @@ export function CtaBanner({
   block,
   image,
   imageSide = 'right',
+  link,
 }: {
   block: CtaBannerBlockT
   image?: ImageBlockT
   imageSide?: 'left' | 'right'
+  /** Textlink in der Beschreibung (Original: <a> unter dem Absatz, rot). */
+  link?: { label: string; url: string }
 }) {
   const title = block.title?.trim()
   // Akzentfarbener Titelteil (Original: <span style="color: var(--e-global-color-accent)">).
@@ -55,7 +58,12 @@ export function CtaBanner({
               {titleContent}
             </h2>
           ) : null}
-          {lead ? <p className={s.text}>{lead}</p> : null}
+          {lead ? <p className={`${s.text}${link ? ` ${s.textLinkSpace}` : ''}`}>{lead}</p> : null}
+          {link && normalizeHref(link.url) ? (
+            <LinkOrA href={String(normalizeHref(link.url))} className={s.textLink}>
+              {link.label}
+            </LinkOrA>
+          ) : null}
           {bullets.length > 0 ? (
             <ul className={s.list}>
               {bullets.map((b, i) => (
