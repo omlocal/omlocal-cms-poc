@@ -54,7 +54,7 @@ export const Pages: CollectionConfig = {
       type: 'group',
       label: 'SEO',
       fields: [
-        { name: 'title', type: 'text', maxLength: 70 },
+        { name: 'title', type: 'text', maxLength: 80 },
         { name: 'description', type: 'textarea', maxLength: 200 },
         { name: 'ogImage', type: 'upload', relationTo: 'media' },
         { name: 'noindex', type: 'checkbox', defaultValue: false },

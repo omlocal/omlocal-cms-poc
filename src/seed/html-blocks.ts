@@ -702,7 +702,9 @@ function parseTestimonials(inner: string): any[] {
     const avatarUrl = av ? attr(av[0].slice(av[0].lastIndexOf('<img')), 'src') : ''
     out.push({
       blockType: 'testimonial',
-      quote: quote.replace(/^[\u201c\u201e"]\s*/, '').replace(/[\u201c\u201d"]\s*$/, '').trim(),
+      // Anführungszeichen bleiben erhalten: das Original liefert sie im Text
+      // (&#8220; … &#8221; bzw. „ … &#8221;), s. original-snapshot/html/home.html.
+      quote: quote.trim(),
       name: nm,
       ...(role ? { role: inlineText(role[1]) } : {}),
       ...(avatarUrl ? { avatarExternalUrl: avatarUrl } : {}),

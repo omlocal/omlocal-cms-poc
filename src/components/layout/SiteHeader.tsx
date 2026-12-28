@@ -160,7 +160,7 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
           onClick={() => setDrawerOpen((v) => !v)}
         >
           <span className={s.burgerIcon} aria-hidden="true" />
-          {drawerOpen ? 'Schließen' : 'Menü'}
+          {drawerOpen ? 'Schließen' : 'Menu'}
         </button>
       </div>
 
