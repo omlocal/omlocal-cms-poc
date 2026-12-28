@@ -9,7 +9,7 @@
 .rt p {
   font-size: var(--fs-body);
   font-weight: 400;
-  line-height: 1.55;
+  line-height: var(--lh-body);
   color: var(--om-ink);
   margin: 0 0 1em;
   white-space: pre-line;
@@ -22,7 +22,7 @@
 .rt ul,
 .rt ol {
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   margin: 0 0 1em 1.2em;
   padding: 0;
 }
@@ -40,8 +40,17 @@
   color: var(--om-accent-dark);
 }
 
+.rt h2 {
+  font-size: var(--fs-h2);
+  line-height: 1;
+  font-weight: 600;
+  color: var(--om-ink);
+  margin: 0 0 0.6em;
+}
+
 .rt h3 {
-  font-size: 24px;
+  font-size: var(--fs-h3);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   margin: 0 0 0.6em;
@@ -59,7 +68,7 @@
   padding: 0 0 0 20px;
   border-left: 3px solid var(--om-surface);
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   color: var(--om-ink);
 }
 

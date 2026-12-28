@@ -71,7 +71,15 @@ export const HeadingBlock: Block = {
       name: 'level',
       type: 'select',
       defaultValue: 'h2',
-      options: ['h1', 'h2', 'h3', 'h4'].map((v) => ({ label: v.toUpperCase(), value: v })),
+      options: [
+        { label: 'H1', value: 'h1' },
+        { label: 'H2 (Abschnitt, 32/32)', value: 'h2' },
+        { label: 'H2 Token 30 (Logo-Leiste, 30/30)', value: 'h2-30' },
+        { label: 'H3', value: 'h3' },
+        { label: 'H4', value: 'h4' },
+        { label: 'Kicker (20/20/600, rot, kein h*)', value: 'kicker' },
+        { label: 'Kicker ink (20/20/600, #292929, kein h*)', value: 'kicker-ink' },
+      ],
     },
   ],
 }

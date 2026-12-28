@@ -11,7 +11,8 @@
 }
 
 .heading {
-  font-size: var(--fs-section);
+  font-size: var(--fs-h2);
+  line-height: 1;
   font-weight: 600;
   color: var(--om-ink);
   margin: 0 0 20px;
@@ -19,7 +20,7 @@
 
 .intro {
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   color: var(--om-ink);
   margin: 0 0 20px;
   white-space: pre-line;
@@ -52,10 +53,16 @@
 }
 
 .itemTitle {
-  font-size: 20px;
+  font-size: var(--fs-iconbox-title);
+  line-height: 1.2;
   font-weight: 600;
   color: var(--om-ink);
   margin: 0;
+}
+
+/* Startseite (N6): 7 Feature-Kacheln, Titel 40/48 desktop, 25/30 mobil */
+:global(main[data-page-type='start']) .itemTitle {
+  font-size: var(--fs-iconbox-title-home);
 }
 
 /* Original-SVG aus iconSvg: Farbe ueber currentColor, Groesse ~36 px, dekorativ. */
@@ -87,7 +94,7 @@
 
 .text {
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   white-space: pre-line;
   color: var(--om-ink);
   margin: 0;
@@ -112,5 +119,9 @@
 @media (max-width: 767px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  :global(main[data-page-type='start']) .itemTitle {
+    font-size: 25px;
   }
 }

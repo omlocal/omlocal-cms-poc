@@ -45,7 +45,7 @@
 .placeholderText {
   margin: 0;
   font-size: var(--fs-body);
-  line-height: 1.55;
+  line-height: var(--lh-body);
   color: var(--om-ink);
   max-width: 70ch;
 }

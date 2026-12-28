@@ -201,7 +201,7 @@ export interface Page {
              * Optionaler Teilstring von "text", der farbig (Akzent-Rot) gerendert wird. Fuer zweifarbige Ueberschriften (z. B. "Alle Branchen" -> highlight "Branchen").
              */
             highlight?: string | null;
-            level?: ('h1' | 'h2' | 'h3' | 'h4') | null;
+            level?: ('h1' | 'h2' | 'h3' | 'h4' | 'h2-30' | 'kicker' | 'kicker-ink') | null;
             id?: string | null;
             blockName?: string | null;
             blockType: 'heading';
