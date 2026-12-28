@@ -382,6 +382,16 @@ function dropDuplicateHeroImages(blocks: any[]): number {
  */
 const LIGHT_HERO_SLUGS = new Set(['terminbuchen', 'impressum', 'datenschutz'])
 
+/**
+ * Uebersichtsseiten mit dem Elementor-Hero-Template 21e02e0 (Original: Container 60vh,
+ * padding 150/0, linke Spalte padding-left 20% der Zeile = 285px bei 1440, Bild in der
+ * rechten Spalte max-width 90%, radius 20px 0 0 20px, rechtsbuendig). Der POC-Hero
+ * (`page`) hatte padding-left 20% der *eigenen* Spalte (140px) und ein 100%-Bild ohne
+ * Radius -> Text 125px zu weit links, Bild 70px zu breit, Hero 16px zu hoch.
+ * Beleg: _context/parity/orig-hubs-1440.json (Live-DOM-Messung 2026-12-28).
+ */
+const HUB_HERO_SLUGS = new Set(['branchen', 'features', 'services', 'use-cases'])
+
 async function main() {
   const ist = JSON.parse(fs.readFileSync(IST_FILE, 'utf8')) as { pages: IstPage[] }
   const raw = JSON.parse(fs.readFileSync(RAW_FILE, 'utf8')) as RawPage[]
@@ -485,6 +495,8 @@ async function main() {
       // Expliziter Hero-Ton (fix/hero): nur die drei hellen Seiten bekommen variant 'light'
       const heroBlock = conv.blocks.find((b: any) => b?.blockType === 'hero')
       if (heroBlock && LIGHT_HERO_SLUGS.has(slug)) heroBlock.variant = 'light'
+      // Hub-Eigenheiten des Original-Hero-Templates 21e02e0 (fix/hubs)
+      if (heroBlock && HUB_HERO_SLUGS.has(slug)) heroBlock.variant = 'hub'
 
       // Bilder nach Media holen + Bloecke auf die Relation umstellen (Medien-Lane)
       const mediaRes = await mediaImporter.apply(conv.blocks)

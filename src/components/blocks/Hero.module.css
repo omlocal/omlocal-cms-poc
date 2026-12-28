@@ -13,7 +13,8 @@
 }
 
 /* Detailseiten mit Bild/Sub: roter Verlauf, 60 % (Kit-Wert) */
-.page {
+.page,
+.hub {
   background: var(--om-grad-hero-sub);
 }
 
@@ -35,10 +36,17 @@
 
 /* Ist (Elementor 3f2a91d/d34f159): zwei 50-%-Spalten, kein Gap, Copy vertikal zentriert.
    Gilt auch ohne Bild (Preis-Seiten): die Copy bleibt 50 % breit, nicht volle Breite. */
-.page .inner {
+.page .inner,
+.hub .inner {
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 0;
+}
+
+/* Hub (Elementor-Template 21e02e0): Zeile traegt margin-bottom 30px (Original 3f2a91d),
+   dadurch Hero-Hoehe 150+421+30+150 = 751 px bei 1440 (Live-Messung Original). */
+.hub .inner {
+  margin-bottom: 30px;
 }
 
 /* Startseite: etwas mehr Platz fuer den Text (1.1 : 0.9) */
@@ -52,9 +60,29 @@
   min-width: 0;
 }
 
-/* Ist: linke Spalte des Verlauf-Heros hat 20 % Innenabstand links (Elementor d34f159). */
+/* Ist: linke Spalte des Verlauf-Heros hat 20 % Innenabstand links (Elementor d34f159).
+   Prozent-Padding bezieht sich bei Elementor auf die ZEILE (1425 px -> 285 px), nicht auf
+   die eigene 705-px-Spalte. POCs Spalte ist 700 px breit und beginnt bei x=20:
+   285 - 20 = 265 px = 37,86 % von 700. */
 .page .copy {
   padding-left: 20%;
+}
+
+/* Hubs (Original-Hero 21e02e0): Text bei x=285, Bild 90 % rechtsbuendig mit linkem Radius. */
+.hub .copy {
+  padding-left: calc(40% - 15px);
+}
+
+.hub .media {
+  justify-content: flex-end;
+}
+
+.hub .imgSized {
+  max-width: 90%;
+}
+
+.hub .img {
+  border-radius: 20px 0 0 20px;
 }
 
 .h1,
@@ -167,13 +195,29 @@
   }
 
   .page .inner,
+  .hub .inner,
   .home.withImage .inner {
     grid-template-columns: minmax(0, 1fr);
     gap: 40px;
   }
 
-  .page .copy {
+  .page .copy,
+  .hub .copy {
     padding-left: 10px;
+  }
+
+  /* Hub ab Tablet (Original @1024): Bild zentriert, 90 % breit, Radius rundum 20px.
+     Original-Spalte ist volle Breite (390) -> 90 % = 351 px; POC-Inner hat 10px Seitenrand,
+     daher negativer Rand, damit der 90%-Wert dieselbe Breite ergibt. */
+  .hub .media {
+    justify-content: center;
+    margin-left: -10px;
+    margin-right: -10px;
+  }
+
+  .hub .img {
+    max-width: 90%;
+    border-radius: 20px;
   }
 
   .img {
@@ -199,7 +243,8 @@
     min-height: 0;
   }
 
-  .page .copy {
+  .page .copy,
+  .hub .copy {
     padding-left: 0;
   }
 
