@@ -37,8 +37,11 @@ async function main() {
       label: it.label,
       url: it.url,
       highlight: false,
+      // Original-Label des WP-Menues (z. B. "Store Finder", "News- & Angebotskommunikation",
+      // "Steuerberater", "Zahnärzte", "Use Case: Local Recruiting mit OMlocal!") - nicht das
+      // abweichende mega_label der Elementor-Mega-Panel-Templates.
       children: (it.children ?? []).map((c) => ({
-        label: c.mega_label || c.label,
+        label: c.label,
         url: c.url,
       })),
     }))

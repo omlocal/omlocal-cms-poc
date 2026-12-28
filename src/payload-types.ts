@@ -312,6 +312,7 @@ export interface Page {
             blockType: 'priceTable';
           }
         | {
+            heading?: string | null;
             quote: string;
             name: string;
             role?: string | null;
@@ -902,6 +903,7 @@ export interface PagesSelect<T extends boolean = true> {
         testimonial?:
           | T
           | {
+              heading?: T;
               quote?: T;
               name?: T;
               role?: T;

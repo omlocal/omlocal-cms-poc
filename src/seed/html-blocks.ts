@@ -512,7 +512,14 @@ function parseHeading(inner: string): { level: string; text: string; highlight?:
   }
 }
 
-function parseImage(inner: string): { url: string; alt: string; link?: string; width?: string; height?: string } | null {
+function parseImage(inner: string): {
+  url: string
+  alt: string
+  link?: string
+  width?: string
+  height?: string
+  caption?: string
+} | null {
   const m = inner.match(/<img\b[^>]*>/i)
   if (!m) return null
   const url = attr(m[0], 'src') || attr(m[0], 'data-src')
@@ -522,12 +529,17 @@ function parseImage(inner: string): { url: string; alt: string; link?: string; w
   const link = a ? attrIn(a[1], 'href') : ''
   const width = attr(m[0], 'width')
   const height = attr(m[0], 'height')
+  // Bildunterschrift (Elementor wp-caption: <figcaption class="widget-image-caption">).
+  // Ohne sie gehen z. B. "Thorsten Loth Geschäftsführer OMlocal!" (/kontakt/) verloren.
+  const cap = inner.match(/<figcaption\b[^>]*class="[^"]*(?:widget-image-caption|wp-caption-text)[^"]*"[^>]*>([\s\S]*?)<\/figcaption>/i)
+  const caption = cap ? inlineText(cap[1]) : ''
   return {
     url,
     alt: attr(m[0], 'alt'),
     ...(link ? { link } : {}),
     ...(width ? { width } : {}),
     ...(height ? { height } : {}),
+    ...(caption ? { caption } : {}),
   }
 }
 
@@ -691,6 +703,8 @@ function parseTestimonials(inner: string): any[] {
   const parts = inner.split(/class="premium-testimonial-container"/i).slice(1)
   const out: any[] = []
   for (const p of parts) {
+    const headingMsg = p.match(/class="premium-testimonial-heading"[^>]*>([\s\S]*?)<\/div>/i)
+    const heading = headingMsg ? inlineText(headingMsg[1]) : ''
     const name = p.match(/class="premium-testimonial-person-name"[^>]*>([\s\S]*?)<\/h[1-6]>/i)
     const role = p.match(/class="premium-testimonial-job"[^>]*>([\s\S]*?)<\/h[1-6]>/i)
     const text = p.match(/class="premium-testimonial-text-wrapper"[^>]*>([\s\S]*?)<\/div>\s*<\/div>/i)
@@ -702,6 +716,7 @@ function parseTestimonials(inner: string): any[] {
     const avatarUrl = av ? attr(av[0].slice(av[0].lastIndexOf('<img')), 'src') : ''
     out.push({
       blockType: 'testimonial',
+      ...(heading ? { heading } : {}),
       quote: quote.replace(/^[\u201c\u201e"]\s*/, '').replace(/[\u201c\u201d"]\s*$/, '').trim(),
       name: nm,
       ...(role ? { role: inlineText(role[1]) } : {}),
@@ -1018,8 +1033,15 @@ export function elementorHtmlToBlocks(
               },
             },
           })
+          // Bildunterschrift eines verlinkten Bildes (Lightbox) als eigener Textblock dahinter
+          if (img.caption) blocks.push({ blockType: 'richText', content: richText([img.caption]) })
         } else {
-          blocks.push({ blockType: 'image', externalUrl: img.url, alt: img.alt })
+          blocks.push({
+            blockType: 'image',
+            externalUrl: img.url,
+            alt: img.alt,
+            ...(img.caption ? { caption: img.caption } : {}),
+          })
         }
         break
       }

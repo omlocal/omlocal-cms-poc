@@ -246,6 +246,7 @@
   "features/local-pages": {
    "url": "https://omlocal.de/features/local-pages/",
    "h1": "Local Pages",
+   "subheading": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobiloptimierten Webseiten für jeden Standort – lokal und effizient.",
    "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Local-Pages_v1-1024x819.jpg",
    "heroImageAlt": "OMlocal! Software Local Pages",
    "h1Source": "messung(worker-*.jsonl, h1)",
@@ -256,6 +257,7 @@
   "features/monitoring-reporting": {
    "url": "https://omlocal.de/features/monitoring-reporting/",
    "h1": "Monitoring & Reporting",
+   "subheading": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasierte Entscheidungen, um Deine lokale Sichtbarkeit zu maximieren.",
    "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1-1024x819.jpg",
    "heroImageAlt": "OMlocal! Software Monitoring und Reporting",
    "h1Source": "messung(worker-*.jsonl, h1)",
@@ -296,6 +298,7 @@
   "ueber-uns": {
    "url": "https://omlocal.de/ueber-uns/",
    "h1": "OMlocal! | OMfire!",
+   "subheading": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen Thorsten Loth und Christoph Ehrke, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
    "heroImage": "https://omlocal.de/wp-content/uploads/omfire-omlocal-1024x477.jpg",
    "heroImageAlt": "OMfire! und OMlocal! Büro",
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
