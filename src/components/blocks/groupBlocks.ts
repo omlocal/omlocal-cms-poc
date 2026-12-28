@@ -49,6 +49,18 @@ function contentRunEnd(blocks: PageBlock[], start: number): number {
     ) {
       break
     }
+    // Info-Box-Karte (fix/p1rest) beginnt mit Label-Heading + Titel-Heading + Absatz:
+    // der Lauf endet davor, damit die Karte nicht in einer Split-Sektion verschwindet.
+    if (
+      j > start &&
+      t === 'heading' &&
+      (blocks[j] as { level?: string | null }).level === 'h2' &&
+      isInfoLabel((blocks[j] as { text?: string | null }).text) &&
+      blocks[j + 1]?.blockType === 'heading' &&
+      blocks[j + 2]?.blockType === 'richText'
+    ) {
+      break
+    }
     if (t === 'heading') hasHeading = true
     j++
   }
@@ -212,7 +224,9 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
       const nrt = blocks[i + 2]
       if (
         nh?.blockType === 'heading' &&
-        nh.level === 'h2' &&
+        // Titel unter dem Label ist auf Branchenseiten h3 (Label-Heuristik fix/kopf),
+        // auf Feature-/Service-Seiten h2 -> beide akzeptieren (Integration fix/p1rest).
+        (nh.level === 'h2' || nh.level === 'h3') &&
         nrt?.blockType === 'richText' &&
         (nh.text ?? '').trim()
       ) {

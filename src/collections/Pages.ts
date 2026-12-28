@@ -54,9 +54,9 @@ export const Pages: CollectionConfig = {
       type: 'group',
       label: 'SEO',
       fields: [
-        // Kein 70-Zeichen-Limit: Original-Titles bis 77 Zeichen (fix/hero-lead 120,
-        // fix/struktur 90, fix/recht/titel 80 -> hoechster Wert gewinnt).
-        { name: 'title', type: 'text', maxLength: 120 },
+        // Kein 70-Zeichen-Limit: Original-Titles bis 77 Zeichen. Branches setzten 80/90/120/200
+        // (fix/slides) -> hoechster Wert gewinnt: 200.
+        { name: 'title', type: 'text', maxLength: 200 },
         { name: 'description', type: 'textarea', maxLength: 200 },
         { name: 'ogImage', type: 'upload', relationTo: 'media' },
         { name: 'noindex', type: 'checkbox', defaultValue: false },
