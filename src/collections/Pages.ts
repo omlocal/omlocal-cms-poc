@@ -54,7 +54,9 @@ export const Pages: CollectionConfig = {
       type: 'group',
       label: 'SEO',
       fields: [
-        { name: 'title', type: 'text', maxLength: 70 },
+        // Kein 70-Zeichen-Limit: die Original-Titles sind bis 73 Zeichen lang und werden
+        // 1:1 gebraucht (Import schneidet nicht mehr, s. import-all.ts seoTitle).
+        { name: 'title', type: 'text', maxLength: 120 },
         { name: 'description', type: 'textarea', maxLength: 200 },
         { name: 'ogImage', type: 'upload', relationTo: 'media' },
         { name: 'noindex', type: 'checkbox', defaultValue: false },

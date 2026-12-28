@@ -66,6 +66,12 @@ type RawPage = {
 type HeroOverride = {
   url?: string
   h1: string
+  // Original-Lead des Theme-Builder-/Seiten-Heros (1:1 aus dem Original). Darf Inline-
+  // Markup enthalten (<b>/<br>), s. subheadingMarkup/subheadingHtml und Hero.tsx.
+  subheading?: string | null
+  subheadingHtml?: string | null
+  subheadingMarkup?: boolean
+  subheadingSource?: string
   heroImage?: string | null
   heroImageAlt?: string | null
   h1Source?: string
@@ -118,16 +124,29 @@ function rawImageUrls(html: string): Set<string> {
 
 /**
  * Theme-Builder-Hero ergaenzen: Original-H1 (data/parity-hero.json) an Position 0,
- * Subheading unbekannt (nicht in den Quellen -> leer), CTA aus den Screenshots belegt,
+ * Subheading aus dem Original (1:1, inkl. Inline-Markup), CTA aus den Screenshots belegt,
  * Hero-Bild als imageExternalUrl. Fehlt die Bild-URL sonst im Block-Output, kommt
  * direkt hinter dem hero ein image-Block (Renderer-kompatibel).
+ * Steht bereits ein hero-Block (Seiten-Hero aus dem Elementor-HTML, z. B. /kontakt/,
+ * /terminbuchen/), wird NUR der leere subheading ergaenzt - H1/CTA/Bild bleiben, wie
+ * die Konvertierung sie erzeugt hat.
  */
 function applyHeroOverride(
   blocks: any[],
   ov: HeroOverride | undefined,
-): { heroInserted: boolean; why?: string; heroImageAsImageBlock: boolean } {
+): { heroInserted: boolean; why?: string; heroImageAsImageBlock: boolean; subheading?: 'set' } {
   if (!ov) return { heroInserted: false, heroImageAsImageBlock: false }
-  if (blocks.some((b) => b?.blockType === 'hero')) {
+  const existing = blocks.find((b) => b?.blockType === 'hero')
+  if (existing) {
+    if (ov.subheading?.trim() && !existing.subheading?.trim()) {
+      existing.subheading = ov.subheading.trim()
+      return {
+        heroInserted: false,
+        why: 'hero-Block vorhanden, subheading ergaenzt',
+        heroImageAsImageBlock: false,
+        subheading: 'set',
+      }
+    }
     return { heroInserted: false, why: 'hero-Block bereits vorhanden', heroImageAsImageBlock: false }
   }
   const hero: any = {
@@ -136,6 +155,7 @@ function applyHeroOverride(
     ctas: [{ ...HERO_CTA }],
     variant: 'page',
   }
+  if (ov.subheading?.trim()) hero.subheading = ov.subheading.trim()
   if (ov.heroImage) {
     hero.imageExternalUrl = ov.heroImage
     if (ov.heroImageAlt) hero.imageAlt = ov.heroImageAlt
@@ -149,8 +169,16 @@ function applyHeroOverride(
   if (imgBlock) {
     blocks.splice(1, 0, { blockType: 'image', externalUrl: ov.heroImage, alt: ov.heroImageAlt || ov.h1 })
   }
-  return { heroInserted: true, heroImageAsImageBlock: imgBlock }
+  return { heroInserted: true, heroImageAsImageBlock: imgBlock, ...(hero.subheading ? { subheading: 'set' as const } : {}) }
 }
+
+/**
+ * Helle Seiten-Heroes (weisser Grund, dunkle Schrift): Ton kommt NUR aus `variant`
+ * (Hero.tsx). /terminbuchen/, /impressum/, /datenschutz/ haben im Original nur eine
+ * grosse Ueberschrift auf Weiss -> variant 'light'. /kontakt/ ist im Original ROT und
+ * bleibt 'page' (dunkel; ergibt sich mit dem Lead aus subheading von selbst).
+ */
+const LIGHT_HERO_SLUGS = new Set(['terminbuchen', 'impressum', 'datenschutz'])
 
 async function main() {
   const ist = JSON.parse(fs.readFileSync(IST_FILE, 'utf8')) as { pages: IstPage[] }
@@ -216,8 +244,12 @@ async function main() {
 
       const conv = elementorHtmlToBlocks(html, { slug, heroMediaId })
 
-      // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
+      // Theme-Builder-Hero (Original-H1 + Hero-Bild + Lead) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
+
+      // Expliziter Hero-Ton: nur die hellen Seiten bekommen variant 'light'
+      const heroBlock = conv.blocks.find((b: any) => b?.blockType === 'hero')
+      if (heroBlock && LIGHT_HERO_SLUGS.has(slug)) heroBlock.variant = 'light'
 
       // Bilder nach Media holen + Bloecke auf die Relation umstellen
       const mediaRes = await mediaImporter.apply(conv.blocks)
@@ -304,6 +336,9 @@ async function main() {
           ...(heroRes.why ? { why: heroRes.why } : {}),
           heading: conv.blocks[0]?.blockType === 'hero' ? conv.blocks[0].heading : null,
           heroImageAsImageBlock: heroRes.heroImageAsImageBlock,
+          subheading:
+            conv.blocks.find((b: any) => b?.blockType === 'hero')?.subheading ?? null,
+          subheadingFromParity: heroRes.subheading === 'set',
           override: heroOverrides[slug] || null,
         },
         logoStrip: logoStripBlocks.length
@@ -350,6 +385,7 @@ async function main() {
     coverage: {
       pagesWithHero: pagesReport.filter((p) => (p.blockStats.hero || 0) > 0).length,
       heroInsertedFromParity: pagesReport.filter((p) => p.hero?.inserted).length,
+      heroSubheadingFromParity: pagesReport.filter((p) => p.hero?.subheadingFromParity).length,
       pagesWithLogoStrip: pagesReport.filter((p) => Boolean(p.logoStrip)).length,
       logoStripBlocks: pagesReport.reduce((n, p) => n + (p.logoStrip?.blocks || 0), 0),
       logoStripLogos: pagesReport.reduce((n, p) => n + (p.logoStrip?.logos || 0), 0),

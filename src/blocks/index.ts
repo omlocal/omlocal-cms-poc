@@ -48,6 +48,7 @@ export const HeroBlock: Block = {
       options: [
         { label: 'Startseite (H1 48px, 65% Verlauf)', value: 'home' },
         { label: 'Unterseite (Verlauf 60%)', value: 'page' },
+        { label: 'Hell (weisser Grund, dunkle Schrift)', value: 'light' },
       ],
     },
   ],

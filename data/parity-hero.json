@@ -20,8 +20,10 @@
   },
   "heroCtaQuelle": "Screenshots der Messung (3 von 3 geprueften Seiten: /, /branchen/, /features/local-ads/, /branchen/banken-versicherungen/); wird im Import auf alle 25 ergaenzten hero-Bloecke gesetzt (import-all.ts HERO_CTA).",
   "subheading": null,
-  "subheadingHinweis": "Der Theme-Builder-Hero hat je Seite einen eigenen Erklaerungstext (z. B. /features/local-ads/: \"Nutze standortbasierte Anzeigen, ...\"). Dieser Text steht in keiner der Quellen (weder content.rendered noch ist-aufnahme.json) -> subheading bleibt leer statt erfunden.",
-  "nichtTeilDieserDatei": "/branchen/fachhandel, /branchen/fitnessstudios, /branchen/zahnaerzte: gemessen, dort ist der Original-H1 der USP-Claim (POC gibt ihn schon als H1 aus) -> kein neuer hero-Block."
+  "subheadingHinweis": "subheading steht je Seite in pages[slug].subheading: 23 Seiten aus hero-detail-luecken.json = 13 Branchen + 7 Features + ueber-uns (Theme-Builder-Hero 21e02e0 -> hero-Block per applyHeroOverride) + kontakt + terminbuchen (Seiten-Hero, hero-Block kommt aus dem Elementor-HTML -> applyHeroOverride ergaenzt nur den leeren subheading). Quelle: _context/parity/hero-detail-luecken.json (Original-DOM-Extraktion). Inline-Markup (<b>, <br>) steht 1:1 im Wert (subheadingMarkup=true, Original in subheadingHtml); Hero.tsx rendert es ueber die Whitelist in inlineMarkup.ts, alles andere bleibt React-Text. Seiten mit bestehendem hero-Block (kontakt, terminbuchen) bekommen nur den leeren subheading ergaenzt (import-all.ts applyHeroOverride).",
+  "nichtTeilDieserDatei": "/branchen/fachhandel, /branchen/fitnessstudios, /branchen/zahnaerzte: gemessen, dort ist der Original-H1 der USP-Claim (POC gibt ihn schon als H1 aus) -> kein neuer hero-Block.",
+  "subheadingQuelle": "_context/parity/hero-detail-luecken.json + hero-detail-luecken.md",
+  "seitenHeroOhneBild": "kontakt, terminbuchen: Original hat keinen Hero-Bild/CTA (Seiten-Hero, variant light fuer terminbuchen) -> heroImage null."
  },
  "pages": {
   "branchen": {
@@ -42,7 +44,9 @@
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "wp-pages-raw.json (cta__bg)",
    "has924": true,
-   "measured": false
+   "measured": false,
+   "subheading": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuertem Local SEO, individuellen Standortseiten und gezielter Werbung.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/automobilhandel": {
    "url": "https://omlocal.de/branchen/automobilhandel/",
@@ -52,7 +56,9 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Maximiere die Sichtbarkeit Deiner Autohäuser und ziehe mehr Kunden an mit gezieltem Local SEO, lokalen Anzeigen und standortspezifischen Webseiten.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/autowerkstaetten": {
    "url": "https://omlocal.de/branchen/autowerkstaetten/",
@@ -62,7 +68,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Erreiche Kunden in Deiner Region gezielt und optimiere Deine Online-Präsenz mit individuellen Webseiten, lokalen Anzeigen und einem effizienten Reputation Management.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/banken-versicherungen": {
    "url": "https://omlocal.de/branchen/banken-versicherungen/",
@@ -72,7 +80,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Erhöhe die Sichtbarkeit Deiner Filialen und Versicherungsagenturen mit lokal optimierten Webseiten und gezielten Anzeigen für jede Region.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/bildungseinrichtungen": {
    "url": "https://omlocal.de/branchen/bildungseinrichtungen/",
@@ -82,7 +92,9 @@
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "wp-pages-raw.json (cta__bg)",
    "has924": false,
-   "measured": false
+   "measured": false,
+   "subheading": "Sorge für mehr Sichtbarkeit und Vertrauen in Deiner Region mit gezielten Kampagnen und einer zentralen Verwaltung Deiner lokalen Marketingmaßnahmen.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/fashion-und-bekleidungshandel": {
    "url": "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
@@ -92,7 +104,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Maximiere die Sichtbarkeit Deiner Modegeschäfte mit gezielten Anzeigen, lokalen Webseiten und effektiver SEO – für mehr Kunden und höhere Umsätze.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/gastronomie": {
    "url": "https://omlocal.de/branchen/gastronomie/",
@@ -102,7 +116,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Steigere die Sichtbarkeit Deiner Gastronomiebetriebe in lokalen Suchergebnissen und sorge für volle Tische mit gezielten Marketingkampagnen.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/gesundheitsservices": {
    "url": "https://omlocal.de/branchen/gesundheitsservices/",
@@ -112,7 +128,9 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Sorge dafür, dass Deine Praxen und Kliniken in der Region gefunden werden – mit optimierten Local Pages und gezielten Anzeigen für mehr Patientenbindung.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/hotels": {
    "url": "https://omlocal.de/branchen/hotels/",
@@ -122,7 +140,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Sorge dafür, dass Deine Hotels regional sichtbar werden – mit professionell optimierten Local Pages und gezielten Anzeigen, die mehr Buchungen fördern und die Zufriedenheit Deiner Gäste nachhaltig steigern.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/lebensmitteleinzelhandel": {
    "url": "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
@@ -132,7 +152,9 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Locke mehr Kunden in Deine Märkte mit optimierten Local Pages, gezielten Anzeigen und einer zentralen Verwaltung aller Standorte.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/post-und-lieferdienste": {
    "url": "https://omlocal.de/branchen/post-und-lieferdienste/",
@@ -142,7 +164,9 @@
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "wp-pages-raw.json (cta__bg)",
    "has924": true,
-   "measured": false
+   "measured": false,
+   "subheading": "Steigere die Reichweite Deiner Standorte mit lokal optimierten Anzeigen, verbesserten Local Pages und zentral verwaltetem Reputation Management.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/spa-und-beauty-services": {
    "url": "https://omlocal.de/branchen/spa-und-beauty-services/",
@@ -152,7 +176,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Maximiere die Reichweite Deiner Spa- und Beauty-Studios durch standortbasierte Anzeigen, individuelle Webseiten und eine zentrale Verwaltung aller Standorte.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "branchen/steuerberater": {
    "url": "https://omlocal.de/branchen/steuerberater/",
@@ -162,7 +188,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Steigere die Reichweite Deiner Kanzleien durch standortbasierte Marketingstrategien, gezielte Werbekampagnen und einheitlich gepflegte Online-Präsenz.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features": {
    "url": "https://omlocal.de/features/",
@@ -182,7 +210,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Informiere Deine Kunden gezielt über Angebote, Events und Änderungen – zentral verwaltet und lokal angepasst.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/local-ads": {
    "url": "https://omlocal.de/features/local-ads/",
@@ -192,7 +222,9 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreichen – mehr Traffic, mehr Conversions, effizienter Einsatz Deines Budgets.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/local-listing-management": {
    "url": "https://omlocal.de/features/local-listing-management/",
@@ -202,7 +234,9 @@
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "wp-pages-raw.json (cta__bg)",
    "has924": true,
-   "measured": false
+   "measured": false,
+   "subheading": "Pflege und aktualisiere Deine Standortdaten zentral auf allen wichtigen Plattformen – für mehr Kunden, bessere lokale SEO und konsistente Online-Präsenz.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/local-pages": {
    "url": "https://omlocal.de/features/local-pages/",
@@ -212,7 +246,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobiloptimierten Webseiten für jeden Standort – lokal und effizient.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/monitoring-reporting": {
    "url": "https://omlocal.de/features/monitoring-reporting/",
@@ -222,7 +258,9 @@
    "h1Source": "messung(worker-*.jsonl, h1)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasierte Entscheidungen, um Deine lokale Sichtbarkeit zu maximieren.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/reputation-management": {
    "url": "https://omlocal.de/features/reputation-management/",
@@ -232,7 +270,9 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
-   "measured": true
+   "measured": true,
+   "subheading": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertrauen Deiner Kunden – für eine starke Online-Reputation an jedem Standort.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "features/storefinder": {
    "url": "https://omlocal.de/features/storefinder/",
@@ -242,7 +282,9 @@
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "wp-pages-raw.json (cta__bg)",
    "has924": true,
-   "measured": false
+   "measured": false,
+   "subheading": "Führe Deine Kunden direkt zu Deinen Standorten – schnell, einfach und mobil-optimiert. Steigere die Besucherzahlen und verbessere das Einkaufserlebnis.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   },
   "services": {
    "url": "https://omlocal.de/services/",
@@ -262,7 +304,11 @@
    "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": false,
-   "measured": true
+   "measured": true,
+   "subheading": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen <b>Thorsten Loth</b> und <b>Christoph Ehrke</b>, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
+   "subheadingMarkup": true,
+   "subheadingHtml": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen <b>Thorsten Loth</b> und <b>Christoph Ehrke</b>, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM) (subheadingHtml, Inline-Markup <b> erhalten)"
   },
   "use-cases": {
    "url": "https://omlocal.de/use-cases/",
@@ -273,6 +319,22 @@
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": false,
    "measured": true
+  },
+  "kontakt": {
+   "url": "https://omlocal.de/kontakt/",
+   "h1": "Kontakt",
+   "heroImage": null,
+   "heroImageAlt": null,
+   "subheading": "Lass uns wissen, wie wir Dir helfen können. Gemeinsam erarbeiten wir die perfekte Lösung für Dein Multi-Location-Unternehmen.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
+  },
+  "terminbuchen": {
+   "url": "https://omlocal.de/terminbuchen/",
+   "h1": "Demo-Termin buchen",
+   "heroImage": null,
+   "heroImageAlt": null,
+   "subheading": "Damit wir Dir die bestmögliche Lösung anbieten können, teile uns bitte die Anzahl Deiner Filialen mit.",
+   "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
   }
  },
  "skipped": [
