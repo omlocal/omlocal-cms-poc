@@ -1,0 +1,922 @@
+{
+ "/features/local-listing-management/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   419,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was ist Local Listing Management?"
+  ],
+  [
+   1638,
+   707,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Die Herausforderungen inkonsistenter Onl"
+  ],
+  [
+   2345,
+   669,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile von Local Listing Management mi"
+  ],
+  [
+   3014,
+   687,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie funktioniert Local Listing Managemen"
+  ],
+  [
+   3701,
+   344,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Warum ist Local Listing Management so wi"
+  ],
+  [
+   4046,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Nutze OMlocal! für Dein Local Listing Ma"
+  ]
+ ],
+ "/features/storefinder/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   419,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was ist der Store Finder?"
+  ],
+  [
+   1638,
+   707,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Herausforderungen ohne einen Store Finde"
+  ],
+  [
+   2345,
+   798,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile des Store Finders mit OMlocal!"
+  ],
+  [
+   3143,
+   717,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie funktioniert der Store Finder mit OM"
+  ],
+  [
+   3860,
+   344,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Warum ist der Store Finder so wichtig?"
+  ],
+  [
+   4205,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Erhöhe die Sichtbarkeit Deiner Standorte"
+  ]
+ ],
+ "/features/local-pages/": [
+  [
+   919,
+   318,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1237,
+   274,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Was sind Local Pages?"
+  ],
+  [
+   1511,
+   856,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Warum sind Local Pages wichtig für Dein "
+  ],
+  [
+   2368,
+   1029,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Die Vorteile von Local Pages mit OMlocal"
+  ],
+  [
+   3397,
+   496,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie OMlocal! Deine Local Pages optimiert"
+  ],
+  [
+   3893,
+   398,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Fazit: Verbessere die Sichtbarkeit Deine"
+  ]
+ ],
+ "/features/local-ads/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   374,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was sind Local Ads?"
+  ],
+  [
+   1594,
+   874,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Die Bedeutung von Local Ads für Multi-Lo"
+  ],
+  [
+   2467,
+   632,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile von Local Ads mit OMlocal!"
+  ],
+  [
+   3099,
+   717,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie OMlocal! Deine Local Ads optimiert"
+  ],
+  [
+   3816,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Fazit: Steigere Deinen lokalen Erfolg mi"
+  ]
+ ],
+ "/features/reputation-management/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   374,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was ist Reputation Management?"
+  ],
+  [
+   1594,
+   548,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Warum ist Reputation Management wichtig "
+  ],
+  [
+   2142,
+   595,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile von Reputation Management mit O"
+  ],
+  [
+   2737,
+   747,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie OMlocal! Dein Reputation Management "
+  ],
+  [
+   3484,
+   344,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Warum aktives Reputation Management so w"
+  ],
+  [
+   3828,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Fazit: Baue eine starke Online-Reputatio"
+  ]
+ ],
+ "/features/monitoring-reporting/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   374,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was ist Monitoring & Reporting im lokale"
+  ],
+  [
+   1594,
+   806,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Warum ist Monitoring & Reporting für lok"
+  ],
+  [
+   2399,
+   754,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile von Monitoring & Reporting mit "
+  ],
+  [
+   3153,
+   653,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie OMlocal! Dein lokales Marketing opti"
+  ],
+  [
+   3806,
+   374,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Warum ist Monitoring & Reporting im loka"
+  ],
+  [
+   4180,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Fazit: Setze auf datenbasierte Entscheid"
+  ]
+ ],
+ "/features/announcements/": [
+  [
+   919,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1219,
+   344,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Was sind Announcements im lokalen Market"
+  ],
+  [
+   1564,
+   769,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Warum sind Ankündigungen im lokalen Mark"
+  ],
+  [
+   2333,
+   598,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Vorteile von Announcements mit OMlocal!"
+  ],
+  [
+   2931,
+   687,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Wie OMlocal! Dein Announcement-Managemen"
+  ],
+  [
+   3618,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Fazit: Informiere Deine Kunden effektiv "
+  ]
+ ],
+ "/services/implementierung/": [
+  [
+   80,
+   869,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "OMlocal! – Reibungslose Implementierung "
+  ],
+  [
+   949,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1249,
+   344,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Effiziente Implementierung, maßgeschneid"
+  ],
+  [
+   1594,
+   912,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Datenvorbereitung und -integration durch"
+  ],
+  [
+   2505,
+   577,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Reibungslose Integration für maximale Ef"
+  ],
+  [
+   3082,
+   634,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Umfassender Support – Dein Erfolg ist un"
+  ],
+  [
+   3716,
+   314,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Schneller Erfolg – Ergebnisse ab dem ers"
+  ],
+  [
+   4030,
+   750,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Demo und Implementierungsberatung – Dein"
+  ]
+ ],
+ "/services/individuelle-anpassung/": [
+  [
+   80,
+   997,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "OMlocal! – Maßgeschneiderte Workflows un"
+  ],
+  [
+   1077,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1377,
+   374,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Deine Anforderungen, Deine Lösung"
+  ],
+  [
+   1751,
+   847,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Warum Customizing bei OMlocal!?"
+  ],
+  [
+   2598,
+   806,
+   "rgb(246, 246, 246)",
+   false,
+   true,
+   "Vorteile der individuellen Anpassung mit"
+  ],
+  [
+   3405,
+   886,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Der Customizing-Prozess mit OMlocal!"
+  ],
+  [
+   4291,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte mit Deiner individuellen Lösung –"
+  ]
+ ],
+ "/services/local-seo/": [
+  [
+   80,
+   752,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Local SEO – Mehr lokale Sichtbarkeit mit"
+  ],
+  [
+   832,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1132,
+   344,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Warum ist Local SEO für Multi-Location-U"
+  ],
+  [
+   1476,
+   742,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Vorteile der Local SEO-Dienstleistungen "
+  ],
+  [
+   2219,
+   896,
+   "rgb(246, 246, 246)",
+   false,
+   true,
+   "Unser SEO-Prozess – So arbeiten wir"
+  ],
+  [
+   3115,
+   374,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Ganzheitliche Lösung: OMlocal! und OMfir"
+  ],
+  [
+   3490,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte jetzt mit OMfire! – Buche eine Be"
+  ]
+ ],
+ "/services/local-sea/": [
+  [
+   80,
+   808,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Local SEA – Effektive Werbung für lokale"
+  ],
+  [
+   888,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1188,
+   420,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Unterschied zwischen OMlocal! Local Ads "
+  ],
+  [
+   1608,
+   662,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Vorteile der Local SEA-Dienstleistungen "
+  ],
+  [
+   2270,
+   795,
+   "rgb(246, 246, 246)",
+   false,
+   true,
+   "Unser Local SEA-Prozess – Schritt für Sc"
+  ],
+  [
+   3065,
+   344,
+   "rgba(0, 0, 0, 0)",
+   true,
+   true,
+   "Ganzheitliche Lösung: OMlocal! und OMfir"
+  ],
+  [
+   3409,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte jetzt mit OMfire! – Buche eine Be"
+  ]
+ ],
+ "/use-cases/filial-marketing/": [
+  [
+   80,
+   831,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Use Case: Filial-Marketing mit OMlocal!"
+  ],
+  [
+   911,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1211,
+   767,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Herausforderungen für Unternehmen mit vi"
+  ],
+  [
+   1978,
+   601,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Wie OMlocal! das Filial-Marketing für gr"
+  ],
+  [
+   2580,
+   798,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Vorteile des Filial-Marketings mit OMloc"
+  ],
+  [
+   3378,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte jetzt Dein Filial-Marketing mit O"
+  ]
+ ],
+ "/use-cases/customer-service/": [
+  [
+   80,
+   841,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Use Case: Customer Service mit OMlocal!"
+  ],
+  [
+   921,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1221,
+   829,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Herausforderungen im Customer Service fü"
+  ],
+  [
+   2051,
+   743,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Wie OMlocal! den Customer Service verbes"
+  ],
+  [
+   2793,
+   683,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Vorteile des Customer Service mit OMloca"
+  ],
+  [
+   3476,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte jetzt mit OMlocal! – Optimiere De"
+  ]
+ ],
+ "/use-cases/brand-management/": [
+  [
+   80,
+   782,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Use Case: Brand Management mit OMlocal!"
+  ],
+  [
+   862,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1162,
+   829,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Herausforderungen im Brand Management fü"
+  ],
+  [
+   1991,
+   797,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   "Wie OMlocal! Dein Brand Management unter"
+  ],
+  [
+   2788,
+   653,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Vorteile des Brand Managements mit OMloc"
+  ],
+  [
+   3441,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Starte jetzt Dein zentrales Brand Manage"
+  ]
+ ],
+ "/branchen/zahnaerzte/": [
+  [
+   905,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1205,
+   356,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Warum lokales Online-Marketing für Zahna"
+  ],
+  [
+   1561,
+   521,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Wie OMlocal! Deine Zahnarztpraxis unters"
+  ],
+  [
+   2083,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   2763,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   3443,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   4123,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   4803,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   5483,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   6163,
+   680,
+   "rgb(246, 246, 246)",
+   false,
+   false,
+   ""
+  ],
+  [
+   6843,
+   653,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Vorteile von OMlocal! für Zahnarztpraxen"
+  ],
+  [
+   7496,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Lass Dein Praxisnetzwerk wachsen - Entde"
+  ]
+ ],
+ "/pricing/": [
+  [
+   80,
+   1017,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "OMlocal! – Flexible Preisgestaltung, die"
+  ],
+  [
+   1097,
+   300,
+   "rgba(0, 0, 0, 0)",
+   false,
+   false,
+   "Erfolgreiches Local Marketing für über 1"
+  ],
+  [
+   1397,
+   587,
+   "rgb(41, 41, 41)",
+   false,
+   true,
+   "Individuelle Lösungen für Dein Unternehm"
+  ],
+  [
+   1983,
+   872,
+   "rgba(0, 0, 0, 0)",
+   false,
+   true,
+   "Dein Budget im Blick – Optimierung ohne "
+  ],
+  [
+   2855,
+   314,
+   "rgb(246, 246, 246)",
+   true,
+   true,
+   "Warum OMlocal!?"
+  ],
+  [
+   3169,
+   720,
+   "rgb(102, 102, 102)",
+   false,
+   false,
+   "Nutze OMlocal! – Deine Demo-Session wart"
+  ]
+ ]
+}

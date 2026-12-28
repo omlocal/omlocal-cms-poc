@@ -120,6 +120,7 @@ export function SplitSection({
       data-block="split"
       data-feature={feature ? 'true' : 'false'}
       data-media-side={image ? imageSide : 'none'}
+      data-has-accordion={blocks.some((b) => b.blockType === 'accordion') ? 'true' : undefined}
     >
       <div className={s.inner}>
         {image && imageSide === 'left' ? media : null}

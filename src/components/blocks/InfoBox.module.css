@@ -473,3 +473,9 @@
     font-size: 18px;
   }
 }
+
+/* fix/akkordeonzone: /services/local-sea/ "Ganzheitliche Loesung" (Ausrufezeichen-Band) liegt im
+   Original auf WEISS (live omlocal.de + orig-jina, Pixel x=3/300/1400 = #FFFFFF), sonst wie bandMuted. */
+:global(main[data-page-slug='services/local-sea']) .bandMuted {
+  background: var(--om-white);
+}

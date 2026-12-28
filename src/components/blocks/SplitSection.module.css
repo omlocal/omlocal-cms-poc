@@ -520,3 +520,133 @@
     order: 2;
   }
 }
+
+/* --- Akkordeon-Zone der Feature-/Service-Detailseiten (fix/akkordeonzone) ----------------
+   Beleg: live omlocal.de 1440/390 (Playwright, _context/parity/akkordeonzone/live-acc.json)
+   + Elementor-CSS: Sektion Padding 60/60 (Spalten-Padding 10), Spalten 40/60 bzw. 60/40
+   (Bild 568, Text 852; Gutter 25 px, kein Spalten-Gap), Bild 543 breit, Inhaltsbloecke
+   mit 20 px Abstand, H2 32/32, Text-Widget mit 14 px Nachlauf.
+   Mobil: Bildspalte steht UEBER dem Text (beide Faelle), Spalten 10 px Padding,
+   kein zusaetzliches 60-px-Innenpadding.
+   Nur features/* und services/local-seo|local-sea|individuelle-anpassung, nur die Split-
+   Sektion mit Akkordeon; /services/implementierung/, /use-cases/*, /branchen/* bleiben unberuehrt. */
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'],
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'],
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] {
+  padding: 60px 0;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .inner,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .inner,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .inner {
+  grid-template-columns: 60% 40%;
+  gap: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='left'] .inner,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='left'] .inner,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='left'] .inner {
+  grid-template-columns: 40% 60%;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='right'] .content,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='right'] .content,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='right'] .content,
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='left'] .media,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='left'] .media,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='left'] .media {
+  padding: 10px 25px 10px 0;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='left'] .content,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='left'] .content,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='left'] .content,
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='right'] .media,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='right'] .media,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='right'] .media {
+  padding: 10px 0 10px 25px;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content > [data-block],
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content > [data-block],
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content > [data-block],
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content [data-block='heading'],
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content [data-block='heading'],
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content [data-block='heading'] {
+  margin: 0;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content h2,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content h2,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content h2 {
+  line-height: 1;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content [data-block='richText'],
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content [data-block='richText'],
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content [data-block='richText'] {
+  padding-bottom: 14px;
+}
+
+:global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content [data-block='richText'] p:last-child,
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content [data-block='richText'] p:last-child,
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content [data-block='richText'] p:last-child {
+  margin-bottom: 0;
+}
+
+/* Button-Widget nach dem Akkordeon (services/local-seo|sea): Original-Widget 80 px
+   (20 px Abstand davor ueber den Flex-Gap; 60 px Button + 20 px Nachlauf, live 1440). */
+:global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content [data-block='button'],
+:global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content [data-block='button'] {
+  margin: 0 0 20px;
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'],
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'],
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] {
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .inner,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .inner,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .inner,
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'][data-media-side='left'] .inner,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'][data-media-side='left'] .inner,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'][data-media-side='left'] .inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding: 0 10px;
+  }
+
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .inner > .content,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .inner > .content,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .inner > .content,
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .inner > .media,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .inner > .media,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .inner > .media {
+    padding: 10px;
+  }
+
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .media,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .media,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .media {
+    order: 1;
+  }
+
+  :global(main[data-page-slug^='features/']) .split[data-has-accordion='true'] .content,
+  :global(main[data-page-slug^='services/local-se']) .split[data-has-accordion='true'] .content,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .split[data-has-accordion='true'] .content {
+    order: 2;
+  }
+}

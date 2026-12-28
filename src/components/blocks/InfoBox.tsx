@@ -40,7 +40,12 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
     // /ueber-uns/ "Unsere Vision" weiss mit rotem Quadrat und dunklem Text (+ CTA).
     const light = /^Was sind Local Pages/i.test(title)
     const vision = /^Unsere Vision/i.test(title)
-    const muted = /^Warum OMlocal!\?*$/i.test(title) || /^Schneller Erfolg/i.test(title)
+    // fix/akkordeonzone: im Original sind ALLE Baender mit Ausrufezeichen-Icon (fa-exclamation,
+    // viewBox 0 0 192 512) hellgrau mit schwarzem Kreis - live omlocal.de: features/*
+    // "Warum ist ... so wichtig?", services/local-seo "Ganzheitliche Loesung", /pricing/,
+    // /services/implementierung/ (local-sea: weiss, s. CSS). Datenregel statt Titelliste.
+    const exclamation = /viewBox="0 0 192 512"|exclamation/i.test(`${iconSvg ?? ''} ${box.icon?.icon ?? ''}`)
+    const muted = exclamation || /^Warum OMlocal!\?*$/i.test(title) || /^Schneller Erfolg/i.test(title)
     const pricing = !!box.checks?.length
     const ctaHref = box.cta?.url ? normalizeHref(box.cta.url) : ''
     return (
