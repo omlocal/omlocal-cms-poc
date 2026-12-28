@@ -63,6 +63,12 @@ export function IconBoxGrid({
   const isChecklist = items.length >= 2 && checkCount >= Math.ceil(items.length * 0.6)
   // Einzelne Icon-Box ohne Text (z. B. "Was sind Local Ads?"): Titel mit rotem Icon-Quadrat.
   const isSolo = !isChecklist && items.length === 1 && !(items[0].text ?? '').trim()
+  // "So funktioniert es:" (/pricing/, /pricing-rechner/): im Original eine einspaltige
+  // Liste von Icon-Boxen (rotes 50-px-Kreis-Pfeil-Icon links, Titel + Absatz), KEIN
+  // Karten-Grid (orig-Mirror /pricing/ + breakpoints.md §3G).
+  const arrowCount = items.filter((it) => itemIsArrowCircle(it as unknown as ItemWithIcon)).length
+  const isStepList =
+    !isChecklist && !isSolo && items.length >= 2 && arrowCount >= Math.ceil(items.length * 0.6)
 
   const sectionClass = `${s.section}${isSolo ? ` ${s.solo}` : ''}`
 
@@ -74,7 +80,26 @@ export function IconBoxGrid({
         </TitleTag>
       ) : null}
       {intro ? <p className={s.intro}>{intro}</p> : null}
-      {isChecklist ? (
+      {isStepList ? (
+        <ul className={s.stepList} data-count={items.length}>
+          {items.map((it, i) => {
+            const svg = itemIconSvg(it as unknown as ItemWithIcon)
+            return (
+              <li key={it.id ?? i} className={s.stepItem}>
+                <span
+                  className={s.stepIcon}
+                  aria-hidden="true"
+                  dangerouslySetInnerHTML={{ __html: svg ?? '' }}
+                />
+                <div className={s.stepBody}>
+                  {it.title?.trim() ? <ItemTag className={s.stepTitle}>{it.title}</ItemTag> : null}
+                  {it.text?.trim() ? <p className={s.stepText}>{it.text}</p> : null}
+                </div>
+              </li>
+            )
+          })}
+        </ul>
+      ) : isChecklist ? (
         <ul className={s.checklist} data-count={items.length}>
           {items.map((it, i) => {
             const svg = itemIconSvg(it as unknown as ItemWithIcon)
@@ -136,7 +161,7 @@ export function IconBoxGrid({
       <div
         className={sectionClass}
         data-block="iconBoxGrid"
-        data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : 'cards'}
+        data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : isStepList ? 'steplist' : 'cards'}
         data-columns={cols}
         data-count={items.length}
       >
@@ -149,7 +174,7 @@ export function IconBoxGrid({
     <section
       className={sectionClass}
       data-block="iconBoxGrid"
-      data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : 'cards'}
+      data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : isStepList ? 'steplist' : 'cards'}
       data-columns={cols}
       data-count={items.length}
       aria-labelledby={titleId}
@@ -157,6 +182,12 @@ export function IconBoxGrid({
       {body}
     </section>
   )
+}
+
+/** Kreis-Pfeil-Icon (Elementor fas arrow-alt-circle-right)? */
+function itemIsArrowCircle(item: ItemWithIcon): boolean {
+  const raw = `${item.icon ?? ''} ${item.iconSvg ?? ''}`
+  return /arrow-alt-circle/i.test(raw) || /M256\s+8c137\s+0\s+248\s+111\s+248\s+248/.test(raw)
 }
 
 /** Haken-Icon einer Icon-Box? (Original: Elementor icon-box mit fas fa-check) */

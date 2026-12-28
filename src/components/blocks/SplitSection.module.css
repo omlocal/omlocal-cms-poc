@@ -12,6 +12,15 @@
   padding: 72px 0;
 }
 
+/* Akkordeon-Sektion auf hellgrauem Band (#F6F6F6, Padding 60/60). Beleg: orig-jina 1440,
+   13 von 16 Akkordeon-Seiten (features/* + use-cases/* + /services/implementierung/);
+   auf /services/local-sea|local-seo|individuelle-anpassung/ ist die Akkordeon-Sektion
+   weiss und erst die Prozess-Sektion grau -> dort kein accordionBand (s. BlockRenderer). */
+.accordionSection {
+  background: var(--om-surface);
+  padding: 60px 0;
+}
+
 .inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
@@ -101,6 +110,13 @@
   margin: 0 0 20px;
   padding: 0;
   width: auto;
+}
+
+/* Schrittliste ("So funktioniert es:"): Titel 28/33.6 statt der grossen Split-H3. */
+.content [data-block='iconBoxGrid'][data-layout='steplist'] h3 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0;
 }
 
 .content [data-block='iconList'] {
@@ -207,6 +223,10 @@
   .split,
   .feature {
     padding: 0;
+  }
+
+  .split.accordionSection {
+    padding: 60px 0;
   }
 
   .inner {

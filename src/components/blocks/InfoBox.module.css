@@ -151,8 +151,134 @@
   white-space: pre-line;
 }
 
+/* Preis-Band /pricing/ (Original 2d2dfc0, orig-Mirror 1440 gemessen):
+   Padding 80, Inhaltsspalte 1420, Abstand 20 zwischen Titelblock/Absatz/Checkblock;
+   Titel 32/38.4 mit rotem 60x60-Quadrat (Radius 20), Absatz 20/30 weiss;
+   Checkblock 736 px zentriert mit Padding 20, Zeilen 15 px Gap, Icon 50x50 weisser
+   Kreis mit rotem 25-px-Haken, Titel 28/33.6 #F6F6F6; Fussnote 12/18 #CBCBCB zentriert. */
+.bandPricing .bandInner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bandPricing .bandHead {
+  margin: 0;
+  gap: 13px;
+}
+
+.bandPricing .bandTitle {
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.bandPricing .bandInner p {
+  font-size: 20px;
+  line-height: 30px;
+  margin: 0 0 14.4px;
+}
+
+/* Absatz-Widget im Original: p margin-bottom 14.4 bleibt auch als letztes Kind stehen. */
+.bandPricing .bandInner p:last-child {
+  margin-bottom: 14.4px;
+}
+
+.bandChecks {
+  width: 100%;
+  max-width: 736px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.checkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--om-white);
+  color: var(--om-accent);
+}
+
+.checkIcon svg {
+  display: block;
+  width: 25px;
+  height: 25px;
+  fill: currentColor;
+}
+
+.checkTitle {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--om-surface);
+}
+
+.footnote {
+  text-align: center;
+}
+
+/* Fussnote-Widget im Original: margin-top 10, p 12/18 #CBCBCB, p margin-bottom 14.4. */
+.bandPricing .footnote {
+  margin-top: 10px;
+}
+
+.bandPricing .footnote p,
+.footnote p {
+  margin: 0 0 14.4px;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  color: #cbcbcb;
+  text-align: center;
+}
+
+.bandPricing .footnote p:last-child,
+.footnote p:last-child {
+  margin-bottom: 0;
+}
+
+.bandPricing .footnote p:last-child {
+  margin-bottom: 14.4px;
+}
+
 .bandInner p:last-child {
   margin-bottom: 0;
+}
+
+/* Mobil (orig-Mirror 390, /pricing/): Icon-Boxen block-start -> Icon ueber dem Text,
+   zentriert; Check-Zeile 330 px, Titel zentriert, Fussnote zentriert. */
+@media (max-width: 767px) {
+  .checkItem {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .checkTitle {
+    text-align: center;
+  }
 }
 
 /* Belegte Ausnahme /features/local-pages/: weisse Sektion, dunkles Icon-Quadrat, dunkler Text. */
@@ -169,6 +295,55 @@
 .bandLight .bandTitle,
 .bandLight p {
   color: var(--om-ink);
+}
+
+/* /pricing/ "Warum OMlocal!?": im Original ein hellgraues Band (orig-Mirror 1440 + 390,
+   Elementor 699bc46): #F6F6F6, Padding 80/0, Abstand 20; Icon 60x60 als schwarzer Kreis
+   (#181818) mit 30-px-!, Titel 32/38.4 #181818, Absatz 20/30 #292929 mit 14.4 unten.
+   Mobil unveraendert (Icon zentriert ueber dem Titel, Absatz linksbuendig). */
+.bandMuted {
+  margin: 0;
+  background: var(--om-surface);
+  color: var(--om-ink);
+}
+
+.bandMuted .bandInner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bandMuted .bandHead {
+  margin: 0;
+  gap: 13px;
+}
+
+.bandMuted .badge {
+  border-radius: 50%;
+  background: #181818;
+  color: var(--om-white);
+}
+
+.bandMuted .badge svg {
+  width: 30px;
+  height: 30px;
+}
+
+.bandMuted .bandTitle {
+  color: #181818;
+  font-size: 32px;
+  line-height: 38.4px;
+}
+
+.bandMuted .bandInner p {
+  margin: 0 0 14.4px;
+  color: var(--om-ink);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.bandMuted .bandInner p:last-child {
+  margin-bottom: 14.4px;
 }
 
 @media (max-width: 767px) {

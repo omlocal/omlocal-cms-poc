@@ -32,6 +32,10 @@
   gap: 10px;
 }
 
+/* Original (Elementor accordion, orig-Mirror /services/local-sea/ + CSS-Bundle):
+   Item 3 px #F6F6F6 Rahmen, Balken #292929, Padding 15/20 (mobil 12/15),
+   Chevron LINKS (1.2em/1.5em breit), zu weiss #F6F6F6 `>`, offen rot #E50812 `v`,
+   Titel immer #F6F6F6, Content weiss mit 3 px #F6F6F6 Oberkante. */
 .item {
   border: 3px solid var(--om-surface);
   border-radius: 0;
@@ -40,9 +44,8 @@
 
 .summary {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: center;
-  gap: 16px;
   padding: 15px 20px;
   background: var(--om-ink);
   color: var(--om-surface);
@@ -57,17 +60,40 @@
   display: none;
 }
 
-.summary::after {
-  content: '+';
-  font-size: 1.5em;
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 0 0 auto;
+  width: 1.5em;
+  height: 1em;
   line-height: 1;
   color: var(--om-surface);
-  flex: 0 0 auto;
 }
 
-.item[open] .summary::after {
-  content: '–';
+.icon svg {
+  display: block;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.icon .iconOpen {
+  display: none;
+}
+
+.item[open] .icon .iconClosed {
+  display: none;
+}
+
+.item[open] .icon .iconOpen {
+  display: block;
   color: var(--om-accent);
+}
+
+.title {
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .content {
@@ -95,8 +121,8 @@
     padding: 12px 15px;
   }
 
-  .summary::after {
-    font-size: 1.2em;
+  .icon {
+    width: 1.2em;
   }
 
   .content {

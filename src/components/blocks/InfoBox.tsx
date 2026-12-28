@@ -32,14 +32,25 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
 
   if (box.variant === 'band') {
     // Original: "Was ist …?"-Sektion ist dunkel (#292929, weisser Text, rotes Icon-Quadrat);
-    // einzige belegte Ausnahme /features/local-pages/: weisse Sektion mit dunklem Icon-Quadrat.
+    // belegte Ausnahmen: /features/local-pages/ weiss mit dunklem Quadrat,
+    // /pricing/ "Warum OMlocal!?" hellgrau (#F6F6F6) mit schwarzem Kreis-Icon.
     const light = /^Was sind Local Pages/i.test(title)
+    const muted = /^Warum OMlocal!\?*$/i.test(title)
+    const pricing = !!box.checks?.length
     return (
       <section
-        className={light ? `${s.band} ${s.bandLight}` : s.band}
+        className={
+          light
+            ? `${s.band} ${s.bandLight}`
+            : muted
+              ? `${s.band} ${s.bandMuted}`
+              : pricing
+                ? `${s.band} ${s.bandPricing}`
+                : s.band
+        }
         data-block="infoBox"
         data-variant="band"
-        data-tone={light ? 'light' : 'dark'}
+        data-tone={light || muted ? 'light' : 'dark'}
         aria-labelledby={titleId}
       >
         <div className={s.bandInner}>
@@ -60,6 +71,33 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
             </h2>
           </div>
           {box.body ? <RichTextBlock block={box.body} bare /> : null}
+          {pricing ? (
+            <div className={s.bandChecks}>
+              <ul className={s.checkList}>
+                {box.checks!.map((c, i) => {
+                  const cSvg = sanitizeSvg(c.iconSvg) ?? (looksLikeSvg(c.icon) ? sanitizeSvg(c.icon) : null)
+                  const cFont = !cSvg ? iconFontClass(c.icon) : null
+                  return (
+                    <li key={i} className={s.checkItem}>
+                      <span className={s.checkIcon} aria-hidden="true">
+                        {cSvg ? (
+                          <span dangerouslySetInnerHTML={{ __html: cSvg }} />
+                        ) : (
+                          <i className={cFont ?? ''} />
+                        )}
+                      </span>
+                      <h3 className={s.checkTitle}>{c.title}</h3>
+                    </li>
+                  )
+                })}
+              </ul>
+              {box.footnote ? (
+                <div className={s.footnote}>
+                  <RichTextBlock block={box.footnote} bare />
+                </div>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </section>
     )

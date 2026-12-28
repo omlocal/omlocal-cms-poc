@@ -5,6 +5,9 @@ import type { AccordionBlockT } from './types'
  * accordion (block-renderer-spec §2.8): natives <details>/<summary>, kein Client-JS,
  * kein role/tabindex/aria-expanded. Items ohne Content werden nicht aufklappbar,
  * sondern als Absatzzeile gerendert (Sackgasse vermeiden).
+ *
+ * Icon wie im Original (Elementor accordion): Chevron LINKS im dunklen Balken,
+ * zu = weisses `>` (angle-right), offen = rotes `v` (angle-down).
  */
 export function Accordion({ block, titleLevel }: { block: AccordionBlockT; titleLevel?: 1 | 2 | 3 | 4 }) {
   const items = (block.items ?? []).filter((i) => i.title?.trim())
@@ -41,7 +44,15 @@ export function Accordion({ block, titleLevel }: { block: AccordionBlockT; title
             return (
               <details key={it.id ?? i} className={s.item} open={isOpen || undefined}>
                 <summary className={s.summary}>
-                  <span>{it.title}</span>
+                  <span className={s.icon} aria-hidden="true">
+                    <svg className={s.iconClosed} viewBox="0 0 256 512" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9.5 9.4 9.5 24.6.1 34z" />
+                    </svg>
+                    <svg className={s.iconOpen} viewBox="0 0 320 512" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M143 352.3L7 216.3c-9.4-9.4-9.4-24.6 0-33.9l22.6-22.6c9.4-9.4 24.6-9.4 33.9 0l96.4 96.4 96.4-96.4c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9l-136 136c-9.2 9.4-24.4 9.4-33.8 0z" />
+                    </svg>
+                  </span>
+                  <span className={s.title}>{it.title}</span>
                 </summary>
                 <div className={s.content}>{content}</div>
               </details>
