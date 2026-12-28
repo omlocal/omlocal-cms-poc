@@ -1,20 +1,37 @@
 /* Logo-/Referenzleiste (sektions-layout-spec §4, stil-diff §9):
    Band #f6f6f6 ueber die Inhaltsbreite, Padding 50/50, Logos 5x 198x128 + C&A 130x71,
-   Gap 20, eine Reihe zentriert; mobil 2x3-Raster mit 155x101. */
+   Gap 20, eine Reihe zentriert; <=1024 3 Spalten, Logos 101 px hoch. */
 
 .section {
   max-width: var(--om-container);
   margin: 0 auto var(--om-widget-gap);
-    height: 101px;
-  }
+  padding: 50px;
+  width: 100%;
+  background: #f6f6f6;
+}
 
-  .logo[src*='CA_logo'] {
-    height: 56px;
-  }
+/* Band mit USP-Claim: 50 + 30 (Titel) + 40 (Abstand) + 128 (Logos) + 50 = 298 px */
+.band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  min-height: 298px;
+  padding: 50px;
+}
 
-  .logoAuto {
-    height: auto;
-    max-height: 101px;
+.bandHeading {
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--om-ink);
+  margin: 0;
+  text-align: center;
+}
+
+.hl {
+  color: var(--om-accent);
 }
 
 .heading {
@@ -53,45 +70,16 @@
   max-width: 100%;
 }
 
-/* Feste Hoehe statt max-height: nur so ist die Box schon vor dem Laden 198x128
-   (Breite aus dem Seitenverhaeltnis der width/height-Attribute). Mit width:auto/
+/* Feste Hoehe statt max-height (fix/bilder): nur so ist die Box schon vor dem Laden
+   198x128 (Breite aus dem Seitenverhaeltnis der width/height-Attribute). Mit width:auto/
    max-height kollabierte das Lazy-Logo auf 0x0 und lud nie. */
 .logo {
   display: block;
-    padding: 30px 16px;
-  }
-
-  .band {
-    padding: 30px 16px;
-  }
-
-  .bandHeading {
-    font-size: 25px;
+  height: 128px;
+  width: auto;
   max-width: 100%;
   max-height: 128px;
   object-fit: contain;
-}
-
-@media (max-width: 1024px) {
-  .section {
-    padding: 40px 30px;
-  }
-
-  .band {
-    gap: 24px;
-    min-height: 0;
-    padding: 40px 30px;
-  }
-}
-
-@media (max-width: 1024px) {
-  /* Original: Logo-Strip 6 Spalten -> 3 Spalten ab <=1024 (Breakpoint-Paritaet §2/§3 E) */
-  .list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px 24px;
-    justify-items: center;
-  }
 }
 
 /* C&A-Logo ist im Original kleiner (130x71) - Sonderfall laut Spec. */
@@ -105,46 +93,53 @@
   max-height: 128px;
 }
 
+@media (max-width: 1024px) {
+  .section {
+    padding: 40px 30px;
+  }
+
+  .band {
+    gap: 24px;
+    min-height: 0;
+    padding: 40px 30px;
+  }
+
+  /* Original: Logo-Strip 6 Spalten -> 3 Spalten ab <=1024 (Breakpoint-Paritaet §2/§3 E) */
+  .list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 24px;
+    justify-items: center;
+  }
+}
+
 @media (max-width: 767px) {
   .section {
-  height: 128px;
-  width: auto;
+    padding: 30px 16px;
+  }
+
+  .band {
+    padding: 30px 16px;
+  }
+
+  .bandHeading {
+    font-size: 25px;
   }
 
   .list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    justify-items: center;
-    gap: 20px;
+    gap: 16px 24px;
   }
 
   .logo {
-  padding: 50px;
-  width: 100%;
-  background: #f6f6f6;
-}
+    height: 101px;
+  }
 
-/* Band mit USP-Claim: 50 + 30 (Titel) + 40 (Abstand) + 128 (Logos) + 50 = 298 px */
-.band {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 40px;
-  min-height: 298px;
-  padding: 50px;
-}
+  .logo[src*='CA_logo'] {
+    height: 56px;
+  }
 
-.bandHeading {
-  font-size: 30px;
-  line-height: 1;
-  font-weight: 600;
-  color: var(--om-ink);
-  margin: 0;
-  text-align: center;
-}
-
-.hl {
-  color: var(--om-accent);
+  .logoAuto {
+    height: auto;
+    max-height: 101px;
   }
 }
