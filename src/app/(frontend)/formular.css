@@ -419,6 +419,8 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
   padding: 40px var(--om-pad);
 }
 
+/* Platzhalter im Look des Borlabs-Blockers (Preset B): Thumbnail oben, Text,
+   "Mehr Informationen" (Provider-Toggle), zwei Accept-Buttons. */
 .fbook-blocker {
   border: 1px solid var(--om-light);
   border-radius: 20px;
@@ -427,19 +429,113 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
   text-align: center;
 }
 
+.fbook-thumb {
+  margin: 0 auto 1.25rem;
+  max-width: 320px;
+}
+
+.fbook-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.fbook-main {
+  max-width: 62ch;
+  margin: 0 auto;
+}
+
 .fbook-note {
   max-width: 62ch;
   margin: 0 auto 1rem;
 }
 
-.fbook-btn {
+.fbook-toggle {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--om-red);
+  font: inherit;
+  font-size: 16px;
+  text-decoration: underline;
   cursor: pointer;
+}
+
+.fbook-provider {
+  margin: 0 0 1.25rem;
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid var(--om-line);
+  text-align: left;
+  font-size: 16px;
+}
+
+.fbook-provider p {
+  margin: 0 0 0.5rem;
+}
+
+.fbook-provider p:last-child {
+  margin-bottom: 0;
+}
+
+.fbook-provider a {
+  color: var(--om-red);
+  text-decoration: underline;
+}
+
+.fbook-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.fbook-btn {
+  display: inline-block;
+  background: var(--om-red);
+  color: #fff;
+  border: 0;
+  border-radius: 50px;
+  padding: 16px 28px;
+  font: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.2;
+  max-width: 100%;
+  cursor: pointer;
+}
+
+.fbook-btn:focus-visible {
+  outline: 3px solid var(--om-dark);
+  outline-offset: 2px;
+}
+
+.fbook-btn--accept {
+  background: #fff;
+  color: var(--om-red);
+  border: 2px solid var(--om-red);
 }
 
 .fbook-hint {
   margin: 0.75rem 0 0;
   font-size: 0.9rem;
   color: #666;
+}
+
+/* Live-Region fuer die Ansage beim Einblenden (nur Screenreader). */
+.ff-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .fbook-frame {
@@ -568,6 +664,16 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
   /* Original: rotes Band mobil ohne seitliche roten Kanten (nur oben/unten 80 px). */
   #ctinhalt {
     padding: 80px 0;
+  }
+
+  /* Mobil: Select-Karte volle Breite mit 10 px Rand wie das Formular darunter
+     (Original: Select so breit wie die Formularfelder, nicht eingerueckt/schmaler). */
+  .om-formsection--termin .fcard {
+    width: 100%;
+    max-width: 100%;
+    border-left: 0;
+    border-right: 0;
+    padding: 12px var(--om-pad) 20px;
   }
 
   .om-formsection--kontakt {
