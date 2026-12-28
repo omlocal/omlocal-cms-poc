@@ -9,7 +9,8 @@ import s from './Footer.module.css'
  * Rechtslinks und Cookie-Button (Borlabs-Hook: data-consent-open).
  */
 export function Footer({ footer }: { footer: FooterGlobal }) {
-  const logo = resolveLogo(footer, 444, 'OMlocal!')
+  // Alt-Text 1:1 wie im Original: "OMlocal! Logo weiß".
+  const logo = resolveLogo(footer, 444, 'OMlocal! Logo weiß')
   const columns = footer.columns ?? []
   const ctaLabel = footer.ctaLabel?.trim() || 'Jetzt Demo-Termin buchen'
   const ctaUrl = footer.ctaUrl?.trim() || '/terminbuchen/'

@@ -12,7 +12,8 @@ import { SiteHeader, type NavItem } from './SiteHeader'
  */
 export function Header({ header }: { header: HeaderGlobal }) {
   const logoWidth = header.logoWidth ?? 165
-  const logo = resolveLogo(header, logoWidth * 2, 'OMlocal!')
+  // Alt-Text 1:1 wie im Original (alle Seiten): "OMlocal! Logo weiß".
+  const logo = resolveLogo(header, logoWidth * 2, 'OMlocal! Logo weiß')
 
   const nav: NavItem[] = (header.nav ?? []).map((item) => ({
     label: item.label,
@@ -25,7 +26,7 @@ export function Header({ header }: { header: HeaderGlobal }) {
       logoSrc={logo?.src ?? null}
       logoWidth={logoWidth}
       logoHeight={logo ? Math.round((logoWidth * logo.height) / logo.width) : undefined}
-      logoAlt={logo?.alt || 'OMlocal!'}
+      logoAlt={logo?.alt || 'OMlocal! Logo weiß'}
       nav={nav}
       ctaLabel={header.ctaLabel?.trim() || 'Kontakt'}
       ctaUrl={header.ctaUrl?.trim() || '/kontakt/'}

@@ -28,7 +28,7 @@
    "url": "https://omlocal.de/branchen/",
    "h1": "Branchen",
    "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
-   "heroImageAlt": null,
+   "heroImageAlt": "Local - Digital Marketing",
    "h1Source": "navigationslabel (nav-footer.json)",
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": false,

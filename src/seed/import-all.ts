@@ -128,6 +128,12 @@ function applyHeroOverride(
 ): { heroInserted: boolean; why?: string; heroImageAsImageBlock: boolean } {
   if (!ov) return { heroInserted: false, heroImageAsImageBlock: false }
   if (blocks.some((b) => b?.blockType === 'hero')) {
+    // Hero-Block existiert schon (z. B. aus dem Original-Widget): nur den
+    // Original-Alt-Text nachziehen, wenn er fehlt (Textparitaet, fix-a11y.md D2).
+    const hero = blocks.find((b) => b?.blockType === 'hero')
+    if (hero && ov.heroImageAlt && !String(hero.imageAlt ?? '').trim()) {
+      hero.imageAlt = ov.heroImageAlt
+    }
     return { heroInserted: false, why: 'hero-Block bereits vorhanden', heroImageAsImageBlock: false }
   }
   const hero: any = {

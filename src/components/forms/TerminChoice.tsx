@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 
 /**
  * /terminbuchen/: Auswahl "Anzahl Filialen" wie im Original (Elementor-Widget 67344cf,
@@ -31,6 +31,45 @@ const OPTIONEN: { value: Exclude<FilialChoice, ''>; label: string }[] = [
 export function TerminChoice({ children, intro }: { children: ReactNode; intro?: ReactNode }) {
   const [choice, setChoice] = useState<FilialChoice>('')
   const [bookingsLoaded, setBookingsLoaded] = useState(false)
+  // aria-live-Ansage + Fokusfuehrung beim Aufdecken (A11y D6, fix-a11y.md):
+  // der Select-Wechsel blendet Inhalt ein; ohne status-Region und Fokus bemerkt
+  // eine Screenreader-/Tastaturnutzung das nicht.
+  const [status, setStatus] = useState('')
+  const contentRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!choice) {
+      setStatus('')
+      return
+    }
+    setStatus(
+      choice === 'mehr'
+        ? 'Kalender für die Terminbuchung wird angezeigt.'
+        : 'Formular für Unternehmen mit weniger als 20 Standorten wird angezeigt.',
+    )
+    // Erst nach dem naechsten Paint ist hidden entfernt und das Ziel fokussierbar.
+    let inner = 0
+    const outer = requestAnimationFrame(() => {
+      inner = requestAnimationFrame(() => {
+        const root = contentRef.current
+        if (!root) return
+        const selector =
+          choice === 'mehr'
+            ? '[data-bookings]:not([hidden]) .fbook-btn'
+            : '.ftermin-form:not([hidden]) .fbv-placeholder button, .ftermin-form:not([hidden]) iframe, .ftermin-form:not([hidden]) h2'
+        const target =
+          root.querySelector<HTMLElement>(selector) ??
+          root.querySelector<HTMLElement>('.ftermin-form:not([hidden]), [data-bookings]:not([hidden])')
+        if (!target) return
+        if (target.tabIndex < 0 && !target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1')
+        target.focus()
+      })
+    })
+    return () => {
+      cancelAnimationFrame(outer)
+      cancelAnimationFrame(inner)
+    }
+  }, [choice])
 
   return (
     <div className="ftermin" data-termin-choice>
@@ -56,7 +95,11 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
         </div>
       </div>
 
-      <div id="ctinhalt" data-choice={choice || 'none'}>
+      <p className="sr-only" role="status" aria-live="polite">
+        {status}
+      </p>
+
+      <div id="ctinhalt" ref={contentRef} data-choice={choice || 'none'}>
         <div className="fbook" data-bookings hidden={choice !== 'mehr'}>
           {bookingsLoaded ? (
             <iframe

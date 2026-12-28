@@ -71,7 +71,11 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
           <div className={s.media}>
             <BlockImage
               media={block.image}
-              alt={block.image && typeof block.image === 'object' ? block.image.alt : ''}
+              alt={
+                block.imageAlt?.trim() ||
+                (block.image && typeof block.image === 'object' ? block.image.alt : '') ||
+                ''
+              }
               sizes="(max-width:1024px) 100vw, 50vw"
               priority
               className={s.img}

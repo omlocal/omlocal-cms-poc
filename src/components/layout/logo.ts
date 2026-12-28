@@ -28,7 +28,9 @@ export type ResolvedLogo = { src: string; width: number; height: number; alt: st
 /**
  * @param global  Header-/Footer-Global (defensiv typisiert, fremde Felder erlaubt)
  * @param width   Zielbreite in px (165 Header, 222 Footer)
- * @param alt     Alt-Text, wenn das Media-Objekt keinen liefert
+ * @param alt     Alt-Text des Logos. Gewinnt bewusst gegen ein abweichendes
+ *                Media-alt: im Original heisst das Logo-Bild auf allen Seiten
+ *                "OMlocal! Logo weiß" (1:1-Textparitaet, siehe fix-a11y.md).
  */
 export function resolveLogo(global: unknown, width: number, alt: string): ResolvedLogo {
   const g = (global ?? {}) as LooseGlobal
@@ -40,7 +42,7 @@ export function resolveLogo(global: unknown, width: number, alt: string): Resolv
       src: mediaSrc,
       width: Number(media?.width) || HEADER_LOGO_INTRINSIC.width,
       height: Number(media?.height) || HEADER_LOGO_INTRINSIC.height,
-      alt: String(media?.alt ?? '').trim() || alt,
+      alt: alt.trim() || String(media?.alt ?? '').trim(),
     }
   }
 
