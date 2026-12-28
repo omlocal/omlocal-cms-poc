@@ -51,6 +51,13 @@ export type Unit =
       key: string
     }
   | { kind: 'infoBox'; box: InfoBoxT; key: string }
+  | {
+      /** Schmale Textsektion (Ueberschrift + Absatz + Icon-Box-Liste), 1030 px zentriert,
+       *  140 px Padding oben/unten (Original: Elementor-Container ohne Bild). */
+      kind: 'textSection'
+      blocks: PageBlock[]
+      key: string
+    }
 
 /** Info-Box (P1-5, fix/p1rest): Label + Titel + Absatz (+ Hinweis + Pfeil-Anker)
  *  bzw. Solo-Icon-Box + Absatz. */

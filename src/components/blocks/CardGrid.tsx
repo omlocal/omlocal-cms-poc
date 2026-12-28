@@ -19,12 +19,15 @@ export function CardGrid({
   cards,
   labelledBy,
   carousel = false,
+  framed = false,
   headingBlock,
   headingId,
 }: {
   cards: { image: ImageBlockT; button: ButtonBlockT }[]
   labelledBy?: string
   carousel?: boolean
+  /** Gerahmte Kacheln (453x342, Bild 280, 1-px-Rahmen, Titel linksbuendig) auch unter 7 Karten. */
+  framed?: boolean
   headingBlock?: HeadingBlockT | null
   headingId?: string
 }) {
@@ -80,7 +83,7 @@ export function CardGrid({
     )
   }
 
-  const branchen = usable.length > 6
+  const branchen = usable.length > 6 || framed
 
   return (
     <section

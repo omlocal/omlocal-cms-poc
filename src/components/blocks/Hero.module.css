@@ -161,6 +161,73 @@
   height: auto;
 }
 
+/* Hub-Hero /services/ (orig-Mirror /services/, Elementor 795/b4267d8):
+   text-align:end + img{width:100%;max-width:90%} -> Bild 90 % der Spalte, rechtsbuendig
+   (1440 -> 637x425 in 708er Spalte). Bewusst nur fuer diese Seite; die anderen Hubs
+   uebernehmen das, sobald sie ebenfalls vermessen sind. */
+:global(main[data-page-slug='services']) .page:not(.withSub) .media {
+  justify-content: flex-end;
+}
+
+:global(main[data-page-slug='services']) .page:not(.withSub) .imgSized {
+  width: 90%;
+}
+
+/* /services/-Hero: die Zeile (Copy + Bild) hat im Original 30 px Abstand nach unten
+   (3f2a91d --margin-bottom:30px) -> Sektion 755 px (orig-Mirror 1440). */
+@media (min-width: 1025px) {
+  :global(main[data-page-slug='services']) .page .inner {
+    margin-bottom: 30px;
+  }
+}
+
+/* /services/-Hero: 20 % linke Einrueckung der Copy ist im Original 20 % der Viewportbreite
+   (orig-Mirror 1440 -> 288, 1280 -> 256, 1100 -> 220), abzueglich der 10 px Gutter, die
+   hier schon am Hero-Rand sitzen. */
+:global(main[data-page-slug='services']) .page .copy {
+  padding-left: calc(20vw - var(--om-pad));
+}
+
+/* Detail-Hero /services/implementierung/ (Elementor-Template 2272, orig-Mirror 1440):
+   Spalten 45 % / 55 %, Copy ohne linken Einzug dafuer 40 px rechts, Bildspalte mit
+   40 px links, Bild volle Spaltenbreite (741x569), kein Radius auf dem Desktop.
+   Bewusst nur fuer diese Seite - alle anderen Detail-Heroes nutzen das Hub-Template. */
+@media (min-width: 1025px) {
+  :global(main[data-page-slug='services/implementierung']) .page .inner {
+    grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .page .copy {
+    padding-left: 0;
+    padding-right: 40px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .page .media {
+    justify-content: flex-start;
+    padding-left: 40px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .page .imgSized {
+    width: 100%;
+  }
+}
+
+/* Hero-Innere: Original-Container ist 1420 px breit (10 px Gutter aussen, kein Innenabstand),
+   nicht 1400 + 2x10 (orig-Mirror: Spalten 708/713 statt 700). Gilt fuer /services/ und
+   /services/implementierung/ - die Heroes anderer Seiten bleiben unveraendert. */
+:global(main[data-page-slug='services']) .hero,
+:global(main[data-page-slug='services/implementierung']) .hero {
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+}
+
+:global(main[data-page-slug='services']) .inner,
+:global(main[data-page-slug='services/implementierung']) .inner {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
 @media (max-width: 1024px) {
   .hero {
     min-height: 400px;

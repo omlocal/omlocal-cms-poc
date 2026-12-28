@@ -17,6 +17,7 @@ import { PriceCalculator } from './PriceCalculator'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { SplitSection } from './SplitSection'
+import { TextSection } from './TextSection'
 import { Team } from './Team'
 import { Testimonials } from './Testimonials'
 import type { HeadingBlockT, LogoStripBlockT, PageBlock, Unit } from './types'
@@ -111,6 +112,7 @@ function RenderUnit({
   plan,
   labelledBy,
   priority,
+  framedCards,
 }: {
   unit: Unit
   /** Vorherige Einheit (nur fuer Layoutregeln wie das graue Akkordeon-Band). */
@@ -118,10 +120,11 @@ function RenderUnit({
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
   priority?: boolean
+  framedCards?: boolean
 }) {
   switch (unit.kind) {
     case 'cards':
-      return <CardGrid cards={unit.cards} labelledBy={labelledBy} />
+      return <CardGrid cards={unit.cards} labelledBy={labelledBy} framed={framedCards} />
     case 'testimonials':
       return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
     case 'priceTables':
@@ -150,6 +153,8 @@ function RenderUnit({
       return <CtaBanner block={unit.block} image={unit.image} imageSide={unit.imageSide} />
     case 'infoBox':
       return <InfoBox box={unit.box} />
+    case 'textSection':
+      return <TextSection blocks={unit.blocks} />
     case 'block':
       return (
         <Block
@@ -174,16 +179,22 @@ export function Blocks({
   blocks,
   allowH1Promotion = true,
   cardsCarousel = false,
+  framedCards = false,
+  textSection = false,
 }: {
   blocks: PageBlock[] | null | undefined
   /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
   allowH1Promotion?: boolean
   /** true auf der Startseite: Karten-Lauf als Branchen-Karussell (fix/p1rest). */
   cardsCarousel?: boolean
+  /** true auf /services/: Karten im gerahmten Kachel-Look (453x342, Bild 280, Rahmen, linksbuendig). */
+  framedCards?: boolean
+  /** true auf /services/implementierung/: Ueberschrift+Absatz+Icon-Box-Liste als 1030-px-Sektion. */
+  textSection?: boolean
 }) {
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
-  const units = groupBlocks(blocks)
+  const units = groupBlocks(blocks, { textSection })
   const plan = planHeadings(units, { allowH1Promotion })
 
   let lastHeadingId: string | undefined
@@ -212,14 +223,14 @@ export function Blocks({
       if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
         lastHeadingId = `h-${unit.block.id}`
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} framedCards={framedCards} />,
         )
       } else if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
-        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} framedCards={framedCards} />)
         lastHeadingId = undefined
       } else {
         inner.push(
-          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+          <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} framedCards={framedCards} />,
         )
       }
       rendered.push(
@@ -301,18 +312,18 @@ export function Blocks({
 
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(
-        <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+        <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} framedCards={framedCards} />,
       )
       continue
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
-      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} framedCards={framedCards} />)
       lastHeadingId = undefined
       continue
     }
     if (unit.kind === 'infoBox' && unit.box.arrow?.url) anchorPending = true
     rendered.push(
-      <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} />,
+      <RenderUnit key={unit.key} unit={unit} prev={units[i - 1]} plan={plan} priority={priorityKeys.has(unit.key)} framedCards={framedCards} />,
     )
   }
 

@@ -107,7 +107,12 @@ export default async function Page({ params }: Params) {
         dangerouslySetInnerHTML={{ __html: jsonLdScript(buildJsonLd(pathFromSlug(page.slug))) }}
       />
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
-      <Blocks blocks={pageBlocks} cardsCarousel={pageSlug === ''} />
+      <Blocks
+        blocks={pageBlocks}
+        cardsCarousel={pageSlug === ''}
+        framedCards={pageSlug === 'services'}
+        textSection={pageSlug === 'services/implementierung'}
+      />
       {isFormPage ? (
         <FormSection
           variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'}

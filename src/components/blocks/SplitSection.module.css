@@ -206,6 +206,63 @@
   padding-bottom: 20px;
 }
 
+/* /services/implementierung/ (orig-Mirror 1440 + 390, Elementor 0b3f1b4 / 213c410):
+   Sektion Padding 60/60, Spalten 60 % Text (852) / 40 % Bild (568), kein Gap,
+   Spalten-Innenabstand 10/25 (Gutter 25 px), Bild mit Radius 20, H2 einzeilig 32/32.
+   Nur Desktop - mobil gilt die gemeinsame Struktur (Padding 60, Spalten untereinander). */
+@media (min-width: 768px) {
+  :global(main[data-page-slug='services/implementierung']) .split {
+    padding: 0 var(--om-pad);
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .split.accordionSection {
+    padding: 0 var(--om-pad);
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .inner {
+    gap: 0;
+    align-items: center;
+    max-width: none;
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='right'] .inner {
+    grid-template-columns: minmax(0, 852fr) minmax(0, 568fr);
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='left'] .inner {
+    grid-template-columns: minmax(0, 568fr) minmax(0, 852fr);
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='right'] .content {
+    padding: 10px 25px 10px 0;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='left'] .content {
+    padding: 10px 0 10px 25px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='right'] .media {
+    padding-left: 25px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) [data-media-side='left'] .media {
+    padding-right: 25px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .img {
+    border-radius: 20px;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .content h2 {
+    line-height: 1;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .content [data-block='heading'] {
+    margin-bottom: 20px;
+  }
+}
+
 @media (max-width: 1024px) {
   .inner {
     gap: 30px;
