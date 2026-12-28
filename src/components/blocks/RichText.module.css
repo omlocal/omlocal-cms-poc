@@ -23,6 +23,11 @@
   white-space: pre-line;
 }
 
+/* Lange URLs (z. B. /datenschutz/) duerfen bei 390 px nicht ueberlaufen. */
+.rt a {
+  overflow-wrap: anywhere;
+}
+
 .rt p:empty {
   display: none;
 }
