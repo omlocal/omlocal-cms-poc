@@ -55,7 +55,7 @@ export const Pages: CollectionConfig = {
       label: 'SEO',
       fields: [
         // Kein 70-Zeichen-Limit: Original-Titles bis 77 Zeichen (fix/hero-lead 120,
-        // fix/struktur 90, fix/titel 80 -> hoechster Wert gewinnt).
+        // fix/struktur 90, fix/recht/titel 80 -> hoechster Wert gewinnt).
         { name: 'title', type: 'text', maxLength: 120 },
         { name: 'description', type: 'textarea', maxLength: 200 },
         { name: 'ogImage', type: 'upload', relationTo: 'media' },
