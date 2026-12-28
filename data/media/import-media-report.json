@@ -1,38 +1,354 @@
 {
-  "generatedAt": "2026-12-28T15:26:35.407Z",
+  "generatedAt": "2026-12-28T15:31:31.129Z",
   "target": "file:./omlocal-cms.db",
   "pages": 44,
-  "refs": 485,
-  "distinctUrls": 104,
+  "refs": 486,
+  "distinctUrls": 102,
   "globals": {
     "header": {
-      "logoSet": false,
+      "logoSet": true,
       "logoId": 82
     },
     "footer": {
-      "logoSet": false,
+      "logoSet": true,
       "logoId": 82
     }
   },
   "media": {
-    "created": 0,
-    "exists": 105,
+    "created": 7,
+    "exists": 96,
     "failed": 0,
     "sources": {
-      "cache": 0,
+      "cache": 7,
       "download": 0,
       "mirror": 0
     },
     "failures": []
   },
   "blocks": {
-    "imageBlocks": 242,
+    "imageBlocks": 240,
     "converted": 0,
     "heroConverted": 0,
     "avatarConverted": 0,
-    "logoConverted": 0,
-    "pagesUpdated": 0
+    "logoConverted": 204,
+    "pagesUpdated": 34
   },
-  "createdMedia": [],
-  "perPage": []
+  "createdMedia": [
+    {
+      "id": 76,
+      "filename": "ref2.png",
+      "bytes": 10067,
+      "source": "cache"
+    },
+    {
+      "id": 77,
+      "filename": "ref1.png",
+      "bytes": 5858,
+      "source": "cache"
+    },
+    {
+      "id": 78,
+      "filename": "CA_logo.png",
+      "bytes": 11575,
+      "source": "cache"
+    },
+    {
+      "id": 79,
+      "filename": "ref3.png",
+      "bytes": 14268,
+      "source": "cache"
+    },
+    {
+      "id": 80,
+      "filename": "ref4.png",
+      "bytes": 8295,
+      "source": "cache"
+    },
+    {
+      "id": 81,
+      "filename": "ref6.png",
+      "bytes": 10016,
+      "source": "cache"
+    },
+    {
+      "id": 82,
+      "filename": "omlocal-logo-weisst.svg",
+      "bytes": 6622,
+      "source": "cache"
+    }
+  ],
+  "perPage": [
+    {
+      "slug": "use-cases/news-angebotskommunikation",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "use-cases/local-recruiting",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "use-cases/filial-marketing",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "use-cases/customer-service",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "use-cases/brand-management",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "services/local-seo",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "services/local-sea",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "services/individuelle-anpassung",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "services/implementierung",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "pricing",
+      "imageBlocks": 2,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "pricing-rechner",
+      "imageBlocks": 2,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/reputation-management",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/monitoring-reporting",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/local-pages",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/local-listing-management",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/local-ads",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/announcements",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/zahnaerzte",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/steuerberater",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/spa-und-beauty-services",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/post-und-lieferdienste",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/hotels",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/gesundheitsservices",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/gastronomie",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/fitnessstudios",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/fachhandel",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/banken-versicherungen",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/autowerkstaetten",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/automobilhandel",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "branchen/apotheken",
+      "imageBlocks": 8,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "features/storefinder",
+      "imageBlocks": 3,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    },
+    {
+      "slug": "startseite",
+      "imageBlocks": 21,
+      "converted": 0,
+      "heroConverted": 0,
+      "avatarConverted": 0,
+      "logoConverted": 6
+    }
+  ]
 }

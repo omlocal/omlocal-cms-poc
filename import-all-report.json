@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:24:11.814Z",
+  "generatedAt": "2026-12-28T15:32:24.928Z",
   "sources": {
     "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\ist-aufnahme.json",
     "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\wp-pages-raw.json",
@@ -76,7 +76,7 @@
     "heroWithMedia": 39,
     "avatarWithMedia": 3,
     "mediaDocsCreated": 0,
-    "mediaDocsExisting": 96,
+    "mediaDocsExisting": 102,
     "mediaDocsFailed": 0,
     "pagesWithMissingImageUrls": 3,
     "missingImageUrls": 4,
@@ -234,7 +234,8 @@
         "imageBlocks": 21,
         "converted": 21,
         "heroConverted": 0,
-        "avatarConverted": 3
+        "avatarConverted": 3,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3-1024x619.png"
@@ -293,7 +294,8 @@
         "imageBlocks": 17,
         "converted": 17,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -366,7 +368,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -439,7 +442,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -512,7 +516,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -585,7 +590,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -653,7 +659,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -730,7 +737,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -803,7 +811,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -880,7 +889,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -953,7 +963,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1026,7 +1037,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1099,7 +1111,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1172,7 +1185,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1245,7 +1259,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1318,7 +1333,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1391,7 +1407,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1468,7 +1485,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1510,7 +1528,8 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1567,7 +1586,8 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1640,7 +1660,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1713,7 +1734,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1786,7 +1808,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1860,7 +1883,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1934,7 +1958,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2007,7 +2032,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2080,7 +2106,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2122,7 +2149,8 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2176,7 +2204,8 @@
         "imageBlocks": 1,
         "converted": 1,
         "heroConverted": 0,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2260,7 +2289,8 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2328,7 +2358,8 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2385,7 +2416,8 @@
         "imageBlocks": 5,
         "converted": 5,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2453,7 +2485,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2523,7 +2556,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2593,7 +2627,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2663,7 +2698,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2733,7 +2769,8 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/borlabs-cookie/1/bct-calendly-main.png"
@@ -2817,7 +2854,8 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/christoph_ehrke-150x150.jpg",
@@ -2877,7 +2915,8 @@
         "imageBlocks": 6,
         "converted": 6,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2947,7 +2986,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3017,7 +3057,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3087,7 +3128,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3157,7 +3199,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3227,7 +3270,8 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0
+        "avatarConverted": 0,
+        "logoConverted": 6
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
