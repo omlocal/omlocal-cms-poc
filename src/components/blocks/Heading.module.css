@@ -39,6 +39,10 @@
   margin: 0;
 }
 
+.hl {
+  color: var(--om-accent);
+}
+
 @media (max-width: 767px) {
   .h3 {
     font-size: 20px;

@@ -19,12 +19,26 @@ export function Heading({
 }) {
   const text = block.text?.trim()
   if (!text) return null
+  // Zweifarbige Ueberschrift (Original: premium-addon-dual-header bzw. Elementor-Span accent):
+  // der erste Treffer von `highlight` im Text wird im Akzent-Rot gerendert.
+  const hl = block.highlight?.trim()
+  const hlIdx = hl ? text.indexOf(hl) : -1
   const Tag = `h${level}` as 'h1' | 'h2' | 'h3' | 'h4'
   const view = styleLevel ?? level
   return (
     <div className={s.wrap} data-block="heading">
       <Tag id={id} className={s[`h${view}`]}>
-        {text}
+        {hl && hlIdx >= 0 ? (
+          <>
+            {text.slice(0, hlIdx)}
+            <span className={s.hl} data-highlight>
+              {hl}
+            </span>
+            {text.slice(hlIdx + hl.length)}
+          </>
+        ) : (
+          text
+        )}
       </Tag>
     </div>
   )

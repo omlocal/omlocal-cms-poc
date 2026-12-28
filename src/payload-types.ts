@@ -197,6 +197,10 @@ export interface Page {
           }
         | {
             text: string;
+            /**
+             * Optionaler Teilstring von "text", der farbig (Akzent-Rot) gerendert wird. Fuer zweifarbige Ueberschriften (z. B. "Alle Branchen" -> highlight "Branchen").
+             */
+            highlight?: string | null;
             level?: ('h1' | 'h2' | 'h3' | 'h4') | null;
             id?: string | null;
             blockName?: string | null;
@@ -287,7 +291,12 @@ export interface Page {
           }
         | {
             heading: string;
+            subheading?: string | null;
             price: string;
+            /**
+             * Nur fuer den Preisrechner: DOM-ID (z. B. "listingPrice"), die das Inline-Script aktualisiert. Die Zahl steht dann in <span id>, das "€" separat daneben.
+             */
+            priceId?: string | null;
             period?: string | null;
             features?:
               | {
@@ -793,6 +802,7 @@ export interface PagesSelect<T extends boolean = true> {
           | T
           | {
               text?: T;
+              highlight?: T;
               level?: T;
               id?: T;
               blockName?: T;
@@ -873,7 +883,9 @@ export interface PagesSelect<T extends boolean = true> {
           | T
           | {
               heading?: T;
+              subheading?: T;
               price?: T;
+              priceId?: T;
               period?: T;
               features?:
                 | T

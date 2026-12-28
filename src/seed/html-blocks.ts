@@ -164,7 +164,7 @@ export function richText(paragraphs: string[]) {
   }
 }
 
-function parseHeading(inner: string): { level: string; text: string } | null {
+function parseHeading(inner: string): { level: string; text: string; highlight?: string } | null {
   const m = inner.match(
     /<(h[1-6]|div|p|span)\b[^>]*class="[^"]*elementor-heading-title[^"]*"[^>]*>([\s\S]*?)<\/\1>/i,
   )
@@ -172,7 +172,26 @@ function parseHeading(inner: string): { level: string; text: string } | null {
   const tag = m[1].toLowerCase()
   const text = inlineText(m[2])
   if (!text) return null
-  return { level: /^h[1-6]$/.test(tag) ? tag : 'h2', text }
+  // Elementor-Farbspan (--e-global-color-accent) wie im Original zweifarbig erhalten:
+  // der/her die Akzent-Teile werden als `highlight` gespeichert, sofern sie im Text vorkommen.
+  let highlight: string | undefined
+  const spanRe = /<span\b[^>]*style="[^"]*e-global-color-accent[^"]*"[^>]*>([\s\S]*?)<\/span>/gi
+  const parts: string[] = []
+  let sm: RegExpExecArray | null
+  while ((sm = spanRe.exec(m[2]))) {
+    const t = inlineText(sm[1])
+    if (t) parts.push(t)
+  }
+  if (parts.length) {
+    const joined = parts.join(' ')
+    if (text.includes(joined)) highlight = joined
+    else if (parts.length === 1 && text.includes(parts[0])) highlight = parts[0]
+  }
+  return {
+    level: /^h[1-6]$/.test(tag) ? tag : 'h2',
+    text,
+    ...(highlight ? { highlight } : {}),
+  }
 }
 
 function parseImage(inner: string): { url: string; alt: string } | null {
@@ -309,10 +328,15 @@ function parsePriceTable(inner: string): any | null {
   }
   const b = inner.match(/<a\b[^>]*class="[^"]*elementor-price-table__button[^"]*"[^>]*>([\s\S]*?)<\/a>/i)
   const hl = /elementor-price-table__(recommended|highlighted|featured)|elementor-price-table--highlighted/i.test(inner)
+  // JS-Rechner: ID des Preis-Spans (z. B. listingPrice / listingStorefinderPrice)
+  const idm = inner.match(/\bid="([A-Za-z][\w-]*Price)"/i)
+  const subheading = sub ? inlineText(sub[1]) : ''
   return {
     blockType: 'priceTable',
     heading,
+    ...(subheading ? { subheading } : {}),
     price,
+    ...(idm ? { priceId: idm[1] } : {}),
     period: period ? inlineText(period[1]) : undefined,
     features: feats,
     ...(b ? { buttonLabel: inlineText(b[1]), buttonUrl: attr(b[0].slice(0, b[0].indexOf('>') + 1), 'href') } : {}),
@@ -502,6 +526,12 @@ function parseHtmlWidget(inner: string): any | null {
   // WordPress-Block-Kommentare entfernen
   html = html.replace(/<!--[\s\S]*?-->/g, '')
   if (!html.trim()) return null
+  // Offene <div> schliessen (z. B. Preisrechner: Elementor beendet den Widget-Container
+  // schon nach dem ersten <p>, der Slider-Div bleibt offen) - sonst verschachtelt der
+  // Browser die folgenden Bloecke in den Embed-Container (Hydration-Mismatch).
+  const openDivs = (html.match(/<div\b/gi) ?? []).length
+  const closeDivs = (html.match(/<\/div>/gi) ?? []).length
+  if (openDivs > closeDivs) html += '</div>'.repeat(openDivs - closeDivs)
   return { blockType: 'embed', html: html.trim() }
 }
 
@@ -584,7 +614,7 @@ export function elementorHtmlToBlocks(
           }
           blocks.push(hero)
         } else {
-          blocks.push({ blockType: 'heading', level: h.level, text: h.text })
+          blocks.push({ blockType: 'heading', level: h.level, text: h.text, ...(h.highlight ? { highlight: h.highlight } : {}) })
         }
         break
       }
@@ -637,7 +667,11 @@ export function elementorHtmlToBlocks(
         const p = parsePriceTable(w.inner)
         if (p) {
           blocks.push(p)
-          gap('price-table.default', 1, 'Preis im IST per JS berechnet (Platzhalter 0 €), uebernommen als priceTable')
+          gap(
+            'price-table.default',
+            1,
+            'Preis im Original per JS berechnet; priceTable traegt Platzhalterpreis + priceId (JS-Update), Untertitel uebernommen',
+          )
         } else drop('priceTable:empty')
         break
       }
@@ -648,9 +682,26 @@ export function elementorHtmlToBlocks(
         break
       }
       case 'premium-addon-dual-header.default': {
-        const t = htmlToText(w.inner).replace(/\s+/g, ' ').trim()
-        if (t) blocks.push({ blockType: 'heading', level: 'h2', text: t })
-        gap('premium-addon-dual-header.default', 1, 'auf heading h2 abgebildet (kein eigener Hero-Block)')
+        const strip = (h: string) => decodeEntities(h.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ')
+        const f = w.inner.match(/premium-dual-header-first-span[^>]*>([\s\S]*?)<\/span>/i)
+        const s = w.inner.match(/premium-dual-header-second-header[^>]*>([\s\S]*?)<\/span>/i)
+        const firstRaw = f ? strip(f[1]) : ''
+        const secondRaw = s ? strip(s[1]) : ''
+        const text = (firstRaw + secondRaw).replace(/\s+/g, ' ').trim() || inlineText(w.inner)
+        const highlight = secondRaw.replace(/\s+/g, ' ').trim()
+        if (text) {
+          blocks.push({
+            blockType: 'heading',
+            level: 'h2',
+            text,
+            ...(highlight && text.includes(highlight) ? { highlight } : {}),
+          })
+        }
+        gap(
+          'premium-addon-dual-header.default',
+          1,
+          'auf heading h2 abgebildet; zweiter Span als highlight (Akzentfarbe) uebernommen',
+        )
         break
       }
       case 'template.default': {
@@ -704,7 +755,8 @@ export function elementorHtmlToBlocks(
           // Referenzen-Leiste: USP-Titel + 6 Logos (ref1/ref2/ref3/CA_logo/ref4/ref6)
           const hw = innerWidgets.find((iw) => iw.type === 'heading.default')
           const h = hw ? parseHeading(hw.inner) : null
-          if (h) blocks.push({ blockType: 'heading', level: h.level, text: h.text })
+          if (h)
+            blocks.push({ blockType: 'heading', level: h.level, text: h.text, ...(h.highlight ? { highlight: h.highlight } : {}) })
           const logos = parseLogos(w.inner)
           if (logos.length) {
             blocks.push({ blockType: 'logoStrip', logos })
@@ -740,6 +792,19 @@ export function elementorHtmlToBlocks(
       }
       case 'html.default': {
         const e = parseHtmlWidget(w.inner)
+        // /terminbuchen/: Die Filial-Weiche (select#ctfilialen + filialenAuswahl()) und der
+        // Bookings-iframe kommen als consent-gated Formular-Insel (TerminChoice) - ein
+        // zusaetzliches embed wuerde Select-ID und Entsperren-Button doppeln.
+        const isTerminChoicePart =
+          e &&
+          opts.slug === 'terminbuchen' &&
+          (String(e.html ?? '').includes('id="ctfilialen"') ||
+            /outlook\.office365\.com\/.*bookings/i.test(String(e.iframeSrc ?? '')))
+        if (e && isTerminChoicePart) {
+          gap('html.default', 1, '/terminbuchen/: Weiche bzw. Bookings-iframe durch TerminChoice-Insel abgebildet (kein doppeltes Embed)')
+          drop('html.default:terminbuchen')
+          break
+        }
         if (e) blocks.push(e)
         else drop('html:empty')
         break

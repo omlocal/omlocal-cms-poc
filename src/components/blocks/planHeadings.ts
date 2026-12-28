@@ -47,7 +47,8 @@ export type H1Source = 'hero' | 'heading' | 'none'
  * 5) Block-Titel zaehlen mit (ctaBanner/accordion/iconBoxGrid/logoStrip = h2, Grid-Items h3)
  * 6) Seiten ganz ohne Ueberschrift (Loop-Hubs) bekommen den sr-only-Fallback aus page.title
  */
-export function planHeadings(units: Unit[]): HeadingPlan {
+export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean } = {}): HeadingPlan {
+  const allowH1Promotion = opts.allowH1Promotion ?? true
   const hasHero = units.some(
     (u) =>
       u.kind === 'block' &&
@@ -90,7 +91,7 @@ export function planHeadings(units: Unit[]): HeadingPlan {
       if (desired === 1) {
         // h1 nur, wenn kein Hero existiert und noch keine H1 vergeben ist.
         level = h1Taken || hasHero ? 2 : 1
-      } else if (desired === 2 && !hasHero && !h1Taken && !promoted) {
+      } else if (desired === 2 && !hasHero && !h1Taken && !promoted && allowH1Promotion) {
         level = 1
         promoted = true
       } else {

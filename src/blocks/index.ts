@@ -59,6 +59,15 @@ export const HeadingBlock: Block = {
   fields: [
     { name: 'text', type: 'text', required: true },
     {
+      name: 'highlight',
+      type: 'text',
+      label: 'Hervorgehobener Textteil (Akzentfarbe)',
+      admin: {
+        description:
+          'Optionaler Teilstring von "text", der farbig (Akzent-Rot) gerendert wird. Fuer zweifarbige Ueberschriften (z. B. "Alle Branchen" -> highlight "Branchen").',
+      },
+    },
+    {
       name: 'level',
       type: 'select',
       defaultValue: 'h2',
@@ -186,7 +195,17 @@ export const PriceTableBlock: Block = {
   labels: { singular: 'Preis-Tabelle', plural: 'Preis-Tabellen' },
   fields: [
     { name: 'heading', type: 'text', required: true },
+    { name: 'subheading', type: 'text', label: 'Untertitel (z. B. "All-In-One Local-Marketing-Loesung")' },
     { name: 'price', type: 'text', required: true, label: 'Preis (z. B. "ab 99 €")' },
+    {
+      name: 'priceId',
+      type: 'text',
+      label: 'ID des Preis-Elements (JS-Rechner)',
+      admin: {
+        description:
+          'Nur fuer den Preisrechner: DOM-ID (z. B. "listingPrice"), die das Inline-Script aktualisiert. Die Zahl steht dann in <span id>, das "€" separat daneben.',
+      },
+    },
     { name: 'period', type: 'text', label: 'Zeitraum (z. B. "/ Monat")' },
     { name: 'features', type: 'array', fields: [{ name: 'feature', type: 'text', required: true }] },
     { name: 'buttonLabel', type: 'text' },

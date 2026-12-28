@@ -28,7 +28,7 @@ const OPTIONEN: { value: Exclude<FilialChoice, ''>; label: string }[] = [
   { value: 'weniger', label: 'Weniger als 20 Standorte' },
 ]
 
-export function TerminChoice({ children }: { children: ReactNode }) {
+export function TerminChoice({ children, intro }: { children: ReactNode; intro?: ReactNode }) {
   const [choice, setChoice] = useState<FilialChoice>('')
   const [bookingsLoaded, setBookingsLoaded] = useState(false)
 
@@ -94,6 +94,7 @@ export function TerminChoice({ children }: { children: ReactNode }) {
         </div>
 
         <div className="ftermin-form" hidden={choice !== 'weniger'}>
+          {intro}
           {children}
         </div>
       </div>

@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { BrevoKontaktForm } from '@/components/forms/BrevoKontaktForm'
 import { TerminChoice } from '@/components/forms/TerminChoice'
 
@@ -16,7 +17,14 @@ import { TerminChoice } from '@/components/forms/TerminChoice'
  * /terminbuchen/: Auswahl "Anzahl Filialen" (TerminChoice) bleibt: "mehr" -> Bookings,
  * "weniger" -> Warteliste, seit der Umstellung dasselbe Brevo-Formular.
  */
-export function FormSection({ variant }: { variant: 'kontakt' | 'terminbuchen' }) {
+export function FormSection({
+  variant,
+  wenigerIntro,
+}: {
+  variant: 'kontakt' | 'terminbuchen'
+  /** /terminbuchen/: Warteliste-Ueberschrift + Text, im Original im <20-Container (erst nach Auswahl sichtbar). */
+  wenigerIntro?: ReactNode
+}) {
   if (variant === 'terminbuchen') {
     return (
       <section
@@ -26,7 +34,7 @@ export function FormSection({ variant }: { variant: 'kontakt' | 'terminbuchen' }
         data-form-variant="terminbuchen"
         aria-label="Termin buchen"
       >
-        <TerminChoice>
+        <TerminChoice intro={wenigerIntro}>
           <div className="fp">
             <BrevoKontaktForm />
           </div>

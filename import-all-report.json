@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T13:17:18.049Z",
+  "generatedAt": "2026-12-28T13:49:49.680Z",
   "sources": {
     "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\ist-aufnahme.json",
     "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\wp-pages-raw.json",
     "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\parity-hero.json"
   },
-  "target": "file:./parity-gap.db",
+  "target": "file:./omlocal-cms.db",
   "pagesExpected": 44,
   "pagesImported": 44,
-  "created": 44,
-  "updated": 0,
+  "created": 0,
+  "updated": 44,
   "failed": 0,
   "errorRate": "0.0 %",
   "errors": [],
@@ -20,7 +20,7 @@
     "terminbuchen-omlocal",
     "test-formular"
   ],
-  "totalBlocks": 1359,
+  "totalBlocks": 1357,
   "blockTotals": {
     "hero": 41,
     "heading": 400,
@@ -33,7 +33,7 @@
     "richText": 212,
     "iconList": 112,
     "accordion": 16,
-    "embed": 4,
+    "embed": 2,
     "priceTable": 2
   },
   "widgetTotals": {
@@ -67,13 +67,13 @@
     "iconListItems": 128,
     "iconFontItems": 126,
     "pagesWithIconList": 16,
-    "embedBlocks": 4,
-    "embedHtml": 3,
-    "embedIframes": 1,
-    "pagesWithEmbed": 2,
+    "embedBlocks": 2,
+    "embedHtml": 2,
+    "embedIframes": 0,
+    "pagesWithEmbed": 1,
     "imageBlocks": 242,
-    "pagesWithMissingImageUrls": 1,
-    "missingImageUrls": 1,
+    "pagesWithMissingImageUrls": 2,
+    "missingImageUrls": 2,
     "parityHeroSkipped": [
       {
         "slug": "branchen/fachhandel",
@@ -110,7 +110,7 @@
     },
     {
       "widget": "premium-addon-dual-header.default",
-      "note": "auf heading h2 abgebildet (kein eigener Hero-Block)",
+      "note": "auf heading h2 abgebildet; zweiter Span als highlight (Akzentfarbe) uebernommen",
       "count": 2,
       "pages": 1
     },
@@ -122,7 +122,13 @@
     },
     {
       "widget": "price-table.default",
-      "note": "Preis im IST per JS berechnet (Platzhalter 0 €), uebernommen als priceTable",
+      "note": "Preis im Original per JS berechnet; priceTable traegt Platzhalterpreis + priceId (JS-Update), Untertitel uebernommen",
+      "count": 2,
+      "pages": 1
+    },
+    {
+      "widget": "html.default",
+      "note": "/terminbuchen/: Weiche bzw. Bookings-iframe durch TerminChoice-Insel abgebildet (kein doppeltes Embed)",
       "count": 2,
       "pages": 1
     },
@@ -200,7 +206,7 @@
           "page": "startseite",
           "widget": "premium-addon-dual-header.default",
           "count": 2,
-          "note": "auf heading h2 abgebildet (kein eigener Hero-Block)"
+          "note": "auf heading h2 abgebildet; zweiter Span als highlight (Akzentfarbe) uebernommen"
         },
         {
           "page": "startseite",
@@ -224,7 +230,9 @@
       "iconFontItems": 7,
       "embed": null,
       "imageBlocks": 21,
-      "imageUrlsMissingInBlocks": [],
+      "imageUrlsMissingInBlocks": [
+        "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3-1024x619.png"
+      ],
       "seo": {
         "title": "OMlocal! – Zentrales Standortmanagement mit OMlocal!",
         "hasDescription": false,
@@ -1973,7 +1981,7 @@
           "page": "pricing-rechner",
           "widget": "price-table.default",
           "count": 2,
-          "note": "Preis im IST per JS berechnet (Platzhalter 0 €), uebernommen als priceTable"
+          "note": "Preis im Original per JS berechnet; priceTable traegt Platzhalterpreis + priceId (JS-Update), Untertitel uebernommen"
         },
         {
           "page": "pricing-rechner",
@@ -2373,13 +2381,12 @@
       "slug": "terminbuchen",
       "title": "Terminbuchen - OMlocal!",
       "wpId": 2330,
-      "blocks": 8,
+      "blocks": 6,
       "blockStats": {
         "hero": 1,
         "heading": 2,
         "richText": 2,
-        "iconBoxGrid": 1,
-        "embed": 2
+        "iconBoxGrid": 1
       },
       "widgetCounts": {
         "heading.default": 3,
@@ -2390,10 +2397,17 @@
         "form.default": 1
       },
       "dropped": {
+        "html.default:terminbuchen": 2,
         "divider.default": 1,
         "form.default": 1
       },
       "gaps": [
+        {
+          "page": "terminbuchen",
+          "widget": "html.default",
+          "count": 2,
+          "note": "/terminbuchen/: Weiche bzw. Bookings-iframe durch TerminChoice-Insel abgebildet (kein doppeltes Embed)"
+        },
         {
           "page": "terminbuchen",
           "widget": "divider.default",
@@ -2417,11 +2431,7 @@
       "iconSvgItems": 1,
       "iconListItems": 0,
       "iconFontItems": 0,
-      "embed": {
-        "blocks": 2,
-        "html": 1,
-        "iframes": 1
-      },
+      "embed": null,
       "imageBlocks": 0,
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/borlabs-cookie/1/bct-calendly-main.png"

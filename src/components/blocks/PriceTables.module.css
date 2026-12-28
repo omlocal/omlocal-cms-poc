@@ -67,6 +67,12 @@
   line-height: 1;
 }
 
+.currency {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+}
+
 .period {
   font-size: var(--fs-body);
   font-weight: 400;

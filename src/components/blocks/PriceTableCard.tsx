@@ -6,10 +6,16 @@ import { normalizeHref } from './url'
 export function PriceTableCard({ block }: { block: PriceTableBlockT }) {
   const features = (block.features ?? []).map((f) => f.feature?.trim()).filter(Boolean) as string[]
   const title = block.heading?.trim()
+  const subheading = block.subheading?.trim()
   const price = block.price?.trim()
+  const priceId = block.priceId?.trim()
   const period = block.period?.trim()
   const href = normalizeHref(block.buttonUrl)
   const label = block.buttonLabel?.trim()
+
+  // Preisrechner: das Inline-Script schreibt die berechnete Zahl in <span id="…">,
+  // das Waehrungszeichen steht wie im Original in einem eigenen Span daneben.
+  const priceParts = price ? price.match(/^([\d.,]+)\s*€$/) : null
 
   if (!title && !price) return null
 
@@ -17,11 +23,24 @@ export function PriceTableCard({ block }: { block: PriceTableBlockT }) {
     <>
       <div className={s.head}>
         {title ? <h3 className={s.title}>{title}</h3> : null}
+        {subheading ? <p className={s.subheading}>{subheading}</p> : null}
         {price ? (
-          <p className={s.price}>
-            <span className={s.amount}>{price}</span>
-            {period ? <span className={s.period}>{period}</span> : null}
-          </p>
+          priceId && priceParts ? (
+            <p className={s.price}>
+              {/* suppressHydrationWarning: das Original-Inline-Script schreibt den Preis
+                  schon vor der Hydration in den Span (SSR zeigt 0, Client z. B. 145). */}
+              <span id={priceId} className={s.amount} suppressHydrationWarning>
+                {priceParts[1]}
+              </span>
+              <span className={s.currency}>€</span>
+              {period ? <span className={s.period}>{period}</span> : null}
+            </p>
+          ) : (
+            <p className={s.price}>
+              <span className={s.amount}>{price}</span>
+              {period ? <span className={s.period}>{period}</span> : null}
+            </p>
+          )
         ) : null}
       </div>
       {features.length ? (

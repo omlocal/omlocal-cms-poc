@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Blocks } from '@/components/blocks/BlockRenderer'
@@ -55,6 +56,20 @@ export default async function Page({ params }: Params) {
   const plan = planHeadings(groupBlocks(blocks))
   const needsH1 = plan.h1Source === 'none' && !planHasH1(plan)
 
+  // /terminbuchen/: Warteliste-H2 + Text stehen im Original im <20-Container und sind erst
+  // nach Auswahl "Weniger als 20 Standorte" sichtbar. Sie wandern darum in die TerminChoice-Insel.
+  let pageBlocks = blocks
+  let wenigerIntro: ReactNode = null
+  if (pageSlug === 'terminbuchen') {
+    const wi = blocks.findIndex(
+      (b) => b.blockType === 'heading' && (b.text ?? '').startsWith('Wir arbeiten an einer Lösung'),
+    )
+    if (wi >= 0) {
+      wenigerIntro = <Blocks blocks={blocks.slice(wi)} allowH1Promotion={false} />
+      pageBlocks = blocks.slice(0, wi)
+    }
+  }
+
   return (
     <main
       id="hauptinhalt"
@@ -62,9 +77,12 @@ export default async function Page({ params }: Params) {
       data-page-slug={pageSlug}
     >
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
-      <Blocks blocks={blocks} />
+      <Blocks blocks={pageBlocks} />
       {isFormPage ? (
-        <FormSection variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'} />
+        <FormSection
+          variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'}
+          wenigerIntro={wenigerIntro}
+        />
       ) : null}
     </main>
   )

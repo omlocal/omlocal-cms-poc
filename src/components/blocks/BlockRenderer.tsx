@@ -115,11 +115,18 @@ function RenderUnit({
  * blocks: groupBlocks (Pre-Pass) -> Heading-Plan (H1-Guard) -> Einheiten rendern.
  * Gruppen (Karten/Testimonials) bekommen aria-labelledby der vorangehenden Ueberschrift.
  */
-export function Blocks({ blocks }: { blocks: PageBlock[] | null | undefined }) {
+export function Blocks({
+  blocks,
+  allowH1Promotion = true,
+}: {
+  blocks: PageBlock[] | null | undefined
+  /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
+  allowH1Promotion?: boolean
+}) {
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
   const units = groupBlocks(blocks)
-  const plan = planHeadings(units)
+  const plan = planHeadings(units, { allowH1Promotion })
 
   let lastHeadingId: string | undefined
   const rendered: ReactNode[] = []
