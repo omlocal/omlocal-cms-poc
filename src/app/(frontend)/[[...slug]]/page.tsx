@@ -7,6 +7,7 @@ import { planHasH1, planHeadings } from '@/components/blocks/planHeadings'
 import { FormSection } from '@/components/forms/FormSection'
 import { getAllPageSlugs, getPage, normalizeSlug } from '@/lib/cms/getPage'
 import { getSettings } from '@/lib/cms/getGlobals'
+import { imgproxyEnabled, setImgproxyAvailable } from '@/lib/images'
 import { buildMetadata } from '@/lib/seo/buildMetadata'
 import { sectionOf } from '@/lib/routing/slug'
 
@@ -42,6 +43,10 @@ export default async function Page({ params }: Params) {
 
   const pageSlug = normalizeSlug(page.slug)
   const isFormPage = FORM_SLUGS.has(pageSlug)
+
+  // imgproxy-Erreichbarkeit (5-min-Data-Cache): nicht erreichbar -> Bilder fallen auf die
+  // Original-URLs zurueck (src/lib/images.ts), Seite rendert trotzdem.
+  setImgproxyAvailable(await imgproxyEnabled())
 
   // Formularseiten brauchen pro Request ein frisches Zeitfenster-Token -> dynamisch.
   if (isFormPage) await connection()

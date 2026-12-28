@@ -1,6 +1,13 @@
 import Image from 'next/image'
 import type { Media } from '@/payload-types'
 import { mediaUrl } from '@/lib/seo/media'
+import {
+  imageDimsFromUrl,
+  imgproxySrcSet,
+  imgproxyUrl,
+  isSvgSource,
+  IMGPROXY_WIDTHS,
+} from '@/lib/images'
 import type { MediaRef } from './types'
 
 type Resolved = { kind: 'media'; media: Media } | { kind: 'external'; src: string }
@@ -27,9 +34,11 @@ type BlockImageProps = {
 }
 
 /**
+ * ZENTRALE Bildkomponente fuer alle Bloecke (image, CardGrid, hero, testimonial).
  * next/image nur fuer Media-Uploads (width/height bekannt, same-origin /api/media/file/...),
  * <img> fuer den Altbestand (196/196 Bilder sind externalUrl auf omlocal.de, Host nicht in
- * remotePatterns -> next/image wuerde werfen).
+ * remotePatterns -> next/image wuerde werfen). Diese Altbestands-Bilder laufen ueber imgproxy:
+ * srcSet 480/960/1440 (WebP, q65), src = 960er-Variante, Fallback = Original-URL.
  */
 export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
   const img = resolveImage(media, externalUrl)
@@ -71,10 +80,17 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
     )
   }
 
+  // Altbestand (externalUrl): imgproxy-srcSet, Masse aus dem WP-Dateinamen (Aspekt).
+  const dims = imageDimsFromUrl(img.src)
+  const srcSet = imgproxySrcSet(img.src, IMGPROXY_WIDTHS)
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={img.src}
+      src={imgproxyUrl(img.src, 960)}
+      srcSet={srcSet}
+      sizes={srcSet ? (sizes ?? '100vw') : undefined}
+      width={dims?.width}
+      height={dims?.height}
       alt={finalAlt}
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"
