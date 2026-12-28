@@ -10,8 +10,8 @@ import { useState, type ReactNode } from 'react'
  *     "Bitte auswaehlen" | "Gleich oder mehr als 20 Standorte" (mehr) | "Weniger als 20 Standorte" (weniger)
  *
  *   mehr   -> Microsoft-Bookings-Kalender (Original-iframe)
- *   weniger-> Warteliste: seit der Umstellung das Brevo-Kontaktformular
- *             (consent-gated, BrevoKontaktForm) statt des React-LeadForm.
+ *   weniger-> Warteliste: Brevo-Formular "OMlocal! Termin Warteliste"
+ *             (consent-gated, BrevoWartelisteForm) mit H2 + Absatz davor.
  *
  * Der Bookings-Kalender ist ein Drittanbieter-Frame (outlook.office365.com). Er wird
  * NICHT automatisch geladen: wie im Original (Borlabs Content Blocker) steht dort ein

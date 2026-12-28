@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { BrevoKontaktForm } from '@/components/forms/BrevoKontaktForm'
+import { BrevoWartelisteForm } from '@/components/forms/BrevoWartelisteForm'
 import { TerminChoice } from '@/components/forms/TerminChoice'
 
 /**
@@ -37,7 +38,7 @@ export function FormSection({
         aria-label="Termin buchen"
       >
         <TerminChoice intro={wenigerIntro}>
-          <BrevoKontaktForm />
+          <BrevoWartelisteForm />
         </TerminChoice>
       </section>
     )
