@@ -152,6 +152,31 @@
   line-height: 1.35;
 }
 
+/* Branchen-Detailseiten: Vorteils-Hakenliste = Original-Elementor-Icon-Boxen
+   (omlocal.de/branchen/apotheken, orig-Mirror 1440 + 390 gemessen):
+   Abstand 20 px zwischen den Eintraegen, Icon 50x50, 15 px Abstand zum Text,
+   Titel 28/33.6 (--fs-h3) ohne eigenen Abstand, Text 20/30.
+   Bewusst nur fuer data-page-type="branchen" - andere Seitentypen sind nicht vermessen. */
+:global(main[data-page-type='branchen']) .checklist {
+  gap: 20px;
+}
+
+:global(main[data-page-type='branchen']) .checkItem {
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 15px;
+}
+
+:global(main[data-page-type='branchen']) .checkIcon {
+  width: 50px;
+  height: 50px;
+}
+
+:global(main[data-page-type='branchen']) .checkTitle {
+  font-size: var(--fs-h3);
+  line-height: 1.2;
+  margin: 0;
+}
+
 .checkBody .text {
   margin: 0;
 }
@@ -202,5 +227,11 @@
 
   .solo .itemTitle {
     font-size: var(--fs-h2);
+  }
+
+  /* Original mobil: Haken-Icon 50 px ueber dem Text (Spalten-Layout), 15 px Abstand. */
+  :global(main[data-page-type='branchen']) .checkItem {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
   }
 }

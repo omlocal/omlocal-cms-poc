@@ -148,6 +148,48 @@
   color: var(--om-white);
 }
 
+/* Branchen-Detailseiten: Feature-Typografie und Abstaende exakt wie im Original
+   (omlocal.de/branchen/apotheken, orig-Mirror 1440 + 390):
+   Label 20/20 (600, rot), Titel-H3 28/28, jeder Inhaltsblock 20 px Abstand,
+   Button 60 px hoch (Desktop) / 58 px (mobil) = 20 px Padding oben/unten.
+   Der Label-Text sitzt im Kind von <div data-heading-label> (Heading-Modul .h2 = 32 px)
+   und wird deshalb ueber das Kind ueberschrieben. Bewusst nur fuer data-page-type="branchen",
+   damit andere Seitentypen (nicht vermessen) unveraendert bleiben. */
+:global(main[data-page-type='branchen']) .content [data-block='heading'] {
+  margin-bottom: 20px;
+}
+
+:global(main[data-page-type='branchen']) .content h3 {
+  font-size: var(--fs-h3);
+  line-height: 1;
+}
+
+:global(main[data-page-type='branchen']) .eyebrow [data-heading-label] > * {
+  color: var(--om-accent);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  margin: 0;
+  max-width: none;
+}
+
+:global(main[data-page-type='branchen']) .eyebrow {
+  margin-bottom: 20px !important;
+}
+
+:global(main[data-page-type='branchen']) .badgeWrap {
+  margin-bottom: 20px;
+}
+
+:global(main[data-page-type='branchen']) .content [data-block='button'] {
+  margin-top: 20px;
+}
+
+:global(main[data-page-type='branchen']) .content [data-block='button'] a {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
 @media (max-width: 1024px) {
   .inner {
     gap: 30px;
@@ -158,15 +200,24 @@
   }
 }
 
+/* Mobil: Original-Struktur (omlocal.de/branchen/apotheken, 390 px, orig-Mirror gemessen):
+   Sektion ohne eigenes Padding, .inner mit 60 px oben/unten, jede Spalte (Bild und Text)
+   als eigener Block mit 10 px Padding -> Innenabstand 20 px zwischen Text und Bild. */
 @media (max-width: 767px) {
   .split,
   .feature {
-    padding: 35px 0;
+    padding: 0;
   }
 
   .inner {
     grid-template-columns: minmax(0, 1fr);
-    gap: 25px;
+    gap: 0;
+    padding: 60px 0;
+  }
+
+  .content,
+  .media {
+    padding: 10px;
   }
 
   /* Bild auf Mobile immer unter dem Text */

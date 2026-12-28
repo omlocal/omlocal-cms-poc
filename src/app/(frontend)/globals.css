@@ -264,14 +264,18 @@ header nav button[class*='__trigger']:active {
   background: var(--om-accent);
 }
 
-/* Original-Abstand vor einer Vorteils-Checkliste ("Vorteile von OMlocal! fuer ..."):
-   nach dem grauen Feature-Band ~150 px Weissraum bis zur Ueberschrift (orig-jina 1440). */
+/* Original-Abstand vor einer Vorteils-Checkliste („Vorteile von OMlocal! fuer ...“):
+   nach dem grauen Feature-Band 140 px Weissraum bis zur Ueberschrift (orig-Mirror 1440 + 390;
+   im Original ist das das obere Padding der Icon-Box-Sektion, nicht ein Widget-Abstand). */
 .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']) {
-  margin-top: 150px;
+  margin-top: 140px;
 }
 
-@media (max-width: 767px) {
-  .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid']) {
-    margin-top: 60px;
-  }
+/* Vorteils-Sektion der Branchen-Detailseiten (Icon-Box-Liste direkt unter dieser Ueberschrift):
+   im Original endet die Sektion mit 140 px Padding unter dem letzten Haken, ohne Widget-Abstand
+   zur Folgesektion (orig-Mirror 1440 + 390). Bewusst nur fuer data-page-type="branchen" -
+   andere Seitentypen behalten ihren bisherigen Abstand, bis dort ebenfalls gemessen. */
+main[data-page-type='branchen'] .blocks > [data-block='iconBoxGrid'][data-layout='checklist'] {
+  margin-bottom: 0;
+  padding-bottom: 140px;
 }
