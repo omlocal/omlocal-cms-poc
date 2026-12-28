@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import type { CSSProperties } from 'react'
 import type { Media } from '@/payload-types'
 import { mediaUrl } from '@/lib/seo/media'
 import {
@@ -31,6 +32,8 @@ type BlockImageProps = {
   sizes?: string
   priority?: boolean
   className?: string
+  /** Zusaetzliche Inline-Styles (z. B. `--card-ratio` fuer das Kachel-Verhaeltnis). */
+  style?: CSSProperties
 }
 
 /**
@@ -42,8 +45,10 @@ type BlockImageProps = {
  * 2) externalUrl NUR noch Fallback, wenn (noch) keine Media-Relation am Block steht:
  *    Raster-Bilder ueber imgproxy (srcSet 480/960/1440, WebP q65), SVG via
  *    imgproxy /unsafe/plain (bleibt Vektor). Kein Hotlink auf omlocal.de im Browser.
+ *
+ * `data-img-retry` markiert imgproxy-Bilder fuer ImgRetry (Wiederholung bei 422/500, fix/bilder).
  */
-export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
+export function BlockImage({ media, externalUrl, alt, sizes, priority, className, style }: BlockImageProps) {
   const img = resolveImage(media, externalUrl)
   if (!img) return null
   const altText =
@@ -67,6 +72,7 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
           decoding="async"
           fetchPriority={priority ? 'high' : undefined}
           className={className}
+          style={style}
         />
       )
     }
@@ -79,6 +85,7 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
         sizes={sizes}
         priority={priority}
         className={className}
+        style={style}
       />
     )
   }
@@ -101,6 +108,9 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
       decoding="async"
       fetchPriority={priority ? 'high' : undefined}
       className={className}
+      style={style}
+      data-img-retry=""
+      data-img-fallback={img.src}
     />
   )
 }

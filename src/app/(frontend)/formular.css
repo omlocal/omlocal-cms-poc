@@ -464,6 +464,11 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
   cursor: pointer;
 }
 
+/* fix/bilder: .fbook-thumb (div-Wrapper + img) steht oben bei den Termin-Regeln; hier nur der Button-Cursor. */
+.fbook-btn {
+  cursor: pointer;
+}
+
 .fbook-provider {
   margin: 0 0 1.25rem;
   padding: 12px 16px;

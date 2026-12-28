@@ -92,15 +92,53 @@ export function imgproxySrcSet(
 }
 
 /**
- * Pixelmasse aus dem WP-Dateinamen (`apotheken-768x597.png` -> 768x597).
- * 196 Bildbloecke: 152 mit Massen im Namen, 43 SVG, 1 ohne (`omfire_team-footer.png`).
+ * Masse fuer Bestandsdateien, deren Dateiname KEIN WP-Groessen-Suffix traegt
+ * (Originalgroesse, Referenz-Logos, Portraits, Consent-Platzhalter).
+ *
+ * Quelle: width/height-Attribute im Original-HTML (data/wp-pages-raw.json) bzw.
+ * WP-Media-Metadaten. OHNE diese Werte bekaemen die <img> keine width/height-Attribute
+ * -> Breite/Hoehe 0 vor dem Laden -> `loading=lazy`-Bilder ausserhalb des Viewports
+ * laden nie und die Seite springt beim Nachladen (CLS).
+ */
+const KNOWN_DIMS: Record<string, { width: number; height: number }> = {
+  // Referenz-Logos der Logo-Leiste (5x 200x130, C&A 384x210)
+  'ref1.png': { width: 200, height: 130 },
+  'ref2.png': { width: 200, height: 130 },
+  'ref3.png': { width: 200, height: 130 },
+  'ref4.png': { width: 200, height: 130 },
+  'ref6.png': { width: 200, height: 130 },
+  'ca_logo.png': { width: 384, height: 210 },
+  // Testimonial-Portraits der Startseite
+  'patrick-grunwald.jpg': { width: 500, height: 570 },
+  'nico-schlottmann-e1725022764826.png': { width: 211, height: 313 },
+  'nicolas-sacotte-e1728563682710.jpg': { width: 367, height: 214 },
+  // Hero der Startseite (Originalgroesse ohne Suffix)
+  '2024_omlocal_website_hero_v3.png': { width: 1024, height: 619 },
+  // Team-/Footer-Streifen
+  'omfire_team-footer.png': { width: 2050, height: 238 },
+  // Inline-eingebundene SVG-Illustrationen (per <img>; WP setzte width/height)
+  'local_ads_1.svg': { width: 1061, height: 507 },
+  'local_ads_2.svg': { width: 762, height: 690 },
+  'storefinder_1.svg': { width: 806, height: 713 },
+  'storefinder_2.svg': { width: 705, height: 561 },
+  'pricing_1.svg': { width: 1143, height: 663 },
+  'pricing_head.svg': { width: 746, height: 721 },
+  // Borlabs-Platzhalter (Microsoft Bookings) auf /terminbuchen/
+  'bct-calendly-main.png': { width: 1081, height: 1081 },
+}
+
+/**
+ * Pixelmasse aus dem WP-Dateinamen (`apotheken-768x597.png` -> 768x597), sonst aus
+ * KNOWN_DIMS (Dateien ohne Groessen-Suffix).
  * Fehlend -> null (dann keine width/height-Attribute, kein geratenes Verhaeltnis).
  */
 export function imageDimsFromUrl(url: string): { width: number; height: number } | null {
   const m = /-(\d+)x(\d+)\.(?:png|jpe?g|webp|gif|avif)(?:[?#]|$)/i.exec(url)
-  if (!m) return null
-  const width = Number(m[1])
-  const height = Number(m[2])
-  if (!width || !height) return null
-  return { width, height }
+  if (m) {
+    const width = Number(m[1])
+    const height = Number(m[2])
+    if (width && height) return { width, height }
+  }
+  const base = (url.split(/[?#]/)[0].split('/').pop() ?? '').toLowerCase()
+  return KNOWN_DIMS[base] ?? null
 }

@@ -34,12 +34,14 @@ function Block({
   itemLevel,
   headingId,
   headingLabel,
+  priority,
 }: {
   block: PageBlock
   level?: 1 | 2 | 3 | 4
   itemLevel?: 2 | 3 | 4
   headingId?: string
   headingLabel?: boolean
+  priority?: boolean
 }) {
   const type = block.blockType as string
 
@@ -64,7 +66,7 @@ function Block({
     case 'richText':
       return <RichTextBlock block={block} />
     case 'image':
-      return <ImageBlock block={block} />
+      return <ImageBlock block={block} priority={priority} />
     case 'button':
       return <ButtonBlock block={block} />
     case 'ctaBanner':
@@ -105,10 +107,12 @@ function RenderUnit({
   unit,
   plan,
   labelledBy,
+  priority,
 }: {
   unit: Unit
   plan: ReturnType<typeof planHeadings>
   labelledBy?: string
+  priority?: boolean
 }) {
   switch (unit.kind) {
     case 'cards':
@@ -136,6 +140,7 @@ function RenderUnit({
           itemLevel={plan.itemLevel[unit.key]}
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
           headingLabel={plan.labelKeys?.[unit.key]}
+          priority={priority}
         />
       )
     default:
@@ -162,6 +167,16 @@ export function Blocks({
 
   let lastHeadingId: string | undefined
   const rendered: ReactNode[] = []
+
+  // Above-the-fold: die ersten beiden image-Bloecke einer Seite laden eager mit
+  // fetchpriority="high" (LCP, fix/bilder / bildauszeichnung B5).
+  const priorityKeys = new Set<string>()
+  if (allowH1Promotion) {
+    for (const u of units) {
+      if (priorityKeys.size >= 2) break
+      if (u.kind === 'block' && u.block.blockType === 'image') priorityKeys.add(u.key)
+    }
+  }
 
   for (let i = 0; i < units.length; i++) {
     const unit = units[i]
@@ -204,7 +219,9 @@ export function Blocks({
       }
 
       lastHeadingId = `h-${unit.block.id}`
-      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+      rendered.push(
+        <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+      )
       continue
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
@@ -212,7 +229,9 @@ export function Blocks({
       lastHeadingId = undefined
       continue
     }
-    rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+    rendered.push(
+      <RenderUnit key={unit.key} unit={unit} plan={plan} priority={priorityKeys.has(unit.key)} />,
+    )
   }
 
   return <div className="blocks">{rendered}</div>

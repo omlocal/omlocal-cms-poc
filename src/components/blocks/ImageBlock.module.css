@@ -22,6 +22,15 @@
   filter: var(--om-shadow-image);
 }
 
+/* Native Masse bekannt (width/height-Attribute gesetzt + --img-max am figure):
+   volle Spaltenbreite bis zur natives Breite, Hoehe aus dem Seitenverhaeltnis der
+   Attribute -> Platz ist reserviert, bevor das Lazy-Bild geladen ist (kein 0-px-Kollaps,
+   kein Layout-Sprung). `width:auto` wuerde die Attribut-Hinweise ueberschreiben. */
+.imgSized {
+  width: 100%;
+  height: auto;
+}
+
 .caption {
   margin-top: 8px;
   font-size: 18px;

@@ -45,7 +45,9 @@
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 768 / 466;
+  /* Verhaeltnis des eigenen Bildes (--card-ratio, gesetzt in CardGrid, fix/bilder);
+     Fallback 768/466 wie im Original (fix/sektionen). */
+  aspect-ratio: var(--card-ratio, 768 / 466);
   object-fit: cover;
   /* Original: .elementor-cta:hover .elementor-cta__bg { transform: scale(1.2) }, transition all .5s */
   transition: transform 0.5s;

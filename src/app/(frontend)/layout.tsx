@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import { ConsentRoot } from '@/components/consent/ConsentRoot'
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
+import { ImgRetry } from '@/components/blocks/ImgRetry'
 import { TrackingScripts } from '@/components/tracking/TrackingScripts'
 import { getGlobals } from '@/lib/cms/getGlobals'
 import './globals.css'
@@ -71,6 +72,7 @@ export default async function FrontendLayout({ children }: { children: ReactNode
         <Footer footer={footer} />
         <ConsentRoot />
         <TrackingScripts />
+        <ImgRetry />
       </body>
     </html>
   )

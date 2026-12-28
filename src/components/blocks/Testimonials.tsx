@@ -34,8 +34,8 @@ export function Testimonials({
               {b.avatar || avatarExt ? (
                 <div className={s.avatar}>
                   <BlockImage
-                    media={b.avatar}
-                    externalUrl={avatarExt}
+                    media={b.avatar ?? undefined}
+                    externalUrl={b.avatar ? undefined : (avatarExt ?? undefined)}
                     alt=""
                     sizes="120px"
                     className={s.avatarImg}

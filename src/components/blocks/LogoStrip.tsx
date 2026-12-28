@@ -16,8 +16,9 @@ import type { LogoStripBlockT } from './types'
  *   BlockRenderer reicht ihn als `heading` herein, damit er im grauen Band steht
  *   (wie im Original) und nicht auf weissem Grund darueber.
  * - Titel im Block selbst wird weiterhin als <h2> gerendert (Heading-Guard).
- * - Groesse: feste Anzeigemasse je Logo (width/height-Attribute -> kein Kollaps
- *   auf 0 px, wenn ein Bild nicht laedt), sonst natuerliche Groesse bis 128 px.
+ * - Groesse (fix/bilder): feste Anzeigemasse je Logo aus KNOWN_DIMS
+ *   (197/198 x 128, C&A 130 x 71; mobil 155 x 101, 2x3-Raster), width/height-Attribute
+ *   -> kein Kollaps auf 0 px und kein CLS. SVG ueber imgproxy-Passthrough, Raster mit srcSet.
  */
 const LOGO_WIDTHS = [480, 960] as const
 
@@ -89,7 +90,7 @@ export function LogoStrip({
         const img = (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            className={s.logo}
+            className={dims || svg ? s.logo : `${s.logo} ${s.logoAuto}`}
             src={imgproxyUrl(logo.src, 480)}
             srcSet={srcSet}
             sizes={srcSet ? '(max-width:767px) 45vw, 198px' : undefined}
@@ -98,6 +99,8 @@ export function LogoStrip({
             alt={logo.alt}
             loading="lazy"
             decoding="async"
+            data-img-retry=""
+            data-img-fallback={logo.src}
           />
         )
         return (
