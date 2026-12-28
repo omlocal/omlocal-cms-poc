@@ -66,8 +66,10 @@ type RawPage = {
 type HeroOverride = {
   url?: string
   h1: string
+  subheading?: string | null
   heroImage?: string | null
   heroImageAlt?: string | null
+  soloHeadingRemoved?: string | null
   h1Source?: string
   heroImageSource?: string
   has924?: boolean
@@ -125,14 +127,33 @@ function rawImageUrls(html: string): Set<string> {
 function applyHeroOverride(
   blocks: any[],
   ov: HeroOverride | undefined,
-): { heroInserted: boolean; why?: string; heroImageAsImageBlock: boolean } {
+): {
+  heroInserted: boolean
+  why?: string
+  heroImageAsImageBlock: boolean
+  soloHeadingRemoved?: string | null
+} {
   if (!ov) return { heroInserted: false, heroImageAsImageBlock: false }
   if (blocks.some((b) => b?.blockType === 'hero')) {
     return { heroInserted: false, why: 'hero-Block bereits vorhanden', heroImageAsImageBlock: false }
   }
+  // Solo-Heading-Block mit nur dem Branchennamen entfernen (im Original ein div-Label,
+  // kein <h2>; die Konvertierung macht daraus einen heading-Block -> Dopplung zur Hero-H1).
+  let soloHeadingRemoved: string | null = null
+  const soloText = (ov.soloHeadingRemoved ?? '').trim()
+  if (soloText) {
+    for (let i = blocks.length - 1; i >= 0; i--) {
+      const b = blocks[i]
+      if (b?.blockType === 'heading' && String(b.text ?? '').trim() === soloText) {
+        blocks.splice(i, 1)
+        soloHeadingRemoved = soloText
+      }
+    }
+  }
   const hero: any = {
     blockType: 'hero',
     heading: ov.h1,
+    ...(ov.subheading?.trim() ? { subheading: ov.subheading.trim() } : {}),
     ctas: [{ ...HERO_CTA }],
     variant: 'page',
   }
@@ -149,8 +170,15 @@ function applyHeroOverride(
   if (imgBlock) {
     blocks.splice(1, 0, { blockType: 'image', externalUrl: ov.heroImage, alt: ov.heroImageAlt || ov.h1 })
   }
-  return { heroInserted: true, heroImageAsImageBlock: imgBlock }
+  return { heroInserted: true, heroImageAsImageBlock: imgBlock, soloHeadingRemoved }
 }
+
+/**
+ * Helle Seiten-Heroes (weisser Grund, dunkle Schrift): Ton kommt NUR aus `variant` (Hero.tsx).
+ * /kontakt/ ist im Original ROT und bleibt `page` (dunkel). /terminbuchen/, /impressum/,
+ * /datenschutz/ haben nur eine grosse Ueberschrift auf Weiss -> `variant: 'light'`.
+ */
+const LIGHT_HERO_SLUGS = new Set(['terminbuchen', 'impressum', 'datenschutz'])
 
 async function main() {
   const ist = JSON.parse(fs.readFileSync(IST_FILE, 'utf8')) as { pages: IstPage[] }
@@ -219,7 +247,11 @@ async function main() {
       // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
 
-      // Bilder nach Media holen + Bloecke auf die Relation umstellen
+      // Expliziter Hero-Ton (fix/hero): nur die drei hellen Seiten bekommen variant 'light'
+      const heroBlock = conv.blocks.find((b: any) => b?.blockType === 'hero')
+      if (heroBlock && LIGHT_HERO_SLUGS.has(slug)) heroBlock.variant = 'light'
+
+      // Bilder nach Media holen + Bloecke auf die Relation umstellen (Medien-Lane)
       const mediaRes = await mediaImporter.apply(conv.blocks)
 
       // Bild-Abgleich: URLs im Elementor-HTML vs. URLs im Block-Output
@@ -304,6 +336,8 @@ async function main() {
           ...(heroRes.why ? { why: heroRes.why } : {}),
           heading: conv.blocks[0]?.blockType === 'hero' ? conv.blocks[0].heading : null,
           heroImageAsImageBlock: heroRes.heroImageAsImageBlock,
+          ...(heroRes.soloHeadingRemoved ? { soloHeadingRemoved: heroRes.soloHeadingRemoved } : {}),
+          tone: conv.blocks[0]?.blockType === 'hero' ? (conv.blocks[0].variant ?? 'page') : null,
           override: heroOverrides[slug] || null,
         },
         logoStrip: logoStripBlocks.length
@@ -381,6 +415,16 @@ async function main() {
     pages: pagesReport,
   }
   fs.writeFileSync(REPORT_FILE, JSON.stringify(report, null, 2))
+
+  // ISR nach dem Schreiben entwerten (sonst bleiben die beim Build erzeugten Prerender
+  // bis zu 1 h stehen -> "stale ISR nach Seed"). Fehler = Exit != 0.
+  try {
+    await revalidateAll()
+  } catch (e) {
+    console.error('[revalidate] FEHLER nach Import:', (e as Error).message)
+    process.exit(3)
+  }
+
   console.log(
     JSON.stringify(
       {
@@ -402,6 +446,41 @@ async function main() {
   )
   console.log('IMPORT_ALL_OK')
   process.exit(errors.length ? 2 : 0)
+}
+
+/**
+ * Ein POST /api/revalidate {} an den laufenden Next-Prozess (alles: Seiten, Globals,
+ * Redirects, Media, Layout). Noetig, weil Seed/Import ein eigener tsx-Prozess ist und
+ * die revalidate()-Caches sonst unberuehrt bleiben (stale ISR nach Seed).
+ * REVALIDATE_URL muss gesetzt sein; fehlt sie, wird nur gewarnt (lokale Testlaeufe ohne
+ * laufenden Server). Ist sie gesetzt und der POST schlaegt fehl -> Exception -> Exit != 0.
+ */
+async function revalidateAll(): Promise<void> {
+  const url = (process.env.REVALIDATE_URL || '').trim()
+  const secret = (process.env.REVALIDATE_SECRET || '').trim()
+  if (!url) {
+    console.warn(
+      '[revalidate] REVALIDATE_URL nicht gesetzt -> Revalidation uebersprungen (stale ISR moeglich)',
+    )
+    return
+  }
+  if (!secret) throw new Error('REVALIDATE_URL gesetzt, aber REVALIDATE_SECRET fehlt')
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'x-revalidate-secret': secret },
+    body: '{}',
+    signal: AbortSignal.timeout(15000),
+  })
+  const text = await res.text().catch(() => '')
+  if (!res.ok) throw new Error(`POST ${url} -> HTTP ${res.status}: ${text.slice(0, 300)}`)
+  let ok = true
+  try {
+    ok = (JSON.parse(text) as { ok?: boolean }).ok !== false
+  } catch {
+    // nicht-JSON: HTTP 2xx genuegt
+  }
+  if (!ok) throw new Error(`POST ${url} -> ok=false: ${text.slice(0, 300)}`)
+  console.log(`[revalidate] POST ${url} -> ${res.status} ${text.slice(0, 200)}`)
 }
 
 function summarizeGaps(gaps: Gap[]) {

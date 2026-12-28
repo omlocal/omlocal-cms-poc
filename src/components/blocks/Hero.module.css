@@ -161,8 +161,20 @@
 }
 
 @media (max-width: 767px) {
+  /* Ist 390 px: Hub-Hero (ohne Bild) 582 px, Detail-Hero (mit Bild) 761 px.
+     Vorher stand hier min-height: 0 -> der Hero schrumpfte auf ~282 px. */
   .hero {
-    padding: 80px 0;
+    padding: 60px 0;
+    min-height: 582px;
+  }
+
+  /* Detail-Hero (mit Bild + Lead) 761 px; Hubs (Bild ohne Lead) bleiben bei 582 px. */
+  .hero.withSub {
+    min-height: 761px;
+  }
+
+  /* Helle Seiten-Heroes (/impressum/, /datenschutz/, /terminbuchen/) bleiben kompakt. */
+  .light {
     min-height: 0;
   }
 
