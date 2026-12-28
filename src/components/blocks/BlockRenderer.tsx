@@ -3,10 +3,12 @@ import { Accordion } from './Accordion'
 import { ButtonBlock } from './ButtonBlock'
 import { CardGrid } from './CardGrid'
 import { CtaBanner } from './CtaBanner'
+import { Embed } from './Embed'
 import { groupBlocks } from './groupBlocks'
 import { Heading } from './Heading'
 import { Hero } from './Hero'
 import { IconBoxGrid } from './IconBoxGrid'
+import { IconList } from './IconList'
 import { ImageBlock } from './ImageBlock'
 import { LogoStrip } from './LogoStrip'
 import { planHeadings } from './planHeadings'
@@ -70,6 +72,10 @@ function Block({
       return <PriceTables blocks={[block]} />
     case 'testimonial':
       return <Testimonials blocks={[block]} />
+    case 'iconList':
+      return <IconList block={block} />
+    case 'embed':
+      return <Embed block={block} />
     default:
       return assertNever(block)
   }

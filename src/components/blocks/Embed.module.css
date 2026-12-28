@@ -1,0 +1,87 @@
+.section {
+  max-width: var(--om-container);
+  margin: 0 auto var(--om-widget-gap);
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+  width: 100%;
+}
+
+/* Eigener Original-Inhalt (Rechner, Filial-Auswahl): Elementor-Markup unveraendert */
+.html :global(p) {
+  margin: 0 0 12px;
+}
+
+.html :global(label) {
+  display: block;
+  color: var(--om-ink);
+}
+
+.html :global(select) {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--om-line);
+  border-radius: var(--om-radius-card);
+  background: var(--om-white);
+  color: var(--om-ink);
+  max-width: 100%;
+}
+
+.html :global(input[type='range']) {
+  accent-color: var(--om-accent);
+}
+
+.placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 24px;
+  background: var(--om-surface);
+  border: 1px solid var(--om-line);
+  border-radius: var(--om-radius-card);
+  box-shadow: var(--om-shadow-card);
+}
+
+.placeholderText {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--om-ink);
+  max-width: 70ch;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--om-accent);
+  color: var(--om-white);
+  font: inherit;
+  font-size: var(--fs-button);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: var(--om-accent-dark);
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+.notice {
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--om-line);
+  border-radius: var(--om-radius-card);
+  background: var(--om-surface);
+  font-size: 16px;
+  color: var(--om-muted);
+}

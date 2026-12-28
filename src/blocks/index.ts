@@ -231,6 +231,104 @@ export const LogoStripBlock: Block = {
   ],
 }
 
+/**
+ * iconList: freistehende Icon-Widgets (Elementor `icon.default`).
+ * Original: 128 Widgets auf 16 Branchen-Seiten = 1 Scroll-Anker (Pfeil, Link
+ * "#weiterlesen") + 7 Modul-Icons (Custom-Icon-Font) ueber den Modul-Bloecken.
+ * Die Icons standen bisher nur als "Icon-Widget ohne Label verworfen" in der
+ * Gap-Liste. Die zugehoerigen Texte/Ueberschriften bleiben eigene Bloecke.
+ */
+export const IconListBlock: Block = {
+  slug: 'iconList',
+  labels: { singular: 'Icon-Liste', plural: 'Icon-Listen' },
+  fields: [
+    {
+      name: 'align',
+      type: 'select',
+      defaultValue: 'center',
+      options: [
+        { label: 'Zentriert', value: 'center' },
+        { label: 'Links', value: 'left' },
+      ],
+    },
+    {
+      name: 'items',
+      type: 'array',
+      label: 'Icons',
+      minRows: 1,
+      fields: [
+        {
+          name: 'iconSvg',
+          type: 'textarea',
+          label: 'Icon (inline SVG aus dem Original)',
+          admin: {
+            description:
+              'Rohes <svg>...</svg> aus dem Elementor-Icon-Widget. Hat Vorrang vor "icon".',
+          },
+        },
+        {
+          name: 'icon',
+          type: 'text',
+          label: 'Icon-Font-Klasse (z. B. icon-Listings--black)',
+          admin: {
+            description:
+              'Nur die 10 Klassen der Original-Icon-Font (icomoon) werden gerendert (Whitelist iconFont.ts).',
+          },
+        },
+        { name: 'text', type: 'text', label: 'Label (z. B. Link-Titel, optional)' },
+        { name: 'url', type: 'text', label: 'Link-Ziel (optional)' },
+      ],
+    },
+  ],
+}
+
+/**
+ * embed: Elementor `html.default` (4 Widgets auf 2 Seiten).
+ * Original: JS-Preisrechner (pricing-rechner, 2 Widgets: Slider + Script) und
+ * Terminbuchung (terminbuchen, 1 Widget Filial-Auswahl mit Inline-JS, 1 Widget
+ * Microsoft-Bookings-iframe hinter Borlabs-Consent).
+ *
+ * SICHERHEIT (siehe Embed.tsx):
+ *  - `html` sind ausschliesslich eigene Original-Inhalte. Inline-<script> wird nur
+ *    gerendert, wenn es keinen fremden Host referenziert.
+ *  - `<script src>` wird nur gerendert, wenn die URL eigene Domain ist oder exakt
+ *    in `scriptSrc` steht (explizite Freigabe). Alles andere -> Platzhalter-Hinweis.
+ *  - `iframeSrc` (Drittanbieter) laedt nie automatisch, sondern erst per Klick
+ *    (EmbedFrame, kein Consent-Bypass).
+ */
+export const EmbedBlock: Block = {
+  slug: 'embed',
+  labels: { singular: 'Embed (HTML/JS)', plural: 'Embeds' },
+  fields: [
+    {
+      name: 'html',
+      type: 'textarea',
+      label: 'HTML/JS (eigener Original-Inhalt)',
+      admin: {
+        description:
+          'Rohes Markup aus dem Elementor-html-Widget des Originals (z. B. Preisrechner-Slider, Filial-Auswahl). Wird ungefiltert gerendert, Scripts nur nach Policy in Embed.tsx.',
+      },
+    },
+    {
+      name: 'scriptSrc',
+      type: 'text',
+      label: 'Erlaubte externe Skript-URL (explizite Freigabe)',
+      admin: { description: 'Nur diese eine externe Skript-URL wird zusaetzlich ausgefuehrt. Leer = nur eigene Domain.' },
+    },
+    {
+      name: 'iframeSrc',
+      type: 'text',
+      label: 'Third-Party-iframe (laedt erst nach Klick)',
+      admin: {
+        description:
+          'z. B. Microsoft Bookings (outlook.office365.com). Wird als Platzhalter mit Klick-zum-Laden gerendert, nie automatisch.',
+      },
+    },
+    { name: 'provider', type: 'text', label: 'Anbieter-Label fuer den Platzhalter' },
+    { name: 'iframeHeight', type: 'number', label: 'iframe-Hoehe in px (optional, Standard 1200)' },
+  ],
+}
+
 export const allBlocks: Block[] = [
   HeroBlock,
   HeadingBlock,
@@ -243,6 +341,8 @@ export const allBlocks: Block[] = [
   PriceTableBlock,
   TestimonialBlock,
   LogoStripBlock,
+  IconListBlock,
+  EmbedBlock,
 ]
 
 export const blockSlugs = allBlocks.map((b) => b.slug)

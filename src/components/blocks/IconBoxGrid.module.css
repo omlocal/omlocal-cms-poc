@@ -79,6 +79,12 @@
   stroke: currentColor;
 }
 
+/* Icon-Font (icomoon): Glyph ueber :before, Groesse = Schriftgroesse */
+.iconFont {
+  font-size: 30px;
+  line-height: 1;
+}
+
 .text {
   font-size: var(--fs-body);
   line-height: 1.55;

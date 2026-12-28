@@ -14,6 +14,8 @@ export type CtaBannerBlockT = Extract<PageBlock, { blockType: 'ctaBanner' }>
 export type AccordionBlockT = Extract<PageBlock, { blockType: 'accordion' }>
 export type PriceTableBlockT = Extract<PageBlock, { blockType: 'priceTable' }>
 export type TestimonialBlockT = Extract<PageBlock, { blockType: 'testimonial' }>
+export type IconListBlockT = Extract<PageBlock, { blockType: 'iconList' }>
+export type EmbedBlockT = Extract<PageBlock, { blockType: 'embed' }>
 
 /**
  * Render-Einheiten nach groupBlocks() (block-renderer-spec §1.8):

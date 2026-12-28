@@ -6,6 +6,7 @@ import { Header } from '@/components/layout/Header'
 import { getGlobals } from '@/lib/cms/getGlobals'
 import './globals.css'
 import './formular.css'
+import './icons.css'
 
 const hk = localFont({
   src: [{ path: '../../fonts/HankenGrotesk-Variable.woff2', weight: '100 900', style: 'normal' }],

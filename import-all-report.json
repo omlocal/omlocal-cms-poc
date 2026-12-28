@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T12:38:40.458Z",
+  "generatedAt": "2026-12-28T13:17:18.049Z",
   "sources": {
     "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\ist-aufnahme.json",
     "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\wp-pages-raw.json",
     "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\parity-hero.json"
   },
-  "target": "file:./parity-check.db",
+  "target": "file:./parity-gap.db",
   "pagesExpected": 44,
   "pagesImported": 44,
   "created": 44,
@@ -20,7 +20,7 @@
     "terminbuchen-omlocal",
     "test-formular"
   ],
-  "totalBlocks": 1243,
+  "totalBlocks": 1359,
   "blockTotals": {
     "hero": 41,
     "heading": 400,
@@ -31,7 +31,9 @@
     "button": 176,
     "testimonial": 3,
     "richText": 212,
+    "iconList": 112,
     "accordion": 16,
+    "embed": 4,
     "priceTable": 2
   },
   "widgetTotals": {
@@ -61,6 +63,14 @@
     "logoStripLogos": 204,
     "iconBoxItems": 182,
     "iconSvgItems": 167,
+    "iconListBlocks": 112,
+    "iconListItems": 128,
+    "iconFontItems": 126,
+    "pagesWithIconList": 16,
+    "embedBlocks": 4,
+    "embedHtml": 3,
+    "embedIframes": 1,
+    "pagesWithEmbed": 2,
     "imageBlocks": 242,
     "pagesWithMissingImageUrls": 1,
     "missingImageUrls": 1,
@@ -81,12 +91,6 @@
   },
   "gapSummary": [
     {
-      "widget": "icon.default",
-      "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen",
-      "count": 128,
-      "pages": 16
-    },
-    {
       "widget": "call-to-action.default",
       "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)",
       "count": 42,
@@ -99,57 +103,9 @@
       "pages": 12
     },
     {
-      "widget": "html.default",
-      "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen",
-      "count": 4,
-      "pages": 2
-    },
-    {
       "widget": "divider.default",
       "note": "bewusst weggelassen (L6, dekorativ)",
       "count": 3,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Listings--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Filialfinder--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Local-page--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-LocaAds--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Reviews--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Dashboard--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
-      "pages": 2
-    },
-    {
-      "widget": "icon-box.default",
-      "note": "Icon-Font statt inline-SVG (icon=\"icon-Announcements--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden",
-      "count": 2,
       "pages": 2
     },
     {
@@ -236,51 +192,9 @@
         },
         {
           "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Listings--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
           "widget": "call-to-action.default",
           "count": 7,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Filialfinder--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Local-page--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-LocaAds--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Reviews--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Dashboard--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "startseite",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Announcements--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
         },
         {
           "page": "startseite",
@@ -306,6 +220,9 @@
         "logos": 6
       },
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 21,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -353,6 +270,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 17,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -365,12 +285,13 @@
       "slug": "branchen/apotheken",
       "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
       "wpId": 461,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -386,16 +307,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/apotheken",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/apotheken",
           "widget": "call-to-action.default",
@@ -423,6 +336,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -435,12 +351,13 @@
       "slug": "branchen/automobilhandel",
       "title": "Dein Partner für lokales Marketing im Automobilhandel - OMlocal!",
       "wpId": 466,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -456,16 +373,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/automobilhandel",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/automobilhandel",
           "widget": "call-to-action.default",
@@ -493,6 +402,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -505,12 +417,13 @@
       "slug": "branchen/autowerkstaetten",
       "title": "Lokale Reichweite für Autowerkstätten maximieren - OMlocal!",
       "wpId": 470,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -526,16 +439,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/autowerkstaetten",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/autowerkstaetten",
           "widget": "call-to-action.default",
@@ -563,6 +468,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -575,12 +483,13 @@
       "slug": "branchen/banken-versicherungen",
       "title": "Lokales Marketing für Banken und Versicherungen - OMlocal!",
       "wpId": 474,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -596,16 +505,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/banken-versicherungen",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/banken-versicherungen",
           "widget": "call-to-action.default",
@@ -633,6 +534,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -645,11 +549,12 @@
       "slug": "branchen/bildungseinrichtungen",
       "title": "Lokales Marketing für Bildungseinrichtungen - OMlocal!",
       "wpId": 478,
-      "blocks": 46,
+      "blocks": 53,
       "blockStats": {
         "hero": 1,
         "heading": 19,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -664,16 +569,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/bildungseinrichtungen",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/bildungseinrichtungen",
           "widget": "call-to-action.default",
@@ -698,6 +595,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -710,11 +610,12 @@
       "slug": "branchen/fachhandel",
       "title": "Lokale Präsenz für den Fachhandel maximieren - OMlocal!",
       "wpId": 1128,
-      "blocks": 47,
+      "blocks": 54,
       "blockStats": {
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -730,16 +631,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/fachhandel",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/fachhandel",
           "widget": "call-to-action.default",
@@ -758,6 +651,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -770,12 +666,13 @@
       "slug": "branchen/fashion-und-bekleidungshandel",
       "title": "Lokales Marketing für den Bekleidungshandel - OMlocal!",
       "wpId": 486,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -791,16 +688,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/fashion-und-bekleidungshandel",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/fashion-und-bekleidungshandel",
           "widget": "call-to-action.default",
@@ -828,6 +717,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -840,11 +732,12 @@
       "slug": "branchen/fitnessstudios",
       "title": "Lokale Marketing-Strategien für Fitnessstudios - OMlocal!",
       "wpId": 490,
-      "blocks": 47,
+      "blocks": 54,
       "blockStats": {
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -860,16 +753,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/fitnessstudios",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/fitnessstudios",
           "widget": "call-to-action.default",
@@ -888,6 +773,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -900,12 +788,13 @@
       "slug": "branchen/gastronomie",
       "title": "Erfolgreiches lokales Marketing für Restaurants und Cafés - OMlocal!",
       "wpId": 494,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -921,16 +810,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/gastronomie",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/gastronomie",
           "widget": "call-to-action.default",
@@ -958,6 +839,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -970,12 +854,13 @@
       "slug": "branchen/gesundheitsservices",
       "title": "Lokale Präsenz für Gesundheitsservices maximieren - OMlocal!",
       "wpId": 498,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -991,16 +876,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/gesundheitsservices",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/gesundheitsservices",
           "widget": "call-to-action.default",
@@ -1028,6 +905,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1040,12 +920,13 @@
       "slug": "branchen/hotels",
       "title": "Lokale Präsenz für Hotels maximieren - OMlocal!",
       "wpId": 3920,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1061,16 +942,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/hotels",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/hotels",
           "widget": "call-to-action.default",
@@ -1098,6 +971,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1110,12 +986,13 @@
       "slug": "branchen/lebensmitteleinzelhandel",
       "title": "Lokale Präsenz für den Lebensmitteleinzelhandel stärken - OMlocal!",
       "wpId": 502,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1131,16 +1008,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/lebensmitteleinzelhandel",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/lebensmitteleinzelhandel",
           "widget": "call-to-action.default",
@@ -1168,6 +1037,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1180,12 +1052,13 @@
       "slug": "branchen/post-und-lieferdienste",
       "title": "Mehr Kunden für Post- und Lieferdienste gewinnen - OMlocal!",
       "wpId": 482,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1201,16 +1074,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/post-und-lieferdienste",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/post-und-lieferdienste",
           "widget": "call-to-action.default",
@@ -1238,6 +1103,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1250,12 +1118,13 @@
       "slug": "branchen/spa-und-beauty-services",
       "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
       "wpId": 506,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1271,16 +1140,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/spa-und-beauty-services",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/spa-und-beauty-services",
           "widget": "call-to-action.default",
@@ -1308,6 +1169,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1320,12 +1184,13 @@
       "slug": "branchen/steuerberater",
       "title": "Lokales Marketing für Deine Steuerberatung - OMlocal!",
       "wpId": 510,
-      "blocks": 48,
+      "blocks": 55,
       "blockStats": {
         "hero": 1,
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1341,16 +1206,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/steuerberater",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/steuerberater",
           "widget": "call-to-action.default",
@@ -1378,6 +1235,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1390,11 +1250,12 @@
       "slug": "branchen/zahnaerzte",
       "title": "Lokales Marketing für Zahnarztpraxen optimieren - OMlocal!",
       "wpId": 514,
-      "blocks": 47,
+      "blocks": 54,
       "blockStats": {
         "heading": 20,
         "logoStrip": 1,
         "richText": 9,
+        "iconList": 7,
         "button": 7,
         "image": 8,
         "iconBoxGrid": 1,
@@ -1410,16 +1271,8 @@
         "icon-box.default": 3,
         "call-to-action.default": 1
       },
-      "dropped": {
-        "icon.default": 8
-      },
+      "dropped": {},
       "gaps": [
-        {
-          "page": "branchen/zahnaerzte",
-          "widget": "icon.default",
-          "count": 8,
-          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
-        },
         {
           "page": "branchen/zahnaerzte",
           "widget": "call-to-action.default",
@@ -1438,6 +1291,9 @@
         "logos": 6
       },
       "iconSvgItems": 3,
+      "iconListItems": 8,
+      "iconFontItems": 7,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1470,6 +1326,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 0,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1517,6 +1376,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 8,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1555,12 +1417,6 @@
       "gaps": [
         {
           "page": "features/announcements",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Announcements--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/announcements",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1586,6 +1442,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1624,12 +1483,6 @@
       "gaps": [
         {
           "page": "features/local-ads",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-LocaAds--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/local-ads",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1655,6 +1508,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1693,12 +1549,6 @@
       "gaps": [
         {
           "page": "features/local-listing-management",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Listings--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/local-listing-management",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1724,6 +1574,9 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1762,12 +1615,6 @@
       "gaps": [
         {
           "page": "features/local-pages",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Local-page--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/local-pages",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1793,6 +1640,9 @@
         "logos": 6
       },
       "iconSvgItems": 5,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1831,12 +1681,6 @@
       "gaps": [
         {
           "page": "features/monitoring-reporting",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Dashboard--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/monitoring-reporting",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1862,6 +1706,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1900,12 +1747,6 @@
       "gaps": [
         {
           "page": "features/reputation-management",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Reviews--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/reputation-management",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -1931,6 +1772,9 @@
         "logos": 6
       },
       "iconSvgItems": 4,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1969,12 +1813,6 @@
       "gaps": [
         {
           "page": "features/storefinder",
-          "widget": "icon-box.default",
-          "count": 1,
-          "note": "Icon-Font statt inline-SVG (icon=\"icon-Filialfinder--black\") -> iconSvg leer, Icon-Font im POC nicht vorhanden"
-        },
-        {
-          "page": "features/storefinder",
           "widget": "call-to-action.default",
           "count": 1,
           "note": "CTA-Hintergrundbild als image-Block vor dem ctaBanner gefuehrt (ctaBanner hat kein Bildfeld)"
@@ -2000,6 +1838,9 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 1,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2032,6 +1873,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 0,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2076,6 +1920,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 1,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2088,13 +1935,14 @@
       "slug": "pricing-rechner",
       "title": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge. - OMlocal!",
       "wpId": 3235,
-      "blocks": 19,
+      "blocks": 21,
       "blockStats": {
         "hero": 1,
         "heading": 2,
         "logoStrip": 1,
         "iconBoxGrid": 5,
         "richText": 4,
+        "embed": 2,
         "priceTable": 2,
         "button": 1,
         "image": 2,
@@ -2112,8 +1960,7 @@
         "call-to-action.default": 1
       },
       "dropped": {
-        "iconBox:empty": 1,
-        "html.default": 2
+        "iconBox:empty": 1
       },
       "gaps": [
         {
@@ -2121,12 +1968,6 @@
           "widget": "template.default",
           "count": 1,
           "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
-        },
-        {
-          "page": "pricing-rechner",
-          "widget": "html.default",
-          "count": 2,
-          "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen"
         },
         {
           "page": "pricing-rechner",
@@ -2152,6 +1993,13 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": {
+        "blocks": 2,
+        "html": 2,
+        "iframes": 0
+      },
       "imageBlocks": 2,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2210,6 +2058,9 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 2,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2257,6 +2108,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 5,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2315,6 +2169,9 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2375,6 +2232,9 @@
         "logos": 6
       },
       "iconSvgItems": 9,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2435,6 +2295,9 @@
         "logos": 6
       },
       "iconSvgItems": 5,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2495,6 +2358,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2507,12 +2373,13 @@
       "slug": "terminbuchen",
       "title": "Terminbuchen - OMlocal!",
       "wpId": 2330,
-      "blocks": 6,
+      "blocks": 8,
       "blockStats": {
         "hero": 1,
         "heading": 2,
         "richText": 2,
-        "iconBoxGrid": 1
+        "iconBoxGrid": 1,
+        "embed": 2
       },
       "widgetCounts": {
         "heading.default": 3,
@@ -2523,17 +2390,10 @@
         "form.default": 1
       },
       "dropped": {
-        "html.default": 2,
         "divider.default": 1,
         "form.default": 1
       },
       "gaps": [
-        {
-          "page": "terminbuchen",
-          "widget": "html.default",
-          "count": 2,
-          "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen"
-        },
         {
           "page": "terminbuchen",
           "widget": "divider.default",
@@ -2555,6 +2415,13 @@
       },
       "logoStrip": null,
       "iconSvgItems": 1,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": {
+        "blocks": 2,
+        "html": 1,
+        "iframes": 1
+      },
       "imageBlocks": 0,
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/borlabs-cookie/1/bct-calendly-main.png"
@@ -2622,6 +2489,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 5,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 4,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2669,6 +2539,9 @@
       },
       "logoStrip": null,
       "iconSvgItems": 0,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 6,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2729,6 +2602,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2789,6 +2665,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2849,6 +2728,9 @@
         "logos": 6
       },
       "iconSvgItems": 7,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2909,6 +2791,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2969,6 +2854,9 @@
         "logos": 6
       },
       "iconSvgItems": 6,
+      "iconListItems": 0,
+      "iconFontItems": 0,
+      "embed": null,
       "imageBlocks": 3,
       "imageUrlsMissingInBlocks": [],
       "seo": {

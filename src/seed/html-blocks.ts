@@ -24,8 +24,8 @@
  *   template.default #2272              -> hero (H1+Text+Button+Bild als imageExternalUrl)
  *   template.default #924               -> heading (USP-Titel) + logoStrip (6 Referenz-Logos)
  *   loop-grid.post / loop-carousel.post -> image + button je Item  [Gap: ListingGrid]
- *   icon.default                        -> nichts                  [Gap L1 iconList]
- *   html.default                        -> nichts                  [Gap L4 embed]
+ *   icon.default                        -> iconList (SVG-Anker + Modul-Icons, Icon-Font)
+ *   html.default                        -> embed (eigener HTML/JS-Inhalt bzw. iframeSrc)
  *   form.default                        -> nichts                  [Gap L5 form]
  *   divider.default                     -> nichts                  [Gap L6, bewusst weg]
  *
@@ -35,6 +35,8 @@
  * iconBoxGrid-Items tragen das Icon als rohes <svg> in `iconSvg`; Icon-Font-
  * Widgets (<i class="icon icon-...">) setzen stattdessen `icon` (Gap-Notiz).
  */
+
+import { ICON_FONT_CLASSES } from '../lib/iconFont'
 
 export type Gap = { page: string; widget: string; count: number; note: string }
 
@@ -400,6 +402,109 @@ function parseLoopItems(inner: string): any[] {
   return out
 }
 
+/**
+ * Rohes Innen-HTML des Elementor-Widget-Containers (`<div class="elementor-widget-container">`).
+ * Achtung: Elementor-HTML ist nicht immer wohlgeformt (z. B. Preisrechner: das
+ * Container-<div> wird schon nach dem ersten <p> geschlossen, der Slider steht
+ * dahinter). Deshalb NICHT ueber die Div-Tiefe schneiden, sondern nur das oeffnende
+ * Container-Tag und das abschliessende Widget-</div> entfernen.
+ */
+function widgetContainerHtml(inner: string): string {
+  const m = inner.match(/<div\b[^>]*class="[^"]*elementor-widget-container[^"]*"[^>]*>/i)
+  let s = m && m.index !== undefined ? inner.slice(m.index + m[0].length) : inner
+  s = s.replace(/\s*<\/div>\s*$/i, '')
+  return s
+}
+
+/**
+ * icon.default: freistehendes Icon-Widget (Elementor-Icon-Box ohne Text).
+ * Zwei Varianten im Original:
+ *  - Scroll-Anker: <a class="elementor-icon" href="#weiterlesen" title="Weiterlesen"><svg…></a>
+ *  - Modul-Icon:   <div class="elementor-icon"><i class="icon icon-Listings--black"></i></div>
+ */
+function parseIconWidget(inner: string): any | null {
+  const a = inner.match(/<a\b[^>]*class="[^"]*elementor-icon\b[^"]*"[^>]*>([\s\S]*?)<\/a>/i)
+  const scope = a ? a[0] : inner
+  const svg = scope.match(/<svg[\s\S]*?<\/svg>/i)
+  let iconName = ''
+  if (!svg) {
+    const i = inner.match(/<i\b[^>]*class="([^"]*)"[^>]*>/i)
+    if (i) {
+      const cls = i[1]
+        .split(/\s+/)
+        .filter((c) => /^icon-/.test(c) && c !== 'icon-box-wrapper' && !/^icon-box\b/.test(c))
+      if (cls.length) iconName = cls[0]
+    }
+  }
+  if (!svg && !iconName) return null
+  const aTag = a ? a[0].slice(0, a[0].indexOf('>') + 1) : ''
+  const url = aTag ? attr(aTag, 'href') : ''
+  const text = aTag ? attr(aTag, 'title') : ''
+  return {
+    ...(svg ? { iconSvg: svg[0].trim() } : {}),
+    ...(iconName ? { icon: iconName } : {}),
+    ...(text ? { text } : {}),
+    ...(url ? { url } : {}),
+  }
+}
+
+/**
+ * html.default: freies HTML/JS-Widget. Zwei Faelle im Original:
+ *  1. eigener Inhalt (Preisrechner-Slider + Inline-Script, Filial-Auswahl mit <select>):
+ *     -> embed.html (Original-Markup unveraendert; Script-Policy im Renderer Embed.tsx)
+ *  2. Borlabs-Consent-Wrapper um einen Drittanbieter-iframe (Microsoft Bookings): der
+ *     echte iframe steckt base64-kodiert in data-borlabs-cookie-content.
+ *     -> embed.iframeSrc (+ provider) = Klick-zum-Laden, KEIN Auto-Load.
+ */
+function parseHtmlWidget(inner: string): any | null {
+  // Fall 2: Borlabs-Content-Blocker
+  const bl = inner.match(/data-borlabs-cookie-content="([A-Za-z0-9+/=\s]+)"/i)
+  if (bl) {
+    let decoded = ''
+    try {
+      decoded = Buffer.from(bl[1].replace(/\s+/g, ''), 'base64').toString('utf8')
+    } catch {
+      decoded = ''
+    }
+    const src = (decoded.match(/\bsrc\s*=\s*(?:"([^"]*)"|'([^']*)')/i) ?? [])
+      .slice(1)
+      .find(Boolean) ?? ''
+    const iframeHtml = decoded.match(/<iframe\b[^>]*>/i)?.[0] ?? ''
+    const heightM = iframeHtml.match(/height=['"]?(\d+)/i)
+    const providerM = inner.match(/brlbs-cmpnt-cb-([a-z0-9-]+)|data-borlabs-cookie-content-blocker-id="([^"]+)"/i)
+    if (src) {
+      const providerRaw = (providerM && (providerM[1] || providerM[2])) || ''
+      const provider = /microsoft-bookings/i.test(providerRaw) ? 'Microsoft Bookings' : providerRaw
+      return {
+        blockType: 'embed',
+        ...(provider ? { provider } : {}),
+        iframeSrc: decodeEntities(src).trim(),
+        ...(heightM ? { iframeHeight: parseInt(heightM[1], 10) } : {}),
+      }
+    }
+    return null
+  }
+  // Fall 1: eigener Inhalt
+  let html = widgetContainerHtml(inner)
+  // Elementor liefert unbalanciertes Markup: ueberzaehlige </div> entfernen, damit der
+  // Block-Renderer-Wrapper nicht vorzeitig geschlossen wird.
+  let depth = 0
+  html = html.replace(/<\/?div\b[^>]*>/gi, (tag) => {
+    if (tag.startsWith('</')) {
+      if (depth === 0) return ''
+      depth--
+      return tag
+    }
+    depth++
+    return tag
+  })
+  html = html.replace(/^\s+|\s+$/g, '')
+  // WordPress-Block-Kommentare entfernen
+  html = html.replace(/<!--[\s\S]*?-->/g, '')
+  if (!html.trim()) return null
+  return { blockType: 'embed', html: html.trim() }
+}
+
 export type ConversionResult = {
   blocks: any[]
   gaps: Gap[]
@@ -440,10 +545,19 @@ export function elementorHtmlToBlocks(
     iconRun = []
   }
 
+  // icon.default: aufeinanderfolgende Icon-Widgets -> ein iconList-Block
+  let iconListRun: any[] = []
+  const flushIconList = () => {
+    if (!iconListRun.length) return
+    blocks.push({ blockType: 'iconList', align: 'center', items: iconListRun })
+    iconListRun = []
+  }
+
   for (let i = 0; i < widgets.length; i++) {
     const w = widgets[i]
     widgetCounts[w.type] = (widgetCounts[w.type] || 0) + 1
     if (w.type !== 'icon-box.default') flushIcons()
+    if (w.type !== 'icon.default') flushIconList()
 
     switch (w.type) {
       case 'heading.default': {
@@ -490,12 +604,8 @@ export function elementorHtmlToBlocks(
       case 'icon-box.default': {
         const item = parseIconBox(w.inner)
         if (item) {
-          if (!item.iconSvg) {
-            gap(
-              'icon-box.default',
-              1,
-              `Icon-Font statt inline-SVG (icon="${item.icon || '?'}") -> iconSvg leer, Icon-Font im POC nicht vorhanden`,
-            )
+          if (!item.iconSvg && !item.icon) {
+            gap('icon-box.default', 1, 'icon-box ohne Icon (weder SVG noch Icon-Font-Klasse im HTML)')
           }
           iconRun.push(item)
         } else drop('iconBox:empty')
@@ -618,14 +728,22 @@ export function elementorHtmlToBlocks(
         )
         break
       }
-      case 'icon.default':
-        gap('icon.default', 1, 'iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen')
-        drop('icon.default')
+      case 'icon.default': {
+        const it = parseIconWidget(w.inner)
+        if (it) {
+          iconListRun.push(it)
+          if (it.icon && !(ICON_FONT_CLASSES as readonly string[]).includes(it.icon)) {
+            gap('icon.default', 1, `Icon-Font-Klasse "${it.icon}" nicht in der Whitelist (iconFont.ts) -> Icon wird nicht gerendert`)
+          }
+        } else drop('icon:empty')
         break
-      case 'html.default':
-        gap('html.default', 1, 'embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen')
-        drop('html.default')
+      }
+      case 'html.default': {
+        const e = parseHtmlWidget(w.inner)
+        if (e) blocks.push(e)
+        else drop('html:empty')
         break
+      }
       case 'form.default':
         gap('form.default', 1, 'form-Block fehlt (L5: Form-Builder); Formular nicht uebernommen')
         drop('form.default')
@@ -646,6 +764,7 @@ export function elementorHtmlToBlocks(
     }
   }
   flushIcons()
+  flushIconList()
 
   return { blocks, gaps: [...gapMap.values()], widgetCounts, dropped }
 }

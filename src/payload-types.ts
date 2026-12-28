@@ -329,6 +329,46 @@ export interface Page {
             blockName?: string | null;
             blockType: 'logoStrip';
           }
+        | {
+            align?: ('center' | 'left') | null;
+            items?:
+              | {
+                  /**
+                   * Rohes <svg>...</svg> aus dem Elementor-Icon-Widget. Hat Vorrang vor "icon".
+                   */
+                  iconSvg?: string | null;
+                  /**
+                   * Nur die 10 Klassen der Original-Icon-Font (icomoon) werden gerendert (Whitelist iconFont.ts).
+                   */
+                  icon?: string | null;
+                  text?: string | null;
+                  url?: string | null;
+                  id?: string | null;
+                }[]
+              | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'iconList';
+          }
+        | {
+            /**
+             * Rohes Markup aus dem Elementor-html-Widget des Originals (z. B. Preisrechner-Slider, Filial-Auswahl). Wird ungefiltert gerendert, Scripts nur nach Policy in Embed.tsx.
+             */
+            html?: string | null;
+            /**
+             * Nur diese eine externe Skript-URL wird zusaetzlich ausgefuehrt. Leer = nur eigene Domain.
+             */
+            scriptSrc?: string | null;
+            /**
+             * z. B. Microsoft Bookings (outlook.office365.com). Wird als Platzhalter mit Klick-zum-Laden gerendert, nie automatisch.
+             */
+            iframeSrc?: string | null;
+            provider?: string | null;
+            iframeHeight?: number | null;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'embed';
+          }
       )[]
     | null;
   seo?: {
@@ -870,6 +910,33 @@ export interface PagesSelect<T extends boolean = true> {
                     url?: T;
                     id?: T;
                   };
+              id?: T;
+              blockName?: T;
+            };
+        iconList?:
+          | T
+          | {
+              align?: T;
+              items?:
+                | T
+                | {
+                    iconSvg?: T;
+                    icon?: T;
+                    text?: T;
+                    url?: T;
+                    id?: T;
+                  };
+              id?: T;
+              blockName?: T;
+            };
+        embed?:
+          | T
+          | {
+              html?: T;
+              scriptSrc?: T;
+              iframeSrc?: T;
+              provider?: T;
+              iframeHeight?: T;
               id?: T;
               blockName?: T;
             };

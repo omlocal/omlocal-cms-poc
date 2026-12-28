@@ -220,10 +220,21 @@ async function main() {
       const missingImgs = [...rawImgs].filter((u) => !blockImgs.has(u)).sort()
 
       const logoStripBlocks = conv.blocks.filter((b) => b?.blockType === 'logoStrip')
-      const iconSvgItems = conv.blocks
+      const iconBoxItemsFlat = conv.blocks
         .filter((b) => b?.blockType === 'iconBoxGrid')
         .flatMap((b) => b.items ?? [])
-        .filter((i: any) => typeof i?.iconSvg === 'string' && i.iconSvg.trim().length > 0).length
+      const iconSvgItems = iconBoxItemsFlat.filter(
+        (i: any) => typeof i?.iconSvg === 'string' && i.iconSvg.trim().length > 0,
+      ).length
+      // Icon-Font-Items (icon = Klasse aus der Original-Font, kein SVG): icon-box + iconList
+      const iconListItemsFlat = conv.blocks
+        .filter((b) => b?.blockType === 'iconList')
+        .flatMap((b) => b.items ?? [])
+      const iconFontItems =
+        iconBoxItemsFlat.filter((i: any) => !i?.iconSvg && typeof i?.icon === 'string' && i.icon.startsWith('icon-')).length +
+        iconListItemsFlat.filter((i: any) => !i?.iconSvg && typeof i?.icon === 'string' && i.icon.startsWith('icon-')).length
+      const iconListItems = iconListItemsFlat.length
+      const embedBlocks = conv.blocks.filter((b) => b?.blockType === 'embed')
 
       const meta = p.meta || {}
       const title = clean(p.title)
@@ -289,6 +300,15 @@ async function main() {
           ? { blocks: logoStripBlocks.length, logos: logoStripBlocks.reduce((n: number, b: any) => n + (b.logos?.length ?? 0), 0) }
           : null,
         iconSvgItems,
+        iconListItems,
+        iconFontItems,
+        embed: embedBlocks.length
+          ? {
+              blocks: embedBlocks.length,
+              html: embedBlocks.filter((b: any) => b.html).length,
+              iframes: embedBlocks.filter((b: any) => b.iframeSrc).length,
+            }
+          : null,
         imageBlocks: stats.image || 0,
         imageUrlsMissingInBlocks: missingImgs,
         seo: { title: seoTitle, hasDescription: Boolean(seoDescription), ogImage: meta['og:image'] || null },
@@ -327,6 +347,14 @@ async function main() {
         .filter(([k]) => k === 'icon-box.default')
         .reduce((n, [, v]) => n + v, 0),
       iconSvgItems: pagesReport.reduce((n, p) => n + (p.iconSvgItems || 0), 0),
+      iconListBlocks: pagesReport.reduce((n, p) => n + (p.blockStats.iconList || 0), 0),
+      iconListItems: pagesReport.reduce((n, p) => n + (p.iconListItems || 0), 0),
+      iconFontItems: pagesReport.reduce((n, p) => n + (p.iconFontItems || 0), 0),
+      pagesWithIconList: pagesReport.filter((p) => (p.blockStats.iconList || 0) > 0).length,
+      embedBlocks: pagesReport.reduce((n, p) => n + (p.blockStats.embed || 0), 0),
+      embedHtml: pagesReport.reduce((n, p) => n + (p.embed?.html || 0), 0),
+      embedIframes: pagesReport.reduce((n, p) => n + (p.embed?.iframes || 0), 0),
+      pagesWithEmbed: pagesReport.filter((p) => (p.blockStats.embed || 0) > 0).length,
       imageBlocks: pagesReport.reduce((n, p) => n + (p.imageBlocks || 0), 0),
       pagesWithMissingImageUrls: pagesReport.filter((p) => p.imageUrlsMissingInBlocks.length > 0).length,
       missingImageUrls: pagesReport.reduce((n, p) => n + p.imageUrlsMissingInBlocks.length, 0),

@@ -1,0 +1,63 @@
+/* ============================================================
+   OMlocal! – Custom-Icon-Font (Elementor Custom Icons "icomoon-1")
+   Quelle: https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/
+           icomoon.woff / icomoon.ttf  (lokal in public/fonts/icomoon/ abgelegt)
+   Glyph-Zuordnung 1:1 aus der Original-CSS (bundle der Website):
+           .icon-Announcements--black:before { content: "\e900"; } ... \e909
+   Nur diese 10 Klassen sind erlaubt (Whitelist in
+   src/components/blocks/iconFont.ts). woff2 existiert im Original nicht (404).
+   ============================================================ */
+
+@font-face {
+  font-family: 'icomoon';
+  src:
+    url('/fonts/icomoon/icomoon.woff') format('woff'),
+    url('/fonts/icomoon/icomoon.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^='icon-'],
+[class*=' icon-'] {
+  font-family: 'icomoon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-Announcements--black:before {
+  content: '\e900';
+}
+.icon-API--black:before {
+  content: '\e901';
+}
+.icon-Customize--black:before {
+  content: '\e902';
+}
+.icon-Dashboard--black:before {
+  content: '\e903';
+}
+.icon-Filialfinder--black:before {
+  content: '\e904';
+}
+.icon-Listings--black:before {
+  content: '\e905';
+}
+.icon-LocaAds--black:before {
+  content: '\e906';
+}
+.icon-Local-page--black:before {
+  content: '\e907';
+}
+.icon-Local-Ranking--black:before {
+  content: '\e908';
+}
+.icon-Reviews--black:before {
+  content: '\e909';
+}
