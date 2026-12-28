@@ -72,7 +72,11 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
             <BlockImage
               media={block.image}
               alt={block.image && typeof block.image === 'object' ? block.image.alt : ''}
-              sizes="(max-width:1024px) 100vw, 50vw"
+              sizes={
+                variant === 'home'
+                  ? '(max-width:1024px) 100vw, 43vw'
+                  : '(max-width:1024px) 100vw, 49vw'
+              }
               priority
               className={s.img}
             />

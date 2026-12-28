@@ -1,11 +1,11 @@
-import Image from 'next/image'
 import type { Media } from '@/payload-types'
 import { mediaUrl } from '@/lib/seo/media'
 import {
-  imageDimsFromUrl,
   imgproxySrcSet,
+  imgproxySrcWidth,
   imgproxyUrl,
-  isSvgSource,
+  nextImageSrcSet,
+  sourceDimsFromUrl,
   IMGPROXY_WIDTHS,
 } from '@/lib/images'
 import type { MediaRef } from './types'
@@ -36,12 +36,14 @@ type BlockImageProps = {
 /**
  * ZENTRALE Bildkomponente fuer alle Bloecke (image, CardGrid, hero, testimonial).
  *
- * 1) Media-Relation (Regelfall, seit Medien-Import): next/image auf die eigene
- *    /api/media/file/...-URL (same-origin, next/image erzeugt AVIF/WebP-srcSet).
- *    SVG oder Media ohne Masse -> <img> (Vektor, kein Resize).
+ * 1) Media-Relation (Regelfall, seit Medien-Import): <img> auf die eigene
+ *    /api/media/file/...-URL. srcSet kommt aus nextImageSrcSet (Next-Bildoptimierer
+ *    bis zur echten Bildbreite, AVIF/WebP per Accept) - NICHT aus next/image, das
+ *    wuerde Deskriptoren bis 2048w auch fuer 768/1024-px-Originale schreiben.
+ *    SVG oder Media ohne Masse -> <img> ohne srcSet (Vektor, kein Resize).
  * 2) externalUrl NUR noch Fallback, wenn (noch) keine Media-Relation am Block steht:
- *    Raster-Bilder ueber imgproxy (srcSet 480/960/1440, WebP q65), SVG via
- *    imgproxy /unsafe/plain (bleibt Vektor). Kein Hotlink auf omlocal.de im Browser.
+ *    Raster-Bilder ueber imgproxy (srcSet nur Breiten <= Quellbreite, WebP q65),
+ *    SVG via imgproxy /unsafe/plain (bleibt Vektor). Kein Hotlink auf omlocal.de.
  */
 export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
   const img = resolveImage(media, externalUrl)
@@ -70,28 +72,35 @@ export function BlockImage({ media, externalUrl, alt, sizes, priority, className
         />
       )
     }
+    // next/image schreibt alle deviceSizes (bis 2048w) in den srcset, auch wenn die Datei
+    // nur 768/1024 px breit ist; der Optimierer skaliert nicht hoch -> falsche Deskriptoren.
+    // Darum eigener srcset: Optimierer-Breiten < Original + Original mit echter Breite.
     return (
-      <Image
+      // eslint-disable-next-line @next/next/no-img-element
+      <img
         src={src}
-        alt={finalAlt}
+        srcSet={nextImageSrcSet(src, width)}
+        sizes={sizes ?? '100vw'}
         width={width}
         height={height}
-        sizes={sizes}
-        priority={priority}
+        alt={finalAlt}
+        loading={priority ? 'eager' : 'lazy'}
+        decoding="async"
+        fetchPriority={priority ? 'high' : undefined}
         className={className}
       />
     )
   }
 
-  // Altbestand (externalUrl): imgproxy-srcSet, Masse aus dem WP-Dateinamen (Aspekt).
-  const dims = imageDimsFromUrl(img.src)
-  // Kleine Quellen (z. B. 150x150-Portraits): eine Groesse genuegt, kein srcSet-Ballast.
-  const small = !!dims && dims.width <= 480
-  const srcSet = small ? undefined : imgproxySrcSet(img.src, IMGPROXY_WIDTHS)
+  // Altbestand (externalUrl): imgproxy-srcSet, Masse aus Dateiname bzw. KNOWN_DIMS.
+  // srcSet enthaelt nur Breiten <= echter Quellbreite (kein Upscale-Descriptor, keine
+  // byte-identischen Duplikate); kleine Quellen bekommen genau einen Kandidaten.
+  const dims = sourceDimsFromUrl(img.src)
+  const srcSet = imgproxySrcSet(img.src, IMGPROXY_WIDTHS, {}, dims?.width)
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      src={imgproxyUrl(img.src, small && dims ? dims.width : 960)}
+      src={imgproxyUrl(img.src, imgproxySrcWidth(img.src, IMGPROXY_WIDTHS, dims?.width))}
       srcSet={srcSet}
       sizes={srcSet ? (sizes ?? '100vw') : undefined}
       width={dims?.width}

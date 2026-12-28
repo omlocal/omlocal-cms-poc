@@ -1,7 +1,13 @@
 import s from './LogoStrip.module.css'
 import { LinkOrA } from './LinkOrA'
 import { normalizeHref } from './url'
-import { imageDimsFromUrl, imgproxySrcSet, imgproxyUrl, isSvgSource } from '@/lib/images'
+import {
+  imgproxySrcSet,
+  imgproxySrcWidth,
+  imgproxyUrl,
+  isSvgSource,
+  sourceDimsFromUrl,
+} from '@/lib/images'
 import type { LogoStripBlockT } from './types'
 
 /**
@@ -33,15 +39,15 @@ export function LogoStrip({ block }: { block: LogoStripBlockT }) {
     <ul className={s.list} data-count={logos.length}>
       {logos.map((logo, i) => {
         const svg = isSvgSource(logo.src)
-        const dims = imageDimsFromUrl(logo.src)
-        const srcSet = svg ? undefined : imgproxySrcSet(logo.src, LOGO_WIDTHS)
+        const dims = sourceDimsFromUrl(logo.src)
+        const srcSet = svg ? undefined : imgproxySrcSet(logo.src, LOGO_WIDTHS, {}, dims?.width)
         const img = (
           // eslint-disable-next-line @next/next/no-img-element
           <img
             className={s.logo}
-            src={imgproxyUrl(logo.src, 480)}
+            src={imgproxyUrl(logo.src, imgproxySrcWidth(logo.src, LOGO_WIDTHS, dims?.width))}
             srcSet={srcSet}
-            sizes={srcSet ? '(max-width:767px) 45vw, 240px' : undefined}
+            sizes={srcSet ? '(max-width:767px) 33vw, 16vw' : undefined}
             width={dims?.width}
             height={dims?.height}
             alt={logo.alt}

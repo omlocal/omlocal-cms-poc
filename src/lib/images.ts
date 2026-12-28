@@ -81,16 +81,6 @@ export function imgproxyUrl(
   return `${IMGPROXY_BASE}/unsafe/rs:fit:${width}:0/q:${quality}/plain/${sourceUrl}${suffix}`
 }
 
-/** srcSet mit Breiten-Deskriptoren; undefined fuer SVG (Vektor, eine Groesse reicht). */
-export function imgproxySrcSet(
-  sourceUrl: string,
-  widths: readonly number[] = IMGPROXY_WIDTHS,
-  opts: { quality?: number; format?: 'webp' | 'png' | 'none' } = {},
-): string | undefined {
-  if (!isAbsoluteHttp(sourceUrl) || isSvgSource(sourceUrl) || !isImgproxyAvailable()) return undefined
-  return widths.map((w) => `${imgproxyUrl(sourceUrl, w, opts)} ${w}w`).join(', ')
-}
-
 /**
  * Pixelmasse aus dem WP-Dateinamen (`apotheken-768x597.png` -> 768x597).
  * 196 Bildbloecke: 152 mit Massen im Namen, 43 SVG, 1 ohne (`omfire_team-footer.png`).
@@ -103,4 +93,115 @@ export function imageDimsFromUrl(url: string): { width: number; height: number }
   const height = Number(m[2])
   if (!width || !height) return null
   return { width, height }
+}
+
+/**
+ * Echte Pixelmasse fuer Bestands-URLs, deren Dateiname keine Masse traegt.
+ * Gemessen an den Originaldateien (2026-12-28, imgproxy fit:200/2048-Probe):
+ * ref1/2/3/4/6 = 200x130, CA_logo = 384x210, omfire_team-footer = 2050x238.
+ */
+export const KNOWN_DIMS: Record<string, { width: number; height: number }> = {
+  'ref1.png': { width: 200, height: 130 },
+  'ref2.png': { width: 200, height: 130 },
+  'ref3.png': { width: 200, height: 130 },
+  'ref4.png': { width: 200, height: 130 },
+  'ref6.png': { width: 200, height: 130 },
+  'ca_logo.png': { width: 384, height: 210 },
+  'omfire_team-footer.png': { width: 2050, height: 238 },
+}
+
+/** Dateiname (klein, ohne Query) als Schluessel. */
+function fileKey(url: string): string {
+  const path = url.split(/[?#]/)[0]
+  const seg = path.split('/').pop() ?? ''
+  try {
+    return decodeURIComponent(seg).toLowerCase()
+  } catch {
+    return seg.toLowerCase()
+  }
+}
+
+/** Echte Masse: Dateiname (`-768x597.`) zuerst, sonst KNOWN_DIMS; sonst null. */
+export function sourceDimsFromUrl(url: string): { width: number; height: number } | null {
+  return imageDimsFromUrl(url) ?? KNOWN_DIMS[fileKey(url)] ?? null
+}
+
+/** Groesster Descriptor, der als Kandidat noch sinnvoll ist (Originalbreiten liegen darunter). */
+const MAX_DESCRIPTOR = 2048
+
+/**
+ * Kandidatenbreiten fuer imgproxy: NUR Breiten <= echter Quellbreite (imgproxy skaliert
+ * nicht hoch, ein groesserer Descriptor waere gelogen und ergaebe byte-identische Duplikate).
+ * Die native Breite selbst kommt als Kandidat dazu, wenn sie zwischen/unter den Rasterbreiten
+ * liegt (z. B. 384 bei CA_logo, 1024 bei den Mockups). Ohne bekannte Quellbreite: keine
+ * Kandidaten (dann bleibt es beim Einzelbild, nie ein geratener Descriptor).
+ */
+export function imgproxyCandidates(
+  sourceUrl: string,
+  widths: readonly number[] = IMGPROXY_WIDTHS,
+  naturalWidth?: number | null,
+): number[] {
+  if (!isAbsoluteHttp(sourceUrl) || isSvgSource(sourceUrl)) return []
+  const max = naturalWidth ?? sourceDimsFromUrl(sourceUrl)?.width ?? null
+  if (!max || max <= 0) return []
+  const set = new Set<number>()
+  for (const w of widths) if (w > 0 && w <= max) set.add(w)
+  if (max <= MAX_DESCRIPTOR) set.add(max)
+  return [...set].sort((a, b) => a - b)
+}
+
+/** srcSet mit Breiten-Deskriptoren; undefined fuer SVG und wenn < 2 echte Kandidaten. */
+export function imgproxySrcSet(
+  sourceUrl: string,
+  widths: readonly number[] = IMGPROXY_WIDTHS,
+  opts: { quality?: number; format?: 'webp' | 'png' | 'none' } = {},
+  naturalWidth?: number | null,
+): string | undefined {
+  if (!isAbsoluteHttp(sourceUrl) || isSvgSource(sourceUrl) || !isImgproxyAvailable()) return undefined
+  const candidates = imgproxyCandidates(sourceUrl, widths, naturalWidth)
+  if (candidates.length < 2) return undefined
+  return candidates.map((w) => `${imgproxyUrl(sourceUrl, w, opts)} ${w}w`).join(', ')
+}
+
+/** Breite fuer das src-Attribut (Fallback ohne srcSet): groesster echter Kandidat. */
+export function imgproxySrcWidth(
+  sourceUrl: string,
+  widths: readonly number[] = IMGPROXY_WIDTHS,
+  naturalWidth?: number | null,
+): number {
+  const candidates = imgproxyCandidates(sourceUrl, widths, naturalWidth)
+  if (candidates.length) return candidates[candidates.length - 1]
+  return 960
+}
+
+/**
+ * Erlaubte Breiten des Next-Bildoptimierers (`/_next/image?w=`), muss zu next.config.ts
+ * `images.deviceSizes` + `images.imageSizes` passen (dort dedupliziert, 360 stand doppelt).
+ * next/image selbst deckelt die Kandidaten NICHT auf die Bildbreite: es schreibt alle
+ * deviceSizes bis 2048w in den srcset, der Optimierer skaliert aber nie hoch -> Descriptor
+ * groesser als die echte Datei. Deshalb bauen wir den srcset fuer Payload-Media selbst.
+ */
+export const NEXT_IMAGE_WIDTHS: readonly number[] = [96, 160, 240, 360, 420, 480, 640, 768, 1024, 1280, 1440, 1920, 2048]
+export const NEXT_IMAGE_QUALITY = 75
+
+/** Optimierer-URL im selben Format, das next/image erzeugt. */
+export function nextImageUrl(src: string, width: number, quality: number = NEXT_IMAGE_QUALITY): string {
+  return `/_next/image?url=${encodeURIComponent(src)}&w=${width}&q=${quality}`
+}
+
+/**
+ * srcSet fuer Payload-Media: nur Optimierer-Breiten < echter Breite, dazu das Original
+ * mit seiner echten Breite als groesstem Kandidaten (Next wuerde auf 2048 hochdeklarieren).
+ */
+export function nextImageSrcSet(
+  src: string,
+  naturalWidth: number,
+  quality: number = NEXT_IMAGE_QUALITY,
+): string | undefined {
+  if (!naturalWidth || naturalWidth <= 0) return undefined
+  const widths = [...new Set(NEXT_IMAGE_WIDTHS)].filter((w) => w <= naturalWidth).sort((a, b) => a - b)
+  const parts = widths.map((w) => `${nextImageUrl(src, w, quality)} ${w}w`)
+  // Originalbreite nur, wenn sie keine konfigurierte Optimierer-Breite ist (z. B. 1152).
+  if (!widths.includes(naturalWidth)) parts.push(`${src} ${naturalWidth}w`)
+  return parts.length >= 2 ? parts.join(', ') : undefined
 }
