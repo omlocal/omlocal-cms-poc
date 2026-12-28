@@ -36,6 +36,7 @@
   font-weight: 600;
   line-height: 32px;
   max-width: none;
+  overflow-wrap: break-word;
 }
 
 .card .body p {
@@ -146,6 +147,7 @@
   font-size: 32px;
   font-weight: 600;
   line-height: 38.4px;
+  overflow-wrap: break-word;
 }
 
 .bandInner p {

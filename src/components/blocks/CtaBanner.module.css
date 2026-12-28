@@ -64,6 +64,7 @@
   margin: 0 0 15px;
   max-width: 22em;
   color: #3f444b;
+  overflow-wrap: break-word;
 }
 
 .light .title {

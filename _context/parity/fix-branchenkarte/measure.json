@@ -1,0 +1,622 @@
+{
+ "pages": {
+  "fitnessstudios@1440": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "scrollHeight": 8912,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Fitnessstudios",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Deinen Fitnessstudios zum Erfolg verhilft",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 205,
+      "w": 1030,
+      "h": 381
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! profitierst Du von...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "steuerberater@1440": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "scrollHeight": 8992,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Filialnetz",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Dein Steuerberatungsunternehmen unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 205,
+      "w": 1030,
+      "h": 381
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! kannst Du...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "apotheken@1440": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "scrollHeight": 8912,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Apothekenketten",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Apothekenketten beim lokalen Marketing unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 205,
+      "w": 1030,
+      "h": 381
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! kannst Du...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "spa-und-beauty-services@1440": {
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "scrollHeight": 8930,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Spa- und Beauty-Ketten",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Deine Spa- und Beauty-Kette unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 205,
+      "w": 1030,
+      "h": 351
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! profitierst Du von...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "fitnessstudios@390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "scrollHeight": 13403,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Fitnessstudios",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Deinen Fitnessstudios zum Erfolg verhilft",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 10,
+      "w": 370,
+      "h": 615
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! profitierst Du von...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "steuerberater@390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "scrollHeight": 13654,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Filialnetz",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Dein Steuerberatungsunternehmen unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 10,
+      "w": 370,
+      "h": 625
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! kannst Du...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "apotheken@390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "scrollHeight": 13132,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Apothekenketten",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Apothekenketten beim lokalen Marketing unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 10,
+      "w": 370,
+      "h": 659
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! kannst Du...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  },
+  "spa-und-beauty-services@390": {
+   "clientWidth": 390,
+   "scrollWidth": 390,
+   "scrollHeight": 13422,
+   "overflowOk": true,
+   "overflows": [],
+   "scrollOverflows": [],
+   "infoBox": {
+    "variant": "card",
+    "present": true,
+    "label": {
+     "text": "Spa- und Beauty-Ketten",
+     "color": "rgb(229, 8, 18)",
+     "fontSize": "20px",
+     "fontWeight": "600"
+    },
+    "title": {
+     "text": "Wie OMlocal! Deine Spa- und Beauty-Kette unterstützt",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "32px"
+    },
+    "card": {
+     "bg": "rgb(246, 246, 246)",
+     "radius": "15px",
+     "border": "1px rgb(191, 191, 191)",
+     "rect": {
+      "x": 10,
+      "w": 370,
+      "h": 615
+     }
+    },
+    "hint": {
+     "text": "Mit OMlocal! profitierst Du von...",
+     "color": "rgb(41, 41, 41)",
+     "fontSize": "20px",
+     "fontWeight": "600",
+     "textAlign": "center"
+    },
+    "arrow": {
+     "href": "#weiterlesen",
+     "svgCount": 1,
+     "color": "rgb(229, 8, 18)",
+     "width": 50,
+     "height": 50
+    }
+   },
+   "eyebrowLabels": 7,
+   "eyebrowBad": []
+  }
+ },
+ "allBranchen390": {
+  "apotheken": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Apothekenketten",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "automobilhandel": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Filialnetz",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "autowerkstaetten": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Filialnetz",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "banken-versicherungen": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "viele Standorte",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "bildungseinrichtungen": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Bildungseinrichtungen",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "fachhandel": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Fachhandel",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "fashion-und-bekleidungshandel": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Handel",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "fitnessstudios": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Fitnessstudios",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "gastronomie": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Gastronomiebetriebe",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "gesundheitsservices": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Gesundheitsdienste",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "hotels": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Hotels",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "lebensmitteleinzelhandel": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Supermärkte",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "post-und-lieferdienste": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Post- und Lieferdienste",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "spa-und-beauty-services": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Spa- und Beauty-Ketten",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "steuerberater": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Filialnetz",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  },
+  "zahnaerzte": {
+   "overflowOk": true,
+   "scrollWidth": 390,
+   "clientWidth": 390,
+   "infoBox": true,
+   "label": {
+    "text": "Zahnarztpraxen",
+    "color": "rgb(229, 8, 18)",
+    "fontSize": "20px",
+    "fontWeight": "600"
+   },
+   "eyebrowBad": 0,
+   "eyebrowLabels": 7
+  }
+ }
+}
