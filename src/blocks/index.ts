@@ -243,6 +243,12 @@ export const LogoStripBlock: Block = {
       minRows: 1,
       fields: [
         { name: 'externalUrl', type: 'text', required: true, label: 'Logo-URL (extern)' },
+        {
+          name: 'media',
+          type: 'upload',
+          relationTo: 'media',
+          label: 'Logo (Media, hat Vorrang vor der externen URL)',
+        },
         { name: 'alt', type: 'text', label: 'Alt-Text' },
         { name: 'url', type: 'text', label: 'Link-Ziel (optional)' },
       ],

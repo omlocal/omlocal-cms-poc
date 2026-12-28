@@ -329,6 +329,7 @@ export interface Page {
             logos?:
               | {
                   externalUrl: string;
+                  media?: (number | null) | Media;
                   alt?: string | null;
                   url?: string | null;
                   id?: string | null;
@@ -918,6 +919,7 @@ export interface PagesSelect<T extends boolean = true> {
                 | T
                 | {
                     externalUrl?: T;
+                    media?: T;
                     alt?: T;
                     url?: T;
                     id?: T;

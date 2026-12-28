@@ -351,8 +351,9 @@ export async function importMediaForUrls(
 
 /**
  * Alle Bild-URLs, die Bloecke extern referenzieren (Reihenfolge = Renderer-Prioritaet):
- * image.externalUrl, hero.imageExternalUrl, testimonial.avatarExternalUrl.
- * logoStrip-Logos (SVG, imgproxy /unsafe/plain) bleiben bewusst aussen vor.
+ * image.externalUrl, hero.imageExternalUrl, testimonial.avatarExternalUrl sowie
+ * logoStrip.logos[].externalUrl (ref1..ref6, CA_logo; seit dem Nachimport auch als
+ * Media, damit die Logo-Leiste nicht mehr ueber imgproxy laeuft).
  */
 export function collectBlockImageRefs(blocks: any[]): ImageRef[] {
   const out: ImageRef[] = []
@@ -366,6 +367,13 @@ export function collectBlockImageRefs(blocks: any[]): ImageRef[] {
     }
     if (b.blockType === 'testimonial' && typeof b.avatarExternalUrl === 'string' && b.avatarExternalUrl) {
       out.push({ url: b.avatarExternalUrl })
+    }
+    if (b.blockType === 'logoStrip') {
+      for (const l of b.logos ?? []) {
+        if (l && typeof l.externalUrl === 'string' && l.externalUrl) {
+          out.push({ url: l.externalUrl, alt: l.alt })
+        }
+      }
     }
   }
   return out
@@ -382,11 +390,18 @@ function isSet(v: MediaRef): boolean {
 export function applyBlockMedia(
   blocks: any[],
   map: Map<string, number | string>,
-): { imageBlocks: number; converted: number; heroConverted: number; avatarConverted: number } {
+): {
+  imageBlocks: number
+  converted: number
+  heroConverted: number
+  avatarConverted: number
+  logoConverted: number
+} {
   let imageBlocks = 0
   let converted = 0
   let heroConverted = 0
   let avatarConverted = 0
+  let logoConverted = 0
   for (const b of blocks ?? []) {
     if (!b || typeof b !== 'object') continue
     if (b.blockType === 'image') {
@@ -408,9 +423,18 @@ export function applyBlockMedia(
         b.avatar = id
         avatarConverted++
       }
+    } else if (b.blockType === 'logoStrip') {
+      for (const l of b.logos ?? []) {
+        if (!l || typeof l !== 'object') continue
+        const id = typeof l.externalUrl === 'string' ? map.get(l.externalUrl) : undefined
+        if (id !== undefined && !isSet(l.media)) {
+          l.media = id
+          logoConverted++
+        }
+      }
     }
   }
-  return { imageBlocks, converted, heroConverted, avatarConverted }
+  return { imageBlocks, converted, heroConverted, avatarConverted, logoConverted }
 }
 
 /**
@@ -420,7 +444,13 @@ export function applyBlockMedia(
 export function createMediaImporter(payload: any) {
   const map = new Map<string, number | string>()
   const results: ImportedMedia[] = []
-  const stats = { imageBlocks: 0, converted: 0, heroConverted: 0, avatarConverted: 0 }
+  const stats = {
+    imageBlocks: 0,
+    converted: 0,
+    heroConverted: 0,
+    avatarConverted: 0,
+    logoConverted: 0,
+  }
 
   async function apply(blocks: any[]) {
     const refs = collectBlockImageRefs(blocks)
@@ -436,6 +466,7 @@ export function createMediaImporter(payload: any) {
     stats.converted += r.converted
     stats.heroConverted += r.heroConverted
     stats.avatarConverted += r.avatarConverted
+    stats.logoConverted += r.logoConverted
     return r
   }
 

@@ -1,0 +1,254 @@
+{
+  "routes": 41,
+  "totalImgs": 559,
+  "totalProxyAttrs": 0,
+  "proxySrcs": [],
+  "rows": [
+    {
+      "path": "/branchen/",
+      "status": 200,
+      "imgs": 20,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/apotheken/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/automobilhandel/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/autowerkstaetten/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/banken-versicherungen/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/bildungseinrichtungen/",
+      "status": 200,
+      "imgs": 11,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/fachhandel/",
+      "status": 200,
+      "imgs": 16,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/fashion-und-bekleidungshandel/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/fitnessstudios/",
+      "status": 200,
+      "imgs": 16,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/gastronomie/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/gesundheitsservices/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/hotels/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/lebensmitteleinzelhandel/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/post-und-lieferdienste/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/spa-und-beauty-services/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/steuerberater/",
+      "status": 200,
+      "imgs": 17,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/branchen/zahnaerzte/",
+      "status": 200,
+      "imgs": 16,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/",
+      "status": 200,
+      "imgs": 11,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/announcements/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/local-ads/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/local-listing-management/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/local-pages/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/monitoring-reporting/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/reputation-management/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/features/storefinder/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/kontakt/",
+      "status": 200,
+      "imgs": 3,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/pricing/",
+      "status": 200,
+      "imgs": 11,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/services/",
+      "status": 200,
+      "imgs": 8,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/services/implementierung/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/services/individuelle-anpassung/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/services/local-sea/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/services/local-seo/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "imgs": 33,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/terminbuchen/",
+      "status": 200,
+      "imgs": 2,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/ueber-uns/",
+      "status": 200,
+      "imgs": 7,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/",
+      "status": 200,
+      "imgs": 9,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/brand-management/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/customer-service/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/filial-marketing/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/local-recruiting/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    },
+    {
+      "path": "/use-cases/news-angebotskommunikation/",
+      "status": 200,
+      "imgs": 12,
+      "imgproxyAttrs": 0
+    }
+  ]
+}
