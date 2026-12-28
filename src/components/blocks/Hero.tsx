@@ -47,7 +47,18 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
 
   const tone: 'light' | 'dark' = variant === 'light' || variant === 'white' ? 'light' : 'dark'
 
-  const toneClass = tone === 'light' ? s.light : variant === 'home' ? s.home : variant === 'hub' ? s.hub : s.page
+  const toneClass =
+    tone === 'light'
+      ? s.light
+      : variant === 'home'
+        ? s.home
+        : variant === 'hub'
+          ? s.hub
+          : variant === 'detail'
+            ? s.detail
+            : variant === 'detailBoxed'
+              ? s.detailBoxed
+              : s.page
 
   return (
     <section

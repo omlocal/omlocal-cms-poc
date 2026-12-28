@@ -407,6 +407,27 @@ const LIGHT_HERO_SLUGS = new Set(['terminbuchen', 'impressum', 'datenschutz'])
  */
 const HUB_HERO_SLUGS = new Set(['branchen', 'features', 'services', 'use-cases'])
 
+/**
+ * Detailseiten mit dem Theme-Builder-Hero 21e02e0 (branchen/*, features/*): identische
+ * Copy-/Bild-Geometrie wie die Hubs (Live-Messung Original 1440: copy padding-left 288 =
+ * 20 % der Zeile, Bild max-width 90 % / radius 20px 0 0 20px, Zeile margin-bottom 30px,
+ * Hero-Hoehe 825/839 je Bildformat; 390: Padding 80/0, Bild 90 % mittig, Radius 20).
+ * fix/hubs hat die Regeln nur fuer die 4 Hubs gesetzt -> hier als eigene Variante 'detail'.
+ */
+const DETAIL_21E02E0_SLUG = /^(branchen|features)\/.+/
+
+/**
+ * Detailseiten mit dem Elementor-Template 2272 (use-cases/*, services/*, pricing):
+ * ANDERES Hero-Template als 21e02e0 — Hero-Container padding 0 10px, Zeile max-width
+ * 1420 mit padding 150/0, Spalten 45/55, Textspalte ohne linken Einzug (H1 bei x=10)
+ * mit padding-right 40, Bildspalte padding-left 40, Bild 100 % rechtsbuendig, radius 0
+ * (mobil 20). Variante 'detailBoxed'; die alte 'page'-Regel (padding-left 20 % der
+ * eigenen Spalte = 140 px) setzte den Text 150 px zu weit rechts (Review v2-1,
+ * Querschnitt 1: Orig x≈12 auf /use-cases/*).
+ */
+const DETAIL_2272_SLUGS = new Set(['pricing', 'pricing-rechner'])
+const DETAIL_2272_SLUG = /^(services|use-cases)\/.+/
+
 async function main() {
   const ist = JSON.parse(fs.readFileSync(IST_FILE, 'utf8')) as { pages: IstPage[] }
   const raw = JSON.parse(fs.readFileSync(RAW_FILE, 'utf8')) as RawPage[]
@@ -512,6 +533,14 @@ async function main() {
       if (heroBlock && LIGHT_HERO_SLUGS.has(slug)) heroBlock.variant = 'light'
       // Hub-Eigenheiten des Original-Hero-Templates 21e02e0 (fix/hubs)
       if (heroBlock && HUB_HERO_SLUGS.has(slug)) heroBlock.variant = 'hub'
+      // Detailseiten: Template 21e02e0 wie Hub-Geometrie, Template 2272 eigene Boxed-Regeln
+      // (fix/herodetail). Reihenfolge: nach 'light', vor dem Media-Import.
+      if (heroBlock && !HUB_HERO_SLUGS.has(slug)) {
+        if (DETAIL_21E02E0_SLUG.test(slug)) heroBlock.variant = 'detail'
+        else if (DETAIL_2272_SLUGS.has(slug) || DETAIL_2272_SLUG.test(slug)) {
+          heroBlock.variant = 'detailBoxed'
+        }
+      }
 
       // Bilder nach Media holen + Bloecke auf die Relation umstellen (Medien-Lane)
       const mediaRes = await mediaImporter.apply(conv.blocks)

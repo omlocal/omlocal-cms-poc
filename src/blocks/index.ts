@@ -49,6 +49,14 @@ export const HeroBlock: Block = {
         { label: 'Startseite (H1 48px, 65% Verlauf)', value: 'home' },
         { label: 'Unterseite (Verlauf 60%)', value: 'page' },
         { label: 'Uebersicht/Hub (Verlauf 60%, Bild 90% rechts, Text 20% eingerueckt)', value: 'hub' },
+        {
+          label: 'Detailseite 21e02e0 (wie Hub: Text 20% eingerueckt, Bild 90% mit Radius)',
+          value: 'detail',
+        },
+        {
+          label: 'Detailseite 2272 (boxed, Text links, Bild 100% rechts, 45/55)',
+          value: 'detailBoxed',
+        },
         { label: 'Hell (weisser Grund, dunkle Schrift)', value: 'light' },
       ],
     },
