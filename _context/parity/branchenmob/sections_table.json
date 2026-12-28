@@ -1,0 +1,498 @@
+{
+ "apotheken@390": {
+  "before": {
+   "hero": 761,
+   "logo": 573,
+   "warum": 708,
+   "info": 799,
+   "splits": [
+    912,
+    912,
+    1000,
+    912,
+    910,
+    940,
+    970
+   ],
+   "splits_sum": 6556,
+   "vorteile": 1216,
+   "cta": 888,
+   "footer": 1466,
+   "sh": 13067
+  },
+  "after": {
+   "hero": 778,
+   "logo": 573,
+   "warum": 722,
+   "info": 799,
+   "splits": [
+    924,
+    924,
+    1012,
+    924,
+    922,
+    952,
+    982
+   ],
+   "splits_sum": 6640,
+   "vorteile": 1217,
+   "cta": 888,
+   "footer": 1466,
+   "sh": 13183
+  },
+  "orig": {
+   "hero": 791,
+   "logo": 572,
+   "warum": 722,
+   "info": 799,
+   "splits": [
+    924,
+    924,
+    1012,
+    924,
+    922,
+    952,
+    982
+   ],
+   "splits_sum": 6640,
+   "vorteile": 1218,
+   "cta": 888,
+   "footer": 1396,
+   "sh": 13128
+  }
+ },
+ "apotheken@1440": {
+  "before": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 342,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 622,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8880
+  },
+  "after": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 342,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 652,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8910
+  },
+  "orig": {
+   "hero": 825,
+   "logo": 300,
+   "warum": 356,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 653,
+   "cta": 720,
+   "footer": 665,
+   "sh": 8881
+  }
+ },
+ "zahnaerzte@390": {
+  "before": {
+   "hero": 761,
+   "logo": 573,
+   "warum": 0,
+   "info": 0,
+   "splits": [
+    1998,
+    972,
+    1000,
+    912,
+    910,
+    970,
+    1000
+   ],
+   "splits_sum": 7762,
+   "vorteile": 1246,
+   "cta": 1008,
+   "footer": 1466,
+   "sh": 12916
+  },
+  "after": {
+   "hero": 778,
+   "logo": 573,
+   "warum": 784,
+   "info": 735,
+   "splits": [
+    984,
+    984,
+    1012,
+    924,
+    922,
+    982,
+    1012
+   ],
+   "splits_sum": 6820,
+   "vorteile": 1247,
+   "cta": 1008,
+   "footer": 1466,
+   "sh": 13511
+  },
+  "orig": {
+   "hero": 791,
+   "logo": 572,
+   "warum": 784,
+   "info": 735,
+   "splits": [
+    984,
+    984,
+    1012,
+    924,
+    922,
+    982,
+    1012
+   ],
+   "splits_sum": 6820,
+   "vorteile": 1248,
+   "cta": 1008,
+   "footer": 1396,
+   "sh": 13456
+  }
+ },
+ "zahnaerzte@1440": {
+  "before": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 0,
+   "info": 0,
+   "splits": [
+    1218,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 5298,
+   "vorteile": 653,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8585
+  },
+  "after": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 342,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 652,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8910
+  },
+  "orig": {
+   "hero": 825,
+   "logo": 300,
+   "warum": 356,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 653,
+   "cta": 720,
+   "footer": 665,
+   "sh": 8881
+  }
+ },
+ "fachhandel@390": {
+  "before": {
+   "hero": 761,
+   "logo": 573,
+   "warum": 0,
+   "info": 0,
+   "splits": [
+    1918,
+    942,
+    1000,
+    912,
+    940,
+    940,
+    940
+   ],
+   "splits_sum": 7592,
+   "vorteile": 1311,
+   "cta": 1008,
+   "footer": 1466,
+   "sh": 12810
+  },
+  "after": {
+   "hero": 761,
+   "logo": 573,
+   "warum": 810,
+   "info": 675,
+   "splits": [
+    954,
+    954,
+    1012,
+    924,
+    952,
+    952,
+    952
+   ],
+   "splits_sum": 6700,
+   "vorteile": 1310,
+   "cta": 1008,
+   "footer": 1466,
+   "sh": 13403
+  },
+  "orig": {
+   "hero": 761,
+   "logo": 572,
+   "warum": 810,
+   "info": 675,
+   "splits": [
+    954,
+    954,
+    1012,
+    924,
+    952,
+    952,
+    952
+   ],
+   "splits_sum": 6700,
+   "vorteile": 1311,
+   "cta": 1008,
+   "footer": 1396,
+   "sh": 13336
+  }
+ },
+ "fachhandel@1440": {
+  "before": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 0,
+   "info": 0,
+   "splits": [
+    1114,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 5194,
+   "vorteile": 652,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8481
+  },
+  "after": {
+   "hero": 844,
+   "logo": 298,
+   "warum": 342,
+   "info": 491,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 682,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8910
+  },
+  "orig": {
+   "hero": 825,
+   "logo": 300,
+   "warum": 356,
+   "info": 491,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 683,
+   "cta": 720,
+   "footer": 665,
+   "sh": 8881
+  }
+ },
+ "bildungseinrichtungen@390": {
+  "before": {
+   "hero": 761,
+   "logo": 0,
+   "warum": 618,
+   "info": 704,
+   "splits": [
+    1026,
+    942,
+    970,
+    882,
+    880,
+    910,
+    940
+   ],
+   "splits_sum": 6550,
+   "vorteile": 1190,
+   "cta": 918,
+   "footer": 1466,
+   "sh": 12307
+  },
+  "after": {
+   "hero": 778,
+   "logo": 0,
+   "warum": 782,
+   "info": 847,
+   "splits": [
+    954,
+    954,
+    982,
+    894,
+    892,
+    922,
+    952
+   ],
+   "splits_sum": 6550,
+   "vorteile": 1190,
+   "cta": 918,
+   "footer": 1466,
+   "sh": 12631
+  },
+  "orig": {
+   "hero": 791,
+   "logo": 0,
+   "warum": 782,
+   "info": 847,
+   "splits": [
+    954,
+    954,
+    982,
+    894,
+    892,
+    922,
+    952
+   ],
+   "splits_sum": 6550,
+   "vorteile": 1191,
+   "cta": 918,
+   "footer": 1396,
+   "sh": 12578
+  }
+ },
+ "bildungseinrichtungen@1440": {
+  "before": {
+   "hero": 844,
+   "logo": 0,
+   "warum": 192,
+   "info": 398,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 592,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8279
+  },
+  "after": {
+   "hero": 844,
+   "logo": 0,
+   "warum": 342,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 652,
+   "cta": 720,
+   "footer": 693,
+   "sh": 8612
+  },
+  "orig": {
+   "hero": 825,
+   "logo": 0,
+   "warum": 356,
+   "info": 521,
+   "splits": [
+    680,
+    680,
+    680,
+    680,
+    680,
+    680,
+    680
+   ],
+   "splits_sum": 4760,
+   "vorteile": 653,
+   "cta": 720,
+   "footer": 665,
+   "sh": 8581
+  }
+ }
+}

@@ -297,3 +297,23 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
 main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] + [data-block='richText'] {
   margin-bottom: 60px;
 }
+
+/* Branchen-Detailseiten ohne Logo-Leiste (/branchen/bildungseinrichtungen/): der
+   "Warum ..."-Block folgt direkt auf den Hero, beginnt im Original aber ebenfalls
+   110 px unter der Hero-Unterkante; Absatz -> Info-Box 60 px (orig-Mirror 1440 + 390). */
+main[data-page-type='branchen'] .blocks > [data-block='hero'] + [data-block='heading'] {
+  margin-top: 110px;
+}
+
+main[data-page-type='branchen'] .blocks > [data-block='hero'] + [data-block='heading'] + [data-block='richText'] {
+  margin-bottom: 60px;
+}
+
+/* Mobil traegt der "Warum ..."-Absatz im Original zusaetzlich 14 px p-Rand
+   (Absatz -> Info-Box 74 statt 60 px; Desktop bleibt 60). */
+@media (max-width: 767px) {
+  main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] + [data-block='richText'],
+  main[data-page-type='branchen'] .blocks > [data-block='hero'] + [data-block='heading'] + [data-block='richText'] {
+    margin-bottom: 74px;
+  }
+}
