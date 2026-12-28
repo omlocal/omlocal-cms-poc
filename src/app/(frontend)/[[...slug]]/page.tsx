@@ -10,14 +10,14 @@ import { getAllPageSlugs, getPage, normalizeSlug } from '@/lib/cms/getPage'
 import { getSettings } from '@/lib/cms/getGlobals'
 import { imgproxyEnabled, setImgproxyAvailable } from '@/lib/images'
 import { buildMetadata } from '@/lib/seo/buildMetadata'
-import { sectionOf } from '@/lib/routing/slug'
+import { buildJsonLd, jsonLdScript } from '@/lib/seo/jsonLd'
+import { pathFromSlug, sectionOf } from '@/lib/routing/slug'
 
 type Params = { params: Promise<{ slug?: string[] }> }
 
 export const revalidate = 3600
-// false: unbekannte Pfade matchen die Route nicht -> global-not-found (vollstaendiges SSR-404,
-// umgeht den Next-16-Fehlerpfad notFound() -> leere __next_error__-Schale). Neue Seiten brauchen Rebuild.
-export const dynamicParams = false
+// dynamicParams bleibt bewusst true (Default): neue CMS-Seiten muessen ohne Rebuild
+// erscheinen. Unbekannte Pfade faengt der Proxy ab (Rewrite auf /404/ mit Status 404).
 
 const FORM_SLUGS = new Set(['kontakt', 'terminbuchen'])
 
@@ -29,7 +29,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug = [] } = await params
   const page = await getPage(slug.join('/'))
-  if (!page) return {}
+  // notFound() hier (statt nur im Seiten-Render) sorgt dafuer, dass Next die
+  // not-found-Route rendert (global-not-found, volles Dokument, Status 404) statt
+  // der leeren Fehler-Shell.
+  if (!page) notFound()
   const settings = await getSettings()
   return buildMetadata(page, settings)
 }
@@ -97,6 +100,12 @@ export default async function Page({ params }: Params) {
       data-page-type={sectionOf(pageSlug) ?? ''}
       data-page-slug={pageSlug}
     >
+      {/* JSON-LD 1:1 wie im Original (SiteNavigationElement-Graph + BreadcrumbList,
+          auf / WebSite+Organization, /kontakt/ ContactPage, /ueber-uns/ AboutPage) */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(buildJsonLd(pathFromSlug(page.slug))) }}
+      />
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
       <Blocks blocks={pageBlocks} />
       {isFormPage ? (
