@@ -1,0 +1,124 @@
+/* Branchen-Karussell Startseite (Original: Swiper, 3 sichtbar, 2 Tablet, 1 Mobil,
+   Sektion #F6F6F6, Padding 90/90, Pfeile rund weiss/#BFBFBF oben rechts). */
+.section {
+  width: 100%;
+  margin: 0 0 var(--om-widget-gap);
+  padding: 90px 0;
+  background: var(--om-surface);
+}
+
+.inner {
+  width: 100%;
+  max-width: var(--om-container);
+  margin: 0 auto;
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0 0 20px;
+}
+
+/* Heading-Komponente bringt eigenen Container/Padding/Margin mit -> im Band neutralisieren. */
+.head {
+  min-width: 0;
+}
+
+.head > div {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.arrows {
+  display: flex;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--om-line);
+  border-radius: 50%;
+  background: var(--om-white);
+  color: var(--om-ink);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: background 0.2s ease-in-out, color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+
+.arrow svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+}
+
+.arrow:hover {
+  background: var(--om-accent);
+  border-color: var(--om-accent);
+  color: var(--om-white);
+}
+
+.track {
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.track img {
+  /* Kein natives Bild-Drag: der Maus-Drag scrollt das Karussell. */
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.track:active {
+  cursor: grabbing;
+}
+
+.slide {
+  flex: 0 0 auto;
+  width: calc((100% - 40px) / 3);
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 60px 0;
+  }
+
+  .slide {
+    width: calc((100% - 20px) / 2);
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: 50px 0;
+  }
+
+  .slide {
+    width: 100%;
+  }
+}

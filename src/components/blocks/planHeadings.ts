@@ -68,6 +68,12 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
 
   for (let i = 0; i < units.length; i++) {
     const u = units[i]
+    // Info-Box (P1-5): Titel ist eine h2-Ueberschrift (Label ist kein Heading).
+    if (u.kind === 'infoBox') {
+      cur = 2
+      unitLevel[u.key] = 2
+      continue
+    }
     if (u.kind !== 'block') continue
     const b = u.block
     const type = b.blockType as string

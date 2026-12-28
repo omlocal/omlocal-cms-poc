@@ -6,6 +6,14 @@
   width: 100%;
 }
 
+/* Variante ohne eigenen Container (fuer InfoBox: Abstaende setzt der umgebende Block). */
+.bare {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
 .rt p {
   font-size: var(--fs-body);
   font-weight: 400;

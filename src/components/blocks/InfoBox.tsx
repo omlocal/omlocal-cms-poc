@@ -1,0 +1,90 @@
+import s from './InfoBox.module.css'
+import { RichTextBlock } from './RichText'
+import { iconFontClass } from './iconFont'
+import { looksLikeSvg, sanitizeSvg } from './svg'
+import type { InfoBoxT } from './types'
+import { normalizeHref } from './url'
+
+/**
+ * Info-Box (P1-5, Backlog P-17): der dunkel-/hellgraue Textblock mit rotem Label,
+ * Ueberschrift, Absatz und optionalem "Mit OMlocal! kannst Du..."-Hinweis + Pfeil-Anker.
+ *
+ * Varianten:
+ *  - card: Label + Titel + Absatz (+ Hinweis + Pfeil) in grauer Karte (Original: 1030 px breit,
+ *    zentriert, #F6F6F6, 1 px #BFBFBF, Radius 15, Padding ~32/28).
+ *  - band: Solo-Icon-Box ("Was ist Monitoring & Reporting ...?") + Absatz als hellgraues Band.
+ */
+export function InfoBox({ box }: { box: InfoBoxT }) {
+  const title = box.title?.trim()
+  if (!title) return null
+  const titleId = box.id ? `infobox-${box.id}` : undefined
+
+  const iconSvg = box.icon
+    ? sanitizeSvg(box.icon.iconSvg) ?? (looksLikeSvg(box.icon.icon) ? sanitizeSvg(box.icon.icon) : null)
+    : null
+  const iconFont = !iconSvg && box.icon ? iconFontClass(box.icon.icon) : null
+  const arrowSvg = box.arrow
+    ? sanitizeSvg(box.arrow.iconSvg) ?? (looksLikeSvg(box.arrow.icon) ? sanitizeSvg(box.arrow.icon) : null)
+    : null
+  const arrowFont = !arrowSvg && box.arrow ? iconFontClass(box.arrow.icon) : null
+  const rawHref = box.arrow?.url?.trim() ?? ''
+  const arrowHref = rawHref ? (rawHref.startsWith('#') ? rawHref : normalizeHref(rawHref)) : null
+
+  if (box.variant === 'band') {
+    return (
+      <section className={s.band} data-block="infoBox" data-variant="band" aria-labelledby={titleId}>
+        <div className={s.bandInner}>
+          <div className={s.bandHead}>
+            {iconSvg ? (
+              <span
+                className={s.badge}
+                aria-hidden="true"
+                dangerouslySetInnerHTML={{ __html: iconSvg }}
+              />
+            ) : iconFont ? (
+              <span className={s.badge} aria-hidden="true">
+                <i className={iconFont} />
+              </span>
+            ) : null}
+            <h2 id={titleId} className={s.bandTitle}>
+              {title}
+            </h2>
+          </div>
+          {box.body ? <RichTextBlock block={box.body} bare /> : null}
+        </div>
+      </section>
+    )
+  }
+
+  return (
+    <section className={s.cardSection} data-block="infoBox" data-variant="card">
+      <div className={s.card}>
+        {box.label?.trim() ? <p className={s.label}>{box.label.trim()}</p> : null}
+        <h2 id={titleId} className={s.title}>
+          {title}
+        </h2>
+        {box.body ? <RichTextBlock block={box.body} bare /> : null}
+        {box.hint ? (
+          <div className={s.hintWrap}>
+            <p className={s.hint}>{box.hint}</p>
+            {arrowHref ? (
+              <a className={s.arrowLink} href={arrowHref} aria-label="Weiterlesen">
+                {arrowSvg ? (
+                  <span
+                    className={s.arrowIcon}
+                    aria-hidden="true"
+                    dangerouslySetInnerHTML={{ __html: arrowSvg }}
+                  />
+                ) : (
+                  <span className={s.arrowIcon} aria-hidden="true">
+                    <i className={arrowFont ?? ''} />
+                  </span>
+                )}
+              </a>
+            ) : null}
+          </div>
+        ) : null}
+      </div>
+    </section>
+  )
+}

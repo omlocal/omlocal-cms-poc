@@ -1,27 +1,87 @@
 import s from './CardGrid.module.css'
+import cs from './CardCarousel.module.css'
 import type { CSSProperties } from 'react'
+import { CardCarousel } from './CardCarousel'
+import { Heading } from './Heading'
 import { LinkOrA } from './LinkOrA'
 import { BlockImage } from './media'
 import { imageDimsFromUrl } from '@/lib/images'
-import type { ButtonBlockT, ImageBlockT } from './types'
+import type { ButtonBlockT, HeadingBlockT, ImageBlockT } from './types'
 import { normalizeHref } from './url'
 
 /**
  * CardGrid: Loop-Karten aus Bild+Button-Laeufen (block-renderer-spec §2.4 Nr. 7).
- * Kein Slider – das IST-Karussell ist als image/button-Lauf importiert.
- * Original: 3 Spalten, Karten ohne Rahmen/Schatten, Titel 23/600 zentriert;
- * die Branchen-Sektion liegt auf einem hellgrauen Band (#F6F6F6, Padding 90).
+ * Statisch auf den Hub-Seiten (`/branchen/`, `/use-cases/`): 3 Spalten, Karten ohne
+ * Rahmen/Schatten, Titel zentriert, Branchen-Sektion auf hellgrauem Band (#F6F6F6).
+ * Auf `/` als Karussell (fix/p1rest, Swiper-Ersatz): 3 sichtbar, Pfeile, Autoplay.
  */
 export function CardGrid({
   cards,
   labelledBy,
+  carousel = false,
+  headingBlock,
+  headingId,
 }: {
   cards: { image: ImageBlockT; button: ButtonBlockT }[]
   labelledBy?: string
+  carousel?: boolean
+  headingBlock?: HeadingBlockT | null
+  headingId?: string
 }) {
   const usable = cards.filter((c) => normalizeHref(c.button.url) && c.button.label?.trim())
   if (!usable.length) return null
+
+  const items = usable.map(({ image, button }) => {
+    // Seitenverhaeltnis der Kachel = Verhaeltnis des EIGENEN Bildes (fix/bilder, B6):
+    // frueher fix 768/597 + object-fit:cover -> 3:2-Bilder wurden beschnitten.
+    // Fallback bleibt 768/466 (fix/sektionen), wenn keine Masse bekannt sind.
+    const media = image.image && typeof image.image === 'object' ? image.image : null
+    const dims =
+      media?.width && media?.height
+        ? { width: media.width, height: media.height }
+        : imageDimsFromUrl(image.externalUrl ?? '')
+    const ratio = dims ? `${dims.width} / ${dims.height}` : undefined
+    return (
+      <li
+        key={button.id ?? image.id ?? button.url}
+        className={carousel ? `${s.card} ${cs.slide}` : s.card}
+      >
+        <figure className={s.figure}>
+          <BlockImage
+            media={image.image}
+            externalUrl={image.externalUrl}
+            alt={image.alt}
+            sizes={
+              carousel
+                ? '(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw'
+                : '(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw'
+            }
+            className={s.img}
+            style={ratio ? ({ ['--card-ratio' as string]: ratio } as CSSProperties) : undefined}
+          />
+          <figcaption className={s.caption}>
+            <LinkOrA href={normalizeHref(button.url)!} className={s.cardBtn}>
+              {button.label?.trim()}
+            </LinkOrA>
+          </figcaption>
+        </figure>
+      </li>
+    )
+  })
+
+  if (carousel) {
+    const head = headingBlock?.text?.trim() ? (
+      <Heading block={headingBlock} level={2} id={headingId} />
+    ) : undefined
+    return (
+      <CardCarousel count={usable.length} labelledBy={headingId ?? labelledBy} head={head}>
+        {items}
+      </CardCarousel>
+    )
+  }
+
   const branchen = usable.length > 6
+
   return (
     <section
       className={branchen ? `${s.section} ${s.branchen}` : s.section}
@@ -30,38 +90,7 @@ export function CardGrid({
       data-count={usable.length}
       {...(labelledBy ? { 'aria-labelledby': labelledBy } : { 'aria-label': 'Übersicht' })}
     >
-      <ul className={s.grid}>
-        {usable.map(({ image, button }) => {
-          // Seitenverhaeltnis der Kachel = Verhaeltnis des EIGENEN Bildes (bildauszeichnung B6):
-          // frueher stand hier fix 768/597 + object-fit:cover -> 3:2-Bilder (hotels-gaeste-768x512)
-          // wurden um ~14 % beschnitten. Fallback bleibt 768/597, wenn keine Masse bekannt sind.
-          const media = image.image && typeof image.image === 'object' ? image.image : null
-          const dims =
-            media?.width && media?.height
-              ? { width: media.width, height: media.height }
-              : imageDimsFromUrl(image.externalUrl ?? '')
-          const ratio = dims ? `${dims.width} / ${dims.height}` : undefined
-          return (
-            <li key={button.id ?? image.id ?? button.url} className={s.card}>
-              <figure className={s.figure}>
-                <BlockImage
-                  media={image.image}
-                  externalUrl={image.externalUrl}
-                  alt={image.alt}
-                  sizes="(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw"
-                  className={s.img}
-                  style={ratio ? ({ ['--card-ratio' as string]: ratio } as CSSProperties) : undefined}
-                />
-                <figcaption className={s.caption}>
-                  <LinkOrA href={normalizeHref(button.url)!} className={s.cardBtn}>
-                    {button.label?.trim()}
-                  </LinkOrA>
-                </figcaption>
-              </figure>
-            </li>
-          )
-        })}
-      </ul>
+      <ul className={s.grid}>{items}</ul>
     </section>
   )
 }

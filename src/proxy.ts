@@ -98,8 +98,8 @@ export default async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    // Statische Dateien ausnehmen, ABER wp-*.xml (z. B. /wp-sitemap.xml) durchlassen:
-    // die muessen in den Proxy, damit die WordPress-410-Regel greift.
-    '/((?!_next/static|_next/image|favicon.ico|(?!wp-).*\\.(?:svg|png|jpg|jpeg|webp|avif|ico|woff2|txt|xml)$).*)',
+    // Statische Dateien ausnehmen; wp-*.xml (z. B. /wp-sitemap.xml) und Schriftarten
+    // (woff/woff2/ttf) durchlassen, damit WordPress-410 und Header-Regeln greifen.
+    '/((?!_next/static|_next/image|favicon.ico|(?!wp-).*\\.(?:svg|png|jpg|jpeg|webp|avif|ico|woff|woff2|ttf|txt|xml)$).*)',
   ],
 }

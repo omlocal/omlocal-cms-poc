@@ -13,6 +13,12 @@
   box-shadow: var(--om-shadow-header);
 }
 
+/* Separate feste rote Leiste (nur <=1024 px sichtbar, sobald der Header weggescrollt ist):
+   Original .ctheadbgcolor 390x100, #E50812, z 99 (fix/p1rest). */
+.mobileBar {
+  display: none;
+}
+
 /* Original: Inhalt 1420 px in einem 1440er Rahmen (Logo x=10, Pill rechts 1430) */
 .inner {
   width: 100%;
@@ -442,6 +448,27 @@
 }
 
 @media (max-width: 1024px) {
+  /* Mobil: Header transparent/statisch ueber dem Hero (scrollt weg), kein Schatten. */
+  .header {
+    position: static;
+  }
+
+  .stuck {
+    box-shadow: none;
+  }
+
+  .mobileBar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    background: var(--om-accent);
+    min-height: var(--header-h);
+    align-items: center;
+  }
+
   .nav {
     display: none;
   }
