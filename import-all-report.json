@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T15:32:24.928Z",
+  "generatedAt": "2026-12-28T15:31:44.071Z",
   "sources": {
-    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\ist-aufnahme.json",
-    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\wp-pages-raw.json",
-    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-integration\\data\\parity-hero.json"
+    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hero-lead\\data\\ist-aufnahme.json",
+    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hero-lead\\data\\wp-pages-raw.json",
+    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-hero-lead\\data\\parity-hero.json"
   },
   "target": "file:./omlocal-cms.db",
   "pagesExpected": 44,
@@ -20,17 +20,17 @@
     "terminbuchen-omlocal",
     "test-formular"
   ],
-  "totalBlocks": 1376,
+  "totalBlocks": 1374,
   "blockTotals": {
-    "hero": 44,
-    "heading": 397,
+    "hero": 41,
+    "heading": 400,
     "logoStrip": 34,
     "iconBoxGrid": 75,
     "image": 240,
     "ctaBanner": 42,
     "button": 176,
     "testimonial": 3,
-    "richText": 233,
+    "richText": 231,
     "iconList": 112,
     "accordion": 16,
     "embed": 2,
@@ -56,8 +56,9 @@
     "divider.default": 3
   },
   "coverage": {
-    "pagesWithHero": 44,
-    "heroInsertedFromParity": 28,
+    "pagesWithHero": 41,
+    "heroInsertedFromParity": 25,
+    "heroSubheadingFromParity": 23,
     "pagesWithLogoStrip": 34,
     "logoStripBlocks": 34,
     "logoStripLogos": 204,
@@ -73,14 +74,27 @@
     "pagesWithEmbed": 1,
     "imageBlocks": 240,
     "imageBlocksWithMedia": 240,
-    "heroWithMedia": 39,
+    "heroWithMedia": 36,
     "avatarWithMedia": 3,
     "mediaDocsCreated": 0,
-    "mediaDocsExisting": 102,
+    "mediaDocsExisting": 96,
     "mediaDocsFailed": 0,
     "pagesWithMissingImageUrls": 3,
     "missingImageUrls": 4,
-    "parityHeroSkipped": []
+    "parityHeroSkipped": [
+      {
+        "slug": "branchen/fachhandel",
+        "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+      },
+      {
+        "slug": "branchen/fitnessstudios",
+        "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+      },
+      {
+        "slug": "branchen/zahnaerzte",
+        "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
+      }
+    ]
   },
   "gapSummary": [
     {
@@ -218,7 +232,8 @@
         "inserted": false,
         "heading": "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Location-Marketing",
         "heroImageAsImageBlock": false,
-        "tone": "home",
+        "subheading": "Verbessere Deine lokale SEO, steigere den Kundenfluss und pflege Deine Reputation – kosteneffizient und einfach zu bedienen.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -234,8 +249,7 @@
         "imageBlocks": 21,
         "converted": 21,
         "heroConverted": 0,
-        "avatarConverted": 3,
-        "logoConverted": 6
+        "avatarConverted": 3
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3-1024x619.png"
@@ -272,12 +286,13 @@
         "inserted": true,
         "heading": "Branchen",
         "heroImageAsImageBlock": true,
-        "tone": "page",
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": {
           "url": "https://omlocal.de/branchen/",
           "h1": "Branchen",
           "heroImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920-1024x684.jpg",
-          "heroImageAlt": "Local - Digital Marketing",
+          "heroImageAlt": null,
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": false,
@@ -294,8 +309,7 @@
         "imageBlocks": 17,
         "converted": 17,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -343,7 +357,8 @@
         "inserted": true,
         "heading": "Apotheken",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuertem Local SEO, individuellen Standortseiten und gezielter Werbung.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/apotheken/",
           "h1": "Apotheken",
@@ -352,7 +367,9 @@
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "wp-pages-raw.json (cta__bg)",
           "has924": true,
-          "measured": false
+          "measured": false,
+          "subheading": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuertem Local SEO, individuellen Standortseiten und gezielter Werbung.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -368,8 +385,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -417,7 +433,8 @@
         "inserted": true,
         "heading": "Automobilhandel",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Maximiere die Sichtbarkeit Deiner Autohäuser und ziehe mehr Kunden an mit gezieltem Local SEO, lokalen Anzeigen und standortspezifischen Webseiten.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/automobilhandel/",
           "h1": "Automobilhandel",
@@ -426,7 +443,9 @@
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Maximiere die Sichtbarkeit Deiner Autohäuser und ziehe mehr Kunden an mit gezieltem Local SEO, lokalen Anzeigen und standortspezifischen Webseiten.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -442,8 +461,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -491,7 +509,8 @@
         "inserted": true,
         "heading": "Autowerkstätten",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Erreiche Kunden in Deiner Region gezielt und optimiere Deine Online-Präsenz mit individuellen Webseiten, lokalen Anzeigen und einem effizienten Reputation Management.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/autowerkstaetten/",
           "h1": "Autowerkstätten",
@@ -500,7 +519,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Erreiche Kunden in Deiner Region gezielt und optimiere Deine Online-Präsenz mit individuellen Webseiten, lokalen Anzeigen und einem effizienten Reputation Management.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -516,8 +537,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -565,7 +585,8 @@
         "inserted": true,
         "heading": "Banken und Versicherungen",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Erhöhe die Sichtbarkeit Deiner Filialen und Versicherungsagenturen mit lokal optimierten Webseiten und gezielten Anzeigen für jede Region.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/banken-versicherungen/",
           "h1": "Banken und Versicherungen",
@@ -574,7 +595,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Erhöhe die Sichtbarkeit Deiner Filialen und Versicherungsagenturen mit lokal optimierten Webseiten und gezielten Anzeigen für jede Region.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -590,8 +613,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -637,7 +659,8 @@
         "inserted": true,
         "heading": "Bildungseinrichtungen",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Sorge für mehr Sichtbarkeit und Vertrauen in Deiner Region mit gezielten Kampagnen und einer zentralen Verwaltung Deiner lokalen Marketingmaßnahmen.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/bildungseinrichtungen/",
           "h1": "Bildungseinrichtungen",
@@ -646,7 +669,9 @@
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "wp-pages-raw.json (cta__bg)",
           "has924": false,
-          "measured": false
+          "measured": false,
+          "subheading": "Sorge für mehr Sichtbarkeit und Vertrauen in Deiner Region mit gezielten Kampagnen und einer zentralen Verwaltung Deiner lokalen Marketingmaßnahmen.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": null,
@@ -659,8 +684,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -675,8 +699,7 @@
       "wpId": 1128,
       "blocks": 55,
       "blockStats": {
-        "hero": 1,
-        "heading": 19,
+        "heading": 20,
         "logoStrip": 1,
         "richText": 10,
         "iconList": 7,
@@ -705,24 +728,12 @@
         }
       ],
       "hero": {
-        "inserted": true,
-        "heading": "Fachhandel",
+        "inserted": false,
+        "heading": null,
         "heroImageAsImageBlock": false,
-        "soloHeadingRemoved": "Fachhandel",
-        "tone": "page",
-        "override": {
-          "url": "https://omlocal.de/branchen/fachhandel/",
-          "h1": "Fachhandel",
-          "subheading": "Erreiche Deine Kunden gezielt vor Ort mit optimierten Local Pages, standortbasierten Anzeigen und einem intuitiven Store Finder.",
-          "heroImage": "https://omlocal.de/wp-content/uploads/fachhandel-1024x796.png",
-          "heroImageAlt": "Fachhandel",
-          "h1Source": "original-snapshot/html/branchen__fachhandel.html (<h1 class=\"elementor-heading-title\">Fachhandel</h1>, Theme-Builder-Hero 21e02e0)",
-          "heroImageSource": "original-snapshot/html/branchen__fachhandel.html (<img src=.../fachhandel-1024x796.png>, rechte Hero-Spalte)",
-          "subheadingSource": "original-snapshot/html/branchen__fachhandel.html (text-editor direkt unter der H1 im Hero-Container)",
-          "soloHeadingRemoved": "Fachhandel",
-          "has924": true,
-          "measured": false
-        }
+        "subheading": null,
+        "subheadingFromParity": false,
+        "override": null
       },
       "logoStrip": {
         "blocks": 1,
@@ -736,9 +747,8 @@
       "media": {
         "imageBlocks": 8,
         "converted": 8,
-        "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "heroConverted": 0,
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -786,7 +796,8 @@
         "inserted": true,
         "heading": "Fashion- und Bekleidungshandel",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Maximiere die Sichtbarkeit Deiner Modegeschäfte mit gezielten Anzeigen, lokalen Webseiten und effektiver SEO – für mehr Kunden und höhere Umsätze.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
           "h1": "Fashion- und Bekleidungshandel",
@@ -795,7 +806,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Maximiere die Sichtbarkeit Deiner Modegeschäfte mit gezielten Anzeigen, lokalen Webseiten und effektiver SEO – für mehr Kunden und höhere Umsätze.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -811,8 +824,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -827,8 +839,7 @@
       "wpId": 490,
       "blocks": 55,
       "blockStats": {
-        "hero": 1,
-        "heading": 19,
+        "heading": 20,
         "logoStrip": 1,
         "richText": 10,
         "iconList": 7,
@@ -857,24 +868,12 @@
         }
       ],
       "hero": {
-        "inserted": true,
-        "heading": "Fitnessstudios",
+        "inserted": false,
+        "heading": null,
         "heroImageAsImageBlock": false,
-        "soloHeadingRemoved": "Fitnessstudios",
-        "tone": "page",
-        "override": {
-          "url": "https://omlocal.de/branchen/fitnessstudios/",
-          "h1": "Fitnessstudios",
-          "subheading": "Steigere die Mitgliederzahlen Deiner Studios durch gezielte lokale Anzeigen, optimierte Webseiten und standortbasierte Marketingstrategien.",
-          "heroImage": "https://omlocal.de/wp-content/uploads/fitness-1024x796.png",
-          "heroImageAlt": "Local Marketing für Fitnesstudios",
-          "h1Source": "original-snapshot/html/branchen__fitnessstudios.html (<h1 class=\"elementor-heading-title\">Fitnessstudios</h1>, Theme-Builder-Hero 21e02e0)",
-          "heroImageSource": "original-snapshot/html/branchen__fitnessstudios.html (<img src=.../fitness-1024x796.png>, rechte Hero-Spalte)",
-          "subheadingSource": "original-snapshot/html/branchen__fitnessstudios.html (text-editor direkt unter der H1 im Hero-Container)",
-          "soloHeadingRemoved": "Fitnessstudios",
-          "has924": true,
-          "measured": false
-        }
+        "subheading": null,
+        "subheadingFromParity": false,
+        "override": null
       },
       "logoStrip": {
         "blocks": 1,
@@ -888,9 +887,8 @@
       "media": {
         "imageBlocks": 8,
         "converted": 8,
-        "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "heroConverted": 0,
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -938,7 +936,8 @@
         "inserted": true,
         "heading": "Gastronomie",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Steigere die Sichtbarkeit Deiner Gastronomiebetriebe in lokalen Suchergebnissen und sorge für volle Tische mit gezielten Marketingkampagnen.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/gastronomie/",
           "h1": "Gastronomie",
@@ -947,7 +946,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Steigere die Sichtbarkeit Deiner Gastronomiebetriebe in lokalen Suchergebnissen und sorge für volle Tische mit gezielten Marketingkampagnen.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -963,8 +964,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1012,7 +1012,8 @@
         "inserted": true,
         "heading": "Gesundheitsservices",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Sorge dafür, dass Deine Praxen und Kliniken in der Region gefunden werden – mit optimierten Local Pages und gezielten Anzeigen für mehr Patientenbindung.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/gesundheitsservices/",
           "h1": "Gesundheitsservices",
@@ -1021,7 +1022,9 @@
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Sorge dafür, dass Deine Praxen und Kliniken in der Region gefunden werden – mit optimierten Local Pages und gezielten Anzeigen für mehr Patientenbindung.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1037,8 +1040,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1086,7 +1088,8 @@
         "inserted": true,
         "heading": "Hotels",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Sorge dafür, dass Deine Hotels regional sichtbar werden – mit professionell optimierten Local Pages und gezielten Anzeigen, die mehr Buchungen fördern und die Zufriedenheit Deiner Gäste nachhaltig steigern.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/hotels/",
           "h1": "Hotels",
@@ -1095,7 +1098,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Sorge dafür, dass Deine Hotels regional sichtbar werden – mit professionell optimierten Local Pages und gezielten Anzeigen, die mehr Buchungen fördern und die Zufriedenheit Deiner Gäste nachhaltig steigern.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1111,8 +1116,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1160,7 +1164,8 @@
         "inserted": true,
         "heading": "Lebensmitteleinzelhandel",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Locke mehr Kunden in Deine Märkte mit optimierten Local Pages, gezielten Anzeigen und einer zentralen Verwaltung aller Standorte.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
           "h1": "Lebensmitteleinzelhandel",
@@ -1169,7 +1174,9 @@
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Locke mehr Kunden in Deine Märkte mit optimierten Local Pages, gezielten Anzeigen und einer zentralen Verwaltung aller Standorte.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1185,8 +1192,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1234,7 +1240,8 @@
         "inserted": true,
         "heading": "Post- und Lieferdienste",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Steigere die Reichweite Deiner Standorte mit lokal optimierten Anzeigen, verbesserten Local Pages und zentral verwaltetem Reputation Management.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/post-und-lieferdienste/",
           "h1": "Post- und Lieferdienste",
@@ -1243,7 +1250,9 @@
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "wp-pages-raw.json (cta__bg)",
           "has924": true,
-          "measured": false
+          "measured": false,
+          "subheading": "Steigere die Reichweite Deiner Standorte mit lokal optimierten Anzeigen, verbesserten Local Pages und zentral verwaltetem Reputation Management.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1259,8 +1268,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1308,7 +1316,8 @@
         "inserted": true,
         "heading": "Spa- und Beauty",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Maximiere die Reichweite Deiner Spa- und Beauty-Studios durch standortbasierte Anzeigen, individuelle Webseiten und eine zentrale Verwaltung aller Standorte.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/spa-und-beauty-services/",
           "h1": "Spa- und Beauty",
@@ -1317,7 +1326,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Maximiere die Reichweite Deiner Spa- und Beauty-Studios durch standortbasierte Anzeigen, individuelle Webseiten und eine zentrale Verwaltung aller Standorte.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1333,8 +1344,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1382,7 +1392,8 @@
         "inserted": true,
         "heading": "Steuerberatungs­unternehmen",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Steigere die Reichweite Deiner Kanzleien durch standortbasierte Marketingstrategien, gezielte Werbekampagnen und einheitlich gepflegte Online-Präsenz.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/branchen/steuerberater/",
           "h1": "Steuerberatungs­unternehmen",
@@ -1391,7 +1402,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Steigere die Reichweite Deiner Kanzleien durch standortbasierte Marketingstrategien, gezielte Werbekampagnen und einheitlich gepflegte Online-Präsenz.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1407,8 +1420,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1423,8 +1435,7 @@
       "wpId": 514,
       "blocks": 55,
       "blockStats": {
-        "hero": 1,
-        "heading": 19,
+        "heading": 20,
         "logoStrip": 1,
         "richText": 10,
         "iconList": 7,
@@ -1453,24 +1464,12 @@
         }
       ],
       "hero": {
-        "inserted": true,
-        "heading": "Zahnarztpraxen",
+        "inserted": false,
+        "heading": null,
         "heroImageAsImageBlock": false,
-        "soloHeadingRemoved": "Zahnarztpraxen",
-        "tone": "page",
-        "override": {
-          "url": "https://omlocal.de/branchen/zahnaerzte/",
-          "h1": "Zahnarztpraxen",
-          "subheading": "Erreiche mehr Patienten durch gezielte lokale Anzeigen, standortoptimierte Webseiten und ein starkes Reputationsmanagement für Deine Praxen.",
-          "heroImage": "https://omlocal.de/wp-content/uploads/zahnarzt-1024x796.png",
-          "heroImageAlt": "Local Marketing für Zahnärzte",
-          "h1Source": "original-snapshot/html/branchen__zahnaerzte.html (<h1 class=\"elementor-heading-title\">Zahnarztpraxen</h1>, Theme-Builder-Hero 21e02e0)",
-          "heroImageSource": "original-snapshot/html/branchen__zahnaerzte.html (<img src=.../zahnarzt-1024x796.png>, rechte Hero-Spalte)",
-          "subheadingSource": "original-snapshot/html/branchen__zahnaerzte.html (text-editor direkt unter der H1 im Hero-Container)",
-          "soloHeadingRemoved": "Zahnarztpraxen",
-          "has924": true,
-          "measured": false
-        }
+        "subheading": null,
+        "subheadingFromParity": false,
+        "override": null
       },
       "logoStrip": {
         "blocks": 1,
@@ -1484,9 +1483,8 @@
       "media": {
         "imageBlocks": 8,
         "converted": 8,
-        "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "heroConverted": 0,
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1515,7 +1513,8 @@
         "inserted": false,
         "heading": null,
         "heroImageAsImageBlock": false,
-        "tone": null,
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": null,
@@ -1528,8 +1527,7 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1564,7 +1562,8 @@
         "inserted": true,
         "heading": "Features",
         "heroImageAsImageBlock": true,
-        "tone": "page",
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": {
           "url": "https://omlocal.de/features/",
           "h1": "Features",
@@ -1586,8 +1585,7 @@
         "imageBlocks": 8,
         "converted": 8,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1635,7 +1633,8 @@
         "inserted": true,
         "heading": "Announcements",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Informiere Deine Kunden gezielt über Angebote, Events und Änderungen – zentral verwaltet und lokal angepasst.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/announcements/",
           "h1": "Announcements",
@@ -1644,7 +1643,9 @@
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Informiere Deine Kunden gezielt über Angebote, Events und Änderungen – zentral verwaltet und lokal angepasst.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1660,8 +1661,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1709,7 +1709,8 @@
         "inserted": true,
         "heading": "Local Ads",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreichen – mehr Traffic, mehr Conversions, effizienter Einsatz Deines Budgets.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/local-ads/",
           "h1": "Local Ads",
@@ -1718,7 +1719,9 @@
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreichen – mehr Traffic, mehr Conversions, effizienter Einsatz Deines Budgets.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1734,8 +1737,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1783,7 +1785,8 @@
         "inserted": true,
         "heading": "Local Listing Management",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Pflege und aktualisiere Deine Standortdaten zentral auf allen wichtigen Plattformen – für mehr Kunden, bessere lokale SEO und konsistente Online-Präsenz.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/local-listing-management/",
           "h1": "Local Listing Management",
@@ -1792,7 +1795,9 @@
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "wp-pages-raw.json (cta__bg)",
           "has924": true,
-          "measured": false
+          "measured": false,
+          "subheading": "Pflege und aktualisiere Deine Standortdaten zentral auf allen wichtigen Plattformen – für mehr Kunden, bessere lokale SEO und konsistente Online-Präsenz.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1808,8 +1813,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1857,17 +1861,19 @@
         "inserted": true,
         "heading": "Local Pages",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobiloptimierten Webseiten für jeden Standort – lokal und effizient.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/local-pages/",
           "h1": "Local Pages",
-          "subheading": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobiloptimierten Webseiten für jeden Standort – lokal und effizient.",
           "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Local-Pages_v1-1024x819.jpg",
           "heroImageAlt": "OMlocal! Software Local Pages",
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobiloptimierten Webseiten für jeden Standort – lokal und effizient.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1883,8 +1889,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -1932,17 +1937,19 @@
         "inserted": true,
         "heading": "Monitoring & Reporting",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasierte Entscheidungen, um Deine lokale Sichtbarkeit zu maximieren.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/monitoring-reporting/",
           "h1": "Monitoring & Reporting",
-          "subheading": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasierte Entscheidungen, um Deine lokale Sichtbarkeit zu maximieren.",
           "heroImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1-1024x819.jpg",
           "heroImageAlt": "OMlocal! Software Monitoring und Reporting",
           "h1Source": "messung(worker-*.jsonl, h1)",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasierte Entscheidungen, um Deine lokale Sichtbarkeit zu maximieren.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -1958,8 +1965,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2007,7 +2013,8 @@
         "inserted": true,
         "heading": "Reputation Management",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertrauen Deiner Kunden – für eine starke Online-Reputation an jedem Standort.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/reputation-management/",
           "h1": "Reputation Management",
@@ -2016,7 +2023,9 @@
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": true,
-          "measured": true
+          "measured": true,
+          "subheading": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertrauen Deiner Kunden – für eine starke Online-Reputation an jedem Standort.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -2032,8 +2041,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2081,7 +2089,8 @@
         "inserted": true,
         "heading": "Store Finder",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Führe Deine Kunden direkt zu Deinen Standorten – schnell, einfach und mobil-optimiert. Steigere die Besucherzahlen und verbessere das Einkaufserlebnis.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/features/storefinder/",
           "h1": "Store Finder",
@@ -2090,7 +2099,9 @@
           "h1Source": "navigationslabel (nav-footer.json)",
           "heroImageSource": "wp-pages-raw.json (cta__bg)",
           "has924": true,
-          "measured": false
+          "measured": false,
+          "subheading": "Führe Deine Kunden direkt zu Deinen Standorten – schnell, einfach und mobil-optimiert. Steigere die Besucherzahlen und verbessere das Einkaufserlebnis.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
         }
       },
       "logoStrip": {
@@ -2106,8 +2117,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2136,7 +2146,8 @@
         "inserted": false,
         "heading": null,
         "heroImageAsImageBlock": false,
-        "tone": null,
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": null,
@@ -2149,8 +2160,7 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2189,10 +2199,19 @@
       ],
       "hero": {
         "inserted": false,
+        "why": "hero-Block vorhanden, subheading ergaenzt",
         "heading": "Kontakt",
         "heroImageAsImageBlock": false,
-        "tone": "page",
-        "override": null
+        "subheading": "Lass uns wissen, wie wir Dir helfen können. Gemeinsam erarbeiten wir die perfekte Lösung für Dein Multi-Location-Unternehmen.",
+        "subheadingFromParity": true,
+        "override": {
+          "url": "https://omlocal.de/kontakt/",
+          "h1": "Kontakt",
+          "heroImage": null,
+          "heroImageAlt": null,
+          "subheading": "Lass uns wissen, wie wir Dir helfen können. Gemeinsam erarbeiten wir die perfekte Lösung für Dein Multi-Location-Unternehmen.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
+        }
       },
       "logoStrip": null,
       "iconSvgItems": 0,
@@ -2204,8 +2223,7 @@
         "imageBlocks": 1,
         "converted": 1,
         "heroConverted": 0,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2269,7 +2287,8 @@
         "inserted": false,
         "heading": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge.",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Deine Reichweite steigert und Deine Standorte optimal auffindbar macht – ohne komplizierte Modulstruktur und versteckte Kosten.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2289,8 +2308,7 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2342,7 +2360,8 @@
         "inserted": false,
         "heading": "OMlocal! – Flexible Preisgestaltung, die überzeugt",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget schonen – und oft günstiger sind als vergleichbare Anbieter.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2358,8 +2377,7 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2394,7 +2412,8 @@
         "inserted": true,
         "heading": "Services",
         "heroImageAsImageBlock": true,
-        "tone": "page",
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": {
           "url": "https://omlocal.de/services/",
           "h1": "Services",
@@ -2416,8 +2435,7 @@
         "imageBlocks": 5,
         "converted": 5,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2469,7 +2487,8 @@
         "inserted": false,
         "heading": "OMlocal! – Reibungslose Implementierung für Dein Multi-Location-Unternehmen",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Starte schnell und effizient mit OMlocal! durch maßgeschneiderte Integration, Datenvorbereitung und umfassenden Support – für eine erfolgreiche lokale Marketingstrategie.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2485,8 +2504,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2540,7 +2558,8 @@
         "inserted": false,
         "heading": "OMlocal! – Maßgeschneiderte Workflows und Lösungen für Dein Unternehmen",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Passe OMlocal! genau an Deine Bedürfnisse an und integriere individuelle Workflows, Berichte und Tools, die Dein lokales Marketing auf das nächste Level bringen.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2556,8 +2575,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2611,7 +2629,8 @@
         "inserted": false,
         "heading": "Local SEA – Effektive Werbung für lokale Standorte mit OMfire!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Suchmaschinenwerbung (SEA) spielt eine entscheidende Rolle, um Deine lokalen Standorte gezielt in den Suchergebnissen von Google und anderen Plattformen zu platzieren. OMfire! bietet Dir umfassende Local SEA-Dienstleistungen, die über die reine Software-Lösung hinausgehen. Zusammen mit dem Local Ads-Feature von OMlocal! liefern wir eine vollständige Lösung, um sowohl die Verwaltung von Anzeigen als auch die Optimierung durch unser SEA-Team effizient umzusetzen.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2627,8 +2646,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2682,7 +2700,8 @@
         "inserted": false,
         "heading": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Lokale Suchmaschinenoptimierung (SEO) ist entscheidend, um sicherzustellen, dass Deine Standorte in den lokalen Suchergebnissen auf Plattformen wie Google, Bing und Apple Maps sichtbar sind. Mit den Local SEO-Dienstleistungen von OMfire! in Kombination mit der OMlocal! Software bieten wir Dir eine ganzheitliche Lösung, die die lokale Auffindbarkeit Deiner Standorte maximiert und Deine Kunden direkt zu Deinen Filialen führt.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2698,8 +2717,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2754,10 +2772,19 @@
       ],
       "hero": {
         "inserted": false,
+        "why": "hero-Block vorhanden, subheading ergaenzt",
         "heading": "Demo-Termin buchen",
         "heroImageAsImageBlock": false,
-        "tone": "light",
-        "override": null
+        "subheading": "Damit wir Dir die bestmögliche Lösung anbieten können, teile uns bitte die Anzahl Deiner Filialen mit.",
+        "subheadingFromParity": true,
+        "override": {
+          "url": "https://omlocal.de/terminbuchen/",
+          "h1": "Demo-Termin buchen",
+          "heroImage": null,
+          "heroImageAlt": null,
+          "subheading": "Damit wir Dir die bestmögliche Lösung anbieten können, teile uns bitte die Anzahl Deiner Filialen mit.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM)"
+        }
       },
       "logoStrip": null,
       "iconSvgItems": 1,
@@ -2769,8 +2796,7 @@
         "imageBlocks": 0,
         "converted": 0,
         "heroConverted": 0,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/borlabs-cookie/1/bct-calendly-main.png"
@@ -2785,10 +2811,10 @@
       "slug": "ueber-uns",
       "title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
       "wpId": 59,
-      "blocks": 21,
+      "blocks": 19,
       "blockStats": {
         "hero": 1,
-        "richText": 10,
+        "richText": 8,
         "iconBoxGrid": 3,
         "button": 1,
         "heading": 3,
@@ -2831,17 +2857,21 @@
         "inserted": true,
         "heading": "OMlocal! | OMfire!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen <b>Thorsten Loth</b> und <b>Christoph Ehrke</b>, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
+        "subheadingFromParity": true,
         "override": {
           "url": "https://omlocal.de/ueber-uns/",
           "h1": "OMlocal! | OMfire!",
-          "subheading": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen Thorsten Loth und Christoph Ehrke, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
           "heroImage": "https://omlocal.de/wp-content/uploads/omfire-omlocal-1024x477.jpg",
           "heroImageAlt": "OMfire! und OMlocal! Büro",
           "h1Source": "messung(worker-*.jsonl, missing_headings ohne Praefix) + Label/Titel bestaetigt",
           "heroImageSource": "messung(worker-*.jsonl missing_images)",
           "has924": false,
-          "measured": true
+          "measured": true,
+          "subheading": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen <b>Thorsten Loth</b> und <b>Christoph Ehrke</b>, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
+          "subheadingMarkup": true,
+          "subheadingHtml": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-Marketing. Die Führung hinter diesen beiden Marken besteht aus den erfahrenen Köpfen <b>Thorsten Loth</b> und <b>Christoph Ehrke</b>, die nicht nur Visionäre, sondern auch Experten im Bereich digitales Marketing und Unternehmensführung sind.",
+          "subheadingSource": "hero-detail-luecken.json (hero-detail-luecken.md, Original-DOM) (subheadingHtml, Inline-Markup <b> erhalten)"
         }
       },
       "logoStrip": null,
@@ -2854,8 +2884,7 @@
         "imageBlocks": 2,
         "converted": 2,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [
         "https://omlocal.de/wp-content/uploads/christoph_ehrke-150x150.jpg",
@@ -2893,7 +2922,8 @@
         "inserted": true,
         "heading": "Use cases",
         "heroImageAsImageBlock": true,
-        "tone": "page",
+        "subheading": null,
+        "subheadingFromParity": false,
         "override": {
           "url": "https://omlocal.de/use-cases/",
           "h1": "Use cases",
@@ -2915,8 +2945,7 @@
         "imageBlocks": 6,
         "converted": 6,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 0
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -2970,7 +2999,8 @@
         "inserted": false,
         "heading": "Use Case: Brand Management mit OMlocal!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Konsistenz und Kontrolle über alle Filialen hinweg Für Unternehmen mit zahlreichen Standorten ist das Brand Management eine besondere Herausforderung. Es gilt, eine einheitliche Markenbotschaft und -wahrnehmung über alle Filialen hinweg zu wahren, ohne dabei die lokalen Bedürfnisse und Besonderheiten zu vernachlässigen. OMlocal! bietet eine umfassende Plattform, die es ermöglicht, Deine Marke zentral zu steuern und gleichzeitig die lokale Relevanz jeder Filiale zu gewährleisten.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -2986,8 +3016,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3041,7 +3070,8 @@
         "inserted": false,
         "heading": "Use Case: Customer Service mit OMlocal!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Lokale Kundenbindung durch exzellenten Service Für Multi-Location-Unternehmen mit zahlreichen Filialen ist ein effizienter und konsistenter Kundenservice entscheidend, um die Kundenbindung zu stärken und langfristig Erfolg zu sichern. OMlocal! bietet eine umfassende Lösung, die Unternehmen dabei unterstützt, ihren Kundenservice auf Filialebene zu optimieren und gleichzeitig zentral zu steuern.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -3057,8 +3087,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3112,7 +3141,8 @@
         "inserted": false,
         "heading": "Use Case: Filial-Marketing mit OMlocal!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Die Lösung für Multi-Location-Unternehmen Unternehmen, die Hunderte oder sogar Tausende von Filialen betreiben, stehen vor der Herausforderung, jede Filiale lokal sichtbar zu machen, während sie gleichzeitig eine einheitliche Markenbotschaft beibehalten. OMlocal! bietet Multi-Location-Unternehmen mit einer hohen Anzahl von Standorten eine effiziente Lösung, um das Filial-Marketing zentral zu steuern und dabei auf die Bedürfnisse jedes einzelnen Standorts gezielt einzugehen.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -3128,8 +3158,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3183,7 +3212,8 @@
         "inserted": false,
         "heading": "Use Case: Local Recruiting mit OMlocal!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Effizientes Recruiting für jede Filiale Für Multi-Location-Unternehmen ist die Rekrutierung von Mitarbeitern in verschiedenen Regionen eine zentrale Herausforderung. OMlocal! bietet eine Plattform, die es ermöglicht, standortspezifische Recruiting-Kampagnen effizient zu steuern und potenzielle Bewerber gezielt in den jeweiligen Regionen anzusprechen.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -3199,8 +3229,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {
@@ -3254,7 +3283,8 @@
         "inserted": false,
         "heading": "Use Case: News- und Angebotskommunikation mit OMlocal!",
         "heroImageAsImageBlock": false,
-        "tone": "page",
+        "subheading": "Effiziente Ankündigungen für jede Filiale Unternehmen mit vielen Standorten stehen vor der Herausforderung, wichtige Informationen, Neuigkeiten und Angebote gezielt und zeitnah an ihre Kunden zu kommunizieren. OMlocal! bietet eine zentrale Plattform für die effiziente News- und Angebotskommunikation (Announcements), die speziell für Multi-Location-Unternehmen entwickelt wurde. Damit kannst Du sicherstellen, dass jede Filiale standortspezifische Nachrichten veröffentlichen kann und alle Kunden stets informiert sind.",
+        "subheadingFromParity": false,
         "override": null
       },
       "logoStrip": {
@@ -3270,8 +3300,7 @@
         "imageBlocks": 3,
         "converted": 3,
         "heroConverted": 1,
-        "avatarConverted": 0,
-        "logoConverted": 6
+        "avatarConverted": 0
       },
       "imageUrlsMissingInBlocks": [],
       "seo": {

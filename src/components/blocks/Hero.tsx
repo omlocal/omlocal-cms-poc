@@ -1,4 +1,5 @@
 import s from './Hero.module.css'
+import { renderInlineMarkup } from './inlineMarkup'
 import { LinkOrA } from './LinkOrA'
 import { BlockImage, resolveImage } from './media'
 import type { HeroBlockT } from './types'
@@ -37,6 +38,9 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
       ? { width: block.image.width, height: block.image.height }
       : imageDimsFromUrl(block.imageExternalUrl ?? '')
   const sub = block.subheading?.trim()
+  // Hero-Lead mit Inline-Markup (z. B. /ueber-uns/: "<b>Thorsten Loth</b>"): Whitelist-
+  // Sanitizer statt React-Text, sonst wuerden die Tags sichtbar (escaped) stehen.
+  const subHtml = renderInlineMarkup(sub)
   const Tag = (level === 1 ? 'h1' : 'h2') as 'h1' | 'h2'
   const titleId = level === 1 ? 'hero-title' : undefined
 
@@ -57,7 +61,13 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
           <Tag id={titleId ?? 'hero-title-2'} className={level === 1 ? s.h1 : s.h2}>
             {heading}
           </Tag>
-          {sub ? <p className={s.sub}>{sub}</p> : null}
+          {sub ? (
+            subHtml !== null ? (
+              <p className={s.sub} dangerouslySetInnerHTML={{ __html: subHtml }} />
+            ) : (
+              <p className={s.sub}>{sub}</p>
+            )
+          ) : null}
           {ctas.length ? (
             <div className={s.ctas}>
               {ctas.map((c, i) => (
