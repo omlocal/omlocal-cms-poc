@@ -1,0 +1,2592 @@
+{
+ "/features/monitoring-reporting/@1440": {
+  "H": 5569,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 80,
+    "h": 4796,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 80,
+    "h": 841,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "150px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 921,
+    "h": 300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1241,
+    "h": 374,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Was ist Monitoring & Reporting im lokale"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1401,
+    "h": 134,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 1615,
+    "h": 801,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "40px 0px",
+    "t": "Warum ist Monitoring & Reporting für lok"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1655,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Warum ist Monitoring & Reporting für lok"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 1734,
+    "h": 180,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 1934,
+    "h": 357,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Regionale Unterschiede erkennen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 2317,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 2417,
+    "h": 712,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Vorteile von Monitoring & Reporting mit "
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2477,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile von Monitoring & Reporting mit "
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2556,
+    "h": 90,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 2666,
+    "h": 403,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3269,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Wie OMlocal! Dein lokales Marketing opti"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 3321,
+    "h": 461,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Zentrale Steuerung"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 3781,
+    "h": 374,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist Monitoring & Reporting im loka"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 3941,
+    "h": 134,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 4156,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Fazit: Setze auf datenbasierte Entscheid"
+   }
+  ]
+ },
+ "/features/storefinder/@1440": {
+  "H": 5615,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 80,
+    "h": 4842,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 80,
+    "h": 841,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "150px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 921,
+    "h": 300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1241,
+    "h": 419,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Was ist der Store Finder?"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1401,
+    "h": 179,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 1660,
+    "h": 703,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "40px 0px",
+    "t": "Herausforderungen ohne einen Store Finde"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1700,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Herausforderungen ohne einen Store Finde"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 1747,
+    "h": 90,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 1857,
+    "h": 381,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Verpasste Chancen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 2263,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 2363,
+    "h": 792,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Vorteile des Store Finders mit OMlocal!"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2423,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile des Store Finders mit OMlocal!"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2470,
+    "h": 90,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 2580,
+    "h": 515,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3295,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Wie funktioniert der Store Finder mit OM"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 3347,
+    "h": 30,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 3397,
+    "h": 461,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Automatische Standortsuche"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 3857,
+    "h": 344,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist der Store Finder so wichtig?"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 4017,
+    "h": 104,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 4202,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+   }
+  ]
+ },
+ "/services/local-seo/@1440": {
+  "H": 4997,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 80,
+    "h": 4224,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detailBoxed__0NzQk Hero_withImage__iIc",
+    "y": 80,
+    "h": 752,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 832,
+    "h": 300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1152,
+    "h": 344,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist Local SEO für Multi-Location-U"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1312,
+    "h": 104,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 1496,
+    "h": 797,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "40px 0px",
+    "t": "Vorteile der Local SEO-Dienstleistungen "
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1536,
+    "h": 74,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile der Local SEO-Dienstleistungen "
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 1635,
+    "h": 533,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 2193,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 2293,
+    "h": 916,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Unser SEO-Prozess – So arbeiten wir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2363,
+    "h": 37,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Unser SEO-Prozess – So arbeiten wir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 2415,
+    "h": 704,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Lokale SEO-Analyse"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 3209,
+    "h": 374,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Ganzheitliche Lösung: OMlocal! und OMfir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 3369,
+    "h": 134,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 3584,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Starte jetzt mit OMfire! – Buche eine Be"
+   }
+  ]
+ },
+ "/branchen/zahnaerzte/@1440": {
+  "H": 8895,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 80,
+    "h": 8122,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 80,
+    "h": 827,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "150px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 907,
+    "h": 300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1317,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Warum lokales Online-Marketing für Zahna"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 1369,
+    "h": 120,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_cardSection__YbM_3",
+    "y": 1549,
+    "h": 521,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Wie OMlocal! Deine Zahnarztpraxis unters"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1672,
+    "h": 90,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 2070,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Effizientes Local SEO"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 2211,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_anchorOnly__t_nrt",
+    "y": 2291,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2291,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2331,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effizientes Local SEO"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2379,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 2549,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 2750,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Intuitiver Store Finder"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 2891,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2971,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3011,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Intuitiver Store Finder"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 3059,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3229,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 3430,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Individuelle Webseiten für jeden Standor"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 3571,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3651,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3691,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Individuelle Webseiten für jeden Standor"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 3739,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3909,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 4110,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Effektive lokale Anzeigen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 4266,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4346,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4386,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effektive lokale Anzeigen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 4434,
+    "h": 120,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 4574,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 4790,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Proaktives Reputation Management"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 4945,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5025,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5065,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Proaktives Reputation Management"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 5113,
+    "h": 120,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 5253,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 5469,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Präzises Monitoring & Reporting"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 5625,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5705,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5745,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Präzises Monitoring & Reporting"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 5793,
+    "h": 120,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 5933,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 6149,
+    "h": 680,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "72px 0px",
+    "t": "Effektive Ankündigungen an Deine Kunden"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 6290,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 6370,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 6410,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effektive Ankündigungen an Deine Kunden"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 6458,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 6628,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 6969,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Vorteile von OMlocal! für Zahnarztpraxen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 7021,
+    "h": 461,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Maximale lokale Sichtbarkeit"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 7482,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Lass Dein Praxisnetzwerk wachsen - Entde"
+   }
+  ]
+ },
+ "/use-cases/brand-management/@1440": {
+  "H": 4846,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 80,
+    "h": 4073,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detailBoxed__0NzQk Hero_withImage__iIc",
+    "y": 80,
+    "h": 782,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 862,
+    "h": 300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 1162,
+    "h": 829,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "60px 0px",
+    "t": "Herausforderungen im Brand Management fü"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1232,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Herausforderungen im Brand Management fü"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 1316,
+    "h": 74,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 0px 14px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 1410,
+    "h": 411,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Konsistenz über alle Standorte hinweg"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 1861,
+    "h": 60,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 1991,
+    "h": 789,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Wie OMlocal! Dein Brand Management unter"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2061,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Wie OMlocal! Dein Brand Management unter"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2113,
+    "h": 134,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 0px 14px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 2267,
+    "h": 443,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2920,
+    "h": 32,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile des Brand Managements mit OMloc"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 2972,
+    "h": 461,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 0px 140px",
+    "t": "Konsistenz über alle Standorte hinweg"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 3433,
+    "h": 720,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Starte jetzt Dein zentrales Brand Manage"
+   }
+  ]
+ },
+ "/features/monitoring-reporting/@390": {
+  "H": 9650,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 100,
+    "h": 8132,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 100,
+    "h": 769,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "80px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 869,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px 10px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1462,
+    "h": 803,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Was ist Monitoring & Reporting im lokale"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1750,
+    "h": 434,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 2264,
+    "h": 1791,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "t": "Warum ist Monitoring & Reporting für lok"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2334,
+    "h": 96,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Warum ist Monitoring & Reporting für lok"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2445,
+    "h": 390,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 2855,
+    "h": 704,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Regionale Unterschiede erkennen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3585,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 4055,
+    "h": 1361,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Vorteile von Monitoring & Reporting mit "
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4125,
+    "h": 128,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile von Monitoring & Reporting mit "
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 4268,
+    "h": 240,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 4528,
+    "h": 551,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5556,
+    "h": 96,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Wie OMlocal! Dein lokales Marketing opti"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 5672,
+    "h": 869,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Zentrale Steuerung"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 6542,
+    "h": 773,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist Monitoring & Reporting im loka"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 6830,
+    "h": 404,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 7314,
+    "h": 918,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Fazit: Setze auf datenbasierte Entscheid"
+   }
+  ]
+ },
+ "/features/storefinder/@390": {
+  "H": 9323,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 100,
+    "h": 7805,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 100,
+    "h": 769,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "80px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 869,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px 10px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1462,
+    "h": 800,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Was ist der Store Finder?"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1673,
+    "h": 509,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 2262,
+    "h": 1546,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "t": "Herausforderungen ohne einen Store Finde"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2332,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Herausforderungen ohne einen Store Finde"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2411,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 2581,
+    "h": 759,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Verpasste Chancen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3365,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 3808,
+    "h": 1300,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Vorteile des Store Finders mit OMlocal!"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3878,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile des Store Finders mit OMlocal!"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 3957,
+    "h": 150,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 4127,
+    "h": 581,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5247,
+    "h": 96,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Wie funktioniert der Store Finder mit OM"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 5363,
+    "h": 90,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 5473,
+    "h": 899,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Automatische Standortsuche"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 6373,
+    "h": 674,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist der Store Finder so wichtig?"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 6623,
+    "h": 344,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 7047,
+    "h": 858,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+   }
+  ]
+ },
+ "/services/local-seo/@390": {
+  "H": 9144,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 100,
+    "h": 7626,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detailBoxed__0NzQk Hero_withImage__iIc",
+    "y": 100,
+    "h": 922,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 1022,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px 10px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 1615,
+    "h": 713,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Warum ist Local SEO für Multi-Location-U"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 1904,
+    "h": 344,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 2328,
+    "h": 1477,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "0px",
+    "t": "Vorteile der Local SEO-Dienstleistungen "
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2398,
+    "h": 110,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Vorteile der Local SEO-Dienstleistungen "
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 2533,
+    "h": 759,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3317,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 3805,
+    "h": 2260,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Unser SEO-Prozess – So arbeiten wir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4222,
+    "h": 74,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Unser SEO-Prozess – So arbeiten wir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 4310,
+    "h": 1665,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Lokale SEO-Analyse"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_band__mVP5i",
+    "y": 6065,
+    "h": 803,
+    "bg": "rgb(41, 41, 41)",
+    "pad": "80px 0px",
+    "t": "Ganzheitliche Lösung: OMlocal! und OMfir"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 6354,
+    "h": 434,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 6868,
+    "h": 858,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Starte jetzt mit OMfire! – Buche eine Be"
+   }
+  ]
+ },
+ "/branchen/zahnaerzte/@390": {
+  "H": 13475,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 100,
+    "h": 11957,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detail__oL1Vy Hero_withImage__iIc_l He",
+    "y": 100,
+    "h": 791,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "80px 0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 891,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px 10px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 1574,
+    "h": 160,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Warum lokales Online-Marketing für Zahna"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 1754,
+    "h": 420,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "infoBox",
+    "cls": "InfoBox_cardSection__YbM_3",
+    "y": 2248,
+    "h": 735,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Wie OMlocal! Deine Zahnarztpraxis unters"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_bare__eXETx",
+    "y": 2435,
+    "h": 240,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 2983,
+    "h": 984,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Effizientes Local SEO"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 3053,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_anchorOnly__t_nrt",
+    "y": 3131,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3131,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3171,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effizientes Local SEO"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 3219,
+    "h": 270,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3523,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 3967,
+    "h": 984,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Intuitiver Store Finder"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 4037,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4115,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 4155,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Intuitiver Store Finder"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 4203,
+    "h": 270,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 4507,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 4951,
+    "h": 1012,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Individuelle Webseiten für jeden Standor"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 5021,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5099,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5139,
+    "h": 56,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Individuelle Webseiten für jeden Standor"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 5215,
+    "h": 270,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 5519,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 5963,
+    "h": 924,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Effektive lokale Anzeigen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 6033,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 6111,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 6151,
+    "h": 28,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effektive lokale Anzeigen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 6199,
+    "h": 210,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 6443,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 6887,
+    "h": 922,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Proaktives Reputation Management"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 6957,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 7035,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 7075,
+    "h": 56,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Proaktives Reputation Management"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 7151,
+    "h": 180,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 7365,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 7809,
+    "h": 982,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Präzises Monitoring & Reporting"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 7879,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 7957,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 7997,
+    "h": 56,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Präzises Monitoring & Reporting"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 8073,
+    "h": 240,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 8347,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_feature__aC6Nk",
+    "y": 8791,
+    "h": 1012,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "0px",
+    "t": "Effektive Ankündigungen an Deine Kunden"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconList",
+    "cls": "IconList_section__TosR2",
+    "y": 8861,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 8939,
+    "h": 20,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 8979,
+    "h": 56,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Effektive Ankündigungen an Deine Kunden"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 9055,
+    "h": 270,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 9359,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 9943,
+    "h": 64,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Vorteile von OMlocal! für Zahnarztpraxen"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 10027,
+    "h": 1023,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Maximale lokale Sichtbarkeit"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 11049,
+    "h": 1008,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Lass Dein Praxisnetzwerk wachsen - Entde"
+   }
+  ]
+ },
+ "/use-cases/brand-management/@390": {
+  "H": 8703,
+  "out": [
+   {
+    "tag": "SCRIPT",
+    "blk": null,
+    "cls": "",
+    "y": 0,
+    "h": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": null,
+    "cls": "blocks",
+    "y": 100,
+    "h": 7185,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "hero",
+    "cls": "Hero_hero__HdcRv Hero_detailBoxed__0NzQk Hero_withImage__iIc",
+    "y": 100,
+    "h": 1008,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "logoStrip",
+    "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+    "y": 1108,
+    "h": 573,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "50px 10px",
+    "t": "Erfolgreiches Local Marketing für über 1"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA",
+    "y": 1681,
+    "h": 1826,
+    "bg": "rgb(255, 255, 255)",
+    "pad": "60px 0px",
+    "t": "Herausforderungen im Brand Management fü"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 2090,
+    "h": 128,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Herausforderungen im Brand Management fü"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 2238,
+    "h": 104,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 0px 14px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 2362,
+    "h": 977,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Konsistenz über alle Standorte hinweg"
+   },
+   {
+    "tag": "DIV",
+    "blk": "button",
+    "cls": "ButtonBlock_wrap__5xZ0b",
+    "y": 3379,
+    "h": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "SECTION",
+    "blk": "split",
+    "cls": "SplitSection_split__LyueA SplitSection_accordionSection__jID",
+    "y": 3507,
+    "h": 1668,
+    "bg": "rgb(246, 246, 246)",
+    "pad": "60px 0px",
+    "t": "Wie OMlocal! Dein Brand Management unter"
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 3968,
+    "h": 96,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": "Wie OMlocal! Dein Brand Management unter"
+   },
+   {
+    "tag": "DIV",
+    "blk": "richText",
+    "cls": "RichText_rt__bALld",
+    "y": 4084,
+    "h": 314,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 0px 14px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "accordion",
+    "cls": "Accordion_section__H9Vzr",
+    "y": 4418,
+    "h": 687,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "t": ""
+   },
+   {
+    "tag": "DIV",
+    "blk": "heading",
+    "cls": "Heading_wrap__b3bm2",
+    "y": 5315,
+    "h": 96,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px",
+    "t": "Vorteile des Brand Managements mit OMloc"
+   },
+   {
+    "tag": "DIV",
+    "blk": "iconBoxGrid",
+    "cls": "IconBoxGrid_section__zQ3hy",
+    "y": 5431,
+    "h": 937,
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 10px 140px",
+    "t": "Konsistenz über alle Standorte hinweg"
+   },
+   {
+    "tag": "SECTION",
+    "blk": "ctaBanner",
+    "cls": "CtaBanner_cta__aMJzi undefined",
+    "y": 6367,
+    "h": 918,
+    "bg": "rgb(102, 102, 102)",
+    "pad": "60px 0px",
+    "t": "Starte jetzt Dein zentrales Brand Manage"
+   }
+  ]
+ }
+}

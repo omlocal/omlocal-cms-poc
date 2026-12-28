@@ -140,3 +140,49 @@
 :global(main[data-page-slug^='use-cases']) .list {
   gap: 0;
 }
+
+/* Akkordeon-Zone Feature-/Service-Details (fix/akkordeonzone, live omlocal.de 1440/390):
+   Eintraege liegen ohne Abstand aneinander, Folge-Eintraege ohne Oberkante (Raster 53 px
+   = 50 Balken + 3 Rand), Content-Panel mit 14.4 px p-Nachlauf (137 statt 123 px bei
+   3 Zeilen). Titel features 20/20 700 (auch mobil), services 16/16 700. */
+:global(main[data-page-slug^='features/']) .list,
+:global(main[data-page-slug^='services/local-se']) .list,
+:global(main[data-page-slug='services/individuelle-anpassung']) .list {
+  gap: 0;
+}
+
+:global(main[data-page-slug^='features/']) .list > * + *,
+:global(main[data-page-slug^='services/local-se']) .list > * + *,
+:global(main[data-page-slug='services/individuelle-anpassung']) .list > * + * {
+  border-top: 0;
+}
+
+:global(main[data-page-slug^='features/']) .summary,
+:global(main[data-page-slug^='services/local-se']) .summary,
+:global(main[data-page-slug='services/individuelle-anpassung']) .summary {
+  font-weight: 700;
+}
+
+:global(main[data-page-slug^='features/']) .content,
+:global(main[data-page-slug^='services/local-se']) .content,
+:global(main[data-page-slug='services/individuelle-anpassung']) .content {
+  padding-bottom: 29.4px;
+}
+
+:global(main[data-page-slug^='services/local-se']) .summary,
+:global(main[data-page-slug='services/individuelle-anpassung']) .summary {
+  font-size: 16px;
+  line-height: 17px;
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-slug^='features/']) .summary {
+    font-size: 20px;
+  }
+
+  :global(main[data-page-slug^='features/']) .content,
+  :global(main[data-page-slug^='services/local-se']) .content,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .content {
+    padding-bottom: 21.4px;
+  }
+}
