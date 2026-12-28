@@ -1,0 +1,54 @@
+{
+  "generatedAt": "2026-12-28T15:18:26.473Z",
+  "csv": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-redirects\\data\\redirects.csv",
+  "target": "file:./omlocal-cms.db",
+  "rowsInCsv": 5,
+  "created": 5,
+  "updated": 0,
+  "unchanged": 0,
+  "removed": 0,
+  "removedRows": [],
+  "totalInCollection": 5,
+  "rows": [
+    {
+      "from": "/terminbuchen-omlocal/",
+      "to": "/terminbuchen/",
+      "status": 301,
+      "note": "OFFEN (E): Microsoft-Bookings-Platzhalter; 0 interne Links. Option A = 301 auf /terminbuchen/ (diese Zeile). Option B = 410 (status auf 410; to leeren). Owner-Entscheid.",
+      "action": "created",
+      "id": 1
+    },
+    {
+      "from": "/test-formular/",
+      "to": "",
+      "status": 410,
+      "note": "Gestrichen (Testseite). 0 interne Links. Vor Livegang GSC + Server-Logs pruefen; bei Treffern stattdessen 301 auf /kontakt/ (Owner).",
+      "action": "created",
+      "id": 2
+    },
+    {
+      "from": "/standorte-nachschreiben-zum-drucken/",
+      "to": "",
+      "status": 410,
+      "note": "Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner).",
+      "action": "created",
+      "id": 3
+    },
+    {
+      "from": "/standorte-seiten-zum-drucken-ohne-text/",
+      "to": "",
+      "status": 410,
+      "note": "Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner).",
+      "action": "created",
+      "id": 4
+    },
+    {
+      "from": "/standorte-seiten-zum-drucken/",
+      "to": "",
+      "status": 410,
+      "note": "Gestrichen (Druckseite; elementor_canvas; QR-Hotlink api.qrserver.com). 0 interne Links. GSC/Logs pruefen; bei Treffern 301 auf /kontakt/ (Owner).",
+      "action": "created",
+      "id": 5
+    }
+  ]
+}

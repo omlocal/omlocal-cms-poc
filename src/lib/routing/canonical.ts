@@ -17,11 +17,12 @@ export function canonicalizePath(pathname: string): Canonical {
   // WordPress-Altpfade: dauerhaft weg (url-varianten.md §4)
   if (WP_PATTERNS.test(pathname)) return { kind: 'gone' }
 
-  // /seo-unterstutzung/<slug>/ -> 410 (Muster, redirects.md §5 E3)
-  if (/^\/seo-unterstutzung\//i.test(pathname)) return { kind: 'gone' }
+  // /seo-unterstutzung/<slug>/ -> 410 (Muster, redirects.md §5 E3).
+  // Das Archiv /seo-unterstutzung/ selbst bleibt 404 (E3) -> Muster braucht ein Segment.
+  if (/^\/seo-unterstutzung\/.+/i.test(pathname)) return { kind: 'gone' }
 
-  // 1) Doppel-Slashes zusammenziehen
-  let p = pathname.replace(/\/{2,}/g, '/')
+  // 1) Doppel-Slashes (auch /// und mit Trailing Slash) zusammenziehen, Backslashes -> /
+  let p = pathname.replace(/\\/g, '/').replace(/\/{2,}/g, '/')
 
   // 2) Kleinschreibung
   const lower = p.toLowerCase()
@@ -38,7 +39,7 @@ export function canonicalizePath(pathname: string): Canonical {
     return p === pathname ? { kind: 'ok' } : { kind: 'redirect', to: p }
   }
 
-  // 5) Trailing Slash erzwingen (kanonische Form; 301 kommt sonst aus Traefik)
+  // 5) Trailing Slash erzwingen (kanonische Form)
   if (!p.endsWith('/')) p = `${p}/`
 
   if (p === pathname) return { kind: 'ok' }

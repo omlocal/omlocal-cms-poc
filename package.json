@@ -17,7 +17,8 @@
     "seed": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/seed.ts",
     "seed:all": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/import-all.ts",
     "seed:media": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/import-media.ts",
-    "seed:globals": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/seed-globals.ts"
+    "seed:globals": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/seed-globals.ts",
+    "seed:redirects": "cross-env NODE_OPTIONS=--no-deprecation tsx src/seed/import-redirects.ts"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "3.90.0",
