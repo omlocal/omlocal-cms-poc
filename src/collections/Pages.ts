@@ -1,9 +1,14 @@
 import type { CollectionConfig } from 'payload'
 
 import { allBlocks } from '../blocks'
+import { revalidatePageAfterChange, revalidatePageAfterDelete } from '../hooks/revalidate'
 
 export const Pages: CollectionConfig = {
   slug: 'pages',
+  hooks: {
+    afterChange: [revalidatePageAfterChange],
+    afterDelete: [revalidatePageAfterDelete],
+  },
   admin: {
     useAsTitle: 'title',
     defaultColumns: ['title', 'slug', 'parentPath', 'updatedAt'],

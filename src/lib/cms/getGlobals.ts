@@ -1,11 +1,33 @@
+import { unstable_cache } from 'next/cache'
 import type { Footer, Header, Setting } from '@/payload-types'
 import { getPayloadClient } from './client'
+import { TAGS } from './tags'
+
+const TTL = 3600
+
+type GlobalSlug = 'settings' | 'header' | 'footer'
+
+/**
+ * Liest ein Global ueber die Datenschicht mit Tags ('globals', 'globals:<slug>').
+ * Wirft weiter, wenn die Tabelle fehlt -> safeGlobal faengt und liefert den Fallback
+ * (ein Fehler wird von unstable_cache NICHT gecacht, der Fallback bleibt ungecacht).
+ */
+function readGlobal<T>(slug: GlobalSlug): Promise<T> {
+  const cached = unstable_cache(
+    async () => {
+      const payload = await getPayloadClient()
+      return (await payload.findGlobal({ slug, depth: 2 })) as T
+    },
+    ['cms:global', slug],
+    { tags: [TAGS.globals, TAGS.global(slug)], revalidate: TTL },
+  )
+  return cached()
+}
 
 /** Fällt zurueck, wenn die Globals-Tabelle im Build noch fehlt (z.B. Schema-Push steht aus). */
-async function safeGlobal<T>(slug: 'settings' | 'header' | 'footer', fallback: T): Promise<T> {
+async function safeGlobal<T>(slug: GlobalSlug, fallback: T): Promise<T> {
   try {
-    const payload = await getPayloadClient()
-    return (await payload.findGlobal({ slug, depth: 2 })) as T
+    return await readGlobal<T>(slug)
   } catch (err) {
     const msg = err instanceof Error ? err.message : String(err)
     // Fehlende Tabelle (42P01) im Build: leer zurueckgeben, nicht abbrechen.

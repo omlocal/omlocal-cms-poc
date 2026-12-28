@@ -8,7 +8,18 @@ export type RedirectHit = { to: string; status: 301 | 302 | 410 }
 
 const TTL_MS = 60_000
 
-let cache: { at: number; map: Map<string, RedirectHit> } | null = null
+type RedirectCache = { at: number; map: Map<string, RedirectHit> }
+
+// Cache am globalThis halten, damit Proxy-Bundle und Route-Handler-Bundle (Payload-
+// Hooks rufen clearRedirectCache()) sich DENSELBEN Cache teilen (gleicher Node-Prozess).
+const GLOBAL_KEY = '__omlocalRedirectCache'
+const globalStore = globalThis as typeof globalThis & { [GLOBAL_KEY]?: RedirectCache | null }
+function getCache(): RedirectCache | null {
+  return globalStore[GLOBAL_KEY] ?? null
+}
+function setCache(next: RedirectCache | null) {
+  globalStore[GLOBAL_KEY] = next
+}
 
 /** '/Test-Formular' -> '/test-formular/' (klein, fuehrender+abschliessender Slash) */
 export function normalizeFrom(from: string): string {
@@ -19,6 +30,7 @@ export function normalizeFrom(from: string): string {
 }
 
 export async function getActiveRedirects(): Promise<Map<string, RedirectHit>> {
+  const cache = getCache()
   if (cache && Date.now() - cache.at < TTL_MS) return cache.map
 
   const payload = await getPayloadClient()
@@ -42,11 +54,11 @@ export async function getActiveRedirects(): Promise<Map<string, RedirectHit>> {
     map.set(from, { to, status })
   }
 
-  cache = { at: Date.now(), map }
+  setCache({ at: Date.now(), map })
   return map
 }
 
-/** Nur fuer Tests/Skripte */
+/** Entwertet die In-Process-Tabelle (Redirect-Hooks, Tests/Skripte). */
 export function clearRedirectCache() {
-  cache = null
+  setCache(null)
 }

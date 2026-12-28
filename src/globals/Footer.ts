@@ -1,7 +1,9 @@
 import type { GlobalConfig } from 'payload'
+import { revalidateGlobalAfterChange } from '../hooks/revalidate'
 
 export const Footer: GlobalConfig = {
   slug: 'footer',
+  hooks: { afterChange: [revalidateGlobalAfterChange] },
   label: 'Footer',
   admin: { group: 'Globals' },
   access: {

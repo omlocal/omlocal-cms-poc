@@ -1,7 +1,12 @@
 import type { CollectionConfig } from 'payload'
+import { revalidateMediaAfterChange, revalidateMediaAfterDelete } from '../hooks/revalidate'
 
 export const Media: CollectionConfig = {
   slug: 'media',
+  hooks: {
+    afterChange: [revalidateMediaAfterChange],
+    afterDelete: [revalidateMediaAfterDelete],
+  },
   admin: {
     useAsTitle: 'filename',
     group: 'Inhalte',

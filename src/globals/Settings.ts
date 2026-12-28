@@ -1,7 +1,9 @@
 import type { GlobalConfig } from 'payload'
+import { revalidateGlobalAfterChange } from '../hooks/revalidate'
 
 export const Settings: GlobalConfig = {
   slug: 'settings',
+  hooks: { afterChange: [revalidateGlobalAfterChange] },
   label: 'Website-Einstellungen',
   admin: { group: 'Globals' },
   access: {

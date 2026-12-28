@@ -1,7 +1,12 @@
 import type { CollectionConfig } from 'payload'
+import { revalidateRedirectAfterChange, revalidateRedirectAfterDelete } from '../hooks/revalidate'
 
 export const Redirects: CollectionConfig = {
   slug: 'redirects',
+  hooks: {
+    afterChange: [revalidateRedirectAfterChange],
+    afterDelete: [revalidateRedirectAfterDelete],
+  },
   admin: {
     useAsTitle: 'from',
     defaultColumns: ['from', 'to', 'status', 'updatedAt'],
