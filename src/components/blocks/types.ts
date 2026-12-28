@@ -26,6 +26,22 @@ export type Unit =
   | { kind: 'cards'; cards: { image: ImageBlockT; button: ButtonBlockT }[]; key: string }
   | { kind: 'testimonials'; blocks: TestimonialBlockT[]; key: string }
   | { kind: 'priceTables'; blocks: PriceTableBlockT[]; key: string }
+  | {
+      kind: 'split'
+      blocks: PageBlock[]
+      image?: ImageBlockT
+      imageSide: 'left' | 'right'
+      /** Branchen-Feature (Icon-Badge + Label + H3 + Text + Button) auf grauem Band */
+      feature: boolean
+      key: string
+    }
+  | {
+      kind: 'cta'
+      block: CtaBannerBlockT
+      image?: ImageBlockT
+      imageSide: 'left' | 'right'
+      key: string
+    }
 
 /** Heading-Plan je Einheit: einmal pro Seite berechnet (H1-Guard, kein Level-Sprung). */
 export type HeadingPlan = {

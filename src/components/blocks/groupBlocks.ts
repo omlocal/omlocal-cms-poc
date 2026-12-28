@@ -1,20 +1,108 @@
-import type { ButtonBlockT, ImageBlockT, PageBlock, PriceTableBlockT, TestimonialBlockT, Unit } from './types'
+import type { ButtonBlockT, CtaBannerBlockT, ImageBlockT, PageBlock, PriceTableBlockT, TestimonialBlockT, Unit } from './types'
 
 const keyOf = (b: PageBlock, i: number) => b.id ?? `${b.blockType}-${i}`
 
+/** Blocktypen, die zu einer zweispaltigen Text/Bild-Sektion gehoeren koennen. */
+const SPLIT_CONTENT = new Set(['heading', 'richText', 'iconList', 'iconBoxGrid', 'button', 'accordion'])
+
+/** Einzelne Icon-Box ohne Text ist ein Intro-Titel ("Was sind Local Ads?"), kein Split-Inhalt. */
+function isSoloIconBox(b: PageBlock): boolean {
+  if (b.blockType !== 'iconBoxGrid') return false
+  const items = (b as { items?: { text?: string | null }[] }).items ?? []
+  return items.length === 1 && !(items[0]?.text ?? '').trim()
+}
+
+const isSplitContent = (b: PageBlock | undefined): boolean =>
+  !!b && SPLIT_CONTENT.has(b.blockType as string) && !isSoloIconBox(b)
+
+/** Bild, das direkt vor einem ctaBanner steht, ist die CTA-Bildspalte (Elementor call-to-action). */
+const isCtaImage = (blocks: PageBlock[], idx: number): boolean =>
+  blocks[idx]?.blockType === 'image' && blocks[idx + 1]?.blockType === 'ctaBanner'
+
 /**
- * Gruppen-Pre-Pass (block-renderer-spec §1.8), verbindlich:
+ * Endindex eines zusammenhaengenden Inhalts-Laufs ab start (exklusiv).
+ * Ein neuer Feature-Block beginnt mit einem Icon-Badge (iconList) vor einer Ueberschrift:
+ * der laufende Lauf endet davor, damit Intro-Absaetze nicht das naechste Feature schlucken.
+ */
+function contentRunEnd(blocks: PageBlock[], start: number): number {
+  let j = start
+  let hasHeading = false
+  while (j < blocks.length && isSplitContent(blocks[j])) {
+    const t = blocks[j].blockType as string
+    if (
+      j > start &&
+      t === 'iconList' &&
+      blocks[j + 1]?.blockType === 'heading' &&
+      hasHeading
+    ) {
+      break
+    }
+    if (t === 'heading') hasHeading = true
+    j++
+  }
+  return j
+}
+
+/** Qualifiziert sich der Lauf [start, end) als zweispaltige Sektion? */
+function qualifiesRun(blocks: PageBlock[], start: number, end: number): boolean {
+  if (end - start < 2) return false
+  const types = blocks.slice(start, end).map((b) => b.blockType as string)
+  const hasHeading = types.includes('heading')
+  const hasBody = types.includes('richText') || types.includes('button') || types.includes('accordion')
+  return hasHeading && hasBody
+}
+
+function imageUrl(b: PageBlock | undefined): string {
+  if (!b || b.blockType !== 'image') return ''
+  const im = b as ImageBlockT
+  if (typeof im.image === 'object' && im.image && 'url' in im.image) return String(im.image.url ?? '')
+  return (im.externalUrl ?? '').trim()
+}
+
+function heroImageUrl(b: PageBlock | undefined): string {
+  if (!b || b.blockType !== 'hero') return ''
+  const h = b as { imageExternalUrl?: string | null; image?: unknown; externalUrl?: string | null }
+  if (typeof h.image === 'object' && h.image && 'url' in (h.image as object)) {
+    return String((h.image as { url?: string }).url ?? '')
+  }
+  return (h.imageExternalUrl ?? h.externalUrl ?? '').trim()
+}
+
+/**
+ * Gruppen-Pre-Pass (block-renderer-spec §1.8, erweitert um Sektionslayout):
  * - Loop-Karten: Lauf aus image/button, Laenge >= 4, strikt alternierend, beginnt mit image, gerade
  * - Testimonials: Lauf gleicher Typen ab Laenge 2
  * - Preis-Tabellen: Lauf priceTable ab Laenge 2
- * Alles andere bleibt Einzelblock (z. B. button,image auf Branchen-Detailseiten).
+ * - CTA: image + ctaBanner -> helle CTA-Karte mit Bildspalte (imageSide alternierend)
+ * - Split: Inhalts-Lauf (heading/richText/iconList/iconBoxGrid/button/accordion) mit
+ *   angrenzendem image -> zweispaltige Sektion. Die Bildseite ergibt sich aus der
+ *   DOM-Reihenfolge im Original: Bild vor dem Text = links, Bild nach dem Text = rechts.
+ *   Dadurch alterniert das Layout automatisch (Branchen-Features, Use-Case-Bloecke).
+ * - Direkt nach einem hero stehendes image mit identischer URL ist ein Import-Duplikat
+ *   des Hero-Bildes und wird verworfen.
+ * Alles andere bleibt Einzelblock.
  */
 export function groupBlocks(blocks: PageBlock[]): Unit[] {
   const units: Unit[] = []
   let i = 0
+  let ctaIndex = 0
+
+  const nextCtaSide = (): 'left' | 'right' => (ctaIndex++ % 2 === 0 ? 'right' : 'left')
 
   while (i < blocks.length) {
     const b = blocks[i]
+
+    // --- Hero-Bild-Duplikat (Import legt das Hero-Bild direkt danach nochmal als image ab) ---
+    if (
+      b.blockType === 'image' &&
+      i > 0 &&
+      blocks[i - 1].blockType === 'hero' &&
+      imageUrl(b) !== '' &&
+      imageUrl(b) === heroImageUrl(blocks[i - 1])
+    ) {
+      i++
+      continue
+    }
 
     // --- Loop-Karten ---
     if (b.blockType === 'image') {
@@ -40,6 +128,29 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
         i = j
         continue
       }
+    }
+
+    // --- CTA-Karte (mit vorangestelltem Bild = Bildspalte der Karte) ---
+    if (b.blockType === 'image' && blocks[i + 1]?.blockType === 'ctaBanner') {
+      units.push({
+        kind: 'cta',
+        block: blocks[i + 1] as CtaBannerBlockT,
+        image: b as ImageBlockT,
+        imageSide: nextCtaSide(),
+        key: `cta-${keyOf(b, i)}`,
+      })
+      i += 2
+      continue
+    }
+    if (b.blockType === 'ctaBanner') {
+      units.push({
+        kind: 'cta',
+        block: b as CtaBannerBlockT,
+        imageSide: nextCtaSide(),
+        key: `cta-${keyOf(b, i)}`,
+      })
+      i++
+      continue
     }
 
     // --- Testimonials ---
@@ -68,6 +179,48 @@ export function groupBlocks(blocks: PageBlock[]): Unit[] {
           key: `priceTables-${keyOf(b, i)}`,
         })
         i = j
+        continue
+      }
+    }
+
+    // --- Split: Inhalt + vorangestelltes Bild (Bild links) ---
+    if (b.blockType === 'image' && !isCtaImage(blocks, i)) {
+      const start = i + 1
+      const end = contentRunEnd(blocks, start)
+      if (qualifiesRun(blocks, start, end)) {
+        const runBlocks = blocks.slice(start, end)
+        units.push({
+          kind: 'split',
+          blocks: runBlocks,
+          image: b as ImageBlockT,
+          imageSide: 'left',
+          feature: runBlocks.some((x) => x.blockType === 'iconList'),
+          key: `split-${keyOf(b, i)}`,
+        })
+        i = end
+        continue
+      }
+    }
+
+    // --- Split: Inhalts-Lauf + nachgestelltes Bild (Bild rechts) ---
+    if (isSplitContent(b)) {
+      const end = contentRunEnd(blocks, i)
+      if (
+        qualifiesRun(blocks, i, end) &&
+        end < blocks.length &&
+        blocks[end].blockType === 'image' &&
+        !isCtaImage(blocks, end)
+      ) {
+        const runBlocks = blocks.slice(i, end)
+        units.push({
+          kind: 'split',
+          blocks: runBlocks,
+          image: blocks[end] as ImageBlockT,
+          imageSide: 'right',
+          feature: runBlocks.some((x) => x.blockType === 'iconList'),
+          key: `split-${keyOf(b, i)}`,
+        })
+        i = end + 1
         continue
       }
     }
