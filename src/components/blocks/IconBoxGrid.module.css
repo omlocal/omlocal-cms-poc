@@ -230,6 +230,17 @@
   gap: 20px;
 }
 
+/* Branchen-Vorteilsliste Desktop: Original-Container ist 1030 px breit und zentriert
+   (orig-Mirror 1440: x 205, w 1030, /branchen/apotheken/ + /branchen/bildungseinrichtungen/);
+   auf 1400 px laufen die Absaetze in weniger Zeilen und die Liste wird 29-60 px zu kurz. */
+@media (min-width: 768px) {
+  :global(main[data-page-type='branchen']) .inner {
+    max-width: 1030px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 :global(main[data-page-type='branchen']) .checkItem {
   grid-template-columns: 50px minmax(0, 1fr);
   gap: 15px;

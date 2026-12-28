@@ -318,12 +318,25 @@ function applyHeroOverride(
   }
   // Solo-Heading-Block mit nur dem Branchennamen entfernen (im Original ein div-Label,
   // kein <h2>; die Konvertierung macht daraus einen heading-Block -> Dopplung zur Hero-H1).
+  // Nicht entfernen, wenn der Block das Label der Info-Box-Karte ist (heading + heading h2 +
+  // richText, z. B. "Zahnarztpraxen" auf /branchen/zahnaerzte/): dort ist es Inhalt, kein
+  // Hero-Duplikat (fix/branchenmob).
   let soloHeadingRemoved: string | null = null
   const soloText = (ov.soloHeadingRemoved ?? '').trim()
+  const isInfoBoxLabel = (i: number): boolean => {
+    const a = blocks[i]
+    const b = blocks[i + 1]
+    const c = blocks[i + 2]
+    return (
+      a?.blockType === 'heading' &&
+      b?.blockType === 'heading' &&
+      c?.blockType === 'richText'
+    )
+  }
   if (soloText) {
     for (let i = blocks.length - 1; i >= 0; i--) {
       const b = blocks[i]
-      if (b?.blockType === 'heading' && String(b.text ?? '').trim() === soloText) {
+      if (b?.blockType === 'heading' && String(b.text ?? '').trim() === soloText && !isInfoBoxLabel(i)) {
         blocks.splice(i, 1)
         soloHeadingRemoved = soloText
       }

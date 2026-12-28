@@ -355,7 +355,7 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
         let hint: string | null = null
         let arrow: InfoBoxT['arrow'] = null
         const hintBlock = blocks[j]
-        if (hintBlock?.blockType === 'heading' && /^Mit OMlocal! kannst Du/i.test(hintBlock.text ?? '')) {
+        if (hintBlock?.blockType === 'heading' && /^Mit OMlocal!/i.test(hintBlock.text ?? '')) {
           hint = hintBlock.text ?? null
           j++
         }

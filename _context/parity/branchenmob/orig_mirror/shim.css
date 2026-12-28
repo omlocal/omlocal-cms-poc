@@ -1,0 +1,16 @@
+/* Rekonstruktions-Shim fuer den lokalen Original-Mirror: Elementor-Loop-Grid-Items brauchen min-width:0
+   (Regel fehlt im ueber r.jina.ai geholten CSS-Bundle; ohne sie expandieren die 1fr-Spalten auf Bildbreite 768px).
+   Belegt durch Original-Screenshot shots/1-branchen-orig.png: 3 Spalten. */
+.elementor-loop-container > .e-loop-item { min-width: 0; }
+
+/* Original-Webfont "hk grotesk" (Hanken Grotesk Variable), lokal aus dem POC-Build uebernommen,
+   damit Textumbruch/Hoehen im Mirror dem Original entsprechen. */
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 100; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 200; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: block; }
+@font-face { font-family: 'hk grotesk'; src: url('HankenGrotesk.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: block; }

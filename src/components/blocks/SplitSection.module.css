@@ -321,3 +321,20 @@
     order: 1;
   }
 }
+
+/* Branchen-Detailseiten mobil (orig-Mirror 390, /branchen/apotheken/): Absatz im
+   Feature-Split traegt im Original zusaetzlich 14 px p-Rand (14.4 px p margin-bottom
+   + 20 px Widget-Abstand = 34 px bis zum Button); Badge ist 58 statt 60 px hoch.
+   Beides nur mobil und nur auf main[data-page-type='branchen'] - Desktop-Splits
+   (680 px) sind bereits exakt. */
+@media (max-width: 767px) {
+  :global(main[data-page-type='branchen']) .content [data-block='richText']:has(p) {
+    margin-bottom: 34px;
+  }
+
+  :global(main[data-page-type='branchen']) .badgeWrap [data-block='iconList'] li > span,
+  :global(main[data-page-type='branchen']) .badgeWrap [data-block='iconList'] li a > span {
+    width: 58px;
+    height: 58px;
+  }
+}
