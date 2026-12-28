@@ -25,12 +25,21 @@ export function Testimonials({
       {...(labelledBy ? { 'aria-labelledby': labelledBy } : { 'aria-label': 'Kundenstimmen' })}
     >
       <ul className={s.grid} data-count={items.length}>
-        {items.map((b) => (
+        {items.map((b) => {
+          // Avatar: Upload-Medium bevorzugt, sonst externer Altbestand (avatarExternalUrl).
+          const avatarExt = (b as unknown as { avatarExternalUrl?: string | null }).avatarExternalUrl
+          return (
           <li key={b.id}>
             <figure className={s.figure}>
-              {b.avatar ? (
+              {b.avatar || avatarExt ? (
                 <div className={s.avatar}>
-                  <BlockImage media={b.avatar} alt="" sizes="120px" className={s.avatarImg} />
+                  <BlockImage
+                    media={b.avatar}
+                    externalUrl={avatarExt}
+                    alt=""
+                    sizes="120px"
+                    className={s.avatarImg}
+                  />
                 </div>
               ) : null}
               <blockquote className={s.quote}>
@@ -42,7 +51,8 @@ export function Testimonials({
               </figcaption>
             </figure>
           </li>
-        ))}
+          )
+        })}
       </ul>
     </section>
   )

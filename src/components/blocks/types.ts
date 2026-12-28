@@ -34,6 +34,8 @@ export type HeadingPlan = {
   h1Promoted: boolean
   /** Woher die Seiten-H1 kommt: hero-Block, erster h2-heading-Block (nur ohne Hero) oder keine. */
   h1Source?: 'hero' | 'heading' | 'none'
+  /** heading-Bloecke, die im Original ein <div> (Elementor-heading-title) sind: optisch Titel, semantisch keine Ueberschrift. */
+  labelKeys?: Record<string, boolean>
 }
 
 /** logoStrip (Referenzen-Leiste) – Felder kommen aus dem Schema des Parallel-Workers, hier lokal typisiert. */

@@ -62,10 +62,12 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
   let h1Source: H1Source = 'none'
   const unitLevel: Record<string, 1 | 2 | 3 | 4> = {}
   const itemLevel: Record<string, 2 | 3 | 4> = {}
+  const labelKeys: Record<string, boolean> = {}
 
   const cap = (level: number) => Math.min(level, Math.max(2, cur + 1)) as 2 | 3 | 4
 
-  for (const u of units) {
+  for (let i = 0; i < units.length; i++) {
+    const u = units[i]
     if (u.kind !== 'block') continue
     const b = u.block
     const type = b.blockType as string
@@ -86,8 +88,31 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
       const text = headingText(b)
       if (!text) continue
       const raw = String((b as unknown as AnyBlock).level ?? 'h2')
-      // Kicker (N3): kein h*-Element, zaehlt nicht als Ueberschrift und veraendert kein Level.
+      // Kicker (N3, fix/typografie): kein h*-Element, zaehlt nicht als Ueberschrift
+      // und veraendert kein Level.
       if (raw === 'kicker' || raw === 'kicker-ink') continue
+      // Label-Heuristik (fix/kopf): im Original sind Feature-Namen ("Local Listing Management"),
+      // Kicker ("Apothekenketten") und Listen-Intro ("Mit OMlocal! kannst Du...")
+      // Elementor-heading-title als <div>, also KEINE Ueberschriften. Im Import sind
+      // sie als h2-heading-Block gelandet. Signatur (gegen Original geprueft):
+      //  - h2 gefolgt von h3-heading (Feature-Name ueber Unterzeile)
+      //  - h2 gefolgt von iconList (Intro-Zeile ueber der Liste)
+      //  - h2 gefolgt von h2-heading und selbst kurz (<= 40 Zeichen, Kicker)
+      const next = units[i + 1]
+      if (raw === 'h2' && next?.kind === 'block') {
+        const nt = next.block.blockType as string
+        const nl = String((next.block as unknown as AnyBlock).level ?? 'h2')
+        const isLabel =
+          (nt === 'heading' && nl === 'h3') ||
+          nt === 'iconList' ||
+          (nt === 'heading' && nl === 'h2' && text.length <= 40)
+        if (isLabel) {
+          labelKeys[u.key] = true
+          unitLevel[u.key] = 2
+          continue
+        }
+      }
+      // Typo-Token (fix/typografie): h2-30 (Logo-Leiste) plant als H2
       const desiredRaw = raw === 'h2-30' ? '2' : raw.replace('h', '')
       const desired = (Number(desiredRaw) || 2) as 1 | 2 | 3 | 4
       let level: 1 | 2 | 3 | 4
@@ -131,5 +156,5 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
     }
   }
 
-  return { unitLevel, itemLevel, h1Promoted: promoted, h1Source }
+  return { unitLevel, itemLevel, h1Promoted: promoted, h1Source, labelKeys }
 }

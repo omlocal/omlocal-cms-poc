@@ -17,11 +17,14 @@ export function Heading({
   level,
   styleLevel,
   id,
+  asLabel,
 }: {
   block: HeadingBlockT
   level: 1 | 2 | 3 | 4
   styleLevel?: 1 | 2 | 3 | 4
   id?: string
+  /** Original ist ein <div class="elementor-heading-title">: optisch Titel, semantisch keine Ueberschrift. */
+  asLabel?: boolean
 }) {
   const text = block.text?.trim()
   if (!text) return null
@@ -55,11 +58,21 @@ export function Heading({
     )
   }
 
-  const Tag = (isToken30 ? 'h2' : `h${level}`) as 'h1' | 'h2' | 'h3' | 'h4'
+  // asLabel (fix/kopf): Label-Headings (Original <div class="elementor-heading-title">) -> <div>
+  const Tag = (isToken30 && !asLabel ? 'h2' : asLabel ? 'div' : `h${level}`) as
+    | 'div'
+    | 'h1'
+    | 'h2'
+    | 'h3'
+    | 'h4'
   const view = styleLevel ?? level
   const cls = s[isToken30 ? 'h2token' : `h${view}`]
   return (
-    <div className={s.wrap} data-block="heading">
+    <div
+      className={s.wrap}
+      data-block="heading"
+      {...(asLabel ? { 'data-heading-label': 'true' } : {})}
+    >
       <Tag id={id} className={cls}>
         {content}
       </Tag>
