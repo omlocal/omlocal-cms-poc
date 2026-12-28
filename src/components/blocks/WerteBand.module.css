@@ -1,0 +1,87 @@
+/* /ueber-uns/ "Unsere Werte" (Original 1440 + 390): hellgraues Band, Inhalt 1030
+   zentriert, Padding 140/0, H2 32/32, Abstand 20, Haken 50x50, 15 px Gap,
+   Titel 28/33.6, Absatz 20/30, Eintrags-Abstand 20. */
+.band {
+  width: 100%;
+  background: var(--om-surface);
+  padding: 140px 0;
+}
+
+.inner {
+  width: 100%;
+  max-width: 1030px;
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inner :global([data-block='heading']) {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+.inner :global([data-block='heading'] h2) {
+  font-size: 32px;
+  line-height: 32px;
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: none;
+  margin: 0;
+}
+
+.inner :global([data-block='iconBoxGrid']) {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+.inner :global([data-block='iconBoxGrid'] ul) {
+  gap: 20px;
+}
+
+.inner :global([data-block='iconBoxGrid'] li) {
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 15px;
+}
+
+.inner :global([data-block='iconBoxGrid'] li > span:first-child) {
+  width: 50px;
+  height: 50px;
+}
+
+.inner :global([data-block='iconBoxGrid'] h3) {
+  font-size: 28px;
+  line-height: 33.6px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.inner :global([data-block='iconBoxGrid'] p) {
+  font-size: 20px;
+  line-height: 30px;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .band {
+    padding: 140px 10px;
+  }
+
+  .inner :global([data-block='iconBoxGrid'] li) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .inner :global([data-block='iconBoxGrid'] h3),
+  .inner :global([data-block='iconBoxGrid'] p) {
+    text-align: center;
+  }
+}

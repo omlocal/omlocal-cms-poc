@@ -18,7 +18,9 @@ import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { SplitSection } from './SplitSection'
 import { Team } from './Team'
+import { TeamIntro } from './TeamIntro'
 import { Testimonials } from './Testimonials'
+import { WerteBand } from './WerteBand'
 import type { HeadingBlockT, LogoStripBlockT, PageBlock, Unit } from './types'
 
 /** Unbekannter/neuer Blocktyp: nichts rendern, aber nie den Build brechen. */
@@ -147,9 +149,20 @@ function RenderUnit({
       )
     }
     case 'cta':
-      return <CtaBanner block={unit.block} image={unit.image} imageSide={unit.imageSide} />
+      return <CtaBanner block={unit.block} image={unit.image} imageSide={unit.imageSide} link={unit.link} />
     case 'infoBox':
       return <InfoBox box={unit.box} />
+    case 'werteBand':
+      return <WerteBand heading={unit.heading} grid={unit.grid} />
+    case 'teamIntro':
+      return (
+        <TeamIntro
+          heading={unit.heading}
+          subheading={unit.subheading}
+          text={unit.text}
+          image={unit.image}
+        />
+      )
     case 'block':
       return (
         <Block

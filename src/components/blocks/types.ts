@@ -48,9 +48,25 @@ export type Unit =
       block: CtaBannerBlockT
       image?: ImageBlockT
       imageSide: 'left' | 'right'
+      /** Textlink aus der CTA-Beschreibung (Original: <a> im Beschreibungstext). */
+      link?: { label: string; url: string }
       key: string
     }
   | { kind: 'infoBox'; box: InfoBoxT; key: string }
+  | {
+      kind: 'werteBand'
+      heading: HeadingBlockT
+      grid: IconBoxGridBlockT
+      key: string
+    }
+  | {
+      kind: 'teamIntro'
+      heading: HeadingBlockT
+      subheading: HeadingBlockT | null
+      text: RichTextBlockT
+      image: ImageBlockT
+      key: string
+    }
 
 /** Info-Box (P1-5, fix/p1rest): Label + Titel + Absatz (+ Hinweis + Pfeil-Anker)
  *  bzw. Solo-Icon-Box + Absatz. */
@@ -68,6 +84,8 @@ export type InfoBoxT = {
   checks?: (InfoBoxIcon & { title: string })[]
   /** Fussnote unter den Check-Zeilen (z. B. "* Zzgl. MwSt. ..."), 12 px #CBCBCB zentriert. */
   footnote?: RichTextBlockT
+  /** Button im Band (/ueber-uns/ "Unsere Vision": schwarzer Pill-Button). */
+  cta?: ButtonBlockT | null
 }
 
 /** Heading-Plan je Einheit: einmal pro Seite berechnet (H1-Guard, kein Level-Sprung). */

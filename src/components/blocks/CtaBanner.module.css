@@ -80,6 +80,24 @@
   color: var(--om-ink);
 }
 
+/* Textlink unter dem Absatz (Original: p margin-bottom 14.4, <a> 20/30 rot, eine Zeile). */
+.textLinkSpace {
+  margin-bottom: 14.4px;
+}
+
+.textLink {
+  display: block;
+  font-size: var(--fs-body);
+  line-height: 30px;
+  font-weight: 400;
+  color: var(--om-accent);
+  text-decoration: none;
+}
+
+.textLink:hover {
+  text-decoration: underline;
+}
+
 .list {
   margin: 0.6em 0 0 1.2em;
   padding: 0;

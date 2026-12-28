@@ -1,6 +1,8 @@
 import type {
   ButtonBlockT,
   CtaBannerBlockT,
+  HeadingBlockT,
+  IconBoxGridBlockT,
   IconListBlockT,
   ImageBlockT,
   InfoBoxIcon,
@@ -117,6 +119,32 @@ function isInfoLabel(text?: string | null): boolean {
 }
 
 /**
+ * richText, der nur aus einem Absatz mit genau einem Link besteht (Original: Textlink
+ * in der CTA-Beschreibung, z. B. /ueber-uns/ "Mehr über unsere Services erfahren").
+ */
+function richTextSingleLink(b: PageBlock | undefined): { label: string; url: string } | null {
+  if (!b || b.blockType !== 'richText') return null
+  const kids = (b as { content?: { root?: { children?: unknown[] } } }).content?.root?.children
+  if (!Array.isArray(kids) || kids.length !== 1) return null
+  const para = kids[0] as { type?: string; children?: unknown[] }
+  if (para?.type !== 'paragraph' || !Array.isArray(para.children) || para.children.length !== 1) return null
+  const link = para.children[0] as {
+    type?: string
+    fields?: { url?: string }
+    url?: string
+    children?: { text?: string }[]
+  }
+  if (link?.type !== 'link') return null
+  const url = link.fields?.url ?? link.url
+  const label = (link.children ?? [])
+    .map((c) => c.text ?? '')
+    .join('')
+    .trim()
+  if (!url || !label) return null
+  return { label, url: String(url) }
+}
+
+/**
  * Gruppen-Pre-Pass (block-renderer-spec §1.8), verbindlich:
  * - Loop-Karten: Lauf aus image/button, Laenge >= 4, strikt alternierend, beginnt mit image, gerade
  * - Testimonials: Lauf gleicher Typen ab Laenge 2
@@ -203,26 +231,57 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
       }
     }
 
+    // --- Team-Intro (/ueber-uns/): H2 "Unser Team – ..." + Unterzeile + Absatz + Vollbild
+    // (Original: zentrierte 1030er-Spalte auf Weiss, darunter das Teamfoto ueber 1420). ---
+    if (
+      b.blockType === 'heading' &&
+      /^Unser Team\s*[–-]\s*Deine Experten/i.test(b.text ?? '')
+    ) {
+      const nh = blocks[i + 1]
+      const nrt = blocks[i + 2]
+      const nimg = blocks[i + 3]
+      if (
+        nh?.blockType === 'heading' &&
+        nrt?.blockType === 'richText' &&
+        nimg?.blockType === 'image'
+      ) {
+        units.push({
+          kind: 'teamIntro',
+          heading: b as HeadingBlockT,
+          subheading: nh as HeadingBlockT,
+          text: nrt as RichTextBlockT,
+          image: nimg as ImageBlockT,
+          key: `teamintro-${keyOf(b, i)}`,
+        })
+        i += 4
+        continue
+      }
+    }
+
     // --- CTA-Karte (mit vorangestelltem Bild = Bildspalte der Karte) ---
     if (b.blockType === 'image' && blocks[i + 1]?.blockType === 'ctaBanner') {
+      const link = richTextSingleLink(blocks[i + 2])
       units.push({
         kind: 'cta',
         block: blocks[i + 1] as CtaBannerBlockT,
         image: b as ImageBlockT,
         imageSide: nextCtaSide(),
+        ...(link ? { link } : {}),
         key: `cta-${keyOf(b, i)}`,
       })
-      i += 2
+      i += link ? 3 : 2
       continue
     }
     if (b.blockType === 'ctaBanner') {
+      const link = richTextSingleLink(blocks[i + 1])
       units.push({
         kind: 'cta',
         block: b as CtaBannerBlockT,
         imageSide: nextCtaSide(),
+        ...(link ? { link } : {}),
         key: `cta-${keyOf(b, i)}`,
       })
-      i++
+      i += link ? 2 : 1
       continue
     }
 
@@ -317,6 +376,23 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
       }
     }
 
+    // --- Werte-Band (/ueber-uns/): H2 "Unsere Werte" + Hakenliste auf hellgrauem Band ---
+    if (
+      b.blockType === 'heading' &&
+      b.level === 'h2' &&
+      /^Unsere Werte$/i.test((b.text ?? '').trim()) &&
+      blocks[i + 1]?.blockType === 'iconBoxGrid'
+    ) {
+      units.push({
+        kind: 'werteBand',
+        heading: b as HeadingBlockT,
+        grid: blocks[i + 1] as IconBoxGridBlockT,
+        key: `werte-${keyOf(b, i)}`,
+      })
+      i += 2
+      continue
+    }
+
     // --- Info-Box Band: Solo-Icon-Box (1 Item ohne Text, "Was ist ...?") + Absatz
     if (b.blockType === 'iconBoxGrid') {
       const items = (b.items ?? []) as { title?: string | null; text?: string | null }[]
@@ -357,6 +433,14 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
             footnote = nfb as RichTextBlockT
           }
         }
+        // CTA direkt im Band (Original /ueber-uns/ "Unsere Vision": Button "Jetzt Demo-Termin buchen"
+        // im weissen Band, 20 px unter dem Absatz-Widget).
+        const consumed = checks ? 4 : 2
+        const nextBtn = blocks[i + consumed]
+        const bandCta =
+          nextBtn?.blockType === 'button' && (nextBtn.label ?? '').trim() && (nextBtn.url ?? '').trim()
+            ? (nextBtn as ButtonBlockT)
+            : null
         units.push({
           kind: 'infoBox',
           key: `infoband-${keyOf(b, i)}`,
@@ -368,9 +452,10 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
             icon: { iconSvg: full.iconSvg ?? null, icon: full.icon ?? null },
             checks,
             footnote,
+            cta: bandCta,
           },
         })
-        i += checks ? 4 : 2
+        i += consumed + (bandCta ? 1 : 0)
         continue
       }
     }

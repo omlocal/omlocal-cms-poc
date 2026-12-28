@@ -93,16 +93,21 @@
    linksbuendig auf Container 1420 (om-pad 10). Mobil: Icon zentriert ueber dem Titel. */
 .band {
   width: 100%;
-  margin: 0 0 var(--om-widget-gap);
+  margin: 0;
   padding: 80px 0;
   background: var(--om-ink);
   color: var(--om-white);
 }
 
+/* Elementor e-con-inner (Original /ueber-uns/ 1440 + 390, /features/local-ads/ 1440):
+   volle Breite mit 10 px Rand (Inhalt 1420 bei 1440), Widgets als Spalte mit 20 px Abstand. */
 .bandInner {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
   width: 100%;
-  max-width: var(--om-container);
-  margin: 0 auto;
+  max-width: none;
+  margin: 0;
   padding-left: var(--om-pad);
   padding-right: var(--om-pad);
 }
@@ -110,8 +115,8 @@
 .bandHead {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin: 0 0 24px;
+  gap: 13px;
+  margin: 0;
 }
 
 .badge {
@@ -121,7 +126,8 @@
   flex: 0 0 auto;
   width: 60px;
   height: 60px;
-  border-radius: 15px;
+  padding: 15px;
+  border-radius: 20px;
   background: var(--om-accent);
   color: var(--om-white);
   font-size: 30px;
@@ -129,26 +135,60 @@
 }
 
 .badge svg {
-  width: 34px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   fill: currentColor;
 }
 
 .bandTitle {
   margin: 0;
-  color: var(--om-white);
-  font-size: 30px;
+  color: var(--om-surface);
+  font-size: 32px;
   font-weight: 600;
-  line-height: 36px;
+  line-height: 38.4px;
 }
 
 .bandInner p {
-  margin: 0 0 14px;
+  margin: 0 0 14.4px;
   color: var(--om-white);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 30px;
   white-space: pre-line;
+}
+
+/* CTA im Band ("Unsere Vision", Original /ueber-uns/: Button 20/20 600, #181818,
+   Padding 20/30, Radius 50, Kalender-Icon 1em; Abstand: Text-Widget 74.4 + Gap 20 + margin-top 20). */
+.bandCta {
+  margin-top: 20px;
+}
+
+.bandCtaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 20px 30px;
+  border-radius: var(--om-radius-pill);
+  background: var(--om-ink-900);
+  color: var(--om-white);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.bandCtaBtn:hover {
+  background: var(--om-accent);
+  color: var(--om-white);
+}
+
+.bandCtaIcon {
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  display: block;
 }
 
 /* Preis-Band /pricing/ (Original 2d2dfc0, orig-Mirror 1440 gemessen):
@@ -263,8 +303,9 @@
   margin-bottom: 14.4px;
 }
 
+/* Absatz-Widget im Original: p margin-bottom 14.4 bleibt auch als letztes Kind stehen. */
 .bandInner p:last-child {
-  margin-bottom: 0;
+  margin-bottom: 14.4px;
 }
 
 /* Mobil (orig-Mirror 390, /pricing/): Icon-Boxen block-start -> Icon ueber dem Text,
@@ -281,15 +322,50 @@
   }
 }
 
-/* Belegte Ausnahme /features/local-pages/: weisse Sektion, dunkles Icon-Quadrat, dunkler Text. */
-.bandLight {
+/* /ueber-uns/ "Unsere Vision" (Original: weisse Sektion, rotes Icon-Quadrat, dunkler Text,
+   schwarzer Pill-Button). */
+.bandVision {
   background: var(--om-white);
   color: var(--om-ink);
 }
 
+.bandVision .bandTitle,
+.bandVision .bandInner p {
+  color: var(--om-ink);
+}
+
+/* Belegte Ausnahme /features/local-pages/ (orig-Mirror 1440): weisse Sektion ohne
+   vertikales Aussen-Padding (Inhalt 10/0), Logo-Quadrat 100x100 (#292929, Radius 0,
+   Padding 25, Glyph 50), direkt daneben der Titel 32/38.4 #292929 (kein Gap),
+   Absatz 20/30 #292929 mit 14.4 unten. */
+.bandLight {
+  background: var(--om-white);
+  color: var(--om-ink);
+  padding: 0 var(--om-pad);
+}
+
+.bandLight .bandInner {
+  padding: 10px 0;
+}
+
+.bandLight .bandHead {
+  align-items: flex-start;
+  gap: 0;
+}
+
 .bandLight .badge {
+  width: 100px;
+  height: 100px;
+  padding: 25px;
+  border-radius: 0;
   background: var(--om-ink);
   color: var(--om-white);
+  font-size: 50px;
+}
+
+.bandLight .badge svg {
+  width: 50px;
+  height: 50px;
 }
 
 .bandLight .bandTitle,
@@ -347,26 +423,20 @@
 }
 
 @media (max-width: 767px) {
-  /* Band mobil (orig-jina 390): Icon 60x60 zentriert ueber dem Titel, Titel 30/36,
-     Absatz 18/30 linksbuendig, Padding weiter 80/0. */
+  /* Band mobil (Original 390): Icon 60x60 zentriert ueber dem Titel, Gap 13,
+     Titel 32/38.4, Absatz 20/30 linksbuendig, Padding weiter 80/0. */
   .band {
     padding: 80px 0;
   }
 
   .bandHead {
     flex-direction: column;
-    gap: 12px;
-    margin-bottom: 24px;
+    gap: 13px;
+    margin: 0;
     text-align: center;
   }
 
-  .bandTitle {
-    font-size: 30px;
-    line-height: 36px;
-  }
-
-  .bandInner p {
+  .bandCtaBtn {
     font-size: 18px;
-    line-height: 30px;
   }
 }

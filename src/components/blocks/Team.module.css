@@ -1,7 +1,9 @@
-/* Team-/Gruender-Sektion (/ueber-uns/) 1:1 zum Original.
-   Masse aus dem Original-Screenshot (1440 px): Inhalt 1420 + 10 px Rand, zwei Spalten,
-   Trennlinie 3 px bei x = 720, Portrait 150x150 rund, Name 20 px zentriert, rote Linie
-   272 x 3 px, Bio 18/28 linksbuendig, Sektion 810..1455 (56 oben / 60 unten). */
+/* Team-/Gruender-Sektion (/ueber-uns/) 1:1 zum Original (orig-Mirror 1440 + 390):
+   Sektion Padding 60 oben/unten + 10 px Seitenrand; zwei Spalten 710; Spalten-Padding
+   10/25/40/0 (links) bzw. 10/0/40/25 (rechts); Portrait 150x150 rund; Name 20/28 zentriert
+   direkt unter dem Bild; Trennlinie 274 x 3 px (Widget 7 px hoch, 20 px Abstand);
+   Bio 20/30 linksbuendig (Widget + 14.4 px Absatzrand). Mobil: Spalten untereinander,
+   Padding 60/0, Zelle 10 px, keine Trennlinie. */
 
 .team {
   background: var(--om-white);
@@ -10,7 +12,7 @@
 .grid {
   width: 100%;
   margin: 0 auto;
-  padding: 56px 0 60px;
+  padding: 60px 10px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -20,7 +22,11 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 0 10px;
+  padding: 10px 25px 10px 0;
+}
+
+.member + .member {
+  padding: 10px 0 10px 25px;
 }
 
 /* Vertikale Trennlinie zwischen den Spalten (Original: 3 px, #1f1f1f, volle Spaltenhoehe). */
@@ -60,9 +66,9 @@
 }
 
 .name {
-  margin: 14px 0 0;
+  margin: 0;
   font-size: 20px;
-  line-height: 24px;
+  line-height: 28px;
   font-weight: 400;
   color: var(--om-ink);
   text-align: center;
@@ -70,45 +76,44 @@
 
 .rule {
   display: block;
-  width: min(272px, 60%);
-  height: 3px;
-  margin: 24px auto 0;
+  width: min(274px, 100%);
+  height: 7px;
+  padding: 2px 0;
+  margin: 20px auto 0;
   background: var(--om-accent);
+  background-clip: content-box;
 }
 
 .bio {
-  margin-top: 30px;
+  margin-top: 20px;
+  padding-bottom: 14.4px;
   width: 100%;
-  font-size: 18px;
-  line-height: 28px;
+  font-size: 20px;
+  line-height: 30px;
   color: var(--om-ink);
   text-align: left;
 }
 
 .bio p {
   margin: 0;
-  font-size: 18px;
-  line-height: 28px;
+  font-size: 20px;
+  line-height: 30px;
 }
 
 @media (max-width: 767px) {
   .grid {
     grid-template-columns: 1fr;
-    padding: 40px var(--om-pad);
-    row-gap: 40px;
+    padding: 60px 0;
+    row-gap: 0;
   }
 
-  .member {
-    padding: 0;
+  .member,
+  .member + .member {
+    padding: 10px;
   }
 
   /* Mobil keine vertikale Linie: die Mitglieder stehen untereinander. */
   .member + .member::before {
     display: none;
-  }
-
-  .member + .member {
-    border-top: 1px solid var(--om-line-soft);
-    padding-top: 40px;
   }
 }

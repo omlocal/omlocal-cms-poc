@@ -1,0 +1,73 @@
+/* /ueber-uns/ "Unser Team" (Original 1440 + 390): Sektion Padding 80/10/0,
+   Textspalte 1030 zentriert (Padding 10/0), H2 32/32 zentriert, Unterzeile 20/20 600 rot,
+   Absatz 20/30 zentriert, Abstand 20; darunter das Teamfoto volle Breite (1420). */
+.sec {
+  width: 100%;
+  padding: 80px 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inner {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.copy {
+  width: 100%;
+  max-width: 1030px;
+  margin: 0 auto;
+  padding: 10px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+.copy :global([data-block='heading']) {
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  width: 100%;
+}
+
+.copy :global([data-block='heading'] h2) {
+  font-size: 32px;
+  line-height: 32px;
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: none;
+  margin: 0;
+  text-align: center;
+}
+
+.sub {
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--om-accent);
+  text-align: center;
+}
+
+.text p {
+  margin: 0 0 14.4px;
+  font-size: 20px;
+  line-height: 30px;
+  color: var(--om-ink);
+  text-align: center;
+}
+
+.media {
+  width: 100%;
+  max-width: 1420px;
+  margin: 0 auto;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
