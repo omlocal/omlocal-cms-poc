@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { canonicalizePath } from '@/lib/routing/canonical'
 import { getActiveRedirects, normalizeFrom } from '@/lib/routing/redirects'
+import { isKnownPath } from '@/lib/seo/knownPath'
 
 /**
  * Next 16: Datei heisst proxy.ts (nicht middleware.ts), Node-Runtime.
@@ -60,6 +61,32 @@ export default async function proxy(request: NextRequest) {
   } catch (err) {
     // DB nicht erreichbar -> Seite rendert normal (404/200), kein 500 im Proxy
     console.error('[proxy] redirects lookup failed', err)
+  }
+
+  // 3) Unbekannter Seitenpfad -> 404 mit Inhalt.
+  //    Next 16 rendert notFound() aus der Catch-all-Route nur als leere Fehler-Shell
+  //    (0 sichtbare Zeichen, 0 Links; auch not-found.tsx/global-not-found aendern das nicht).
+  //    Darum: unbekannte Pfade auf /404/ rewriten und Status 404 setzen - die Adresszeile
+  //    bleibt die angefragte URL, das Dokument ist die volle Seite mit Menue + Footer.
+  if (!pathname.startsWith('/404') && pathname !== '/' && pathname !== '') {
+    try {
+      if (!(await isKnownPath(pathname))) {
+        return NextResponse.rewrite(new URL('/404/', request.url), { status: 404 })
+      }
+    } catch (err) {
+      // DB nicht erreichbar -> normal weiter, Seite rendert 404 (Shell) statt 500
+      console.error('[proxy] known-path lookup failed', err)
+    }
+  }
+
+  // 4) Query-Strings: der POC rendert sie als Startseite (200) - das Original hat dort
+  //    eine echte Suche (/?s=test, noindex) bzw. 404 (/?p=1, /?page_id=2).
+  //    Die Suche fehlt im POC, darum hier mindestens X-Robots-Tag: noindex, damit
+  //    kein Query-Soft-200 als eigenstaendige Seite indexiert wird.
+  if (request.nextUrl.search) {
+    const res = NextResponse.next()
+    res.headers.set('X-Robots-Tag', 'noindex')
+    return res
   }
 
   return NextResponse.next()

@@ -154,7 +154,7 @@ async function main() {
       wpId: Number(parsed.frontmatter.id || 0) || undefined,
       blocks,
       seo: {
-        title: p.seoTitle.slice(0, 70),
+        title: p.seoTitle,
         description: String(description).slice(0, 200),
         noindex: false,
         ...(heroMediaId ? { ogImage: heroMediaId } : {}),

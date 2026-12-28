@@ -9,7 +9,8 @@ import { getAllPageSlugs, getPage, normalizeSlug } from '@/lib/cms/getPage'
 import { getSettings } from '@/lib/cms/getGlobals'
 import { imgproxyEnabled, setImgproxyAvailable } from '@/lib/images'
 import { buildMetadata } from '@/lib/seo/buildMetadata'
-import { sectionOf } from '@/lib/routing/slug'
+import { buildJsonLd, jsonLdScript } from '@/lib/seo/jsonLd'
+import { pathFromSlug, sectionOf } from '@/lib/routing/slug'
 
 type Params = { params: Promise<{ slug?: string[] }> }
 
@@ -26,7 +27,10 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug = [] } = await params
   const page = await getPage(slug.join('/'))
-  if (!page) return {}
+  // notFound() hier (statt nur im Seiten-Render) sorgt dafuer, dass Next die
+  // not-found-Route rendert (global-not-found, volles Dokument, Status 404) statt
+  // der leeren Fehler-Shell.
+  if (!page) notFound()
   const settings = await getSettings()
   return buildMetadata(page, settings)
 }
@@ -76,6 +80,12 @@ export default async function Page({ params }: Params) {
       data-page-type={sectionOf(pageSlug) ?? ''}
       data-page-slug={pageSlug}
     >
+      {/* JSON-LD 1:1 wie im Original (SiteNavigationElement-Graph + BreadcrumbList,
+          auf / WebSite+Organization, /kontakt/ ContactPage, /ueber-uns/ AboutPage) */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdScript(buildJsonLd(pathFromSlug(page.slug))) }}
+      />
       {needsH1 ? <h1 className="sr-only">{cleanTitle(page.title)}</h1> : null}
       <Blocks blocks={pageBlocks} />
       {isFormPage ? (

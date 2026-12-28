@@ -7,6 +7,11 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  experimental: {
+    // 404 als vollstaendiges Dokument mit Layout/Inhalt (src/app/global-not-found.tsx).
+    // Next 16 rendert not-found sonst als leere Fehler-Shell ohne sichtbaren Text.
+    globalNotFound: true,
+  },
   // Kanonische URLs enden auf "/" (alle 44 Soll-URLs, 41 Sitemap-URLs im Ist).
   trailingSlash: true,
   // Next darf keinen eigenen 308 schicken: der Slash-Redirect kommt aus Traefik (301)
