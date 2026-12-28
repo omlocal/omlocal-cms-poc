@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T18:03:11.875Z",
+  "generatedAt": "2026-12-28T19:38:36.466Z",
   "sources": {
-    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-seiten\\data\\ist-aufnahme.json",
-    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-seiten\\data\\wp-pages-raw.json",
-    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-seiten\\data\\parity-hero.json",
-    "legalOverrides": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-seiten\\data\\legal-overrides.json"
+    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\ist-aufnahme.json",
+    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\wp-pages-raw.json",
+    "parityHero": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\parity-hero.json",
+    "legalOverrides": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc-ikonen\\data\\legal-overrides.json"
   },
   "target": "file:./omlocal-cms.db",
   "pagesExpected": 44,
@@ -21,17 +21,17 @@
     "terminbuchen-omlocal",
     "test-formular"
   ],
-  "totalBlocks": 1342,
+  "totalBlocks": 1344,
   "blockTotals": {
     "hero": 44,
     "heading": 397,
     "logoStrip": 34,
     "iconBoxGrid": 82,
-    "image": 203,
+    "image": 201,
     "ctaBanner": 42,
     "button": 176,
     "testimonial": 3,
-    "richText": 229,
+    "richText": 233,
     "iconList": 112,
     "accordion": 16,
     "embed": 2,
@@ -59,7 +59,7 @@
   "coverage": {
     "pagesWithHero": 44,
     "heroInsertedFromParity": 28,
-    "heroSubheadingFromParity": 24,
+    "heroSubheadingFromParity": 26,
     "heroDuplicateImagesRemoved": 35,
     "pagesWithLogoStrip": 34,
     "logoStripBlocks": 34,
@@ -74,12 +74,12 @@
     "embedHtml": 2,
     "embedIframes": 0,
     "pagesWithEmbed": 1,
-    "imageBlocks": 203,
-    "imageBlocksWithMedia": 203,
+    "imageBlocks": 201,
+    "imageBlocksWithMedia": 201,
     "heroWithMedia": 39,
     "avatarWithMedia": 3,
     "mediaDocsCreated": 0,
-    "mediaDocsExisting": 104,
+    "mediaDocsExisting": 102,
     "mediaDocsFailed": 0,
     "pagesWithMissingImageUrls": 3,
     "missingImageUrls": 4,
@@ -241,7 +241,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -309,7 +308,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -387,7 +385,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -468,7 +465,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -549,7 +545,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -630,7 +625,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -709,7 +703,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 3,
       "iconListItems": 8,
@@ -789,7 +782,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -870,7 +862,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -953,7 +944,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1034,7 +1024,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1115,7 +1104,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1196,7 +1184,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1277,7 +1264,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1358,7 +1344,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1439,7 +1424,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1520,7 +1504,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1603,7 +1586,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1656,7 +1638,6 @@
       "legalOverride": {
         "nodes": 302
       },
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -1719,7 +1700,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -1797,7 +1777,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1878,7 +1857,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -1959,7 +1937,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2040,7 +2017,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2121,7 +2097,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2202,7 +2177,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2283,7 +2257,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2334,7 +2307,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -2385,12 +2357,12 @@
       ],
       "hero": {
         "inserted": false,
-        "why": "hero-Block vorhanden, Lead steht schon als richText-Block -> subheading nicht doppelt gesetzt",
+        "why": "hero-Block vorhanden, subheading ergaenzt",
         "heading": "Kontakt",
         "heroImageAsImageBlock": false,
         "tone": "page",
-        "subheading": null,
-        "subheadingFromParity": false,
+        "subheading": "Lass uns wissen, wie wir Dir helfen können. Gemeinsam erarbeiten wir die perfekte Lösung für Dein Multi-Location-Unternehmen.",
+        "subheadingFromParity": true,
         "duplicateImageBlocksRemoved": 0,
         "override": {
           "url": "https://omlocal.de/kontakt/",
@@ -2402,7 +2374,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -2485,7 +2456,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2563,7 +2533,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2629,7 +2598,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -2700,7 +2668,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2776,7 +2743,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2852,7 +2818,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2928,7 +2893,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -2998,12 +2962,12 @@
       ],
       "hero": {
         "inserted": false,
-        "why": "hero-Block vorhanden, Lead steht schon als richText-Block -> subheading nicht doppelt gesetzt",
+        "why": "hero-Block vorhanden, subheading ergaenzt",
         "heading": "Demo-Termin buchen",
         "heroImageAsImageBlock": false,
         "tone": "light",
-        "subheading": null,
-        "subheadingFromParity": false,
+        "subheading": "Damit wir Dir die bestmögliche Lösung anbieten können, teile uns bitte die Anzahl Deiner Filialen mit.",
+        "subheadingFromParity": true,
         "duplicateImageBlocksRemoved": 0,
         "override": {
           "url": "https://omlocal.de/terminbuchen/",
@@ -3015,7 +2979,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 1,
       "iconListItems": 0,
@@ -3042,14 +3005,14 @@
       "slug": "ueber-uns",
       "title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
       "wpId": 59,
-      "blocks": 18,
+      "blocks": 20,
       "blockStats": {
         "hero": 1,
-        "image": 3,
-        "richText": 6,
+        "richText": 10,
         "iconBoxGrid": 3,
         "button": 1,
         "heading": 3,
+        "image": 1,
         "ctaBanner": 1
       },
       "widgetCounts": {
@@ -3108,21 +3071,15 @@
         }
       },
       "legalOverride": null,
-      "team": {
-        "members": [
-          "Thorsten Loth",
-          "Christoph Ehrke"
-        ]
-      },
       "logoStrip": null,
       "iconSvgItems": 5,
       "iconListItems": 0,
       "iconFontItems": 0,
       "embed": null,
-      "imageBlocks": 3,
+      "imageBlocks": 1,
       "media": {
-        "imageBlocks": 3,
-        "converted": 3,
+        "imageBlocks": 1,
+        "converted": 1,
         "heroConverted": 1,
         "avatarConverted": 0,
         "logoConverted": 0
@@ -3179,7 +3136,6 @@
         }
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": null,
       "iconSvgItems": 0,
       "iconListItems": 0,
@@ -3252,7 +3208,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -3328,7 +3283,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -3404,7 +3358,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -3480,7 +3433,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6
@@ -3556,7 +3508,6 @@
         "override": null
       },
       "legalOverride": null,
-      "team": null,
       "logoStrip": {
         "blocks": 1,
         "logos": 6

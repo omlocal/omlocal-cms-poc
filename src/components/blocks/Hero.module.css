@@ -95,6 +95,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 15px;
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
   font-size: var(--fs-button);
@@ -107,6 +108,14 @@
   /* Original (Elementor animation-shrink): transition: transform .3s;
      die Farbe wechselt sofort. */
   transition: transform 0.3s;
+}
+
+/* Kalender-Haekchen-Icon (Original e-far-calendar-check, 1em breit, gap 15) */
+.btnIcon {
+  flex: 0 0 auto;
+  width: 1em;
+  height: auto;
+  display: block;
 }
 
 .btn:hover,

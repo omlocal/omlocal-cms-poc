@@ -12,6 +12,7 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 15px;
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
   font-size: var(--fs-button);
@@ -36,4 +37,24 @@
 
 .secondary:hover {
   background: var(--om-accent);
+}
+
+/* Inline-CTA (Original: globales Button-Widget 1184): #181818, Hover rot (Akzent). */
+.dark {
+  background: var(--om-ink-900);
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.dark:hover {
+  background: var(--om-accent);
+  color: var(--om-white);
+}
+
+/* Font-Awesome-Icon links vom Text (1em, wie .elementor-button-icon svg im Original). */
+.icon {
+  flex: 0 0 auto;
+  width: 1em;
+  height: auto;
+  display: block;
 }
