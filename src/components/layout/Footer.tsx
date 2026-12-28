@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { Footer as FooterGlobal } from '@/payload-types'
+import { ConsentOpenButton } from '@/components/consent/ConsentOpenButton'
 import { resolveLogo } from './logo'
 import s from './Footer.module.css'
 
@@ -17,13 +18,9 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
   const creditLabel = footer.creditLabel?.trim() || 'Mit ♥ im Pott fabriziert'
   const creditUrl = footer.creditUrl?.trim() || '/ueber-uns/'
   const cookieLabel = footer.cookieLabel?.trim() || 'Cookie Einstellungen'
-  // Cookie-Button: im Original oeffnet er den Borlabs-Dialog (Hook `data-consent-open`).
-  // Der POC hat (noch) keinen Consent-Manager - ohne Handler waere der Button tot
-  // (Klick bewirkt nichts, kein Dialog, kein DOM-Element). Er wird deshalb nur
-  // gerendert, wenn ein CMP konfiguriert ist (NEXT_PUBLIC_CONSENT_MANAGER=1); dann
-  // haengt er wie im Original am Borlabs-Hook. Siehe
-  // _context/parity/fix-formulare-optik.md (Abschnitt Cookie-Button).
-  const hasConsentManager = process.env.NEXT_PUBLIC_CONSENT_MANAGER === '1'
+  // Cookie-Button: oeffnet den Consent-Dialog (ConsentRoot, Borlabs-Parität).
+  // Der fruehere Schalter NEXT_PUBLIC_CONSENT_MANAGER ist entfallen: die
+  // Consent-Schicht ist jetzt immer da, der Button damit immer funktional.
 
   return (
     <footer className={s.footer} data-site-footer>
@@ -102,11 +99,7 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
               </li>
             ))}
           </ul>
-          {hasConsentManager ? (
-            <button type="button" className={s.cookie} data-consent-open>
-              {cookieLabel}
-            </button>
-          ) : null}
+          <ConsentOpenButton className={s.cookie} label={cookieLabel} />
         </div>
       </div>
     </footer>
