@@ -9,39 +9,38 @@ import { normalizeHref } from './url'
  * zweiten Hero), Sub, CTAs, optionales Bild (next/image mit priority).
  *
  * Ton: das Original hat zwei Hero-Optiken.
- *  - "dark": roter Verlauf (Kit-Farben), H1 weiss, Mockup rechts -> Startseite und alle
- *    Detailseiten (features/*, branchen/*, use-cases/*, pricing, services/*)
- *  - "light": weisser Grund, dunkle Schrift -> /kontakt/, /terminbuchen/, /impressum/,
- *    /datenschutz/ (dort steht im Original nur eine grosse Ueberschrift ohne Bild/Sub/CTA)
- * Der Ton kommt aus `variant` ('home' | 'light' | 'white' = hell, sonst dunkel) und sonst
- * aus dem Inhalt: ein Seiten-Hero ohne Bild, ohne Subheading und ohne CTA ist im Bestand
- * immer hell (4 Seiten), alles andere traegt den roten Verlauf.
+ *  - "dark": roter Verlauf (Kit-Farben), H1 weiss, Mockup rechts -> Startseite, alle
+ *    Detailseiten (features/*, branchen/*, use-cases/*, pricing, services/*) UND /kontakt/
+ *  - "light": weisser Grund, dunkle Schrift -> /terminbuchen/, /impressum/, /datenschutz/
+ *    (dort steht im Original nur eine grosse Ueberschrift ohne Bild/Sub/CTA)
+ * Der Ton kommt AUSSCHLIESSLICH aus dem expliziten `variant`-Feld ('light' | 'white' = hell,
+ * sonst dunkel). Keine Heuristik aus Bild/Sub/CTA: /kontakt/ hat keinen Bild/Sub/CTA und
+ * muss trotzdem den roten Block behalten. Die hellen Seiten setzt der Import explizit
+ * (src/seed/import-all.ts, LIGHT_HERO_SLUGS).
  */
 export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
   const heading = block.heading?.trim()
-  if (!heading) return null
+  if (!heading) {
+    console.warn('[cms] hero-Block ohne heading -> nicht gerendert', block.id ?? '')
+    return null
+  }
 
   const variant: string = block.variant ?? 'page'
   const ctas = (block.ctas ?? [])
     .map((c) => ({ label: c.label?.trim() ?? '', href: normalizeHref(c.url), variant: c.variant }))
     .filter((c) => c.label && c.href)
-  const img = resolveImage(block.image)
+  const img = resolveImage(block.image, block.imageExternalUrl)
   const sub = block.subheading?.trim()
   const Tag = (level === 1 ? 'h1' : 'h2') as 'h1' | 'h2'
   const titleId = level === 1 ? 'hero-title' : undefined
 
-  const tone: 'light' | 'dark' =
-    variant === 'home'
-      ? 'dark'
-      : variant === 'light' || variant === 'white' || (!img && !sub && ctas.length === 0)
-        ? 'light'
-        : 'dark'
+  const tone: 'light' | 'dark' = variant === 'light' || variant === 'white' ? 'light' : 'dark'
 
   const toneClass = tone === 'light' ? s.light : variant === 'home' ? s.home : s.page
 
   return (
     <section
-      className={`${s.hero} ${toneClass} ${img ? s.withImage : ''}`}
+      className={`${s.hero} ${toneClass} ${img ? s.withImage : ''} ${img && sub ? s.withSub : ''}`}
       data-block="hero"
       data-variant={variant}
       data-tone={tone}
@@ -71,7 +70,12 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
           <div className={s.media}>
             <BlockImage
               media={block.image}
-              alt={block.image && typeof block.image === 'object' ? block.image.alt : ''}
+              externalUrl={block.imageExternalUrl}
+              alt={
+                block.imageAlt ||
+                (block.image && typeof block.image === 'object' ? block.image.alt : '') ||
+                heading
+              }
               sizes="(max-width:1024px) 100vw, 50vw"
               priority
               className={s.img}

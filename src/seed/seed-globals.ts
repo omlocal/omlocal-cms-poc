@@ -113,6 +113,30 @@ async function main() {
   }
 
   console.log('seed-globals fertig.')
+  // Globals sind in Next-Caches (Layout/alle Seiten) -> nach dem Seed entwerten.
+  const revUrl = (process.env.REVALIDATE_URL || '').trim()
+  const revSecret = (process.env.REVALIDATE_SECRET || '').trim()
+  if (revUrl) {
+    if (!revSecret) {
+      console.error('[revalidate] REVALIDATE_URL gesetzt, aber REVALIDATE_SECRET fehlt')
+      process.exit(3)
+    }
+    try {
+      const res = await fetch(revUrl, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-revalidate-secret': revSecret },
+        body: '{}',
+        signal: AbortSignal.timeout(15000),
+      })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      console.log(`[revalidate] POST ${revUrl} -> ${res.status}`)
+    } catch (e) {
+      console.error('[revalidate] FEHLER nach seed-globals:', (e as Error).message)
+      process.exit(3)
+    }
+  } else {
+    console.warn('[revalidate] REVALIDATE_URL nicht gesetzt -> Revalidation uebersprungen')
+  }
   process.exit(0)
 }
 

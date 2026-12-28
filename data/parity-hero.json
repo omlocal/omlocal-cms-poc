@@ -21,7 +21,7 @@
   "heroCtaQuelle": "Screenshots der Messung (3 von 3 geprueften Seiten: /, /branchen/, /features/local-ads/, /branchen/banken-versicherungen/); wird im Import auf alle 25 ergaenzten hero-Bloecke gesetzt (import-all.ts HERO_CTA).",
   "subheading": null,
   "subheadingHinweis": "Der Theme-Builder-Hero hat je Seite einen eigenen Erklaerungstext (z. B. /features/local-ads/: \"Nutze standortbasierte Anzeigen, ...\"). Dieser Text steht in keiner der Quellen (weder content.rendered noch ist-aufnahme.json) -> subheading bleibt leer statt erfunden.",
-  "nichtTeilDieserDatei": "/branchen/fachhandel, /branchen/fitnessstudios, /branchen/zahnaerzte: gemessen, dort ist der Original-H1 der USP-Claim (POC gibt ihn schon als H1 aus) -> kein neuer hero-Block."
+  "nachtrag_2026_12_28": "/branchen/fachhandel, /branchen/fitnessstudios, /branchen/zahnaerzte: fruehere Annahme (Original-H1 = USP-Claim) war falsch (branchen-h1-check.md). Original hat wie alle Branchenseiten einen Gradient-Hero mit h1 = Branchenname, Lead-Satz, CTA /terminbuchen/ und Hero-Bild; der USP-Claim ist dort H2. H1/Lead/Bild aus _context/original-snapshot/html/branchen__*.html abgeleitet; der Solo-Heading-Block ('Fachhandel'/'Fitnessstudios'/'Zahnarztpraxen', im Original ein div-Label) wird beim Import entfernt (Feld soloHeadingRemoved)."
  },
  "pages": {
   "branchen": {
@@ -93,6 +93,45 @@
    "heroImageSource": "messung(worker-*.jsonl missing_images)",
    "has924": true,
    "measured": true
+  },
+  "branchen/fachhandel": {
+   "url": "https://omlocal.de/branchen/fachhandel/",
+   "h1": "Fachhandel",
+   "subheading": "Erreiche Deine Kunden gezielt vor Ort mit optimierten Local Pages, standortbasierten Anzeigen und einem intuitiven Store Finder.",
+   "heroImage": "https://omlocal.de/wp-content/uploads/fachhandel-1024x796.png",
+   "heroImageAlt": "Fachhandel",
+   "h1Source": "original-snapshot/html/branchen__fachhandel.html (<h1 class=\"elementor-heading-title\">Fachhandel</h1>, Theme-Builder-Hero 21e02e0)",
+   "heroImageSource": "original-snapshot/html/branchen__fachhandel.html (<img src=.../fachhandel-1024x796.png>, rechte Hero-Spalte)",
+   "subheadingSource": "original-snapshot/html/branchen__fachhandel.html (text-editor direkt unter der H1 im Hero-Container)",
+   "soloHeadingRemoved": "Fachhandel",
+   "has924": true,
+   "measured": false
+  },
+  "branchen/fitnessstudios": {
+   "url": "https://omlocal.de/branchen/fitnessstudios/",
+   "h1": "Fitnessstudios",
+   "subheading": "Steigere die Mitgliederzahlen Deiner Studios durch gezielte lokale Anzeigen, optimierte Webseiten und standortbasierte Marketingstrategien.",
+   "heroImage": "https://omlocal.de/wp-content/uploads/fitness-1024x796.png",
+   "heroImageAlt": "Local Marketing für Fitnesstudios",
+   "h1Source": "original-snapshot/html/branchen__fitnessstudios.html (<h1 class=\"elementor-heading-title\">Fitnessstudios</h1>, Theme-Builder-Hero 21e02e0)",
+   "heroImageSource": "original-snapshot/html/branchen__fitnessstudios.html (<img src=.../fitness-1024x796.png>, rechte Hero-Spalte)",
+   "subheadingSource": "original-snapshot/html/branchen__fitnessstudios.html (text-editor direkt unter der H1 im Hero-Container)",
+   "soloHeadingRemoved": "Fitnessstudios",
+   "has924": true,
+   "measured": false
+  },
+  "branchen/zahnaerzte": {
+   "url": "https://omlocal.de/branchen/zahnaerzte/",
+   "h1": "Zahnarztpraxen",
+   "subheading": "Erreiche mehr Patienten durch gezielte lokale Anzeigen, standortoptimierte Webseiten und ein starkes Reputationsmanagement für Deine Praxen.",
+   "heroImage": "https://omlocal.de/wp-content/uploads/zahnarzt-1024x796.png",
+   "heroImageAlt": "Local Marketing für Zahnärzte",
+   "h1Source": "original-snapshot/html/branchen__zahnaerzte.html (<h1 class=\"elementor-heading-title\">Zahnarztpraxen</h1>, Theme-Builder-Hero 21e02e0)",
+   "heroImageSource": "original-snapshot/html/branchen__zahnaerzte.html (<img src=.../zahnarzt-1024x796.png>, rechte Hero-Spalte)",
+   "subheadingSource": "original-snapshot/html/branchen__zahnaerzte.html (text-editor direkt unter der H1 im Hero-Container)",
+   "soloHeadingRemoved": "Zahnarztpraxen",
+   "has924": true,
+   "measured": false
   },
   "branchen/gastronomie": {
    "url": "https://omlocal.de/branchen/gastronomie/",
@@ -275,18 +314,5 @@
    "measured": true
   }
  },
- "skipped": [
-  {
-   "slug": "branchen/fachhandel",
-   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
-  },
-  {
-   "slug": "branchen/fitnessstudios",
-   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
-  },
-  {
-   "slug": "branchen/zahnaerzte",
-   "reason": "gemessen, kein H1-Mismatch (Original-H1 = USP-Claim = POC-H1) -> kein hero-Block"
-  }
- ]
+ "skipped": []
 }
