@@ -297,3 +297,154 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
 main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] + [data-block='richText'] {
   margin-bottom: 60px;
 }
+
+/* ---------- Startseite mobil (orig-Mirror 390, home.html; Werte DOM-genau) ----------
+   Original-Anordnung mobil: Intro 25/25, Feature-Labels mit 10/80 px Vorlauf und 50 px
+   bis zur Karte, Karten ohne Band-Padding, Karussell-Padding 90, Testimonial-Textspalte
+   290 px (40 px Einzug) mit Avatar 120x90. Nur <=767 px, Desktop bleibt unveraendert. */
+@media (max-width: 767px) {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] {
+    margin-bottom: 0;
+  }
+
+  /* Intro: 80 px oberhalb, Ueberschrift 25/25, 9 px, Absatz 25/25, 30 pb + 50 gap = 80 */
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] {
+    margin-top: 80px;
+    margin-bottom: 9px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2,
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+    font-size: 25px;
+    line-height: 25px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] {
+    margin-top: 0;
+    margin-bottom: 80px;
+  }
+
+  /* Feature-Labels: erster 10 px Vorlauf, folgende 80 px; jeweils 50 px bis zur Karte */
+  main[data-page-type='start'] .blocks > [data-block='iconBoxGrid'] {
+    margin: 50px 0;
+    padding-top: 10px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='ctaBanner'] + [data-block='iconBoxGrid'] {
+    padding-top: 80px;
+  }
+
+  /* Feature-Karten: Band ohne eigenes Padding, Karte 1 px #292929, Radius 20 */
+  main[data-page-type='start'] .blocks > [data-block='ctaBanner'] {
+    padding: 0;
+    background: transparent;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] > div > div {
+    border: 1px solid var(--om-ink);
+    border-radius: 20px;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] p {
+    margin-bottom: 30px;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] ul {
+    margin: 0;
+    padding-left: 40px;
+    list-style: disc;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] li {
+    margin-bottom: 0;
+  }
+
+  /* Branchen-Karussell: Padding 90/90, 90 px Abstand davor, Pfeile unter der Ueberschrift */
+  main[data-page-type='start'] .blocks > [data-block='cards'] {
+    margin: 90px 0 0;
+    padding: 90px 0;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] [class*='__top'] {
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] [class*='__arrows'] {
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] [class*='__arrows'] button {
+    width: 28px;
+    height: 28px;
+  }
+
+  /* Karussell-Karte: 345 px hoch (Bild 275, Titelzeile 68), Rahmen/Radius 20 */
+  main[data-page-type='start'] [data-block='cards'] li {
+    border: 1px solid var(--om-ink);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] li img {
+    height: 275px;
+    aspect-ratio: auto;
+    border-radius: 20px 20px 0 0;
+    object-fit: cover;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] li figcaption {
+    padding: 20px;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] li figcaption a {
+    font-size: 23px;
+    line-height: 27.6px;
+  }
+
+  /* Referenzen: 80 px oberhalb der Ueberschrift, 20 px darunter */
+  main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] {
+    margin-top: 80px;
+    margin-bottom: 20px;
+  }
+
+  /* Testimonials: Textspalte 290 (40 px Einzug), Avatar 120x90, 40 px Aussenabstand,
+     Ueberschrift 24/36 600, Absatz 20/30 mit 14 px Nachlauf; Sektion 80 px unten */
+  main[data-page-type='start'] .blocks > [data-block='testimonial'] {
+    margin-bottom: 80px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] ul {
+    gap: 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] li {
+    margin: 40px 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figure {
+    padding: 0 40px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figure > div:first-child,
+  main[data-page-type='start'] [data-block='testimonial'] figure > div:first-child img {
+    width: 120px;
+    height: 90px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] figure > div:first-child {
+    margin-bottom: 0;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] blockquote p:first-child {
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 600;
+    margin: 25px 0 15px;
+  }
+
+  main[data-page-type='start'] [data-block='testimonial'] blockquote p + p {
+    margin-bottom: 14px;
+  }
+}
