@@ -25,6 +25,9 @@ ARG PAYLOAD_SECRET=build-time-placeholder-not-a-secret
 ARG DATABASE_URI=file:./omlocal-cms.db
 ENV PAYLOAD_SECRET=$PAYLOAD_SECRET \
     DATABASE_URI=$DATABASE_URI
+# Schema vor dem Build pushen: das Frontend prerendert Seiten und braucht die
+# Globals-Tabellen (header_nav_children, footer_*), die erst durch den Push entstehen.
+RUN npm run bootstrap:db
 RUN npm run build
 
 # ---------- 3. Runner ----------
