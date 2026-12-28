@@ -31,11 +31,13 @@ function Block({
   level,
   itemLevel,
   headingId,
+  headingLabel,
 }: {
   block: PageBlock
   level?: 1 | 2 | 3 | 4
   itemLevel?: 2 | 3 | 4
   headingId?: string
+  headingLabel?: boolean
 }) {
   const type = block.blockType as string
 
@@ -54,6 +56,7 @@ function Block({
           level={level ?? 2}
           styleLevel={level === 1 && block.level !== 'h1' ? 2 : (level ?? 2)}
           id={headingId}
+          asLabel={headingLabel}
         />
       )
     case 'richText':
@@ -104,6 +107,7 @@ function RenderUnit({
           level={plan.unitLevel[unit.key]}
           itemLevel={plan.itemLevel[unit.key]}
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
+          headingLabel={plan.labelKeys?.[unit.key]}
         />
       )
     default:
@@ -131,19 +135,50 @@ export function Blocks({
   let lastHeadingId: string | undefined
   const rendered: ReactNode[] = []
 
-  units.forEach((unit) => {
+  for (let i = 0; i < units.length; i++) {
+    const unit = units[i]
+
     if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
+      const next = units[i + 1]
+      // USP-Claim direkt vor der Logo-Leiste: im Original steht die Ueberschrift
+      // IM grauen Band (stil-diff §9). Deshalb hier zusammenfassen statt getrennt rendern.
+      if (
+        next?.kind === 'block' &&
+        (next.block.blockType as string) === 'logoStrip' &&
+        !(next.block as unknown as { title?: string | null }).title?.trim()
+      ) {
+        const headingId = `h-${unit.block.id}`
+        const heading = unit.block as unknown as {
+          text?: string | null
+          highlight?: string | null
+        }
+        rendered.push(
+          <LogoStrip
+            key={unit.key}
+            block={next.block as unknown as LogoStripBlockT}
+            heading={{
+              text: unit.block.text ?? '',
+              highlight: heading.highlight ?? null,
+              level: plan.unitLevel[unit.key] ?? 2,
+              id: headingId,
+            }}
+          />,
+        )
+        lastHeadingId = headingId
+        i++ // logoStrip ist mitgerendert
+        continue
+      }
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
-      return
+      continue
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
       rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
       lastHeadingId = undefined
-      return
+      continue
     }
     rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
-  })
+  }
 
   return <div className="blocks">{rendered}</div>
 }

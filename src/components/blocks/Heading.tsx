@@ -11,11 +11,14 @@ export function Heading({
   level,
   styleLevel,
   id,
+  asLabel,
 }: {
   block: HeadingBlockT
   level: 1 | 2 | 3 | 4
   styleLevel?: 1 | 2 | 3 | 4
   id?: string
+  /** Original ist ein <div class="elementor-heading-title">: optisch Titel, semantisch keine Ueberschrift. */
+  asLabel?: boolean
 }) {
   const text = block.text?.trim()
   if (!text) return null
@@ -23,10 +26,10 @@ export function Heading({
   // der erste Treffer von `highlight` im Text wird im Akzent-Rot gerendert.
   const hl = block.highlight?.trim()
   const hlIdx = hl ? text.indexOf(hl) : -1
-  const Tag = `h${level}` as 'h1' | 'h2' | 'h3' | 'h4'
+  const Tag = asLabel ? 'div' : (`h${level}` as 'h1' | 'h2' | 'h3' | 'h4')
   const view = styleLevel ?? level
   return (
-    <div className={s.wrap} data-block="heading">
+    <div className={s.wrap} data-block="heading" {...(asLabel ? { 'data-heading-label': 'true' } : {})}>
       <Tag id={id} className={s[`h${view}`]}>
         {hl && hlIdx >= 0 ? (
           <>

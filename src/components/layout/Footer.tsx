@@ -4,6 +4,16 @@ import { resolveLogo } from './logo'
 import s from './Footer.module.css'
 
 /**
+ * Spaltenkoepfe sind im Original KEINE Ueberschriften, sondern Links
+ * (<p class="elementor-heading-title"><a href="/features/">Features</a></p>).
+ * Ziel aus dem Label abgeleitet (Features -> /features/, Use cases -> /use-cases/,
+ * Services -> /services/).
+ */
+function headingHref(label: string): string {
+  return `/${label.trim().toLowerCase().replace(/\s+/g, '-')}/`
+}
+
+/**
  * Footer (frontend-spec §3): #292929, Logo 222 px | CTA rechts, Link-Spalten
  * (4. Spalte ohne Ueberschrift mit 30-px-Spacer), Bottom-Bar mit Credit,
  * Rechtslinks und Cookie-Button (Borlabs-Hook: data-consent-open).
@@ -49,7 +59,11 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
           {columns.map((col, i) => (
             <div key={col.id ?? i}>
               {col.heading?.trim() ? (
-                <h2 className={s.colHeading}>{col.heading}</h2>
+                <p className={s.colHeading}>
+                  <Link href={headingHref(col.heading)} className={s.colHeadingLink}>
+                    {col.heading}
+                  </Link>
+                </p>
               ) : (
                 <div className={s.spacer} aria-hidden="true" />
               )}
