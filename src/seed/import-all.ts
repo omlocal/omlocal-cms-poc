@@ -119,8 +119,9 @@ function rawImageUrls(html: string): Set<string> {
 /**
  * Theme-Builder-Hero ergaenzen: Original-H1 (data/parity-hero.json) an Position 0,
  * Subheading unbekannt (nicht in den Quellen -> leer), CTA aus den Screenshots belegt,
- * Hero-Bild als imageExternalUrl. Fehlt die Bild-URL sonst im Block-Output, kommt
- * direkt hinter dem hero ein image-Block (Renderer-kompatibel).
+ * Hero-Bild als imageExternalUrl. KEIN zusaetzlicher image-Block hinter dem hero:
+ * der Medien-Import setzt hero.image aus imageExternalUrl, der Hero rendert das Bild
+ * selbst (sonst steht dasselbe Bild zweimal auf der Seite, s. Struktur-Paritaet).
  */
 function applyHeroOverride(
   blocks: any[],
@@ -141,15 +142,32 @@ function applyHeroOverride(
     if (ov.heroImageAlt) hero.imageAlt = ov.heroImageAlt
   }
   blocks.unshift(hero)
-  // Hero-Bild-URL: steckt sie schon in einem anderen Block (z. B. CTA-Hintergrundbild),
-  // braucht es keinen Extra-Block; sonst image-Block direkt hinter dem hero. Das Feld
-  // hero.imageExternalUrl zaehlt dabei NICHT (der Renderer nutzt es derzeit nicht).
-  const imgBlock =
-    Boolean(ov.heroImage) && !blockImageUrls(blocks, { skipHeroImage: true }).has(ov.heroImage as string)
-  if (imgBlock) {
-    blocks.splice(1, 0, { blockType: 'image', externalUrl: ov.heroImage, alt: ov.heroImageAlt || ov.h1 })
+  return { heroInserted: true, heroImageAsImageBlock: false }
+}
+
+/**
+ * Hero-Bild-Doubletten entfernen: ein image-Block mit derselben Datei-URL wie
+ * hero.imageExternalUrl zeigt das Hero-Bild ein zweites Mal (Struktur-Paritaet
+ * 2026-12-28: 35 Seiten, Detailseiten vor ctaBanner + 4 Uebersichtsseiten nach Hero,
+ * dazu pricing-rechner ohne Original-Snapshot). Seiten ohne Hero (z. B.
+ * branchen/fachhandel) und andere Bilder bleiben unberuehrt.
+ */
+function dropDuplicateHeroImages(blocks: any[]): number {
+  const heroUrls = new Set(
+    blocks
+      .filter((b) => b?.blockType === 'hero' && typeof b?.imageExternalUrl === 'string')
+      .map((b) => (b.imageExternalUrl as string).trim()),
+  )
+  if (!heroUrls.size) return 0
+  let removed = 0
+  for (let i = blocks.length - 1; i >= 0; i--) {
+    const b = blocks[i]
+    if (b?.blockType === 'image' && typeof b?.externalUrl === 'string' && heroUrls.has(b.externalUrl.trim())) {
+      blocks.splice(i, 1)
+      removed++
+    }
   }
-  return { heroInserted: true, heroImageAsImageBlock: imgBlock }
+  return removed
 }
 
 async function main() {
@@ -218,6 +236,8 @@ async function main() {
 
       // Theme-Builder-Hero (Original-H1 + Hero-Bild) ergaenzen, wo er nicht im content steht
       const heroRes = applyHeroOverride(conv.blocks, heroOverrides[slug])
+      // Doppeltes Hero-Bild (zusaetzlicher image-Block mit derselben Datei) entfernen
+      const heroImageDupesRemoved = dropDuplicateHeroImages(conv.blocks)
 
       // Bilder nach Media holen + Bloecke auf die Relation umstellen
       const mediaRes = await mediaImporter.apply(conv.blocks)
@@ -304,6 +324,7 @@ async function main() {
           ...(heroRes.why ? { why: heroRes.why } : {}),
           heading: conv.blocks[0]?.blockType === 'hero' ? conv.blocks[0].heading : null,
           heroImageAsImageBlock: heroRes.heroImageAsImageBlock,
+          duplicateImageBlocksRemoved: heroImageDupesRemoved,
           override: heroOverrides[slug] || null,
         },
         logoStrip: logoStripBlocks.length
@@ -350,6 +371,7 @@ async function main() {
     coverage: {
       pagesWithHero: pagesReport.filter((p) => (p.blockStats.hero || 0) > 0).length,
       heroInsertedFromParity: pagesReport.filter((p) => p.hero?.inserted).length,
+      heroDuplicateImagesRemoved: pagesReport.reduce((n, p) => n + (p.hero?.duplicateImageBlocksRemoved || 0), 0),
       pagesWithLogoStrip: pagesReport.filter((p) => Boolean(p.logoStrip)).length,
       logoStripBlocks: pagesReport.reduce((n, p) => n + (p.logoStrip?.blocks || 0), 0),
       logoStripLogos: pagesReport.reduce((n, p) => n + (p.logoStrip?.logos || 0), 0),

@@ -54,7 +54,9 @@ export const Pages: CollectionConfig = {
       type: 'group',
       label: 'SEO',
       fields: [
-        { name: 'title', type: 'text', maxLength: 70 },
+        // Original-og:titles sind bis 77 Zeichen lang (SEO-Paritaet: kein 70-Zeichen-Cut);
+        // 90 statt 70, sonst lehnt seed:all 4 Seiten mit Original-Titel ab.
+        { name: 'title', type: 'text', maxLength: 90 },
         { name: 'description', type: 'textarea', maxLength: 200 },
         { name: 'ogImage', type: 'upload', relationTo: 'media' },
         { name: 'noindex', type: 'checkbox', defaultValue: false },
