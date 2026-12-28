@@ -17,6 +17,13 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
   const creditLabel = footer.creditLabel?.trim() || 'Mit ♥ im Pott fabriziert'
   const creditUrl = footer.creditUrl?.trim() || '/ueber-uns/'
   const cookieLabel = footer.cookieLabel?.trim() || 'Cookie Einstellungen'
+  // Cookie-Button: im Original oeffnet er den Borlabs-Dialog (Hook `data-consent-open`).
+  // Der POC hat (noch) keinen Consent-Manager - ohne Handler waere der Button tot
+  // (Klick bewirkt nichts, kein Dialog, kein DOM-Element). Er wird deshalb nur
+  // gerendert, wenn ein CMP konfiguriert ist (NEXT_PUBLIC_CONSENT_MANAGER=1); dann
+  // haengt er wie im Original am Borlabs-Hook. Siehe
+  // _context/parity/fix-formulare-optik.md (Abschnitt Cookie-Button).
+  const hasConsentManager = process.env.NEXT_PUBLIC_CONSENT_MANAGER === '1'
 
   return (
     <footer className={s.footer} data-site-footer>
@@ -95,9 +102,11 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
               </li>
             ))}
           </ul>
-          <button type="button" className={s.cookie} data-consent-open>
-            {cookieLabel}
-          </button>
+          {hasConsentManager ? (
+            <button type="button" className={s.cookie} data-consent-open>
+              {cookieLabel}
+            </button>
+          ) : null}
         </div>
       </div>
     </footer>

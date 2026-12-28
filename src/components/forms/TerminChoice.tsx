@@ -95,7 +95,7 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
 
         <div className="ftermin-form" hidden={choice !== 'weniger'}>
           {intro}
-          {children}
+          <div className="fp">{children}</div>
         </div>
       </div>
     </div>

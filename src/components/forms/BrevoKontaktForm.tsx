@@ -25,6 +25,12 @@ export const BREVO_FORM_SRC =
  * Brevo gibt im Iframe-Snippet height=305 aus (generischer Default, zu klein fuer die
  * 8 Felder). Gemessen an der oeffentlichen Formularseite: Karte ~800 px + 2x32 px
  * Body-Padding bei max-width 540 px -> 900 px, damit ohne inneren Scrollbalken.
+ *
+ * Achtung: Der Wert ist nur das HTML-Attribut (Fallback ohne CSS). Die tatsaechliche
+ * Hoehe setzt formular.css: Desktop 900 px, mobil (< 768 px) 1010 px, weil Brevo das
+ * Formular bei 298 px Breite auf 989 px Hoehe umbricht (900 px schnitt den Senden-Button
+ * ab bzw. erzwang einen inneren Scrollbalken). Platzhalter (`.fbv-placeholder`) hat
+ * dieselbe Hoehe, damit beim Laden nichts springt.
  */
 export const BREVO_FORM_HEIGHT = 900
 

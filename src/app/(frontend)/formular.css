@@ -17,9 +17,9 @@ body {
 }
 
 .fp {
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 2rem 1rem 4rem;
+  max-width: 820px;
+  margin: 0;
+  padding: 0;
 }
 
 .fp h1 {
@@ -39,15 +39,19 @@ body {
   margin: 1rem 0;
 }
 
+/* Buttons im Look des Original-Formulars: Pille (Radius 50 px), 20 px / 500,
+   Padding 20/40 -> ~60 px hoch (Original "Senden" 147x60, mobil 140x59). */
 .ff-submit {
   display: inline-block;
   background: var(--om-red);
   color: #fff;
   border: 0;
-  border-radius: 0;
-  padding: 0.85rem 1.75rem;
+  border-radius: 50px;
+  padding: 20px 40px;
   font: inherit;
-  font-weight: 700;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1;
   cursor: pointer;
 }
 
@@ -61,93 +65,203 @@ body {
   outline-offset: 2px;
 }
 
-/* ---------- /kontakt/ + /terminbuchen/: Brevo-Embed (consent-gated) ---------- */
-
-/* Gleiche Breite/Position wie das frueher hier stehende Formular (.fp). */
-.fbv {
-  margin: 0 auto;
+@media (max-width: 767px) {
+  .ff-submit {
+    font-size: 18px;
+  }
 }
 
-.fbv-frame {
-  display: block;
+/* =====================================================================
+   Formular-Sektionen /kontakt/ + /terminbuchen/ (Brevo-Embed, consent-gated)
+   Optik 1:1 zum Original (omlocal.de, Elementor). Messwerte aus den
+   Parity-Berichten (_context/parity/kontakt-optik.md, terminbuchen-detail.md)
+   und Pixelmessung der Original-Screenshots (1440x900 / 390x844).
+   ===================================================================== */
+
+/* ---------- /kontakt/: graue Flaeche, Formular 820 px linksbuendig ---------- */
+
+/* Original: weisser Hero bis y=420 (Eyebrow + grosse Ueberschrift + Intro), darunter
+   #f6f6f6 bis zum Footer. Die Seitenflaeche ist grau; der Hero-Bereich bleibt weiss. */
+main[data-page-slug='kontakt'] {
+  background: var(--om-light);
+}
+
+.om-formsection--kontakt {
   width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-  border: 0;
+  background: var(--om-light);
+  padding: 0 20px 60px;
 }
 
-/* Platzhalter im Look des Brevo-Formulars: heller Seitenhintergrund, weisse Karte
-   max-width 540 px mit 1px-Rahmen, gleiche Hoehe wie der iframe (kein Layout-Sprung). */
-.fbv-placeholder {
-  display: flex;
+.om-formsection--kontakt .fp {
+  max-width: 820px;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- Hero / Ueberschriften /kontakt/ + /terminbuchen/ ----------
+   Original: kleines rotes Eyebrow-H1 (20 px, #e50812), darunter die grosse dunkle
+   Ueberschrift (48 px, steht im Original in einem Elementor-heading-div), Intro 20 px.
+   Der POC rendert beides als Hero-H1 + heading-Block (30 px) - hier angeglichen. */
+
+[data-page-slug='terminbuchen'] [data-block='hero'],
+[data-page-slug='kontakt'] [data-block='hero'] {
+  min-height: 0;
+  display: block;
+  padding: 90px 0 22px;
+}
+
+[data-page-slug='terminbuchen'] [data-block='hero'] h1,
+[data-page-slug='kontakt'] [data-block='hero'] h1 {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 600;
+  color: var(--om-accent);
+  margin: 0;
+}
+
+/* Erste Inhalts-Ueberschrift (direkt nach dem Hero) = grosse Seitenueberschrift. */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading'],
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading'] {
+  max-width: var(--om-container);
+  margin: 0 auto;
+  padding: 0 var(--om-pad);
+}
+
+/* Weitere h2 im Seiteninhalt: 32 px (Original "Hier geht es um Dich" / Warteliste-H2). */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading'] h2,
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading'] h2 {
+  font-size: 32px;
+  line-height: 38px;
+  max-width: none;
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type h2,
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type h2 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+}
+
+/* Intro-Absatz direkt unter der grossen Ueberschrift. */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'],
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
+  max-width: var(--om-container);
+  margin: 16px auto 0;
+  padding: 0 var(--om-pad);
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] p,
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] p {
+  margin: 0;
+}
+
+/* /terminbuchen/: Abstand Intro -> graues Band setzt der iconBoxGrid-Block (margin-top 101 px). */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
+  margin-bottom: 0;
+}
+
+/* /kontakt/: weisser Hero-Bereich endet 100 px nach dem Intro (Original y=420);
+   die zweite Ueberschrift ("Hier geht es um Dich") startet 90 px tiefer im grauen Band. */
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type,
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
+  background: #fff;
+}
+
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
+  padding-bottom: 100px;
+}
+
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:not(:first-of-type):has(> h2) {
+  padding-top: 90px;
+}
+
+/* ---------- /terminbuchen/: graues Band + weisse Select-Karte ---------- */
+
+/* Band = iconBoxGrid-Block (Icon + "Termin buchen") + Formular-Sektion darunter.
+   Beide #f6f6f6, ohne Abstand dazwischen -> ein durchgehendes Band wie im Original. */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] {
+  max-width: none;
+  margin: 101px 0 0;
+  padding: 41px var(--om-pad) 21px;
+  background: var(--om-light);
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] ul {
+  max-width: none;
+  margin: 0;
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li {
+  flex-direction: row;
   align-items: center;
   justify-content: center;
-  min-height: 900px;
-  padding: 32px 12px;
-  background: var(--om-light);
-  border-radius: 3px;
+  gap: 10px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
-.fbv-card {
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li > span {
+  width: 48px;
+  height: 48px;
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li h3 {
+  font-size: 32px;
+  line-height: 38px;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  /* Original: Icon ueber der Ueberschrift (elementor-mobile-position-block-start). */
+  main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] {
+    margin-top: 100px;
+    padding: 41px var(--om-pad) 21px;
+  }
+
+  main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+.om-formsection--termin {
   width: 100%;
-  max-width: 540px;
+  background: var(--om-light);
+  padding: 0 0 40px;
+}
+
+/* Weisse Karte 500 px (mobil volle Breite minus 10 px Rand), 1 px #bfbfbf,
+   Padding 12/20/20 -> Select 458x41 (Original). */
+.om-formsection--termin .fcard {
+  width: 500px;
+  max-width: calc(100% - 20px);
+  margin: 0 auto;
+  padding: 12px 20px 20px;
   background: #fff;
-  border: 1px solid #e5e5e5;
-  padding: 2.5rem 2rem;
-  text-align: center;
-}
-
-.fbv-note {
-  margin: 0 0 1.25rem;
-  font-size: 1rem;
-  color: var(--om-dark);
-}
-
-.fbv-btn {
-  cursor: pointer;
-}
-
-.fbv-hint {
-  margin: 1rem 0 0;
-  font-size: 0.9rem;
-  color: #666;
-}
-
-.fbv a {
-  color: var(--om-red);
-  text-decoration: underline;
-}
-
-.fbv-legal {
-  margin: 0.75rem 0 0;
-  font-size: 0.9rem;
-  color: #666;
-  text-align: center;
-}
-
-/* ---------- /terminbuchen/: Auswahl "Anzahl Filialen" + Bookings-Platzhalter ---------- */
-[hidden] {
-  display: none !important;
-}
-
-.fcard {
-  padding: 1.5rem 1rem 1.75rem;
+  border: 1px solid var(--om-line);
+  border-radius: 0;
 }
 
 .ff-choice label {
   display: block;
-  font-weight: 600;
-  margin-bottom: 0.5rem;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  margin: 0 0 20px;
 }
 
 .ff-choice select {
+  display: block;
   width: 100%;
-  max-width: 100%;
-  padding: 0.7rem 0.75rem;
+  height: 41px;
+  padding: 0 12px;
   font: inherit;
-  color: inherit;
+  font-size: 16px;
+  color: var(--om-dark);
   background: #fff;
-  border: 1px solid #8a8a8a;
+  border: 1px solid #666;
   border-radius: 3px;
 }
 
@@ -156,10 +270,30 @@ body {
   outline-offset: 2px;
 }
 
+/* ---------- /terminbuchen/: rotes Band um die Formflaeche ---------- */
+
+/* Original: #ctinhalt = roter Vollbreiten-Container, 80 px oben/unten, 10 px Seiten;
+   darin die hellgraue Flaeche mit dem Inhalt. Ohne Auswahl ist der Container leer
+   (height:0) und damit unsichtbar. */
+#ctinhalt {
+  margin-top: 40px;
+  background: var(--om-accent);
+  padding: 80px var(--om-pad);
+}
+
+#ctinhalt[data-choice='none'] {
+  display: none;
+}
+
+#ctinhalt > .fbook,
+#ctinhalt > .ftermin-form {
+  background: var(--om-light);
+}
+
 .fbook {
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 1.5rem 1rem 3rem;
+  max-width: none;
+  margin: 0;
+  padding: 40px var(--om-pad);
 }
 
 .fbook-blocker {
@@ -190,4 +324,141 @@ body {
   width: 100%;
   min-height: 600px;
   border: 0;
+}
+
+/* Warteliste (< 20): hellgraue Flaeche, Inhalt in 728-px-Spalte (Original),
+   H2 32 px, Absatz, roter Trenner (438x4), dann das Formular. */
+.ftermin-form {
+  padding: 60px 0 0;
+}
+
+.ftermin-form > .blocks,
+.ftermin-form > .fp {
+  max-width: 748px;
+  margin: 0 auto;
+  padding: 0 var(--om-pad);
+}
+
+.ftermin-form > .blocks > div {
+  max-width: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.ftermin-form > .blocks h2 {
+  font-size: 32px;
+  line-height: 38px;
+  max-width: none;
+}
+
+.ftermin-form > .blocks p {
+  margin: 0;
+}
+
+.ftermin-form > .blocks::after {
+  content: '';
+  display: block;
+  width: 438px;
+  max-width: 100%;
+  height: 4px;
+  margin: 48px auto 0;
+  background: var(--om-accent);
+}
+
+.ftermin-form > .fp {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+/* ---------- Brevo-Embed: Platzhalter + iframe ---------- */
+
+.fbv {
+  width: 100%;
+  margin: 0;
+}
+
+.fbv-frame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 900px;
+  margin: 0;
+  border: 0;
+}
+
+/* Platzhalter: kein Karten-Look (Original hat keine Karte), Text/Button direkt auf
+   #f6f6f6, linksbuendig; gleiche Hoehe wie der iframe -> kein Layout-Sprung. */
+.fbv-placeholder {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-height: 900px;
+  padding: 32px 0;
+  background: transparent;
+  border-radius: 0;
+}
+
+.fbv-card {
+  width: 100%;
+  max-width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.fbv-note {
+  margin: 0 0 1.5rem;
+  font-size: 20px;
+  line-height: 1.55;
+  color: var(--om-dark);
+  max-width: 62ch;
+}
+
+.fbv-btn {
+  cursor: pointer;
+}
+
+.fbv-hint {
+  margin: 1.25rem 0 0;
+  font-size: 16px;
+  color: #666;
+  max-width: 62ch;
+}
+
+.fbv a {
+  color: var(--om-red);
+  text-decoration: underline;
+}
+
+.fbv-legal {
+  margin: 1.5rem 0 0;
+  font-size: 16px;
+  color: #666;
+}
+
+/* Mobil: Brevo bricht das Formular bei 298 px auf 989 px Hoehe um -> iframe/Platzhalter
+   1010 px, sonst wird der Senden-Button abgeschnitten bzw. innerer Scrollbalken. */
+@media (max-width: 767px) {
+  /* Original: rotes Band mobil ohne seitliche roten Kanten (nur oben/unten 80 px). */
+  #ctinhalt {
+    padding: 80px 0;
+  }
+
+  .om-formsection--kontakt {
+    padding: 0 10px 40px;
+  }
+
+  .fbv-frame {
+    height: 1010px;
+  }
+
+  .fbv-placeholder {
+    min-height: 1010px;
+  }
+}
+
+/* ---------- /terminbuchen/: Auswahl "Anzahl Filialen" + Bookings-Platzhalter ---------- */
+[hidden] {
+  display: none !important;
 }

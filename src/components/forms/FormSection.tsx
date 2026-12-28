@@ -11,11 +11,13 @@ import { TerminChoice } from '@/components/forms/TerminChoice'
  * ist stillgelegt; /api/formulare + Brevo-Contacts-Sync bleiben als Fallback bestehen.
  *
  * Der POC hat (noch) keinen form-Block; die beiden Seiten werden als Bloecke gerendert
- * und bekommen das Formular hier angehaengt - an derselben Stelle und in derselben
- * Breite (section.om-container > div.fp) wie zuvor.
+ * und bekommen das Formular hier angehaengt.
  *
- * /terminbuchen/: Auswahl "Anzahl Filialen" (TerminChoice) bleibt: "mehr" -> Bookings,
- * "weniger" -> Warteliste, seit der Umstellung dasselbe Brevo-Formular.
+ * Optik 1:1 zum Original (formular.css, Abschnitt "Formular-Sektionen"):
+ *  - /kontakt/: volle Breite #f6f6f6, Formularspalte 820 px linksbuendig (Original x=20).
+ *  - /terminbuchen/: graues Band (Icon + "Termin buchen" aus dem iconBoxGrid-Block +
+ *    weisse Select-Karte) und darunter das rote Band mit hellgrauer Formflaeche.
+ *    Auswahl "Anzahl Filialen" (TerminChoice): "mehr" -> Bookings, "weniger" -> Warteliste.
  */
 export function FormSection({
   variant,
@@ -28,16 +30,14 @@ export function FormSection({
   if (variant === 'terminbuchen') {
     return (
       <section
-        className="om-container"
+        className="om-formsection om-formsection--termin"
         id="formular"
         data-block="brevoForm"
         data-form-variant="terminbuchen"
         aria-label="Termin buchen"
       >
         <TerminChoice intro={wenigerIntro}>
-          <div className="fp">
-            <BrevoKontaktForm />
-          </div>
+          <BrevoKontaktForm />
         </TerminChoice>
       </section>
     )
@@ -45,7 +45,7 @@ export function FormSection({
 
   return (
     <section
-      className="om-container"
+      className="om-formsection om-formsection--kontakt"
       id="formular"
       data-block="brevoForm"
       data-form-variant="kontakt"
