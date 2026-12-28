@@ -13,6 +13,12 @@
   box-shadow: var(--om-shadow-header);
 }
 
+/* Separate feste rote Leiste (nur <=1024 px sichtbar, sobald der Header weggescrollt ist):
+   Original .ctheadbgcolor 390x100, #E50812, z 99. */
+.mobileBar {
+  display: none;
+}
+
 .inner {
   width: 100%;
   max-width: var(--om-container);
@@ -333,6 +339,27 @@
 }
 
 @media (max-width: 1024px) {
+  /* Mobil: Header transparent/statisch ueber dem Hero (scrollt weg), kein Schatten. */
+  .header {
+    position: static;
+  }
+
+  .stuck {
+    box-shadow: none;
+  }
+
+  .mobileBar {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    background: var(--om-accent);
+    min-height: var(--header-h);
+    align-items: center;
+  }
+
   .nav {
     display: none;
   }

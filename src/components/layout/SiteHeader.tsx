@@ -27,13 +27,22 @@ const norm = (p: string) => (p.endsWith('/') ? p : `${p}/`)
 export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLabel, ctaUrl }: Props) {
   const pathname = usePathname()
   const [stuck, setStuck] = useState(false)
+  const [mobileStuck, setMobileStuck] = useState(false)
   const [openIdx, setOpenIdx] = useState<number | null>(null)
   const [drawerOpen, setDrawerOpen] = useState(false)
   const [drawerSub, setDrawerSub] = useState<number | null>(null)
   const navRef = useRef<HTMLDivElement>(null)
+  const headerRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
-    const onScroll = () => setStuck(window.scrollY > 1)
+    const onScroll = () => {
+      const y = window.scrollY
+      setStuck(y > 1)
+      // Mobil (<=1024): der Header scrollt weg; sobald er oben raus ist, erscheint
+      // eine separate feste rote Leiste (Original .ctheadbgcolor, 100 px, z 99).
+      const h = headerRef.current?.offsetHeight ?? 100
+      setMobileStuck(y > h - 1)
+    }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -66,7 +75,13 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
   const currentPath = norm(pathname || '/')
 
   return (
-    <header className={`${s.header} ${stuck ? s.stuck : ''}`} data-site-header data-stuck={stuck ? 'true' : 'false'}>
+    <>
+    <header
+      ref={headerRef}
+      className={`${s.header} ${stuck ? s.stuck : ''}`}
+      data-site-header
+      data-stuck={stuck ? 'true' : 'false'}
+    >
       <div className={s.inner}>
         <Link href="/" className={s.logo} aria-label="OMlocal! Startseite" onClick={close}>
           {logoSrc ? (
@@ -222,5 +237,39 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
         </>
       ) : null}
     </header>
+    {mobileStuck ? (
+      <div className={s.mobileBar} data-mobile-bar>
+        <div className={s.inner}>
+          <Link href="/" className={s.logo} aria-label="OMlocal! Startseite" onClick={close}>
+            {logoSrc ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={logoSrc}
+                alt={logoAlt}
+                width={logoWidth}
+                height={logoHeight ?? 45}
+                className={s.logoImg}
+                style={{ ['--logo-w' as string]: `${logoWidth}px` }}
+              />
+            ) : (
+              <span className={s.logoText}>
+                OM<em>local!</em>
+              </span>
+            )}
+          </Link>
+          <button
+            type="button"
+            className={s.burger}
+            aria-expanded={drawerOpen}
+            aria-controls="mobile-nav"
+            onClick={() => setDrawerOpen((v) => !v)}
+          >
+            <span className={s.burgerIcon} aria-hidden="true" />
+            {drawerOpen ? 'Schließen' : 'Menü'}
+          </button>
+        </div>
+      </div>
+    ) : null}
+    </>
   )
 }

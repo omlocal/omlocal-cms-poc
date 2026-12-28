@@ -10,12 +10,13 @@ import { Hero } from './Hero'
 import { IconBoxGrid } from './IconBoxGrid'
 import { IconList } from './IconList'
 import { ImageBlock } from './ImageBlock'
+import { InfoBox } from './InfoBox'
 import { LogoStrip } from './LogoStrip'
 import { planHeadings } from './planHeadings'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { Testimonials } from './Testimonials'
-import type { LogoStripBlockT, PageBlock, Unit } from './types'
+import type { HeadingBlockT, LogoStripBlockT, PageBlock, Unit } from './types'
 
 /** Unbekannter/neuer Blocktyp: nichts rendern, aber nie den Build brechen. */
 function assertNever(_x: unknown): null {
@@ -97,6 +98,8 @@ function RenderUnit({
       return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
     case 'priceTables':
       return <PriceTables blocks={unit.blocks} />
+    case 'infoBox':
+      return <InfoBox box={unit.box} />
     case 'block':
       return (
         <Block
@@ -118,10 +121,13 @@ function RenderUnit({
 export function Blocks({
   blocks,
   allowH1Promotion = true,
+  cardsCarousel = false,
 }: {
   blocks: PageBlock[] | null | undefined
   /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
   allowH1Promotion?: boolean
+  /** true auf der Startseite: Karten-Lauf als Branchen-Karussell (P1-4). */
+  cardsCarousel?: boolean
 }) {
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
@@ -129,21 +135,78 @@ export function Blocks({
   const plan = planHeadings(units, { allowH1Promotion })
 
   let lastHeadingId: string | undefined
+  let anchorPending = false
   const rendered: ReactNode[] = []
 
-  units.forEach((unit) => {
+  for (let i = 0; i < units.length; i++) {
+    const unit = units[i]
+    const next = units[i + 1]
+
+    // Info-Box mit Pfeil-Anker (#weiterlesen): der Anker sitzt im Original auf der
+    // Folge-Sektion. Wir setzen ihn auf die naechste gerenderte Einheit.
+    if (anchorPending && unit.kind !== 'infoBox') {
+      anchorPending = false
+      const inner: ReactNode[] = []
+      if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
+        lastHeadingId = `h-${unit.block.id}`
+        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+      } else if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
+        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+        lastHeadingId = undefined
+      } else {
+        inner.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+      }
+      rendered.push(
+        <div key={`anchor-${unit.key}`} id="weiterlesen" className="scroll-anchor">
+          {inner}
+        </div>,
+      )
+      continue
+    }
+
+    // Karussell (Startseite): die Ueberschrift direkt vor dem Karten-Lauf wandert mit
+    // ins graue Band (Original: "Alle Branchen" links, Pfeile rechts auf einer Zeile).
+    if (
+      cardsCarousel &&
+      unit.kind === 'block' &&
+      unit.block.blockType === 'heading' &&
+      unit.block.text?.trim() &&
+      next?.kind === 'cards'
+    ) {
+      const hid = `h-${unit.block.id}`
+      rendered.push(
+        <CardGrid
+          key={next.key}
+          cards={next.cards}
+          carousel
+          headingBlock={unit.block as HeadingBlockT}
+          headingId={hid}
+        />,
+      )
+      i++
+      continue
+    }
+    if (cardsCarousel && unit.kind === 'cards') {
+      rendered.push(
+        <CardGrid key={unit.key} cards={unit.cards} carousel labelledBy={lastHeadingId} />,
+      )
+      lastHeadingId = undefined
+      continue
+    }
+
     if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
       lastHeadingId = `h-${unit.block.id}`
       rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
-      return
+      continue
     }
     if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
       rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
       lastHeadingId = undefined
-      return
+      continue
     }
+    if (unit.kind === 'infoBox' && unit.box.arrow?.url) anchorPending = true
     rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
-  })
+  }
 
   return <div className="blocks">{rendered}</div>
 }

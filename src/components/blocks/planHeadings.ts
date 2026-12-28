@@ -66,6 +66,12 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
   const cap = (level: number) => Math.min(level, Math.max(2, cur + 1)) as 2 | 3 | 4
 
   for (const u of units) {
+    // Info-Box (P1-5): Titel ist eine h2-Ueberschrift (Label ist kein Heading).
+    if (u.kind === 'infoBox') {
+      cur = 2
+      unitLevel[u.key] = 2
+      continue
+    }
     if (u.kind !== 'block') continue
     const b = u.block
     const type = b.blockType as string

@@ -24,24 +24,30 @@ export function Accordion({ block, titleLevel }: { block: AccordionBlockT; title
       ) : null}
       {intro ? <p className={s.intro}>{intro}</p> : null}
       <div className={s.list}>
-        {items.map((it, i) => {
-          const content = it.content?.trim()
-          if (!content) {
+        {(() => {
+          // Original: der erste Eintrag ist initial aufgeklappt (P2-4).
+          let openedFirst = false
+          return items.map((it, i) => {
+            const content = it.content?.trim()
+            if (!content) {
+              return (
+                <div key={it.id ?? i} className={s.row}>
+                  {it.title}
+                </div>
+              )
+            }
+            const isOpen = !openedFirst
+            if (isOpen) openedFirst = true
             return (
-              <div key={it.id ?? i} className={s.row}>
-                {it.title}
-              </div>
+              <details key={it.id ?? i} className={s.item} open={isOpen || undefined}>
+                <summary className={s.summary}>
+                  <span>{it.title}</span>
+                </summary>
+                <div className={s.content}>{content}</div>
+              </details>
             )
-          }
-          return (
-            <details key={it.id ?? i} className={s.item}>
-              <summary className={s.summary}>
-                <span>{it.title}</span>
-              </summary>
-              <div className={s.content}>{content}</div>
-            </details>
-          )
-        })}
+          })
+        })()}
       </div>
     </div>
   )

@@ -26,6 +26,20 @@ export type Unit =
   | { kind: 'cards'; cards: { image: ImageBlockT; button: ButtonBlockT }[]; key: string }
   | { kind: 'testimonials'; blocks: TestimonialBlockT[]; key: string }
   | { kind: 'priceTables'; blocks: PriceTableBlockT[]; key: string }
+  | { kind: 'infoBox'; box: InfoBoxT; key: string }
+
+/** Info-Box (P1-5): Label + Titel + Absatz (+ Hinweis + Pfeil-Anker) bzw. Solo-Icon-Box + Absatz. */
+export type InfoBoxIcon = { iconSvg?: string | null; icon?: string | null }
+export type InfoBoxT = {
+  id?: string
+  variant: 'card' | 'band'
+  label?: string | null
+  title: string
+  body?: RichTextBlockT
+  hint?: string | null
+  arrow?: (InfoBoxIcon & { url: string; text?: string | null }) | null
+  icon?: InfoBoxIcon | null
+}
 
 /** Heading-Plan je Einheit: einmal pro Seite berechnet (H1-Guard, kein Level-Sprung). */
 export type HeadingPlan = {

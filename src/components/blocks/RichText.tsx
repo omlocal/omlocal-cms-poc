@@ -141,14 +141,14 @@ function renderNode(node: LexicalNode, key: string): ReactNode {
   }
 }
 
-export function RichTextBlock({ block }: { block: RichTextBlockT }) {
+export function RichTextBlock({ block, bare = false }: { block: RichTextBlockT; bare?: boolean }) {
   const root = (block.content as { root?: LexicalNode } | undefined)?.root
   const children = root?.children
   if (!children?.length) return null
   // Reiner Anker-Block (nur anchor-Knoten): kein sichtbarer Inhalt, kein Abstand.
   const anchorOnly = children.every((n) => n?.type === 'anchor')
   return (
-    <div className={anchorOnly ? s.anchorOnly : s.rt} data-block="richText">
+    <div className={bare ? s.bare : anchorOnly ? s.anchorOnly : s.rt} data-block="richText">
       {renderChildren(children, 'rt')}
     </div>
   )
