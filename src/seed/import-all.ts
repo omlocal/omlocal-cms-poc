@@ -66,6 +66,7 @@ type RawPage = {
 type HeroOverride = {
   url?: string
   h1: string
+  subheading?: string
   heroImage?: string | null
   heroImageAlt?: string | null
   h1Source?: string
@@ -136,6 +137,7 @@ function applyHeroOverride(
     ctas: [{ ...HERO_CTA }],
     variant: 'page',
   }
+  if (ov.subheading) hero.subheading = ov.subheading
   if (ov.heroImage) {
     hero.imageExternalUrl = ov.heroImage
     if (ov.heroImageAlt) hero.imageAlt = ov.heroImageAlt

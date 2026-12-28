@@ -34,6 +34,7 @@ export function Testimonials({
                 </div>
               ) : null}
               <blockquote className={s.quote}>
+                {b.heading?.trim() ? <p className={s.heading}>{b.heading.trim()}</p> : null}
                 <p>{b.quote.trim()}</p>
               </blockquote>
               <figcaption className={s.caption}>

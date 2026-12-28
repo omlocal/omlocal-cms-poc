@@ -54,6 +54,16 @@
   white-space: pre-line;
 }
 
+/* Original: .premium-testimonial-heading { font-size:24px; font-weight:700; margin:25px 0 15px } */
+.heading,
+.quote p.heading {
+  margin: 0 0 15px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--om-ink);
+}
+
 .quote p {
   margin: 0;
 }

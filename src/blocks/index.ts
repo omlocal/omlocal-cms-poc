@@ -218,6 +218,7 @@ export const TestimonialBlock: Block = {
   slug: 'testimonial',
   labels: { singular: 'Testimonial', plural: 'Testimonials' },
   fields: [
+    { name: 'heading', type: 'text', label: 'Überschrift über dem Zitat (z. B. "Wichtiger Partner")' },
     { name: 'quote', type: 'textarea', required: true },
     { name: 'name', type: 'text', required: true },
     { name: 'role', type: 'text' },
