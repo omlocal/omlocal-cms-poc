@@ -47,6 +47,7 @@ Weitere Skripte:
 | Befehl | Wirkung |
 |---|---|
 | `npm run seed` | idempotent: ersetzt Seiten/Redirects per Slug, legt Admin nur an, wenn keiner existiert |
+| `npm run seed:all` | importiert **alle 44** zu übernehmenden Seiten aus `data/ist-aufnahme.json` + `data/wp-pages-raw.json` (Elementor-HTML → Blocks, SEO aus `meta`), Upsert per Slug, schreibt `import-all-report.json` |
 | `npx tsx src/seed/mcp-key.ts` | legt MCP-API-Key an, schreibt Klartext nach `.mcp-key.local` (nicht committen) |
 | `npm run generate:types` | `src/payload-types.ts` neu erzeugen |
 | `npm run generate:importmap` | Admin-ImportMap neu erzeugen (nach Änderungen an Admin-Komponenten) |
@@ -142,6 +143,9 @@ H1 → hero; H2 → Sektions-Wrapper; H3/H4 → heading; `**Lead**`+Absatz → I
 Zitat+Bild+H3+H4 → testimonial; `![..](..)` → image (externalUrl); `[Label](/pfad)` → button;
 übrige Absätze/Listen → richText; H2 mit ≥2 H3-Unterabschnitten → accordion;
 H2 mit ≥2 `**Lead**`-Items → iconBoxGrid.
+
+Die 10 Blöcke decken die 44 übernommenen Seiten mit 1.138 Blöcken ab; Lücken (iconList, embed, form, listingGrid,
+Referenz-Logos, Preis-Logik) sind in `../omlocal-operativ/website/payload-import.md` aufgeführt.
 
 Zusätzlich:
 - 1 Media-Doc: Hero-Bild `2024_OMlocal_Website_Hero_v3-1024x619.png` per öffentlichem GET von

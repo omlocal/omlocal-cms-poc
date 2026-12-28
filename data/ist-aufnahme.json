@@ -1,0 +1,2969 @@
+{
+ "pages": [
+  {
+   "id": 6,
+   "slug": "startseite",
+   "link": "https://omlocal.de/",
+   "parent": 0,
+   "menu_order": 47,
+   "modified": "2024-12-13T13:01:42",
+   "title": "OMlocal! &#8211; Zentrales Standort­management mit OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 4,
+    "text-editor.default": 1,
+    "button.default": 1,
+    "image.default": 7,
+    "icon-box.default": 7,
+    "call-to-action.default": 21,
+    "premium-addon-dual-header.default": 2,
+    "loop-carousel.post": 1,
+    "premium-addon-testimonials.default": 1
+   },
+   "headings": [
+    "OMlocal! – Die All-in-One-Lösung für erfolgreiches Multi-Location-Marketing",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Die All-in-One-Lösung für Multi-Location-Marketing:",
+    "Local Listing Management",
+    "Sichtbarkeit optimieren: Effizientes Local SEO",
+    "Store Finder",
+    "Dein Geschäft im Fokus: Intuitiver Store Finder",
+    "Local Pages",
+    "Lokale Präsenz stärken: Individuelle Webseiten für jeden Standort",
+    "Local Ads",
+    "Treffsicher werben: Effektive lokale Anzeigen",
+    "Reputation Management",
+    "Markenimage schützen: Proaktives Reputation Management",
+    "Monitoring & Reporting",
+    "Immer informiert: Präzises Monitoring & Reporting",
+    "Announcements",
+    "Werde gehört: Effektive Ankündigungen an Deine Kunden",
+    "Alle Branchen",
+    "Apotheken",
+    "Automobilhandel",
+    "Autowerkstätten",
+    "Banken und Versicherungen",
+    "Bildungseinrichtungen",
+    "Fashion- und Bekleidungshandel",
+    "Fitnessstudios",
+    "Gastronomie",
+    "Gesundheitsservices",
+    "Lebensmitteleinzelhandel",
+    "Post- und Lieferdienste",
+    "Spa- und Beauty",
+    "Steuerberatungs­unternehmen",
+    "Zahnarztpraxen",
+    "Erstklassige Referenzen",
+    "Patrick Grunwald",
+    "Teamlead SEO | C&A",
+    "Nico Schlottmann",
+    "Product Owner | bikes.de",
+    "Nicolas Sacotte",
+    "Inhaber | Contentking.de"
+   ],
+   "text_chars": 5005,
+   "imgs": 10,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "https://omlocal.de/branchen/apotheken/",
+    "https://omlocal.de/branchen/automobilhandel/",
+    "https://omlocal.de/branchen/autowerkstaetten/",
+    "https://omlocal.de/branchen/banken-versicherungen/",
+    "https://omlocal.de/branchen/bildungseinrichtungen/",
+    "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
+    "https://omlocal.de/branchen/fitnessstudios/",
+    "https://omlocal.de/branchen/gastronomie/",
+    "https://omlocal.de/branchen/gesundheitsservices/",
+    "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
+    "https://omlocal.de/branchen/post-und-lieferdienste/",
+    "https://omlocal.de/branchen/spa-und-beauty-services/",
+    "https://omlocal.de/branchen/steuerberater/",
+    "https://omlocal.de/branchen/zahnaerzte/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 245405
+  },
+  {
+   "id": 458,
+   "slug": "branchen",
+   "link": "https://omlocal.de/branchen/",
+   "parent": 0,
+   "menu_order": 7,
+   "modified": "2024-12-13T13:01:59",
+   "title": "Branchen - OMlocal!",
+   "template": "",
+   "widgets": {
+    "loop-grid.post": 1,
+    "image.default": 16,
+    "heading.default": 16
+   },
+   "headings": [],
+   "text_chars": 293,
+   "imgs": 16,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "https://omlocal.de/branchen/apotheken/",
+    "https://omlocal.de/branchen/automobilhandel/",
+    "https://omlocal.de/branchen/autowerkstaetten/",
+    "https://omlocal.de/branchen/banken-versicherungen/",
+    "https://omlocal.de/branchen/bildungseinrichtungen/",
+    "https://omlocal.de/branchen/fachhandel/",
+    "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
+    "https://omlocal.de/branchen/fitnessstudios/",
+    "https://omlocal.de/branchen/gastronomie/",
+    "https://omlocal.de/branchen/gesundheitsservices/",
+    "https://omlocal.de/branchen/hotels/",
+    "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
+    "https://omlocal.de/branchen/post-und-lieferdienste/",
+    "https://omlocal.de/branchen/spa-und-beauty-services/",
+    "https://omlocal.de/branchen/steuerberater/",
+    "https://omlocal.de/branchen/zahnaerzte/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir bieten individuelle Branchen-Lösungen für maximale Online-Sichtbarkeit und neue Kunden. Entdecke jetzt unsere Leistungen für Deine Branche!",
+    "og:title": "Branchen - OMlocal!",
+    "og:description": "Wir bieten individuelle Branchen-Lösungen für maximale Online-Sichtbarkeit und neue Kunden. Entdecke jetzt unsere Leistungen für Deine Branche!",
+    "og:image": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 214692
+  },
+  {
+   "id": 461,
+   "slug": "apotheken",
+   "link": "https://omlocal.de/branchen/apotheken/",
+   "parent": 458,
+   "menu_order": 8,
+   "modified": "2024-12-13T13:02:08",
+   "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Apotheken mit mehreren Standorten entscheidend ist",
+    "Wie OMlocal! Apothekenketten beim lokalen Marketing unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Apotheken",
+    "Hervorragende Sichtbarkeit in lokalen Suchanfragen",
+    "Effiziente Steuerung des Filialnetzwerks",
+    "Gestärkte Kundenbindung",
+    "Nutze die Chance Buche Deine Demo"
+   ],
+   "text_chars": 4139,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Gemeinsam steigern wir die Online-Sichtbarkeit Deiner Apotheke und gewinnen neue Kunden. Vertraue auf OMlocal! und unsere Erfahrungen im lokalen Marketing!",
+    "og:title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+    "og:description": "Gemeinsam steigern wir die Online-Sichtbarkeit Deiner Apotheke und gewinnen neue Kunden. Vertraue auf OMlocal! und unsere Erfahrungen im lokalen Marketing!",
+    "og:image": "https://omlocal.de/wp-content/uploads/apotheken.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 235931
+  },
+  {
+   "id": 466,
+   "slug": "automobilhandel",
+   "link": "https://omlocal.de/branchen/automobilhandel/",
+   "parent": 458,
+   "menu_order": 9,
+   "modified": "2024-12-13T13:02:18",
+   "title": "Dein Partner für lokales Marketing im Automobilhandel - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Autohäuser mit vielen Standorten unverzichtbar ist",
+    "Wie OMlocal! den Automobilhandel mit umfassendem Filialnetz unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Deine Vorteile mit OMlocal! im Automobilhandel",
+    "Maximale Sichtbarkeit in allen Regionen",
+    "Effiziente Verwaltung Deines Filialnetzes",
+    "Stärkere Kundenbindung und höhere Conversion-Raten",
+    "Entdecke die Möglichkeiten Buche Deine Demo"
+   ],
+   "text_chars": 4678,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Mit OMlocal! zu neuen Kunden, besseren Rankings und maximaler Sichtbarkeit in Deinem Automobilhandel. Gemeinsam machen wir Deinen Erfolg sichtbar!",
+    "og:title": "Dein Partner für lokales Marketing im Automobilhandel - OMlocal!",
+    "og:description": "Mit OMlocal! zu neuen Kunden, besseren Rankings und maximaler Sichtbarkeit in Deinem Automobilhandel. Gemeinsam machen wir Deinen Erfolg sichtbar!",
+    "og:image": "https://omlocal.de/wp-content/uploads/autohandel.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236863
+  },
+  {
+   "id": 470,
+   "slug": "autowerkstaetten",
+   "link": "https://omlocal.de/branchen/autowerkstaetten/",
+   "parent": 458,
+   "menu_order": 10,
+   "modified": "2024-12-13T13:02:29",
+   "title": "Lokale Reichweite für Autowerkstätten maximieren - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Autowerkstätten mit mehreren Standorten entscheidend ist",
+    "Wie OMlocal! Autowerkstätten mit umfassendem Filialnetz unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Autowerkstätten",
+    "Maximale lokale Sichtbarkeit",
+    "Effiziente Verwaltung Deines Werkstattnetzwerks",
+    "Gestärkte Kundenbindung",
+    "Nutze die Chance Buche Deine Demo"
+   ],
+   "text_chars": 4331,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir unterstützen Deine Autowerkstatt mit gezieltem Online-Marketing für eine gesteigerte Sichtbarkeit und besseren Bewertungen. Setze auf unsere Expertise!",
+    "og:title": "Lokale Reichweite für Autowerkstätten maximieren - OMlocal!",
+    "og:description": "Wir unterstützen Deine Autowerkstatt mit gezieltem Online-Marketing für eine gesteigerte Sichtbarkeit und besseren Bewertungen. Setze auf unsere Expertise!",
+    "og:image": "https://omlocal.de/wp-content/uploads/autowerkstatt.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236421
+  },
+  {
+   "id": 474,
+   "slug": "banken-versicherungen",
+   "link": "https://omlocal.de/branchen/banken-versicherungen/",
+   "parent": 458,
+   "menu_order": 11,
+   "modified": "2024-12-13T13:02:45",
+   "title": "Lokales Marketing für Banken und Versicherungen - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Banken und Versicherungen mit zahlreichen Filialen unverzichtbar ist",
+    "Wie OMlocal! Banken und Versicherungen mit vielen Standorten unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Banken und Versicherungen",
+    "Optimale lokale Präsenz",
+    "Zentrale Steuerung Deines Filialnetzes",
+    "Vertrauensbildung und Kundenbindung",
+    "Starte jetzt Buche Deine Demo"
+   ],
+   "text_chars": 4344,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir steigern die Online-Sichtbarkeit Deiner Bank oder Versicherung und machen Dich für potenzielle Kunden besser erreichbar. Jetzt mit OMlocal! durchstarten!",
+    "og:title": "Lokales Marketing für Banken und Versicherungen - OMlocal!",
+    "og:description": "Wir steigern die Online-Sichtbarkeit Deiner Bank oder Versicherung und machen Dich für potenzielle Kunden besser erreichbar. Jetzt mit OMlocal! durchstarten!",
+    "og:image": "https://omlocal.de/wp-content/uploads/bank-versicherung.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236380
+  },
+  {
+   "id": 478,
+   "slug": "bildungseinrichtungen",
+   "link": "https://omlocal.de/branchen/bildungseinrichtungen/",
+   "parent": 458,
+   "menu_order": 12,
+   "modified": "2024-12-13T13:12:11",
+   "title": "Lokales Marketing für Bildungseinrichtungen - OMlocal!",
+   "template": "",
+   "widgets": {
+    "heading.default": 19,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "image.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Warum gezieltes lokales Online-Marketing für Bildungseinrichtungen ein Muss ist",
+    "So hilft OMlocal! Bildungseinrichtungen, lokal erfolgreich zu sein",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Bildungseinrichtungen",
+    "Steigerung der regionalen Präsenz",
+    "Zentralisierte Marketingsteuerung",
+    "Starke Teilnehmerbindung und Vertrauen",
+    "Entfalte Dein Potenzial Vereinbare Deine Demo"
+   ],
+   "text_chars": 4181,
+   "imgs": 7,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir helfen Bildungseinrichtungen dabei, online sichtbarer zu werden und neue Teilnehmer zu erreichen. Setze auf Online-Marketing-Lösungen von OMlocal!",
+    "og:title": "Lokales Marketing für Bildungseinrichtungen - OMlocal!",
+    "og:description": "Wir helfen Bildungseinrichtungen dabei, online sichtbarer zu werden und neue Teilnehmer zu erreichen. Setze auf Online-Marketing-Lösungen von OMlocal!",
+    "og:image": "https://omlocal.de/wp-content/uploads/bildung.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 229729
+  },
+  {
+   "id": 1128,
+   "slug": "fachhandel",
+   "link": "https://omlocal.de/branchen/fachhandel/",
+   "parent": 458,
+   "menu_order": 13,
+   "modified": "2024-12-13T13:11:59",
+   "title": "Lokale Präsenz für den Fachhandel maximieren - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing im Fachhandel den Unterschied macht",
+    "Wie OMlocal! Deinen Fachhandel unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für den Fachhandel",
+    "Erhöhte lokale Sichtbarkeit für Deine Filialen",
+    "Effiziente Verwaltung Deines Filialnetzes",
+    "Gezielte Kundenansprache und stärkere Kundenbindung",
+    "Bringe Deinen Fachhandel nach vorn - Entdecke OMlocal!"
+   ],
+   "text_chars": 4435,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir stärken Deinen Fachhandel mit besserer Sichtbarkeit und gewinnen neue Kunden durch gezieltes Marketing. Dein Erfolg ist unser Ziel - OMlocal!",
+    "og:title": "Lokale Präsenz für den Fachhandel maximieren - OMlocal!",
+    "og:description": "Wir stärken Deinen Fachhandel mit besserer Sichtbarkeit und gewinnen neue Kunden durch gezieltes Marketing. Dein Erfolg ist unser Ziel - OMlocal!",
+    "og:image": "https://omlocal.de/wp-content/uploads/fachhandel.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236209
+  },
+  {
+   "id": 486,
+   "slug": "fashion-und-bekleidungshandel",
+   "link": "https://omlocal.de/branchen/fashion-und-bekleidungshandel/",
+   "parent": 458,
+   "menu_order": 14,
+   "modified": "2024-12-13T13:12:51",
+   "title": "Lokales Marketing für den Bekleidungshandel - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing im Fashion- und Bekleidungshandel den Unterschied macht",
+    "Wie OMlocal! Deinen Fashion- und Bekleidungshandel unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für den Fashion- und Bekleidungshandel",
+    "Starke lokale Präsenz",
+    "Zentralisierte Verwaltung Deiner Modegeschäfte",
+    "Optimale Kundenansprache",
+    "Deine Mode, Deine Kunden Jetzt OMlocal! erleben"
+   ],
+   "text_chars": 4183,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir bringen Deinen Fashion-Store nach vorne: mehr Sichtbarkeit, Kunden und Umsatz durch individuelles Online-Marketing von OMlocal!. Gemeinsam zum Erfolg!",
+    "og:title": "Lokales Marketing für den Bekleidungshandel - OMlocal!",
+    "og:description": "Wir bringen Deinen Fashion-Store nach vorne: mehr Sichtbarkeit, Kunden und Umsatz durch individuelles Online-Marketing von OMlocal!. Gemeinsam zum Erfolg!",
+    "og:image": "https://omlocal.de/wp-content/uploads/fashion.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236144
+  },
+  {
+   "id": 490,
+   "slug": "fitnessstudios",
+   "link": "https://omlocal.de/branchen/fitnessstudios/",
+   "parent": 458,
+   "menu_order": 15,
+   "modified": "2024-12-13T13:59:25",
+   "title": "Lokale Marketing-Strategien für Fitnessstudios - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Fitnessstudios unverzichtbar ist",
+    "Wie OMlocal! Deinen Fitnessstudios zum Erfolg verhilft",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Fitnessstudios",
+    "Starke lokale Präsenz",
+    "Zentralisierte Verwaltung Deiner Fitnessstudios",
+    "Gezielte Mitgliedergewinnung",
+    "Maximiere Dein Potenzial Entdecke OMlocal! für Dein Fitnessstudio"
+   ],
+   "text_chars": 4539,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir helfen Deinem Fitnessstudio, neue Mitglieder zu gewinnen und Deine Reichweite zu steigern. Setze auf gezielte Marketing-Strategien von OMlocal!",
+    "og:title": "Lokale Marketing-Strategien für Fitnessstudios - OMlocal!",
+    "og:description": "Wir helfen Deinem Fitnessstudio, neue Mitglieder zu gewinnen und Deine Reichweite zu steigern. Setze auf gezielte Marketing-Strategien von OMlocal!",
+    "og:image": "https://omlocal.de/wp-content/uploads/fitness.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236589
+  },
+  {
+   "id": 494,
+   "slug": "gastronomie",
+   "link": "https://omlocal.de/branchen/gastronomie/",
+   "parent": 458,
+   "menu_order": 16,
+   "modified": "2024-12-13T13:13:10",
+   "title": "Erfolgreiches lokales Marketing für Restaurants und Cafés - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Restaurants und Cafés entscheidend ist",
+    "Wie OMlocal! Deine Gastronomiebetriebe unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für die Gastronomie",
+    "Maximale Sichtbarkeit für Deine Lokale",
+    "Effiziente Verwaltung Deiner Gastronomiebetriebe",
+    "Direkte Gästekommunikation",
+    "Mehr Gäste für Deine Gastronomiebetriebe Entdecke OMlocal!"
+   ],
+   "text_chars": 4373,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! füllt Deine Tische: mehr Gäste für Dein Restaurant durch bessere Online-Sichtbarkeit und gezieltes Marketing. Dein Erfolg ist unser Ziel!",
+    "og:title": "Erfolgreiches lokales Marketing für Restaurants und Cafés - OMlocal!",
+    "og:description": "OMlocal! füllt Deine Tische: mehr Gäste für Dein Restaurant durch bessere Online-Sichtbarkeit und gezieltes Marketing. Dein Erfolg ist unser Ziel!",
+    "og:image": "https://omlocal.de/wp-content/uploads/gastro.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236189
+  },
+  {
+   "id": 498,
+   "slug": "gesundheitsservices",
+   "link": "https://omlocal.de/branchen/gesundheitsservices/",
+   "parent": 458,
+   "menu_order": 17,
+   "modified": "2024-12-13T13:13:18",
+   "title": "Lokale Präsenz für Gesundheitsservices maximieren - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Kliniken und medizinische Dienstleister entscheidend ist",
+    "Wie OMlocal! Deine Gesundheitsdienste stärkt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Gesundheitsservices",
+    "Vertrauen und Sichtbarkeit aufbauen",
+    "Effiziente Verwaltung Deines Netzwerks",
+    "Gezielte Ansprache von Patienten und Kunden",
+    "Biete Deinen Patienten das Beste - Entdecke OMlocal!"
+   ],
+   "text_chars": 4564,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir machen Deine Gesundheitsservices online sichtbar und bringen mehr Kunden oder Patienten direkt zu Dir. Starte mit OMlocal! an deiner Seite voll durch!",
+    "og:title": "Lokale Präsenz für Gesundheitsservices maximieren - OMlocal!",
+    "og:description": "Wir machen Deine Gesundheitsservices online sichtbar und bringen mehr Kunden oder Patienten direkt zu Dir. Starte mit OMlocal! an deiner Seite voll durch!",
+    "og:image": "https://omlocal.de/wp-content/uploads/gesundheit.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236491
+  },
+  {
+   "id": 3920,
+   "slug": "hotels",
+   "link": "https://omlocal.de/branchen/hotels/",
+   "parent": 458,
+   "menu_order": 18,
+   "modified": "2025-05-26T12:13:06",
+   "title": "Lokale Präsenz für Hotels maximieren - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Hotels entscheidend ist",
+    "Wie OMlocal! Deine Hotelgruppe online stärkt und die Auslastung steigert",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Gäste",
+    "Vorteile von OMlocal! für Hotels und Hotelketten",
+    "Vertrauen und Sichtbarkeit aufbauen",
+    "Effiziente Verwaltung Deines Netzwerks",
+    "Gezielte Ansprache von Gästen und Reisenden",
+    "Biete Deinen Gästen das Beste – Entdecke OMlocal!"
+   ],
+   "text_chars": 4474,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir machen Deine Hotels online sichtbar und bringen mehr Gäste direkt zu Dir. Starte mit OMlocal! an Deiner Seite durch und steigere Deine Buchungen!",
+    "og:title": "Lokale Präsenz für Hotels maximieren - OMlocal!",
+    "og:description": "Wir machen Deine Hotels online sichtbar und bringen mehr Gäste direkt zu Dir. Starte mit OMlocal! an Deiner Seite durch und steigere Deine Buchungen!",
+    "og:image": "https://omlocal.de/wp-content/uploads/hotels-gaeste.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236180
+  },
+  {
+   "id": 502,
+   "slug": "lebensmitteleinzelhandel",
+   "link": "https://omlocal.de/branchen/lebensmitteleinzelhandel/",
+   "parent": 458,
+   "menu_order": 19,
+   "modified": "2024-12-13T13:13:26",
+   "title": "Lokale Präsenz für den Lebensmitteleinzelhandel stärken - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Supermärkte und Lebensmittelketten unverzichtbar ist",
+    "Wie OMlocal! Deine Supermärkte unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für den Lebensmitteleinzelhandel",
+    "Starke lokale Präsenz für Deine Supermärkte",
+    "Zentralisierte Verwaltung Deiner Filialen",
+    "Gezielte Kundenansprache und Treueförderung",
+    "Mehr Umsatz für Deine Supermärkte - Entdecke OMlocal!"
+   ],
+   "text_chars": 4318,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! hilft Deinem Supermarkt oder Lebensmittelladen, online sichtbarer zu werden und neue Kunden zu gewinnen. Profitiere von unserer Expertise!",
+    "og:title": "Lokale Präsenz für den Lebensmitteleinzelhandel stärken - OMlocal!",
+    "og:description": "OMlocal! hilft Deinem Supermarkt oder Lebensmittelladen, online sichtbarer zu werden und neue Kunden zu gewinnen. Profitiere von unserer Expertise!",
+    "og:image": "https://omlocal.de/wp-content/uploads/lebensmittel-min.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236560
+  },
+  {
+   "id": 482,
+   "slug": "post-und-lieferdienste",
+   "link": "https://omlocal.de/branchen/post-und-lieferdienste/",
+   "parent": 458,
+   "menu_order": 20,
+   "modified": "2024-12-13T13:13:56",
+   "title": "Mehr Kunden für Post- und Lieferdienste gewinnen - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Post- und Lieferdienste entscheidend ist",
+    "Wie OMlocal! Deine Post- und Lieferdienste stärkt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Post- und Lieferdienste",
+    "Maximale lokale Sichtbarkeit",
+    "Zentralisierte Verwaltung Deines Netzwerks",
+    "Gezielte Kundenansprache und Serviceförderung",
+    "Maximiere Deine Reichweite Entdecke OMlocal! für Post- und Lieferdienste"
+   ],
+   "text_chars": 4512,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Wir steigern Deine Reichweite und Sichtbarkeit online, damit Dein Post- oder Lieferdienst neue Kunden gewinnt. Deine Ziele sind unser Fokus - OMlocal!",
+    "og:title": "Mehr Kunden für Post- und Lieferdienste gewinnen - OMlocal!",
+    "og:description": "Wir steigern Deine Reichweite und Sichtbarkeit online, damit Dein Post- oder Lieferdienst neue Kunden gewinnt. Deine Ziele sind unser Fokus - OMlocal!",
+    "og:image": "https://omlocal.de/wp-content/uploads/delivery.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236727
+  },
+  {
+   "id": 506,
+   "slug": "spa-und-beauty-services",
+   "link": "https://omlocal.de/branchen/spa-und-beauty-services/",
+   "parent": 458,
+   "menu_order": 21,
+   "modified": "2024-12-13T13:14:28",
+   "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Spa- und Beauty-Filialnetze entscheidend ist",
+    "Wie OMlocal! Deine Spa- und Beauty-Kette unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Spa- und Beauty-Ketten",
+    "Maximale lokale Sichtbarkeit",
+    "Zentralisierte Verwaltung Deines Filialnetzes oder Franchise-Systems",
+    "Gezielte Kundenansprache und Umsatzsteigerung",
+    "Verwöhne Deine Kunden und Dein Geschäft - Entdecke OMlocal! für Spa- und Beauty-Ketten"
+   ],
+   "text_chars": 4482,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! füllt Dein Spa- oder Beauty-Studio mit neuen Kunden. Gewinne mit gezieltem Online-Marketing mehr Sichtbarkeit und stärke Dein Ansehen online!",
+    "og:title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+    "og:description": "OMlocal! füllt Dein Spa- oder Beauty-Studio mit neuen Kunden. Gewinne mit gezieltem Online-Marketing mehr Sichtbarkeit und stärke Dein Ansehen online!",
+    "og:image": "https://omlocal.de/wp-content/uploads/spa.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236350
+  },
+  {
+   "id": 510,
+   "slug": "steuerberater",
+   "link": "https://omlocal.de/branchen/steuerberater/",
+   "parent": 458,
+   "menu_order": 22,
+   "modified": "2024-12-13T13:14:50",
+   "title": "Lokales Marketing für Deine Steuerberatung - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Steuerberatungsunternehmen mit vielen Standorten entscheidend ist",
+    "Wie OMlocal! Dein Steuerberatungsunternehmen unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Steuerberatungsunternehmen",
+    "Maximale lokale Sichtbarkeit",
+    "Zentralisierte Verwaltung Deines Standortnetzes",
+    "Gezielte Ansprache und Mandantengewinnung",
+    "Sichere das Wachstum Deines Unternehmens - Entdecke OMlocal! für Steuerberatungs­unternehmen"
+   ],
+   "text_chars": 4569,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! bringt Deine Steuerkanzlei online in den Fokus und unterstützt Dich dabei, die passenden Mandanten zu gewinnen. Setze auf unsere Expertise!",
+    "og:title": "Lokales Marketing für Deine Steuerberatung - OMlocal!",
+    "og:description": "OMlocal! bringt Deine Steuerkanzlei online in den Fokus und unterstützt Dich dabei, die passenden Mandanten zu gewinnen. Setze auf unsere Expertise!",
+    "og:image": "https://omlocal.de/wp-content/uploads/steuerberater.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236465
+  },
+  {
+   "id": 514,
+   "slug": "zahnaerzte",
+   "link": "https://omlocal.de/branchen/zahnaerzte/",
+   "parent": 458,
+   "menu_order": 23,
+   "modified": "2024-12-13T13:15:00",
+   "title": "Lokales Marketing für Zahnarztpraxen optimieren - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 20,
+    "image.default": 13,
+    "text-editor.default": 9,
+    "icon.default": 8,
+    "button.default": 7,
+    "icon-box.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum lokales Online-Marketing für Zahnarztpraxen mit mehreren Standorten entscheidend ist",
+    "Wie OMlocal! Deine Zahnarztpraxis unterstützt",
+    "Effizientes Local SEO",
+    "Intuitiver Store Finder",
+    "Individuelle Webseiten für jeden Standort",
+    "Effektive lokale Anzeigen",
+    "Proaktives Reputation Management",
+    "Präzises Monitoring & Reporting",
+    "Effektive Ankündigungen an Deine Kunden",
+    "Vorteile von OMlocal! für Zahnarztpraxen",
+    "Maximale lokale Sichtbarkeit",
+    "Zentralisierte Verwaltung Deines Praxisnetzes",
+    "Gezielte Ansprache und Patientengewinnung",
+    "Lass Dein Praxisnetzwerk wachsen - Entdecke OMlocal! für Zahnarztpraxen"
+   ],
+   "text_chars": 4545,
+   "imgs": 13,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren",
+    "Mehr erfahren"
+   ],
+   "links": [
+    "#weiterlesen",
+    "/features/local-listing-management/",
+    "/features/storefinder/",
+    "/features/local-pages/",
+    "/features/local-ads/",
+    "/features/reputation-management/",
+    "/features/monitoring-reporting/",
+    "/features/announcements/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! stärkt die Online-Sichtbarkeit Deiner Zahnarztpraxis und hilft Dir dabei, Deinen Patientenstamm zu erweitern. Vertraue auf unsere Expertise!",
+    "og:title": "Lokales Marketing für Zahnarztpraxen optimieren - OMlocal!",
+    "og:description": "OMlocal! stärkt die Online-Sichtbarkeit Deiner Zahnarztpraxis und hilft Dir dabei, Deinen Patientenstamm zu erweitern. Vertraue auf unsere Expertise!",
+    "og:image": "https://omlocal.de/wp-content/uploads/zahnarzt.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 236327
+  },
+  {
+   "id": 3,
+   "slug": "datenschutz",
+   "link": "https://omlocal.de/datenschutz/",
+   "parent": 0,
+   "menu_order": 48,
+   "modified": "2024-12-13T13:16:18",
+   "title": "Datenschutzerklärung - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "heading.default": 2,
+    "text-editor.default": 1
+   },
+   "headings": [
+    "Datenschutzerklärung"
+   ],
+   "text_chars": 60958,
+   "imgs": 0,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "https://omlocal.de",
+    "http://www.dataguard.de",
+    "https://www.bfdi.bund.de/DE/Service/Anschriften/Laender/Laender-node.html",
+    "https://www.serverprofis.de/datenschutz/",
+    "https://privacy.microsoft.com/de-de/privacystatement",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://account.microsoft.com/privacy/ad-settings/",
+    "https://privacy.microsoft.com/de-de/privacystatement",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://policies.google.com/privacy?%20%20gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://tools.google.com/dlpage/gaoptout?hl=de",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://policies.google.com/privacy",
+    "https://noscript.net",
+    "https://www.ghostery.com",
+    "https://policies.google.com/technologies/partner-sites",
+    "https://tools.google.com/dlpage/gaoptout?hl=de",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?%20%20gl=DE&amp;hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://origin.fontawesome.com/privacy",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://origin.fontawesome.com/privacy",
+    "https://www.google.com/intl/de/tagmanager/",
+    "https://www.google.com/intl/de/tagmanager/faq.html",
+    "https://policies.google.com/privacy?%20%20hl=de",
+    "https://noscript.net/",
+    "https://www.ghostery.com",
+    "https://tools.google.com/dlpage/gaoptout?hl=de",
+    "https://adssettings.google.de",
+    "https://policies.google.com/privacy?gl=DE&amp;hl=de",
+    "https://de.borlabs.io/datenschutz/",
+    "https://www.dataguard.de/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Unsere Datenschutzerklärung zeigt auf, wie wir Deine Daten schützen und verantwortungsbewusst mit ihnen umgehen. Lies mehr über unsere Richtlinien.",
+    "og:title": "Datenschutzerklärung - OMlocal!",
+    "og:description": "Unsere Datenschutzerklärung zeigt auf, wie wir Deine Daten schützen und verantwortungsbewusst mit ihnen umgehen. Lies mehr über unsere Richtlinien.",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 248323
+  },
+  {
+   "id": 15,
+   "slug": "features",
+   "link": "https://omlocal.de/features/",
+   "parent": 0,
+   "menu_order": 39,
+   "modified": "2024-12-13T13:16:47",
+   "title": "Features &#8211; OMlocal!",
+   "template": "",
+   "widgets": {
+    "loop-grid.post": 1,
+    "image.default": 7,
+    "heading.default": 7
+   },
+   "headings": [],
+   "text_chars": 118,
+   "imgs": 7,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "https://omlocal.de/features/announcements/",
+    "https://omlocal.de/features/local-ads/",
+    "https://omlocal.de/features/local-listing-management/",
+    "https://omlocal.de/features/local-pages/",
+    "https://omlocal.de/features/monitoring-reporting/",
+    "https://omlocal.de/features/reputation-management/",
+    "https://omlocal.de/features/storefinder/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 199040
+  },
+  {
+   "id": 31,
+   "slug": "announcements",
+   "link": "https://omlocal.de/features/announcements/",
+   "parent": 15,
+   "menu_order": 40,
+   "modified": "2025-03-25T10:13:02",
+   "title": "Effiziente Ankündigungen für Deine Standorte &#8211; OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 7,
+    "text-editor.default": 3,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was sind Announcements im lokalen Marketing?",
+    "Warum sind Ankündigungen im lokalen Marketing wichtig?",
+    "Kunden auf dem Laufenden halten",
+    "Lokale Relevanz schaffen",
+    "Kundenzufriedenheit steigern",
+    "Vorteile von Announcements mit OMlocal!",
+    "Wie OMlocal! Dein Announcement-Management optimiert",
+    "Zentralisiertes Dashboard",
+    "Automatisierte Planung",
+    "Individuelle Anpassung",
+    "Fazit: Informiere Deine Kunden effektiv mit OMlocal!"
+   ],
+   "text_chars": 3231,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 214962
+  },
+  {
+   "id": 25,
+   "slug": "local-ads",
+   "link": "https://omlocal.de/features/local-ads/",
+   "parent": 15,
+   "menu_order": 41,
+   "modified": "2025-03-25T10:13:16",
+   "title": "Erfolgreiche Local Ads für Deine Standorte &#8211; OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 7,
+    "text-editor.default": 3,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was sind Local Ads?",
+    "Die Bedeutung von Local Ads für Multi-Location-Unternehmen",
+    "Geografisch zielgerichtet werben",
+    "Lokale Angebote bewerben",
+    "Mehr Kundenkontakt generieren",
+    "Vorteile von Local Ads mit OMlocal!",
+    "Wie OMlocal! Deine Local Ads optimiert",
+    "Zentrale Verwaltung",
+    "Automatisierte Standortdaten",
+    "Erfolgsmessung in Echtzeit",
+    "Fazit: Steigere Deinen lokalen Erfolg mit OMlocal!"
+   ],
+   "text_chars": 3915,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 216271
+  },
+  {
+   "id": 19,
+   "slug": "local-listing-management",
+   "link": "https://omlocal.de/features/local-listing-management/",
+   "parent": 15,
+   "menu_order": 42,
+   "modified": "2025-03-25T10:16:44",
+   "title": "Zentrales Local Listing Management für maximale Sichtbarkeit &#8211; OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 8,
+    "text-editor.default": 5,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was ist Local Listing Management?",
+    "Die Herausforderungen inkonsistenter Online-Präsenz",
+    "Widersprüchliche Informationen",
+    "Schlechtere lokale SEO",
+    "Verpasste Kundeninteraktionen",
+    "Vorteile von Local Listing Management mit OMlocal!",
+    "Wie funktioniert Local Listing Management mit OMlocal!?",
+    "Zentrale Pflege",
+    "Automatisierte Updates",
+    "Plattformübergreifende Präsenz",
+    "Warum ist Local Listing Management so wichtig?",
+    "Nutze OMlocal! für Dein Local Listing Management"
+   ],
+   "text_chars": 3895,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 217667
+  },
+  {
+   "id": 23,
+   "slug": "local-pages",
+   "link": "https://omlocal.de/features/local-pages/",
+   "parent": 15,
+   "menu_order": 43,
+   "modified": "2025-03-25T10:17:13",
+   "title": "Deine Lösung für Local Pages mit Wirkung &#8211; OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 6,
+    "text-editor.default": 3,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was sind Local Pages?",
+    "Warum sind Local Pages wichtig für Dein Unternehmen?",
+    "Die Vorteile von Local Pages mit OMlocal!",
+    "Wie OMlocal! Deine Local Pages optimiert",
+    "Standortbasierte Informationen (Adresse, Öffnungszeiten, Telefonnummer)",
+    "Interaktive Karten für eine einfache Wegbeschreibung",
+    "Kundenbewertungen und Empfehlungen",
+    "Buchungs- oder Kontaktmöglichkeiten für die direkte Interaktion mit Kunden",
+    "Lokale Sonderangebote und Aktionen",
+    "Fazit: Verbessere die Sichtbarkeit Deiner Standorte mit OMlocal!"
+   ],
+   "text_chars": 3927,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 214804
+  },
+  {
+   "id": 29,
+   "slug": "monitoring-reporting",
+   "link": "https://omlocal.de/features/monitoring-reporting/",
+   "parent": 15,
+   "menu_order": 44,
+   "modified": "2025-03-25T10:17:31",
+   "title": "Monitoring &amp; Reporting für lokales Marketing - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 7,
+    "text-editor.default": 4,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was ist Monitoring & Reporting im lokalen Marketing?",
+    "Warum ist Monitoring & Reporting für lokales Marketing wichtig?",
+    "Regionale Unterschiede erkennen",
+    "Verbindung zwischen Marketing und Umsatz",
+    "Vorteile von Monitoring & Reporting mit OMlocal! im lokalen Marketing",
+    "Wie OMlocal! Dein lokales Marketing optimiert",
+    "Zentrale Steuerung",
+    "Datenvisualisierung",
+    "Automatisierte Berichterstattung",
+    "Warum ist Monitoring & Reporting im lokalen Marketing so wichtig?",
+    "Fazit: Setze auf datenbasierte Entscheidungen mit OMlocal!"
+   ],
+   "text_chars": 4890,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Behalte mit OMlocal! stets den Überblick über alle wichtigen Zahlen. Unser Monitoring liefert Dir Daten und optimierte Analysen für Deine Online-Strategie!",
+    "og:title": "Monitoring &amp; Reporting für lokales Marketing - OMlocal!",
+    "og:description": "Behalte mit OMlocal! stets den Überblick über alle wichtigen Zahlen. Unser Monitoring liefert Dir Daten und optimierte Analysen für Deine Online-Strategie!",
+    "og:image": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 220292
+  },
+  {
+   "id": 27,
+   "slug": "reputation-management",
+   "link": "https://omlocal.de/features/reputation-management/",
+   "parent": 15,
+   "menu_order": 45,
+   "modified": "2025-03-04T09:34:31",
+   "title": "Effizientes Reputation Management für mehr Kundenzufriedenheit - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 5,
+    "text-editor.default": 4,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was ist Reputation Management?",
+    "Warum ist Reputation Management wichtig für Dein Unternehmen?",
+    "Vorteile von Reputation Management mit OMlocal!",
+    "Wie OMlocal! Dein Reputation Management optimiert",
+    "Individuelle Standortanalyse",
+    "Einfacher Umgang mit negativen Bewertungen",
+    "Automatisierte Prozesse",
+    "Warum aktives Reputation Management so wichtig ist",
+    "Fazit: Baue eine starke Online-Reputation mit OMlocal! auf"
+   ],
+   "text_chars": 4012,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Mit OMlocal! stärkst Du Dein Online-Ansehen! Wir helfen Dir, Bewertungen zu verwalten und gezielt Vertrauen zu Deinen Kunden und Deiner Zielgruppe aufzubauen.",
+    "og:title": "Effizientes Reputation Management für mehr Kundenzufriedenheit - OMlocal!",
+    "og:description": "Mit OMlocal! stärkst Du Dein Online-Ansehen! Wir helfen Dir, Bewertungen zu verwalten und gezielt Vertrauen zu Deinen Kunden und Deiner Zielgruppe aufzubauen.",
+    "og:image": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Reputation-Management_v1.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 216227
+  },
+  {
+   "id": 21,
+   "slug": "storefinder",
+   "link": "https://omlocal.de/features/storefinder/",
+   "parent": 15,
+   "menu_order": 46,
+   "modified": "2025-03-25T10:16:57",
+   "title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+   "template": "",
+   "widgets": {
+    "template.default": 1,
+    "heading.default": 4,
+    "image.default": 8,
+    "icon-box.default": 8,
+    "text-editor.default": 5,
+    "button.default": 1,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Was ist der Store Finder?",
+    "Herausforderungen ohne einen Store Finder",
+    "Verpasste Chancen",
+    "Zeitaufwand für Kunden",
+    "Unzureichende Kundenbindung",
+    "Vorteile des Store Finders mit OMlocal!",
+    "Wie funktioniert der Store Finder mit OMlocal!?",
+    "Automatische Standortsuche",
+    "Interaktive Karten",
+    "Optimierte Benutzererfahrung",
+    "Warum ist der Store Finder so wichtig?",
+    "Erhöhe die Sichtbarkeit Deiner Standorte mit OMlocal!"
+   ],
+   "text_chars": 4608,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! macht Deinen Storefinder zum Erfolgs-Tool! Hilf Deinen Kunden, den nächsten Store zu finden, und erhöhe damit die Besucherzahlen Deiner Standorte.",
+    "og:title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+    "og:description": "OMlocal! macht Deinen Storefinder zum Erfolgs-Tool! Hilf Deinen Kunden, den nächsten Store zu finden, und erhöhe damit die Besucherzahlen Deiner Standorte.",
+    "og:image": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Storefinder_v1.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 223592
+  },
+  {
+   "id": 360,
+   "slug": "impressum",
+   "link": "https://omlocal.de/impressum/",
+   "parent": 0,
+   "menu_order": 24,
+   "modified": "2025-10-07T10:35:31",
+   "title": "Impressum - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "heading.default": 2,
+    "text-editor.default": 1
+   },
+   "headings": [
+    "Impressum",
+    "Haftungshinweis"
+   ],
+   "text_chars": 6593,
+   "imgs": 0,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "tel:+49 2036001610",
+    "mailto:info@omlocal.de",
+    "https://omlocal.de/",
+    "https://ec.europa.eu/consumers/odr"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Erfahre alle rechtlichen Informationen zu OMlocal! In unserem Impressum findest Du die wichtigen Unternehmensdetails auf einen Blick.",
+    "og:title": "Impressum - OMlocal!",
+    "og:description": "Erfahre alle rechtlichen Informationen zu OMlocal! In unserem Impressum findest Du die wichtigen Unternehmensdetails auf einen Blick.",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 186355
+  },
+  {
+   "id": 63,
+   "slug": "kontakt",
+   "link": "https://omlocal.de/kontakt/",
+   "parent": 0,
+   "menu_order": 25,
+   "modified": "2025-02-26T15:35:09",
+   "title": "Kontakt - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "heading.default": 4,
+    "text-editor.default": 2,
+    "form.default": 1,
+    "image.default": 1
+   },
+   "headings": [
+    "Kontakt",
+    "Hier geht es um Dich",
+    "Dein persönlicher Ansprechpartner"
+   ],
+   "text_chars": 682,
+   "imgs": 1,
+   "forms": 1,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "/datenschutz/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Du möchtest mehr über OMlocal! erfahren oder hast Fragen? Kontaktiere uns direkt hier! Wir sind für Dich da und unterstützen Dich bei Deinen Anliegen.",
+    "og:title": "Kontakt - OMlocal!",
+    "og:description": "Du möchtest mehr über OMlocal! erfahren oder hast Fragen? Kontaktiere uns direkt hier! Wir sind für Dich da und unterstützen Dich bei Deinen Anliegen.",
+    "og:image": "https://omlocal.de/wp-content/uploads/thorsten_loth.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de",
+    "www.google.com"
+   ],
+   "html_bytes": 405045
+  },
+  {
+   "id": 3235,
+   "slug": "pricing-rechner",
+   "link": "https://omlocal.de/pricing-rechner/",
+   "parent": 0,
+   "menu_order": 4,
+   "modified": "2025-04-17T14:58:58",
+   "title": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge. - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 3,
+    "text-editor.default": 5,
+    "button.default": 2,
+    "image.default": 8,
+    "icon-box.default": 8,
+    "html.default": 2,
+    "price-table.default": 2,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge.",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Flexibel und fair – ohne Abstriche bei der Qualität",
+    "Berechne jetzt Deinen OMlocal!-Preis",
+    "Tool Suite",
+    "Tool Suite + OnSite",
+    "Individuelle Entwicklungen und Modifikationen",
+    "So funktioniert es:",
+    "Unverbindliche Demo-Session buchen",
+    "Passendes Paket auswählen",
+    "Starten und durchstarten",
+    "Warum OMlocal!?",
+    "Mach Schluss mit intransparenten Modulen und komplizierten Preisstrukturen."
+   ],
+   "text_chars": 2712,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "og:title": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge. - OMlocal!",
+    "og:description": "Flexibel und fair – ohne Abstriche bei der Qualität Während andere Anbieter Dich für jedes kleine Feature zur Kasse bitten, steht bei OMlocal! die Leistung im Vordergrund: Wir legen Wert auf ein rundes Gesamtpaket, das alle wichtigen Funktionen abdeckt. Und wenn Du individuelle Erweiterungen brauchst, passen wir die Software gerne an Deine Anforderungen an. Berechne [&hellip;]",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 220105
+  },
+  {
+   "id": 55,
+   "slug": "pricing",
+   "link": "https://omlocal.de/pricing/",
+   "parent": 0,
+   "menu_order": 27,
+   "modified": "2025-02-10T12:46:30",
+   "title": "OMlocal! – Flexible Preisgestaltung, die überzeugt - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 3,
+    "text-editor.default": 5,
+    "button.default": 2,
+    "image.default": 8,
+    "icon-box.default": 7,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "OMlocal! – Flexible Preisgestaltung, die überzeugt",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Individuelle Lösungen für Dein Unternehmen",
+    "Ab 0,99€* pro Monat und Standort/Filiale",
+    "Optional Google Maps Alternative (30% günstiger)",
+    "Dein Budget im Blick – Optimierung ohne Kompromisse",
+    "Unverbindliche Demo-Session buchen",
+    "Beratung und Feature-Set auswählen",
+    "Individuelles Angebot erstellen",
+    "Warum OMlocal!?",
+    "Nutze OMlocal! – Deine Demo-Session wartet"
+   ],
+   "text_chars": 2444,
+   "imgs": 8,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Entdecke unsere transparenten Preise und finde das passende Paket für Deine Online-Marketing-Bedürfnisse. Bei OMlocal! gibt es Lösungen für jedes Budget.",
+    "og:title": "OMlocal! – Flexible Preisgestaltung, die überzeugt - OMlocal!",
+    "og:description": "Entdecke unsere transparenten Preise und finde das passende Paket für Deine Online-Marketing-Bedürfnisse. Bei OMlocal! gibt es Lösungen für jedes Budget.",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 205901
+  },
+  {
+   "id": 45,
+   "slug": "services",
+   "link": "https://omlocal.de/services/",
+   "parent": 0,
+   "menu_order": 28,
+   "modified": "2024-12-13T13:23:34",
+   "title": "Services - OMlocal!",
+   "template": "",
+   "widgets": {
+    "loop-grid.post": 1,
+    "image.default": 4,
+    "heading.default": 4
+   },
+   "headings": [],
+   "text_chars": 59,
+   "imgs": 4,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "https://omlocal.de/services/implementierung/",
+    "https://omlocal.de/services/individuelle-anpassung/",
+    "https://omlocal.de/services/local-sea/",
+    "https://omlocal.de/services/local-seo/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! bietet Dir ein umfassendes Service-Portfolio rund um lokales Online-Marketing. Entdecke, wie wir Dein Unternehmen gemeinsam nach vorne bringen können!",
+    "og:title": "Services - OMlocal!",
+    "og:description": "OMlocal! bietet Dir ein umfassendes Service-Portfolio rund um lokales Online-Marketing. Entdecke, wie wir Dein Unternehmen gemeinsam nach vorne bringen können!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 190673
+  },
+  {
+   "id": 47,
+   "slug": "implementierung",
+   "link": "https://omlocal.de/services/implementierung/",
+   "parent": 45,
+   "menu_order": 29,
+   "modified": "2025-03-25T10:18:50",
+   "title": "Reibungslose Implementierung für Dein Unternehmen - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 7,
+    "button.default": 1,
+    "image.default": 9,
+    "icon-box.default": 7,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "OMlocal! – Reibungslose Implementierung für Dein Multi-Location-Unternehmen",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Effiziente Implementierung, maßgeschneiderte Lösungen für Multi-Location-Unternehmen",
+    "Datenvorbereitung und -integration durch OMlocal!",
+    "Datenvorbereitung",
+    "Datenbereinigung",
+    "Datenintegration",
+    "Reibungslose Integration für maximale Effizienz",
+    "Umfassender Support – Dein Erfolg ist unser Ziel",
+    "Persönlicher Ansprechpartner",
+    "Fortlaufender technischer Support",
+    "Schneller Erfolg – Ergebnisse ab dem ersten Tag",
+    "Demo und Implementierungsberatung – Dein Start mit OMlocal!"
+   ],
+   "text_chars": 4334,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Mit OMlocal! wird die Implementierung Deiner Online-Marketing-Strategien unkompliziert und effizient. Vertraue auf unsere Expertise und bewährten Prozesse!",
+    "og:title": "Reibungslose Implementierung für Dein Unternehmen - OMlocal!",
+    "og:description": "Mit OMlocal! wird die Implementierung Deiner Online-Marketing-Strategien unkompliziert und effizient. Vertraue auf unsere Expertise und bewährten Prozesse!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 214801
+  },
+  {
+   "id": 49,
+   "slug": "individuelle-anpassung",
+   "link": "https://omlocal.de/services/individuelle-anpassung/",
+   "parent": 45,
+   "menu_order": 30,
+   "modified": "2025-03-25T10:19:17",
+   "title": "Maßgeschneiderte Workflows &amp; Lösungen für Dein Unternehmen - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 9,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "OMlocal! – Maßgeschneiderte Workflows und Lösungen für Dein Unternehmen",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Deine Anforderungen, Deine Lösung",
+    "Warum Customizing bei OMlocal!?",
+    "Vorteile der individuellen Anpassung mit OMlocal!",
+    "Maximale Effizienz und Skalierbarkeit",
+    "Flexible Integration in bestehende Systeme",
+    "Schnelle Umsetzung durch erfahrene Experten",
+    "Langfristige Flexibilität",
+    "Der Customizing-Prozess mit OMlocal!",
+    "Bedarfsanalyse",
+    "Konzeption und Planung",
+    "Implementierung und Tests",
+    "Schulung und Support",
+    "Starte mit Deiner individuellen Lösung – Buch eine Demo und Beratung"
+   ],
+   "text_chars": 4897,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! passt jede Lösung individuell auf Deine Bedürfnisse und Wünsche an. Profitiere von maßgeschneiderten Strategien für Deinen Online-Erfolg!",
+    "og:title": "Maßgeschneiderte Workflows &amp; Lösungen für Dein Unternehmen - OMlocal!",
+    "og:description": "OMlocal! passt jede Lösung individuell auf Deine Bedürfnisse und Wünsche an. Profitiere von maßgeschneiderten Strategien für Deinen Online-Erfolg!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 219242
+  },
+  {
+   "id": 53,
+   "slug": "local-sea",
+   "link": "https://omlocal.de/services/local-sea/",
+   "parent": 45,
+   "menu_order": 31,
+   "modified": "2025-03-25T12:22:45",
+   "title": "Local SEA – Effektive Werbung für lokale Standorte mit OMfire! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 4,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 5,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Local SEA – Effektive Werbung für lokale Standorte mit OMfire!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Unterschied zwischen OMlocal! Local Ads und OMfire! Local SEA-Dienstleistungen",
+    "Vorteile der Local SEA-Dienstleistungen von OMfire!",
+    "Unser Local SEA-Prozess – Schritt für Schritt zum Erfolg",
+    "Initiale Analyse und Strategieentwicklung",
+    "Anzeigenerstellung und Kampagnenstart",
+    "Kontinuierliche Optimierung und Reporting",
+    "Ganzheitliche Lösung: OMlocal! und OMfire! für Dein Local SEA",
+    "Starte jetzt mit OMfire! – Buche eine Beratung"
+   ],
+   "text_chars": 4502,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Mit OMlocal! an deiner Seite optimierst Du lokale Suchmaschinenanzeigen für maximale Sichtbarkeit. Gewinne mehr Kunden durch gezielte Local-SEA-Kampagnen!",
+    "og:title": "Local SEA – Effektive Werbung für lokale Standorte mit OMfire! - OMlocal!",
+    "og:description": "Mit OMlocal! an deiner Seite optimierst Du lokale Suchmaschinenanzeigen für maximale Sichtbarkeit. Gewinne mehr Kunden durch gezielte Local-SEA-Kampagnen!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 213704
+  },
+  {
+   "id": 51,
+   "slug": "local-seo",
+   "link": "https://omlocal.de/services/local-seo/",
+   "parent": 45,
+   "menu_order": 32,
+   "modified": "2025-03-25T10:19:31",
+   "title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 4,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 6,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Local SEO – Mehr lokale Sichtbarkeit mit OMfire!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Warum ist Local SEO für Multi-Location-Unternehmen so wichtig?",
+    "Vorteile der Local SEO-Dienstleistungen von OMfire!",
+    "Unser SEO-Prozess – So arbeiten wir",
+    "Lokale SEO-Analyse",
+    "Keyword-Strategie und Content-Optimierung",
+    "Backlink-Aufbau und Digital PR",
+    "Kontinuierliches Monitoring und Reporting",
+    "Ganzheitliche Lösung: OMlocal! und OMfire! für Dein lokales SEO",
+    "Starte jetzt mit OMfire! – Buche eine Beratung"
+   ],
+   "text_chars": 5651,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! optimiert Deine lokale SEO-Strategie durch gezielte Lösungen. Mit uns wirst Du für Kunden verstärkt sichtbar und bleibst nachhaltig erfolgreich!",
+    "og:title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+    "og:description": "OMlocal! optimiert Deine lokale SEO-Strategie durch gezielte Lösungen. Mit uns wirst Du für Kunden verstärkt sichtbar und bleibst nachhaltig erfolgreich!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 217398
+  },
+  {
+   "id": 3811,
+   "slug": "standorte-nachschreiben-zum-drucken",
+   "link": "https://omlocal.de/standorte-nachschreiben-zum-drucken/",
+   "parent": 0,
+   "menu_order": 0,
+   "modified": "2025-05-28T13:26:59",
+   "title": "Standorte - Nachschreiben zum Drucken - OMlocal!",
+   "template": "elementor_canvas",
+   "widgets": {
+    "image.default": 1,
+    "text-editor.default": 4,
+    "shortcode.default": 1
+   },
+   "headings": [],
+   "text_chars": 707,
+   "imgs": 2,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [],
+   "status_ok": true,
+   "meta": {
+    "og:title": "Standorte - Nachschreiben zum Drucken - OMlocal!",
+    "og:description": "OMlocal! GmbH | Falkstraße 73 – 77 | 47058 Duisburg Hallo , wir hatten Dir vor einiger Zeit gezeigt, wie Du mit OMlocal! Deine Standorte effizienter und kostengünstiger verwalten kannst – vielleicht ist das Thema im Trubel des Alltags untergegangen? Falls Du noch auf der Suche nach einer datenschutzkonformen, günstigen und praxisnahen Lösung bist: Die [&hellip;]",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png",
+    "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 26012
+  },
+  {
+   "id": 3510,
+   "slug": "standorte-seiten-zum-drucken-ohne-text",
+   "link": "https://omlocal.de/standorte-seiten-zum-drucken-ohne-text/",
+   "parent": 0,
+   "menu_order": 2,
+   "modified": "2025-02-24T13:08:44",
+   "title": "Standorte - Seiten zum Drucken ohne Text - OMlocal!",
+   "template": "elementor_canvas",
+   "widgets": {
+    "image.default": 1,
+    "spacer.default": 1,
+    "text-editor.default": 1,
+    "shortcode.default": 1
+   },
+   "headings": [],
+   "text_chars": 119,
+   "imgs": 2,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [],
+   "status_ok": true,
+   "meta": {
+    "og:title": "Standorte - Seiten zum Drucken ohne Text - OMlocal!",
+    "og:description": "Thorsten LothOMlocal! GmbHFalkstraße 73 – 7747058 Duisburg+49 163 848 30 84thorsten.loth@omlocal.dewww.omlocal.de",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png",
+    "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 24566
+  },
+  {
+   "id": 3281,
+   "slug": "standorte-seiten-zum-drucken",
+   "link": "https://omlocal.de/standorte-seiten-zum-drucken/",
+   "parent": 0,
+   "menu_order": 3,
+   "modified": "2025-05-28T13:26:42",
+   "title": "Standorte - Seiten zum Drucken - OMlocal!",
+   "template": "elementor_canvas",
+   "widgets": {
+    "image.default": 1,
+    "text-editor.default": 2,
+    "shortcode.default": 1
+   },
+   "headings": [],
+   "text_chars": 887,
+   "imgs": 2,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [],
+   "status_ok": true,
+   "meta": {
+    "og:title": "Standorte - Seiten zum Drucken - OMlocal!",
+    "og:description": "Hallo , Du verwaltest Standorte – und zahlst dafür erfahrungsgemäß deutlich mehr, als nötig wäre.Für nur EUR pro Monat bekommst Du bei uns eine gleichwertige &#8211; wahrscheinlich sogar bessere &#8211; Lösung. Mit OMlocal! bieten wir Dir: DSGVO-sichere Technologie: Keine rechtlichen Unsicherheiten, da wir ein deutscher Anbieter sind. Niedrigere Kosten: Durch unsere eigene Maps-Lösung sparst Du [&hellip;]",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png",
+    "viewport": "width=device-width, initial-scale=1.0, viewport-fit=cover"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 25657
+  },
+  {
+   "id": 3198,
+   "slug": "terminbuchen-omlocal",
+   "link": "https://omlocal.de/terminbuchen-omlocal/",
+   "parent": 0,
+   "menu_order": 5,
+   "modified": "2025-01-22T15:22:44",
+   "title": "Terminbuchen-OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "html.default": 1
+   },
+   "headings": [],
+   "text_chars": 320,
+   "imgs": 0,
+   "forms": 0,
+   "iframes": [
+    "about:blank"
+   ],
+   "buttons": [],
+   "links": [
+    "#",
+    "#",
+    "#"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "og:title": "Terminbuchen-OMlocal! - OMlocal!",
+    "og:description": "Sie sehen gerade einen Platzhalterinhalt von Microsoft Bookings. Um auf den eigentlichen Inhalt zuzugreifen, klicken Sie auf die Schaltfläche unten. Bitte beachten Sie, dass dabei Daten an Drittanbieter weitergegeben werden. Mehr Informationen Inhalt entsperren Erforderlichen Service akzeptieren und Inhalte entsperren",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 393336
+  },
+  {
+   "id": 2330,
+   "slug": "terminbuchen",
+   "link": "https://omlocal.de/terminbuchen/",
+   "parent": 0,
+   "menu_order": 6,
+   "modified": "2025-01-07T14:49:44",
+   "title": "Terminbuchen - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "heading.default": 3,
+    "text-editor.default": 2,
+    "icon-box.default": 1,
+    "html.default": 2,
+    "divider.default": 1,
+    "form.default": 1
+   },
+   "headings": [
+    "Demo-Termin buchen",
+    "Termin buchen",
+    "Wir arbeiten an einer Lösung für kleinere Unternehmen wie Deins"
+   ],
+   "text_chars": 1322,
+   "imgs": 0,
+   "forms": 1,
+   "iframes": [
+    "about:blank"
+   ],
+   "buttons": [],
+   "links": [
+    "#",
+    "#",
+    "#",
+    "/datenschutz/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Vereinbare jetzt Deinen Termin mit OMlocal! Unsere Experten stehen Dir und Deinem Online-Auftritt in einer individuelle Beratung mit Rat und Tat zur Seite.",
+    "og:title": "Terminbuchen - OMlocal!",
+    "og:description": "Vereinbare jetzt Deinen Termin mit OMlocal! Unsere Experten stehen Dir und Deinem Online-Auftritt in einer individuelle Beratung mit Rat und Tat zur Seite.",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de",
+    "www.google.com"
+   ],
+   "html_bytes": 408229
+  },
+  {
+   "id": 3246,
+   "slug": "test-formular",
+   "link": "https://omlocal.de/test-formular/",
+   "parent": 0,
+   "menu_order": 1,
+   "modified": "2025-02-20T11:22:41",
+   "title": "Test - Formular - OMlocal!",
+   "template": "",
+   "widgets": {
+    "form.default": 1
+   },
+   "headings": [],
+   "text_chars": 114,
+   "imgs": 0,
+   "forms": 1,
+   "iframes": [],
+   "buttons": [],
+   "links": [],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "og:title": "Test - Formular - OMlocal!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 187132
+  },
+  {
+   "id": 59,
+   "slug": "ueber-uns",
+   "link": "https://omlocal.de/ueber-uns/",
+   "parent": 0,
+   "menu_order": 26,
+   "modified": "2025-10-15T14:40:36",
+   "title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
+   "template": "",
+   "widgets": {
+    "image.default": 3,
+    "divider.default": 2,
+    "text-editor.default": 5,
+    "icon-box.default": 5,
+    "button.default": 1,
+    "heading.default": 3,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Unsere Mission",
+    "Unsere Vision",
+    "Unsere Werte",
+    "Innovation",
+    "Verlässlichkeit",
+    "Kundennähe",
+    "Unser Team – Deine Experten im lokalen Online-Marketing",
+    "Nutze OMlocal!"
+   ],
+   "text_chars": 3100,
+   "imgs": 3,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "https://omlocal.de/wp-content/uploads/thorsten_loth.jpg",
+    "https://omlocal.de/wp-content/uploads/christoph_ehrke.jpg",
+    "/terminbuchen/",
+    "/features/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Erfahre mehr über OMlocal! und unsere Schwesteragentur OMfire!: So begann und entwickelte sich unser gemeinsamer Weg zum Gipfel des Online-Marketings.",
+    "og:title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
+    "og:description": "Erfahre mehr über OMlocal! und unsere Schwesteragentur OMfire!: So begann und entwickelte sich unser gemeinsamer Weg zum Gipfel des Online-Marketings.",
+    "og:image": "https://omlocal.de/wp-content/uploads/omfire-omlocal.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 205543
+  },
+  {
+   "id": 33,
+   "slug": "use-cases",
+   "link": "https://omlocal.de/use-cases/",
+   "parent": 0,
+   "menu_order": 33,
+   "modified": "2024-12-13T13:25:21",
+   "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+   "template": "",
+   "widgets": {
+    "loop-grid.post": 1,
+    "image.default": 5,
+    "heading.default": 5
+   },
+   "headings": [],
+   "text_chars": 99,
+   "imgs": 5,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [],
+   "links": [
+    "https://omlocal.de/use-cases/brand-management/",
+    "https://omlocal.de/use-cases/customer-service/",
+    "https://omlocal.de/use-cases/filial-marketing/",
+    "https://omlocal.de/use-cases/local-recruiting/",
+    "https://omlocal.de/use-cases/news-angebotskommunikation/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Entdecke, wie OMlocal! Dein Unternehmen mit erfolgreichen Strategien unterstützen und unsere Lösungen auf Dich maßgeschneidert angewendet werden können!",
+    "og:title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+    "og:description": "Entdecke, wie OMlocal! Dein Unternehmen mit erfolgreichen Strategien unterstützen und unsere Lösungen auf Dich maßgeschneidert angewendet werden können!",
+    "og:image": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920.jpg"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 192852
+  },
+  {
+   "id": 43,
+   "slug": "brand-management",
+   "link": "https://omlocal.de/use-cases/brand-management/",
+   "parent": 33,
+   "menu_order": 34,
+   "modified": "2025-03-25T10:15:26",
+   "title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 6,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Use Case: Brand Management mit OMlocal!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Herausforderungen im Brand Management für Multi-Location-Unternehmen",
+    "Konsistenz über alle Standorte hinweg",
+    "Lokale Anpassung und Flexibilität",
+    "Markenrichtlinien und Compliance",
+    "Wie OMlocal! Dein Brand Management unterstützt",
+    "Vorteile des Brand Managements mit OMlocal!",
+    "Konsistenz über alle Standorte hinweg",
+    "Lokale Flexibilität ohne Qualitätsverlust",
+    "Effiziente Verwaltung von Marketingmaterialien",
+    "Starte jetzt Dein zentrales Brand Management mit OMlocal!"
+   ],
+   "text_chars": 4646,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "OMlocal! hilft Dir, Deine Marke lokal und digital zu stärken. Erfahre, wie unsere Lösungen Dein Brand Management erfolgreich unterstützen können!",
+    "og:title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+    "og:description": "OMlocal! hilft Dir, Deine Marke lokal und digital zu stärken. Erfahre, wie unsere Lösungen Dein Brand Management erfolgreich unterstützen können!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 215724
+  },
+  {
+   "id": 39,
+   "slug": "customer-service",
+   "link": "https://omlocal.de/use-cases/customer-service/",
+   "parent": 33,
+   "menu_order": 35,
+   "modified": "2025-03-25T10:11:14",
+   "title": "Use Case: Customer Service mit OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 6,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Use Case: Customer Service mit OMlocal!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Herausforderungen im Customer Service für Multi-Location-Unternehmen",
+    "Einheitliche Servicequalität sicherstellen",
+    "Zentrale Verwaltung und lokale Flexibilität",
+    "Feedback und Kundenmeinungen in Echtzeit verwalten",
+    "Wie OMlocal! den Customer Service verbessert",
+    "Vorteile des Customer Service mit OMlocal!",
+    "Zentrale Verwaltung und schnelle Reaktionszeiten",
+    "Verbesserte lokale Kundenbindung",
+    "Optimierung der Servicequalität",
+    "Starte jetzt mit OMlocal! – Optimiere Deinen Customer Service"
+   ],
+   "text_chars": 4703,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Verbessere Deinen Kundenservice mit OMlocal!. Wir zeigen Dir, wie gezielte Marketing-Strategien die Kundenzufriedenheit nachhaltig steigern können!",
+    "og:title": "Use Case: Customer Service mit OMlocal! - OMlocal!",
+    "og:description": "Verbessere Deinen Kundenservice mit OMlocal!. Wir zeigen Dir, wie gezielte Marketing-Strategien die Kundenzufriedenheit nachhaltig steigern können!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 215798
+  },
+  {
+   "id": 37,
+   "slug": "filial-marketing",
+   "link": "https://omlocal.de/use-cases/filial-marketing/",
+   "parent": 33,
+   "menu_order": 36,
+   "modified": "2025-03-25T10:14:44",
+   "title": "Use Case: Filial-Marketing mit OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 7,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Use Case: Filial-Marketing mit OMlocal!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Herausforderungen für Unternehmen mit vielen Filialen",
+    "Zentrale Steuerung mit lokaler Flexibilität",
+    "Konsistenz über alle Standorte hinweg",
+    "Lokale Auffindbarkeit und Suchmaschinenoptimierung",
+    "Wie OMlocal! das Filial-Marketing für große Filialnetze optimiert",
+    "Vorteile des Filial-Marketings mit OMlocal! für Unternehmen mit vielen Standorten",
+    "Zentralisierte Kontrolle und Effizienz",
+    "Skalierbarkeit für Hunderte oder Tausende von Standorten",
+    "Lokale Sichtbarkeit auf höchstem Niveau",
+    "Datenbasierte Entscheidungen",
+    "Starte jetzt Dein Filial-Marketing mit OMlocal!"
+   ],
+   "text_chars": 4666,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Mit OMlocal! optimierst Du Dein Filial-Marketing. Erfahre, wie wir Deine Standorte sichtbarer machen und den Erfolg vor Ort entscheidend steigern können.",
+    "og:title": "Use Case: Filial-Marketing mit OMlocal! - OMlocal!",
+    "og:description": "Mit OMlocal! optimierst Du Dein Filial-Marketing. Erfahre, wie wir Deine Standorte sichtbarer machen und den Erfolg vor Ort entscheidend steigern können.",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 217660
+  },
+  {
+   "id": 638,
+   "slug": "local-recruiting",
+   "link": "https://omlocal.de/use-cases/local-recruiting/",
+   "parent": 33,
+   "menu_order": 37,
+   "modified": "2025-03-25T10:15:34",
+   "title": "Use Case: Local Recruiting mit OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 6,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Use Case: Local Recruiting mit OMlocal!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Herausforderungen im Local Recruiting für Multi-Location-Unternehmen",
+    "Zentrale Steuerung und lokale Anpassung",
+    "Gezielte Ansprache lokaler Bewerber",
+    "Optimale Präsenz auf lokalen Jobplattformen",
+    "Vorteile des Local Recruitings mit OMlocal!",
+    "Vorteile des Local Recruitings mit OMlocal!",
+    "Effizienz durch zentrale Steuerung",
+    "Gezielte Ansprache lokaler Bewerber",
+    "Markenkonformes Auftreten",
+    "Starte jetzt mit Local Recruiting über OMlocal!"
+   ],
+   "text_chars": 3159,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Finde mit OMlocal! die richtigen Talente für Deine Standorte. Unsere lokalen Recruiting-Lösungen öffnen die Tür für neue Mitarbeiter in Deinem Unternehmen!",
+    "og:title": "Use Case: Local Recruiting mit OMlocal! - OMlocal!",
+    "og:description": "Finde mit OMlocal! die richtigen Talente für Deine Standorte. Unsere lokalen Recruiting-Lösungen öffnen die Tür für neue Mitarbeiter in Deinem Unternehmen!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 211581
+  },
+  {
+   "id": 41,
+   "slug": "news-angebotskommunikation",
+   "link": "https://omlocal.de/use-cases/news-angebotskommunikation/",
+   "parent": 33,
+   "menu_order": 38,
+   "modified": "2025-03-25T10:14:58",
+   "title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+   "template": "elementor_header_footer",
+   "widgets": {
+    "template.default": 2,
+    "heading.default": 5,
+    "text-editor.default": 3,
+    "button.default": 2,
+    "image.default": 9,
+    "icon-box.default": 6,
+    "accordion.default": 1,
+    "call-to-action.default": 1
+   },
+   "headings": [
+    "Use Case: News- und Angebotskommunikation mit OMlocal!",
+    "Erfolgreiches Local Marketing für über 100.000 Filialen",
+    "Herausforderungen bei der News- und Angebotskommunikation für Multi-Location-Unternehmen",
+    "Zentrale Steuerung, lokale Relevanz",
+    "Schnelle und konsistente Kommunikation",
+    "Gezielte Kundenansprache",
+    "Wie OMlocal! die News- und Angebotskommunikation optimiert",
+    "Vorteile der News- und Angebotskommunikation mit OMlocal!",
+    "Zentrale Steuerung und lokale Flexibilität",
+    "Schnelle und konsistente Kommunikation",
+    "Lokale Relevanz",
+    "Starte jetzt mit OMlocal! – Effiziente News- und Angebotskommunikation"
+   ],
+   "text_chars": 4679,
+   "imgs": 9,
+   "forms": 0,
+   "iframes": [],
+   "buttons": [
+    "Jetzt Demo-Termin buchen",
+    "Jetzt Demo-Termin buchen"
+   ],
+   "links": [
+    "/terminbuchen/",
+    "/terminbuchen/",
+    "/terminbuchen/"
+   ],
+   "status_ok": true,
+   "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Teile Deine News und Angebote und steigere so die Bindung zu Deinen Kunden. OMlocal! hilft Dir dabei, Deine Zielgruppe gezielt und lokal anzusprechen!",
+    "og:title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+    "og:description": "Teile Deine News und Angebote und steigere so die Bindung zu Deinen Kunden. OMlocal! hilft Dir dabei, Deine Zielgruppe gezielt und lokal anzusprechen!",
+    "og:image": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+   },
+   "schema": [],
+   "scripts_hosts": [
+    "omlocal.de"
+   ],
+   "html_bytes": 215792
+  }
+ ],
+ "menus": []
+}

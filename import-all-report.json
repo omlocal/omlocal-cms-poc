@@ -1,0 +1,2113 @@
+{
+  "generatedAt": "2026-12-28T11:02:10.956Z",
+  "sources": {
+    "ist": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\ist-aufnahme.json",
+    "raw": "C:\\Users\\ChristophEhrke\\omlocal-cms-poc\\data\\wp-pages-raw.json"
+  },
+  "target": "file:./omlocal-cms.db",
+  "pagesExpected": 44,
+  "pagesImported": 44,
+  "created": 0,
+  "updated": 44,
+  "failed": 0,
+  "errorRate": "0.0 %",
+  "errors": [],
+  "excluded": [
+    "standorte-nachschreiben-zum-drucken",
+    "standorte-seiten-zum-drucken-ohne-text",
+    "standorte-seiten-zum-drucken",
+    "terminbuchen-omlocal",
+    "test-formular"
+  ],
+  "totalBlocks": 1138,
+  "blockTotals": {
+    "hero": 16,
+    "heading": 400,
+    "iconBoxGrid": 75,
+    "ctaBanner": 42,
+    "image": 196,
+    "button": 176,
+    "testimonial": 3,
+    "richText": 212,
+    "accordion": 16,
+    "priceTable": 2
+  },
+  "widgetTotals": {
+    "template.default": 46,
+    "heading.default": 368,
+    "icon-box.default": 182,
+    "call-to-action.default": 42,
+    "premium-addon-dual-header.default": 2,
+    "loop-carousel.post": 1,
+    "premium-addon-testimonials.default": 1,
+    "loop-grid.post": 4,
+    "text-editor.default": 212,
+    "icon.default": 128,
+    "button.default": 130,
+    "image.default": 150,
+    "accordion.default": 16,
+    "form.default": 2,
+    "html.default": 4,
+    "price-table.default": 2,
+    "divider.default": 3
+  },
+  "gapSummary": [
+    {
+      "widget": "icon.default",
+      "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen",
+      "count": 128,
+      "pages": 16
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)",
+      "count": 34,
+      "pages": 34
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet",
+      "count": 12,
+      "pages": 12
+    },
+    {
+      "widget": "html.default",
+      "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen",
+      "count": 4,
+      "pages": 2
+    },
+    {
+      "widget": "divider.default",
+      "note": "bewusst weggelassen (L6, dekorativ)",
+      "count": 3,
+      "pages": 2
+    },
+    {
+      "widget": "premium-addon-dual-header.default",
+      "note": "auf heading h2 abgebildet (kein eigener Hero-Block)",
+      "count": 2,
+      "pages": 1
+    },
+    {
+      "widget": "form.default",
+      "note": "form-Block fehlt (L5: Form-Builder); Formular nicht uebernommen",
+      "count": 2,
+      "pages": 2
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/pricing_head.svg)",
+      "count": 2,
+      "pages": 2
+    },
+    {
+      "widget": "price-table.default",
+      "note": "Preis im IST per JS berechnet (Platzhalter 0 €), uebernommen als priceTable",
+      "count": 2,
+      "pages": 1
+    },
+    {
+      "widget": "loop-carousel.post",
+      "note": "ListingGrid fehlt: 28 Bloecke (image/button) aus gerenderten Loop-Items uebernommen",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "loop-grid.post",
+      "note": "ListingGrid fehlt: 32 Bloecke (image/button) aus gerenderten Loop-Items uebernommen",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "loop-grid.post",
+      "note": "ListingGrid fehlt: 14 Bloecke (image/button) aus gerenderten Loop-Items uebernommen",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "loop-grid.post",
+      "note": "ListingGrid fehlt: 8 Bloecke (image/button) aus gerenderten Loop-Items uebernommen",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/implement_1.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/customize_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/sea_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/local_seo_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "loop-grid.post",
+      "note": "ListingGrid fehlt: 10 Bloecke (image/button) aus gerenderten Loop-Items uebernommen",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/brand_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/customer_service_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/filialmarketing_v2.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/recruiting_head.svg)",
+      "count": 1,
+      "pages": 1
+    },
+    {
+      "widget": "template.default",
+      "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/news_head.svg)",
+      "count": 1,
+      "pages": 1
+    }
+  ],
+  "pages": [
+    {
+      "slug": "startseite",
+      "title": "OMlocal! – Zentrales Standortmanagement mit OMlocal!",
+      "wpId": 6,
+      "blocks": 51,
+      "blockStats": {
+        "hero": 1,
+        "heading": 5,
+        "iconBoxGrid": 7,
+        "ctaBanner": 7,
+        "image": 14,
+        "button": 14,
+        "testimonial": 3
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 2,
+        "icon-box.default": 7,
+        "call-to-action.default": 7,
+        "premium-addon-dual-header.default": 2,
+        "loop-carousel.post": 1,
+        "premium-addon-testimonials.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "startseite",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "startseite",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "startseite",
+          "widget": "premium-addon-dual-header.default",
+          "count": 2,
+          "note": "auf heading h2 abgebildet (kein eigener Hero-Block)"
+        },
+        {
+          "page": "startseite",
+          "widget": "loop-carousel.post",
+          "count": 1,
+          "note": "ListingGrid fehlt: 28 Bloecke (image/button) aus gerenderten Loop-Items uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "OMlocal! – Zentrales Standortmanagement mit OMlocal!",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "branchen",
+      "title": "Branchen - OMlocal!",
+      "wpId": 458,
+      "blocks": 32,
+      "blockStats": {
+        "image": 16,
+        "button": 16
+      },
+      "widgetCounts": {
+        "loop-grid.post": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "branchen",
+          "widget": "loop-grid.post",
+          "count": 1,
+          "note": "ListingGrid fehlt: 32 Bloecke (image/button) aus gerenderten Loop-Items uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Branchen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920.jpg"
+      }
+    },
+    {
+      "slug": "branchen/apotheken",
+      "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+      "wpId": 461,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/apotheken",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/apotheken",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Erfolgreiches lokales Marketing für Apotheken - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/apotheken.png"
+      }
+    },
+    {
+      "slug": "branchen/automobilhandel",
+      "title": "Dein Partner für lokales Marketing im Automobilhandel - OMlocal!",
+      "wpId": 466,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/automobilhandel",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/automobilhandel",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Dein Partner für lokales Marketing im Automobilhandel - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/autohandel.png"
+      }
+    },
+    {
+      "slug": "branchen/autowerkstaetten",
+      "title": "Lokale Reichweite für Autowerkstätten maximieren - OMlocal!",
+      "wpId": 470,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/autowerkstaetten",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/autowerkstaetten",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Reichweite für Autowerkstätten maximieren - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/autowerkstatt.png"
+      }
+    },
+    {
+      "slug": "branchen/banken-versicherungen",
+      "title": "Lokales Marketing für Banken und Versicherungen - OMlocal!",
+      "wpId": 474,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/banken-versicherungen",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/banken-versicherungen",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokales Marketing für Banken und Versicherungen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/bank-versicherung.png"
+      }
+    },
+    {
+      "slug": "branchen/bildungseinrichtungen",
+      "title": "Lokales Marketing für Bildungseinrichtungen - OMlocal!",
+      "wpId": 478,
+      "blocks": 44,
+      "blockStats": {
+        "heading": 19,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/bildungseinrichtungen",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokales Marketing für Bildungseinrichtungen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/bildung.png"
+      }
+    },
+    {
+      "slug": "branchen/fachhandel",
+      "title": "Lokale Präsenz für den Fachhandel maximieren - OMlocal!",
+      "wpId": 1128,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/fachhandel",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/fachhandel",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Präsenz für den Fachhandel maximieren - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/fachhandel.png"
+      }
+    },
+    {
+      "slug": "branchen/fashion-und-bekleidungshandel",
+      "title": "Lokales Marketing für den Bekleidungshandel - OMlocal!",
+      "wpId": 486,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/fashion-und-bekleidungshandel",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/fashion-und-bekleidungshandel",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokales Marketing für den Bekleidungshandel - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/fashion.png"
+      }
+    },
+    {
+      "slug": "branchen/fitnessstudios",
+      "title": "Lokale Marketing-Strategien für Fitnessstudios - OMlocal!",
+      "wpId": 490,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/fitnessstudios",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/fitnessstudios",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Marketing-Strategien für Fitnessstudios - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/fitness.png"
+      }
+    },
+    {
+      "slug": "branchen/gastronomie",
+      "title": "Erfolgreiches lokales Marketing für Restaurants und Cafés - OMlocal!",
+      "wpId": 494,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/gastronomie",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/gastronomie",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Erfolgreiches lokales Marketing für Restaurants und Cafés - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/gastro.png"
+      }
+    },
+    {
+      "slug": "branchen/gesundheitsservices",
+      "title": "Lokale Präsenz für Gesundheitsservices maximieren - OMlocal!",
+      "wpId": 498,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/gesundheitsservices",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/gesundheitsservices",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Präsenz für Gesundheitsservices maximieren - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/gesundheit.png"
+      }
+    },
+    {
+      "slug": "branchen/hotels",
+      "title": "Lokale Präsenz für Hotels maximieren - OMlocal!",
+      "wpId": 3920,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/hotels",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/hotels",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Präsenz für Hotels maximieren - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/hotels-gaeste.jpg"
+      }
+    },
+    {
+      "slug": "branchen/lebensmitteleinzelhandel",
+      "title": "Lokale Präsenz für den Lebensmitteleinzelhandel stärken - OMlocal!",
+      "wpId": 502,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/lebensmitteleinzelhandel",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/lebensmitteleinzelhandel",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokale Präsenz für den Lebensmitteleinzelhandel stärken - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/lebensmittel-min.jpg"
+      }
+    },
+    {
+      "slug": "branchen/post-und-lieferdienste",
+      "title": "Mehr Kunden für Post- und Lieferdienste gewinnen - OMlocal!",
+      "wpId": 482,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/post-und-lieferdienste",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/post-und-lieferdienste",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Mehr Kunden für Post- und Lieferdienste gewinnen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/delivery.png"
+      }
+    },
+    {
+      "slug": "branchen/spa-und-beauty-services",
+      "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+      "wpId": 506,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/spa-und-beauty-services",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/spa-und-beauty-services",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Erfolgreiches lokales Marketing für Spa- und Beauty-Ketten - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/spa.png"
+      }
+    },
+    {
+      "slug": "branchen/steuerberater",
+      "title": "Lokales Marketing für Deine Steuerberatung - OMlocal!",
+      "wpId": 510,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/steuerberater",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/steuerberater",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokales Marketing für Deine Steuerberatung - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/steuerberater.png"
+      }
+    },
+    {
+      "slug": "branchen/zahnaerzte",
+      "title": "Lokales Marketing für Zahnarztpraxen optimieren - OMlocal!",
+      "wpId": 514,
+      "blocks": 45,
+      "blockStats": {
+        "heading": 20,
+        "richText": 9,
+        "button": 7,
+        "image": 7,
+        "iconBoxGrid": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "heading.default": 19,
+        "text-editor.default": 9,
+        "icon.default": 8,
+        "button.default": 7,
+        "image.default": 7,
+        "icon-box.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "icon.default": 8
+      },
+      "gaps": [
+        {
+          "page": "branchen/zahnaerzte",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "branchen/zahnaerzte",
+          "widget": "icon.default",
+          "count": 8,
+          "note": "iconList/Modul-Icon fehlt (L1); Icon-Widget ohne Label verworfen"
+        }
+      ],
+      "seo": {
+        "title": "Lokales Marketing für Zahnarztpraxen optimieren - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/zahnarzt.png"
+      }
+    },
+    {
+      "slug": "datenschutz",
+      "title": "Datenschutzerklärung - OMlocal!",
+      "wpId": 3,
+      "blocks": 3,
+      "blockStats": {
+        "heading": 1,
+        "hero": 1,
+        "richText": 1
+      },
+      "widgetCounts": {
+        "heading.default": 2,
+        "text-editor.default": 1
+      },
+      "dropped": {},
+      "gaps": [],
+      "seo": {
+        "title": "Datenschutzerklärung - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "features",
+      "title": "Features – OMlocal!",
+      "wpId": 15,
+      "blocks": 14,
+      "blockStats": {
+        "image": 7,
+        "button": 7
+      },
+      "widgetCounts": {
+        "loop-grid.post": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features",
+          "widget": "loop-grid.post",
+          "count": 1,
+          "note": "ListingGrid fehlt: 14 Bloecke (image/button) aus gerenderten Loop-Items uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Features – OMlocal!",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "features/announcements",
+      "title": "Effiziente Ankündigungen für Deine Standorte – OMlocal!",
+      "wpId": 31,
+      "blocks": 15,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 3,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 7,
+        "text-editor.default": 3,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/announcements",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Effiziente Ankündigungen für Deine Standorte – OMlocal!",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "features/local-ads",
+      "title": "Erfolgreiche Local Ads für Deine Standorte – OMlocal!",
+      "wpId": 25,
+      "blocks": 15,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 3,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 7,
+        "text-editor.default": 3,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/local-ads",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Erfolgreiche Local Ads für Deine Standorte – OMlocal!",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "features/local-listing-management",
+      "title": "Zentrales Local Listing Management für maximale Sichtbarkeit – OMlocal!",
+      "wpId": 19,
+      "blocks": 17,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 5,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 8,
+        "text-editor.default": 5,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/local-listing-management",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Zentrales Local Listing Management für maximale Sichtbarkeit – OMlocal",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "features/local-pages",
+      "title": "Deine Lösung für Local Pages mit Wirkung – OMlocal!",
+      "wpId": 23,
+      "blocks": 14,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 2,
+        "richText": 3,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 6,
+        "text-editor.default": 3,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/local-pages",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Deine Lösung für Local Pages mit Wirkung – OMlocal!",
+        "hasDescription": false,
+        "ogImage": null
+      }
+    },
+    {
+      "slug": "features/monitoring-reporting",
+      "title": "Monitoring & Reporting für lokales Marketing - OMlocal!",
+      "wpId": 29,
+      "blocks": 16,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 4,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 7,
+        "text-editor.default": 4,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/monitoring-reporting",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Monitoring & Reporting für lokales Marketing - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Monitoring-Reporting_v1.jpg"
+      }
+    },
+    {
+      "slug": "features/reputation-management",
+      "title": "Effizientes Reputation Management für mehr Kundenzufriedenheit - OMlocal!",
+      "wpId": 27,
+      "blocks": 15,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 2,
+        "richText": 4,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 5,
+        "text-editor.default": 4,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/reputation-management",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Effizientes Reputation Management für mehr Kundenzufriedenheit - OMloc",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Reputation-Management_v1.jpg"
+      }
+    },
+    {
+      "slug": "features/storefinder",
+      "title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+      "wpId": 21,
+      "blocks": 17,
+      "blockStats": {
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 5,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 1,
+        "icon-box.default": 8,
+        "text-editor.default": 5,
+        "heading.default": 3,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "features/storefinder",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Dein interaktiver Store Finder für mehr Kundennähe - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/OMlocal_Mockup_Desktop_Storefinder_v1.jpg"
+      }
+    },
+    {
+      "slug": "impressum",
+      "title": "Impressum - OMlocal!",
+      "wpId": 360,
+      "blocks": 3,
+      "blockStats": {
+        "heading": 1,
+        "hero": 1,
+        "richText": 1
+      },
+      "widgetCounts": {
+        "heading.default": 2,
+        "text-editor.default": 1
+      },
+      "dropped": {},
+      "gaps": [],
+      "seo": {
+        "title": "Impressum - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "kontakt",
+      "title": "Kontakt - OMlocal!",
+      "wpId": 63,
+      "blocks": 7,
+      "blockStats": {
+        "hero": 1,
+        "heading": 3,
+        "richText": 2,
+        "image": 1
+      },
+      "widgetCounts": {
+        "heading.default": 4,
+        "text-editor.default": 2,
+        "form.default": 1,
+        "image.default": 1
+      },
+      "dropped": {
+        "form.default": 1
+      },
+      "gaps": [
+        {
+          "page": "kontakt",
+          "widget": "form.default",
+          "count": 1,
+          "note": "form-Block fehlt (L5: Form-Builder); Formular nicht uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Kontakt - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/thorsten_loth.jpg"
+      }
+    },
+    {
+      "slug": "pricing-rechner",
+      "title": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge. - OMlocal!",
+      "wpId": 3235,
+      "blocks": 17,
+      "blockStats": {
+        "hero": 1,
+        "heading": 2,
+        "iconBoxGrid": 5,
+        "richText": 4,
+        "priceTable": 2,
+        "button": 1,
+        "image": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 8,
+        "text-editor.default": 4,
+        "html.default": 2,
+        "price-table.default": 2,
+        "heading.default": 1,
+        "button.default": 1,
+        "image.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "iconBox:empty": 1,
+        "html.default": 2
+      },
+      "gaps": [
+        {
+          "page": "pricing-rechner",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/pricing_head.svg)"
+        },
+        {
+          "page": "pricing-rechner",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "pricing-rechner",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        },
+        {
+          "page": "pricing-rechner",
+          "widget": "html.default",
+          "count": 2,
+          "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen"
+        },
+        {
+          "page": "pricing-rechner",
+          "widget": "price-table.default",
+          "count": 2,
+          "note": "Preis im IST per JS berechnet (Platzhalter 0 €), uebernommen als priceTable"
+        }
+      ],
+      "seo": {
+        "title": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge. - OMloc",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "pricing",
+      "title": "OMlocal! – Flexible Preisgestaltung, die überzeugt - OMlocal!",
+      "wpId": 55,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 2,
+        "iconBoxGrid": 4,
+        "richText": 4,
+        "button": 1,
+        "image": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 7,
+        "text-editor.default": 4,
+        "heading.default": 1,
+        "button.default": 1,
+        "image.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "pricing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/pricing_head.svg)"
+        },
+        {
+          "page": "pricing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "pricing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "OMlocal! – Flexible Preisgestaltung, die überzeugt - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "services",
+      "title": "Services - OMlocal!",
+      "wpId": 45,
+      "blocks": 8,
+      "blockStats": {
+        "image": 4,
+        "button": 4
+      },
+      "widgetCounts": {
+        "loop-grid.post": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "services",
+          "widget": "loop-grid.post",
+          "count": 1,
+          "note": "ListingGrid fehlt: 8 Bloecke (image/button) aus gerenderten Loop-Items uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Services - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "services/implementierung",
+      "title": "Reibungslose Implementierung für Dein Unternehmen - OMlocal!",
+      "wpId": 47,
+      "blocks": 18,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 6,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 7,
+        "text-editor.default": 6,
+        "heading.default": 3,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "services/implementierung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/implement_1.svg)"
+        },
+        {
+          "page": "services/implementierung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "services/implementierung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Reibungslose Implementierung für Dein Unternehmen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "services/individuelle-anpassung",
+      "title": "Maßgeschneiderte Workflows & Lösungen für Dein Unternehmen - OMlocal!",
+      "wpId": 49,
+      "blocks": 15,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "iconBoxGrid": 3,
+        "richText": 2,
+        "accordion": 1,
+        "button": 1,
+        "image": 2,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 9,
+        "text-editor.default": 2,
+        "heading.default": 3,
+        "accordion.default": 1,
+        "button.default": 1,
+        "image.default": 2,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "services/individuelle-anpassung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/customize_head.svg)"
+        },
+        {
+          "page": "services/individuelle-anpassung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "services/individuelle-anpassung",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Maßgeschneiderte Workflows & Lösungen für Dein Unternehmen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "services/local-sea",
+      "title": "Local SEA – Effektive Werbung für lokale Standorte mit OMfire! - OMlocal!",
+      "wpId": 53,
+      "blocks": 13,
+      "blockStats": {
+        "hero": 1,
+        "heading": 3,
+        "iconBoxGrid": 2,
+        "richText": 2,
+        "accordion": 1,
+        "button": 1,
+        "image": 2,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 5,
+        "text-editor.default": 2,
+        "heading.default": 2,
+        "accordion.default": 1,
+        "button.default": 1,
+        "image.default": 2,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "services/local-sea",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/sea_head.svg)"
+        },
+        {
+          "page": "services/local-sea",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "services/local-sea",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Local SEA – Effektive Werbung für lokale Standorte mit OMfire! - OMloc",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "services/local-seo",
+      "title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+      "wpId": 51,
+      "blocks": 13,
+      "blockStats": {
+        "hero": 1,
+        "heading": 3,
+        "iconBoxGrid": 2,
+        "richText": 2,
+        "accordion": 1,
+        "button": 1,
+        "image": 2,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "icon-box.default": 6,
+        "text-editor.default": 2,
+        "heading.default": 2,
+        "accordion.default": 1,
+        "button.default": 1,
+        "image.default": 2,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "services/local-seo",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/local_seo_head.svg)"
+        },
+        {
+          "page": "services/local-seo",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "services/local-seo",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Local SEO – Mehr lokale Sichtbarkeit mit OMfire! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "terminbuchen",
+      "title": "Terminbuchen - OMlocal!",
+      "wpId": 2330,
+      "blocks": 6,
+      "blockStats": {
+        "hero": 1,
+        "heading": 2,
+        "richText": 2,
+        "iconBoxGrid": 1
+      },
+      "widgetCounts": {
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 1,
+        "html.default": 2,
+        "divider.default": 1,
+        "form.default": 1
+      },
+      "dropped": {
+        "html.default": 2,
+        "divider.default": 1,
+        "form.default": 1
+      },
+      "gaps": [
+        {
+          "page": "terminbuchen",
+          "widget": "html.default",
+          "count": 2,
+          "note": "embed-Block fehlt (L4: JS-Rechner/Buchungs-Embed); Inhalt nicht uebernommen"
+        },
+        {
+          "page": "terminbuchen",
+          "widget": "divider.default",
+          "count": 1,
+          "note": "bewusst weggelassen (L6, dekorativ)"
+        },
+        {
+          "page": "terminbuchen",
+          "widget": "form.default",
+          "count": 1,
+          "note": "form-Block fehlt (L5: Form-Builder); Formular nicht uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Terminbuchen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "ueber-uns",
+      "title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
+      "wpId": 59,
+      "blocks": 16,
+      "blockStats": {
+        "image": 3,
+        "richText": 5,
+        "iconBoxGrid": 3,
+        "button": 1,
+        "heading": 3,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "image.default": 3,
+        "divider.default": 2,
+        "text-editor.default": 5,
+        "icon-box.default": 5,
+        "button.default": 1,
+        "heading.default": 3,
+        "call-to-action.default": 1
+      },
+      "dropped": {
+        "divider.default": 2
+      },
+      "gaps": [
+        {
+          "page": "ueber-uns",
+          "widget": "divider.default",
+          "count": 2,
+          "note": "bewusst weggelassen (L6, dekorativ)"
+        }
+      ],
+      "seo": {
+        "title": "OMlocal! und unsere Schwesteragentur OMfire! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/omfire-omlocal.jpg"
+      }
+    },
+    {
+      "slug": "use-cases",
+      "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+      "wpId": 33,
+      "blocks": 10,
+      "blockStats": {
+        "image": 5,
+        "button": 5
+      },
+      "widgetCounts": {
+        "loop-grid.post": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases",
+          "widget": "loop-grid.post",
+          "count": 1,
+          "note": "ListingGrid fehlt: 10 Bloecke (image/button) aus gerenderten Loop-Items uebernommen"
+        }
+      ],
+      "seo": {
+        "title": "Use Cases: So optimieren wir Dein Unternehmen - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/digital-marketing-1433427_1920.jpg"
+      }
+    },
+    {
+      "slug": "use-cases/brand-management",
+      "title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+      "wpId": 43,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "richText": 2,
+        "iconBoxGrid": 2,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 6,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases/brand-management",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/brand_head.svg)"
+        },
+        {
+          "page": "use-cases/brand-management",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "use-cases/brand-management",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Use Case: Brand Management mit OMlocal! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "use-cases/customer-service",
+      "title": "Use Case: Customer Service mit OMlocal! - OMlocal!",
+      "wpId": 39,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "richText": 2,
+        "iconBoxGrid": 2,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 6,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases/customer-service",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/customer_service_head.svg)"
+        },
+        {
+          "page": "use-cases/customer-service",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "use-cases/customer-service",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Use Case: Customer Service mit OMlocal! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "use-cases/filial-marketing",
+      "title": "Use Case: Filial-Marketing mit OMlocal! - OMlocal!",
+      "wpId": 37,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "richText": 2,
+        "iconBoxGrid": 2,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 7,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases/filial-marketing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/filialmarketing_v2.svg)"
+        },
+        {
+          "page": "use-cases/filial-marketing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "use-cases/filial-marketing",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Use Case: Filial-Marketing mit OMlocal! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "use-cases/local-recruiting",
+      "title": "Use Case: Local Recruiting mit OMlocal! - OMlocal!",
+      "wpId": 638,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "richText": 2,
+        "iconBoxGrid": 2,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 6,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases/local-recruiting",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/recruiting_head.svg)"
+        },
+        {
+          "page": "use-cases/local-recruiting",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "use-cases/local-recruiting",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Use Case: Local Recruiting mit OMlocal! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    },
+    {
+      "slug": "use-cases/news-angebotskommunikation",
+      "title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+      "wpId": 41,
+      "blocks": 14,
+      "blockStats": {
+        "hero": 1,
+        "heading": 4,
+        "richText": 2,
+        "iconBoxGrid": 2,
+        "button": 1,
+        "image": 2,
+        "accordion": 1,
+        "ctaBanner": 1
+      },
+      "widgetCounts": {
+        "template.default": 2,
+        "heading.default": 3,
+        "text-editor.default": 2,
+        "icon-box.default": 6,
+        "button.default": 1,
+        "image.default": 2,
+        "accordion.default": 1,
+        "call-to-action.default": 1
+      },
+      "dropped": {},
+      "gaps": [
+        {
+          "page": "use-cases/news-angebotskommunikation",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272: Hero-Bild nicht als Media verknuepft (https://omlocal.de/wp-content/uploads/news_head.svg)"
+        },
+        {
+          "page": "use-cases/news-angebotskommunikation",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #2272 (Hero: H1+Text+Button+Bild) auf hero abgebildet"
+        },
+        {
+          "page": "use-cases/news-angebotskommunikation",
+          "widget": "template.default",
+          "count": 1,
+          "note": "Template #924 (Referenzen-Leiste): nur Titel uebernommen, 6 Logos fehlen (Global references)"
+        }
+      ],
+      "seo": {
+        "title": "Use Case: News- und Angebotskommunikation mit OMlocal! - OMlocal!",
+        "hasDescription": true,
+        "ogImage": "https://omlocal.de/wp-content/uploads/2024_OMlocal_Website_Hero_v3.png"
+      }
+    }
+  ]
+}
