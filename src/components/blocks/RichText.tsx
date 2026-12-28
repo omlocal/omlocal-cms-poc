@@ -122,6 +122,7 @@ function renderNode(node: LexicalNode, key: string): ReactNode {
           alt={node.alt ?? ''}
           width={width && Number.isFinite(width) ? width : undefined}
           height={height && Number.isFinite(height) ? height : undefined}
+          sizes="100vw"
           loading="lazy"
           decoding="async"
         />

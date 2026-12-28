@@ -3,7 +3,13 @@ import { LinkOrA } from './LinkOrA'
 import { normalizeHref } from './url'
 import { resolveImage } from './media'
 import { mediaUrl } from '@/lib/seo/media'
-import { imageDimsFromUrl, imgproxySrcSet, imgproxyUrl, isSvgSource } from '@/lib/images'
+import {
+  imgproxySrcSet,
+  imgproxySrcWidth,
+  imgproxyUrl,
+  imageDimsFromUrl,
+  isSvgSource,
+} from '@/lib/images'
 import type { LogoStripBlockT } from './types'
 
 /**
@@ -112,17 +118,20 @@ export function LogoStrip({
             />
           )
         } else {
-          // Fallback externalUrl (fix/bilder): imgproxy-srcSet, data-img-retry fuer ImgRetry
+          // Fallback externalUrl (fix/bilder + fix/srcset): imgproxy-srcSet nur bis zur echten
+          // Quellbreite, data-img-retry fuer ImgRetry
           const svg = isSvgSource(resolved.src)
           const dims = logoDims(resolved.src)
-          const srcSet = svg ? undefined : imgproxySrcSet(resolved.src, LOGO_WIDTHS)
+          const srcSet = svg
+            ? undefined
+            : imgproxySrcSet(resolved.src, LOGO_WIDTHS, {}, dims?.width)
           img = (
             // eslint-disable-next-line @next/next/no-img-element
             <img
               className={dims || svg ? s.logo : `${s.logo} ${s.logoAuto}`}
-              src={imgproxyUrl(resolved.src, 480)}
+              src={imgproxyUrl(resolved.src, imgproxySrcWidth(resolved.src, LOGO_WIDTHS, dims?.width))}
               srcSet={srcSet}
-              sizes={srcSet ? '(max-width:767px) 45vw, 198px' : undefined}
+              sizes={srcSet ? '(max-width:767px) 33vw, 16vw' : undefined}
               width={dims?.width}
               height={dims?.height}
               alt={logo.alt}

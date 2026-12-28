@@ -34,6 +34,9 @@ export function ImageBlock({ block, priority }: { block: ImageBlockT; priority?:
   const style = dims
     ? ({ ['--img-max' as string]: `${dims.width}px` } as CSSProperties)
     : undefined
+  // Box = min(Containerbreite, native Breite) (figure max-width: min(100%, --img-max)).
+  // Vorher stand hier 33vw (~475 px bei 1440), die Box ist aber bis 1024 px breit.
+  const sizes = `(max-width:767px) 100vw, min(${dims?.width ?? 1024}px, 100vw)`
   return (
     <div className={s.wrap} data-block="image">
       <figure className={s.figure} style={style}>
@@ -41,7 +44,7 @@ export function ImageBlock({ block, priority }: { block: ImageBlockT; priority?:
           media={block.image}
           externalUrl={block.externalUrl}
           alt={block.alt}
-          sizes="(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw"
+          sizes={sizes}
           priority={priority}
           className={dims ? `${s.img} ${s.imgSized}` : s.img}
         />

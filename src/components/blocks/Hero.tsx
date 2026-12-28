@@ -94,7 +94,11 @@ export function Hero({ block, level }: { block: HeroBlockT; level: 1 | 2 }) {
                 (block.image && typeof block.image === 'object' ? block.image.alt : '') ||
                 ''
               }
-              sizes="(max-width:1024px) 100vw, 50vw"
+              sizes={
+                variant === 'home'
+                  ? '(max-width:1024px) 100vw, 43vw'
+                  : '(max-width:1024px) 100vw, 49vw'
+              }
               priority
               className={heroDims ? `${s.img} ${s.imgSized}` : s.img}
             />
