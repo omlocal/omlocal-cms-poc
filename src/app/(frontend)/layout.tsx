@@ -10,7 +10,11 @@ import './icons.css'
 
 const hk = localFont({
   src: [{ path: '../../fonts/HankenGrotesk-Variable.woff2', weight: '100 900', style: 'normal' }],
-  variable: '--font-hk',
+  // next/font (Turbopack) leitet den @font-face-Familiennamen sonst vom Variablennamen (const hk) ab -> "hk".
+  // Alle font-family-Deklarationen im Projekt fragen aber "Hanken Grotesk" an (Original: "hk grotesk").
+  // Deshalb die Familie explizit auf "Hanken Grotesk" festnageln. Die CSS-Variable --font-hk wird NICHT
+  // verwendet: Turbopack setzt sie weiter auf "hk" (nicht existent) -> globals.css fragt direkt an.
+  declarations: [{ prop: 'font-family', value: 'Hanken Grotesk' }],
   display: 'swap',
   preload: true,
   fallback: ['system-ui', 'sans-serif'],
@@ -27,6 +31,12 @@ export async function generateMetadata(): Promise<Metadata> {
       template: '%s',
     },
     description: settings.defaultMetaDescription || undefined,
+    // Original-Favicon von omlocal.de (public/favicon.ico = fix-assets/favicon.ico):
+    // ohne <link rel="icon"> fragt der Browser /favicon.ico an und bekam 404.
+    icons: {
+      icon: [{ url: '/favicon.ico', sizes: 'any' }],
+      shortcut: ['/favicon.ico'],
+    },
   }
 }
 
@@ -34,7 +44,7 @@ export default async function FrontendLayout({ children }: { children: ReactNode
   const { header, footer } = await getGlobals()
 
   return (
-    <html lang="de" className={hk.variable}>
+    <html lang="de">
       <body>
         <a className="skip-link" href="#hauptinhalt">
           Zum Inhalt springen
