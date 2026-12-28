@@ -18,6 +18,8 @@
 
 .top {
   display: grid;
+  /* minmax(0,1fr) statt 50%/50% (fix/breakpoints): zwei 50%-Spalten + Gap ergaben
+     100% + Gap und damit Seiten-Ueberlauf bei <= 1440. Abstaende aus fix/megamenue-footer. */
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: start;
   gap: 0;
