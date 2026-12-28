@@ -72,13 +72,14 @@
 
 /* Feste Hoehe statt max-height (fix/bilder): nur so ist die Box schon vor dem Laden
    198x128 (Breite aus dem Seitenverhaeltnis der width/height-Attribute). Mit width:auto/
-   max-height kollabierte das Lazy-Logo auf 0x0 und lud nie. */
+   max-height kollabierte das Lazy-Logo auf 0x0 und lud nie.
+   Original-Mass (orig-jina 1440: Band 300 = 50 + 30 + 40 + 130 + 50): Logo 200x130. */
 .logo {
   display: block;
-  height: 128px;
+  height: 130px;
   width: auto;
   max-width: 100%;
-  max-height: 128px;
+  max-height: 130px;
   object-fit: contain;
 }
 
@@ -90,7 +91,7 @@
 /* Keine bekannten Masse (z. B. Raster ohne width/height) -> nicht verzerren. */
 .logoAuto {
   height: auto;
-  max-height: 128px;
+  max-height: 130px;
 }
 
 @media (max-width: 1024px) {
@@ -114,9 +115,9 @@
 }
 
 @media (max-width: 767px) {
-  /* Mobil (orig-Mirror 390, /branchen/apotheken/): Band 572 px = Padding 50/10 + H2 25/25 (50)
-     + 20 + Logos 3 Reihen a 121 (2 Spalten a 175, Zelle 10 Padding, Logo 155x101; C&A 130x71,
-     Reihenabstand 20) + 50. */
+  /* Mobil (orig-jina 390 + orig-Mirror, /branchen/apotheken/ UND /features/local-ads/):
+     Band 572 px = Padding 50/10 + H2 25/25 (50) + 20 + Logos 3 Reihen a 121 (2 Spalten a 175,
+     Gap 20 auch horizontal, Zelle 10 Padding, Logo 155x101; C&A 130x71) + 50. */
   .section {
     padding: 50px 10px;
   }
@@ -132,7 +133,7 @@
 
   .list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px 0;
+    gap: 20px;
   }
 
   .item {

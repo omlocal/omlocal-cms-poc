@@ -38,6 +38,14 @@
   background: var(--om-white);
 }
 
+/* Bild links: Bildspalte bleibt die schmale 40-%-Spalte, der Text die 60-%-Spalte
+   (Original-Snapshot /: elementor-cta--layout-image-left -> bg 567 px, content 851 px).
+   `order:-1` allein drehte nur die Platzierung, nicht die Spaltenbreiten -> Text landete
+   in der 568-px-Spalte (Textbreite 284 statt 568, Karte 842 statt 612 hoch). */
+.card[data-image-side='left'] {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
 .card[data-image-side='left'] .media,
 .card[data-image-side='left'] .mediaEmpty {
   order: -1;
@@ -174,7 +182,8 @@
     padding: 60px 0;
   }
 
-  .card {
+  .card,
+  .card[data-image-side='left'] {
     grid-template-columns: minmax(0, 1fr);
     min-height: 0;
   }

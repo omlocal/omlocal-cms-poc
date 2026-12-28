@@ -351,26 +351,28 @@ function applyHeroOverride(
 }
 
 /**
- * Hero-Bild-Doubletten entfernen: ein image-Block mit derselben Datei-URL wie
- * hero.imageExternalUrl zeigt das Hero-Bild ein zweites Mal (Struktur-Paritaet
- * 2026-12-28: 35 Seiten, Detailseiten vor ctaBanner + 4 Uebersichtsseiten nach Hero,
- * dazu pricing-rechner ohne Original-Snapshot). Seiten ohne Hero (z. B.
- * branchen/fachhandel) und andere Bilder bleiben unberuehrt.
+ * Hero-Bild-Doublette entfernen: NUR ein image-Block, der direkt NACH einem hero steht
+ * und dieselbe Datei-URL wie hero.imageExternalUrl zeigt, ist ein Import-Duplikat (das
+ * Hero rendert sein Bild selbst).
+ *
+ * Frueher wurde jeder image-Block mit Hero-URL geloescht. Damit fiel auch die
+ * CTA-Bildspalte weg (image direkt VOR ctaBanner, groupBlocks kind 'cta', Backlog P-06),
+ * weil das Original auf den Detailseiten dasselbe Motiv als Hero-Bild und als
+ * CTA-Hintergrund (elementor-cta__bg) verwendet -> 34 Seiten ohne CTA-Foto.
+ * Ein image-Block vor einem ctaBanner bleibt daher immer stehen.
  */
 function dropDuplicateHeroImages(blocks: any[]): number {
-  const heroUrls = new Set(
-    blocks
-      .filter((b) => b?.blockType === 'hero' && typeof b?.imageExternalUrl === 'string')
-      .map((b) => (b.imageExternalUrl as string).trim()),
-  )
-  if (!heroUrls.size) return 0
   let removed = 0
-  for (let i = blocks.length - 1; i >= 0; i--) {
+  for (let i = blocks.length - 1; i >= 1; i--) {
     const b = blocks[i]
-    if (b?.blockType === 'image' && typeof b?.externalUrl === 'string' && heroUrls.has(b.externalUrl.trim())) {
-      blocks.splice(i, 1)
-      removed++
-    }
+    const prev = blocks[i - 1]
+    if (prev?.blockType !== 'hero') continue
+    const heroUrl = typeof prev?.imageExternalUrl === 'string' ? prev.imageExternalUrl.trim() : ''
+    if (!heroUrl) continue
+    if (b?.blockType !== 'image' || typeof b?.externalUrl !== 'string') continue
+    if (b.externalUrl.trim() !== heroUrl) continue
+    blocks.splice(i, 1)
+    removed++
   }
   return removed
 }

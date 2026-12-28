@@ -136,8 +136,14 @@ export function groupBlocks(input: PageBlock[]): Unit[] {
   const units: Unit[] = []
   let i = 0
   let ctaIndex = 0
+  // Bildseite der CTA-Karte (Original-Snapshot 2026-12-28):
+  // - Detailseiten mit genau einem CTA: immer `elementor-cta--layout-image-right`.
+  // - Startseite mit 7 CTA-Kacheln: `image-left, right, left, right, left, right, left`
+  //   (erste Kachel links, dann alternierend).
+  const ctaTotal = blocks.filter((b) => b.blockType === 'ctaBanner').length
 
-  const nextCtaSide = (): 'left' | 'right' => (ctaIndex++ % 2 === 0 ? 'right' : 'left')
+  const nextCtaSide = (): 'left' | 'right' =>
+    ctaTotal === 1 ? 'right' : ctaIndex++ % 2 === 0 ? 'left' : 'right'
 
   while (i < blocks.length) {
     const b = blocks[i]
