@@ -298,6 +298,106 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
   margin-bottom: 60px;
 }
 
+/* ---------- Startseite Desktop (orig-Mirror 1440, home.html + orig-jina/home.png) ----------
+   Original ist EINE weisse Sektion (Elementor-Container 92303ea, transparent, Padding 80/90,
+   gap 50) mit Intro + 7 Feature-Labels + 7 Karten. Die Karten stehen also NICHT auf einem
+   dunklen #666666-Band, sondern auf Weiss; die Karte selbst ist 1 px #bfbfbf gerahmt,
+   Radius 20, Grund #f9fafa, Schatten 0 0 10px -5px rgba(0,0,0,.5).
+   Intro: Zeile 1 30/30 #292929, 9 px Abstand, Zeile 2 40/40 rot (akzent).
+   Labels: erster 10 px Vorlauf, folgende 80 px (je 140 hoch), jeweils 50 px bis zur Karte.
+   Listen: disc, padding-left 40, Lead-in fett (Markup in CtaBanner.tsx). Nur >=768 px. */
+@media (min-width: 768px) {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] {
+    margin-top: 80px;
+    margin-bottom: 9px;
+  }
+
+  /* Intro-Zeile 1 (schwarz) / Zeile 2 (rot): 9 px dazwischen, 80 px bis zum ersten Label */
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] {
+    margin-top: 0;
+    margin-bottom: 80px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2 {
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+    font-size: 35px;
+    line-height: 1;
+    color: var(--om-accent);
+  }
+
+  /* Feature-Labels: 80 px Vorlauf (erster 10 px), 50 px bis zur Karte */
+  main[data-page-type='start'] .blocks > [data-block='iconBoxGrid'] {
+    margin: 0 0 50px;
+    padding-top: 80px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='iconBoxGrid'] {
+    padding-top: 10px;
+  }
+
+  /* Feature-Karten: kein dunkles Band, 50 px Abstand zur naechsten Karte, 90 px zum Karussell */
+  main[data-page-type='start'] .blocks > [data-block='ctaBanner'] {
+    padding: 0;
+    background: transparent;
+    margin: 0 0 50px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='ctaBanner']:has(+ [data-block='cards']) {
+    margin-bottom: 90px;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] > div > div {
+    border: 1px solid var(--om-line);
+    border-radius: var(--om-radius-card);
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] p {
+    margin-bottom: 30px;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] ul {
+    margin: 0 0 35px;
+    padding-left: 40px;
+    list-style: disc;
+  }
+
+  main[data-page-type='start'] [data-block='ctaBanner'] li {
+    margin-bottom: 0;
+  }
+
+  /* Akzent-Teil des Kartentitels ist im Original ein <b> (fett) */
+  main[data-page-type='start'] [data-block='ctaBanner'] [data-highlight] {
+    font-weight: 900;
+  }
+
+  /* Bullet-Punkte im Original in Textfarbe #3f444b (orig-jina 1440, Pixelprobe
+     x 700-780 / y 1720-1990: nur #3f444b, kein Rot), nicht im Akzentrot. */
+  main[data-page-type='start'] [data-block='ctaBanner'] li::marker {
+    color: #3f444b;
+  }
+
+  /* Bildspalte ohne geladenes Bild: im Original weiss (transparent), nicht Bandgrau. */
+  main[data-page-type='start'] [data-block='ctaBanner'] [class*='media'] {
+    background: var(--om-white);
+  }
+}
+
+@media (min-width: 1025px) {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2 {
+    font-size: 30px;
+    line-height: 30px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+    font-size: 40px;
+    line-height: 40px;
+  }
+}
+
 /* ---------- Startseite mobil (orig-Mirror 390, home.html; Werte DOM-genau) ----------
    Original-Anordnung mobil: Intro 25/25, Feature-Labels mit 10/80 px Vorlauf und 50 px
    bis zur Karte, Karten ohne Band-Padding, Karussell-Padding 90, Testimonial-Textspalte

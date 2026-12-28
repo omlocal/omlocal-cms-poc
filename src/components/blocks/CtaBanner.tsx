@@ -27,10 +27,21 @@ export function CtaBanner({
   // Akzentfarbener Titelteil (Original: <span style="color: var(--e-global-color-accent)">).
   const hl = block.highlight?.trim()
   const hlIdx = title && hl ? title.indexOf(hl) : -1
+  // Original-Markup der Startseiten-Karten: "Sichtbarkeit optimieren: <br> <b accent>Effizientes
+  // Local SEO</b>" - der Akzentteil steht in einer eigenen Zeile, wenn der Vortext auf ":" endet.
+  const breaksBeforeHl = hlIdx > 0 && /:\s*$/.test(title.slice(0, hlIdx))
   const titleContent =
     title && hl && hlIdx >= 0 ? (
       <>
-        {title.slice(0, hlIdx)}
+        {title.slice(0, hlIdx).trimEnd()}
+        {breaksBeforeHl ? (
+          <>
+            {' '}
+            <br className={s.titleBr} />
+          </>
+        ) : (
+          ' '
+        )}
         <span className={s.hl} data-highlight>
           {hl}
         </span>
@@ -66,9 +77,22 @@ export function CtaBanner({
           ) : null}
           {bullets.length > 0 ? (
             <ul className={s.list}>
-              {bullets.map((b, i) => (
-                <li key={i}>{b}</li>
-              ))}
+              {bullets.map((b, i) => {
+                // Original: <li><b>Konsistente Daten:</b> Einheitliche Informationen ...</li>
+                // Der Text kommt aus dem Import als "Lead: Rest" (ohne Markup) -> Lead wieder fett.
+                const m = b.match(/^([^:]{1,40}):\s+(\S[\s\S]*)$/)
+                return (
+                  <li key={i}>
+                    {m ? (
+                      <>
+                        <b>{m[1]}:</b> {m[2]}
+                      </>
+                    ) : (
+                      b
+                    )}
+                  </li>
+                )
+              })}
             </ul>
           ) : null}
           {label && href ? (

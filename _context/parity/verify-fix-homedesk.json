@@ -1,0 +1,362 @@
+{
+ "1440": {
+  "scrollHeight": 9532,
+  "intro1": {
+   "text": "Die All-in-One-Lösung für Multi-Location-Marketing:",
+   "h2": "rgb(41, 41, 41)",
+   "size": "30px",
+   "lh": "30px",
+   "rect": [
+    1130,
+    30
+   ]
+  },
+  "intro2": {
+   "h2": "rgb(229, 8, 18)",
+   "size": "40px",
+   "lh": "40px",
+   "rect": [
+    1169,
+    80
+   ]
+  },
+  "cards": [
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     1449,
+     614
+    ],
+    "cardRect": [
+     1449,
+     614
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Konsistente Daten:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     2303,
+     614
+    ],
+    "cardRect": [
+     2303,
+     614
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Bessere Kundenerfahrung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     3157,
+     662
+    ],
+    "cardRect": [
+     3157,
+     662
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Lokale Relevanz:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     4059,
+     614
+    ],
+    "cardRect": [
+     4059,
+     614
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Gezielte Werbung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     4913,
+     662
+    ],
+    "cardRect": [
+     4913,
+     662
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Echtzeit-Überwachung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     5815,
+     722
+    ],
+    "cardRect": [
+     5815,
+     722
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Regionale Einblicke:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(191, 191, 191)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     6777,
+     662
+    ],
+    "cardRect": [
+     6777,
+     662
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Zielgerichtete Kommunikation:"
+   }
+  ],
+  "overflowX": 0,
+  "h1": 1
+ },
+ "390": {
+  "scrollHeight": 14766,
+  "intro1": {
+   "text": "Die All-in-One-Lösung für Multi-Location-Marketing:",
+   "h2": "rgb(41, 41, 41)",
+   "size": "25px",
+   "lh": "25px",
+   "rect": [
+    1514,
+    50
+   ]
+  },
+  "intro2": {
+   "h2": "rgb(41, 41, 41)",
+   "size": "25px",
+   "lh": "25px",
+   "rect": [
+    1573,
+    125
+   ]
+  },
+  "cards": [
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     1898,
+     890
+    ],
+    "cardRect": [
+     1898,
+     890
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Konsistente Daten:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     3028,
+     950
+    ],
+    "cardRect": [
+     3028,
+     950
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Bessere Kundenerfahrung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     4218,
+     1010
+    ],
+    "cardRect": [
+     4218,
+     1010
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Lokale Relevanz:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     5468,
+     920
+    ],
+    "cardRect": [
+     5468,
+     920
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Gezielte Werbung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     6628,
+     980
+    ],
+    "cardRect": [
+     6628,
+     980
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Echtzeit-Überwachung:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     7848,
+     1010
+    ],
+    "cardRect": [
+     7848,
+     1010
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Regionale Einblicke:"
+   },
+   {
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px/0px",
+    "cardBorder": "1px rgb(41, 41, 41)",
+    "radius": "20px",
+    "cardBg": "rgb(249, 250, 250)",
+    "rect": [
+     9098,
+     980
+    ],
+    "cardRect": [
+     9098,
+     980
+    ],
+    "titleColor": "rgb(63, 68, 75)",
+    "hlColor": "rgb(229, 8, 18)",
+    "ulListStyle": "disc",
+    "ulPadLeft": "40px",
+    "liCount": 3,
+    "liMarker": "rgb(63, 68, 75)",
+    "boldLead": "Zielgerichtete Kommunikation:"
+   }
+  ],
+  "overflowX": 0,
+  "h1": 1
+ }
+}

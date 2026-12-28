@@ -75,6 +75,15 @@
   color: var(--om-accent);
 }
 
+/* Zeilenumbruch vor dem Akzentteil (Original <br>): nur Desktop. Mobil ist die Breite so
+   knapp, dass ein erzwungener Umbruch eine Zeile mehr erzeugt als im Original-Reflow
+   (orig-Mirror 390: Karte 4 Titel 2-zeilig); dort bricht der Text von selbst. */
+@media (max-width: 767px) {
+  .titleBr {
+    display: none;
+  }
+}
+
 .text {
   font-size: var(--fs-body);
   line-height: var(--lh-body);
