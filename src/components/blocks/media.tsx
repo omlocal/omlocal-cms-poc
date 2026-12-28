@@ -1,0 +1,85 @@
+import Image from 'next/image'
+import type { Media } from '@/payload-types'
+import { mediaUrl } from '@/lib/seo/media'
+import type { MediaRef } from './types'
+
+type Resolved = { kind: 'media'; media: Media } | { kind: 'external'; src: string }
+
+/**
+ * Aufloesungsreihenfolge (block-renderer-spec §1.5):
+ * 1) Media-Objekt (depth 2 geladen)  2) externer Altbestand (externalUrl)  3) sonst null.
+ */
+export function resolveImage(media: MediaRef, externalUrl?: string | null): Resolved | null {
+  if (media && typeof media === 'object' && media.url) return { kind: 'media', media }
+  const ext = (externalUrl ?? '').trim()
+  if (ext && /^https?:\/\//i.test(ext)) return { kind: 'external', src: ext }
+  if (ext && ext.startsWith('/')) return { kind: 'external', src: ext }
+  return null
+}
+
+type BlockImageProps = {
+  media?: MediaRef
+  externalUrl?: string | null
+  alt?: string | null
+  sizes?: string
+  priority?: boolean
+  className?: string
+}
+
+/**
+ * next/image nur fuer Media-Uploads (width/height bekannt, same-origin /api/media/file/...),
+ * <img> fuer den Altbestand (196/196 Bilder sind externalUrl auf omlocal.de, Host nicht in
+ * remotePatterns -> next/image wuerde werfen).
+ */
+export function BlockImage({ media, externalUrl, alt, sizes, priority, className }: BlockImageProps) {
+  const img = resolveImage(media, externalUrl)
+  if (!img) return null
+  const altText =
+    (alt ?? '').trim() || (img.kind === 'media' ? (img.media.alt ?? '').trim() : '')
+  const finalAlt = altText || ''
+
+  if (img.kind === 'media') {
+    const { width, height } = img.media
+    const src = mediaUrl(img.media, { size: 'original' })
+    if (!src) return null
+    if (img.media.mimeType === 'image/svg+xml' || !width || !height) {
+      return (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={src}
+          alt={finalAlt}
+          width={width ?? undefined}
+          height={height ?? undefined}
+          sizes={sizes}
+          loading={priority ? 'eager' : 'lazy'}
+          decoding="async"
+          fetchPriority={priority ? 'high' : undefined}
+          className={className}
+        />
+      )
+    }
+    return (
+      <Image
+        src={src}
+        alt={finalAlt}
+        width={width}
+        height={height}
+        sizes={sizes}
+        priority={priority}
+        className={className}
+      />
+    )
+  }
+
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={img.src}
+      alt={finalAlt}
+      loading={priority ? 'eager' : 'lazy'}
+      decoding="async"
+      fetchPriority={priority ? 'high' : undefined}
+      className={className}
+    />
+  )
+}

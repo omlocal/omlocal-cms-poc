@@ -27,5 +27,29 @@ export const Footer: GlobalConfig = {
       ],
     },
     { name: 'legalText', type: 'textarea', label: 'Rechtstext / Copyright' },
+    {
+      name: 'ctaLabel',
+      type: 'text',
+      defaultValue: 'Jetzt Demo-Termin buchen',
+      label: 'CTA-Label oben rechts',
+    },
+    { name: 'ctaUrl', type: 'text', defaultValue: '/terminbuchen/', label: 'CTA-Ziel' },
+    { name: 'creditLabel', type: 'text', defaultValue: 'Mit ♥ im Pott fabriziert', label: 'Credit-Text' },
+    { name: 'creditUrl', type: 'text', defaultValue: '/ueber-uns/', label: 'Credit-Ziel' },
+    {
+      name: 'legalLinks',
+      type: 'array',
+      label: 'Rechtslinks (Bottom-Bar)',
+      fields: [
+        { name: 'label', type: 'text', required: true },
+        { name: 'url', type: 'text', required: true },
+      ],
+    },
+    {
+      name: 'cookieLabel',
+      type: 'text',
+      defaultValue: 'Cookie Einstellungen',
+      label: 'Cookie-Button-Label',
+    },
   ],
 }

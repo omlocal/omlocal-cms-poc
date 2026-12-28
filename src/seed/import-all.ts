@@ -141,7 +141,8 @@ async function main() {
           title: seoTitle || title.slice(0, 70),
           description: seoDescription,
           canonical: p.link,
-          noindex: false,
+          // Pflicht-noindex laut frontend-routes.md §6.2 (Ist: noindex, follow)
+          noindex: ['pricing-rechner', 'impressum', 'datenschutz'].includes(slug),
         },
       }
 

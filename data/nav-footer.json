@@ -1,0 +1,685 @@
+{
+  "meta": {
+    "erzeugt_am": "2026-12-28",
+    "quelle": "https://omlocal.de/ per curl (GET), Header-/Footer-Elementor-Templates 68 und 154",
+    "methode": "Parsing des gerenderten HTML: ul#menu-hauptmenue (Desktop), ul#menu-hauptmenue-1 (Mobil), data-elementor-type=header/footer",
+    "wiederherstellung": "Die Vorgaengerdatei nav-footer.json bestand aus 30483 NUL-Bytes (kein gueltiges JSON, parste nicht). Inhalt hier vollstaendig aus der Live-Seite neu aufgebaut.",
+    "geprueft_gegen": [
+      "https://omlocal.de/",
+      "https://omlocal.de/pricing/",
+      "https://omlocal.de/impressum/",
+      "https://omlocal.de/kontakt/"
+    ],
+    "konsistenz": "Hauptmenue (39 Menuepunkte) und Footer-Linkliste auf allen 4 geprueften Seiten identisch"
+  },
+  "header": {
+    "elementor_template_id": 68,
+    "source": "https://omlocal.de/ (Startseite, Stand 2026-12-28)",
+    "sticky": true,
+    "sticky_on": [
+      "desktop",
+      "tablet",
+      "mobile"
+    ],
+    "logo": {
+      "widget": "theme-site-logo",
+      "link": "https://omlocal.de",
+      "title_attr": "OMlocal! Startseite",
+      "image": "https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg"
+    },
+    "menu_widget": "premium-nav-menu (Premium Addons, Slide-Out auf < 1024px)",
+    "wp_menu_location": "menu-hauptmenue",
+    "items": [
+      {
+        "menu_item_id": 78,
+        "label": "Features",
+        "url": "/features/",
+        "children": [
+          {
+            "menu_item_id": 81,
+            "label": "Local Listing Management",
+            "url": "/features/local-listing-management/",
+            "children": []
+          },
+          {
+            "menu_item_id": 85,
+            "label": "Store Finder",
+            "url": "/features/storefinder/",
+            "children": [],
+            "mega_label": "Storefinder"
+          },
+          {
+            "menu_item_id": 82,
+            "label": "Local Pages",
+            "url": "/features/local-pages/",
+            "children": []
+          },
+          {
+            "menu_item_id": 80,
+            "label": "Local Ads",
+            "url": "/features/local-ads/",
+            "children": []
+          },
+          {
+            "menu_item_id": 84,
+            "label": "Reputation Management",
+            "url": "/features/reputation-management/",
+            "children": []
+          },
+          {
+            "menu_item_id": 83,
+            "label": "Monitoring & Reporting",
+            "url": "/features/monitoring-reporting/",
+            "children": []
+          },
+          {
+            "menu_item_id": 79,
+            "label": "Announcements",
+            "url": "/features/announcements/",
+            "children": []
+          }
+        ],
+        "mega_panel": {
+          "template_id": 105,
+          "width": "720px",
+          "heading_label": "Features",
+          "heading_url": "/features/"
+        }
+      },
+      {
+        "menu_item_id": 87,
+        "label": "Use cases",
+        "url": "/use-cases/",
+        "children": [
+          {
+            "menu_item_id": 91,
+            "label": "Filial-Marketing",
+            "url": "/use-cases/filial-marketing/",
+            "children": []
+          },
+          {
+            "menu_item_id": 90,
+            "label": "Customer Service",
+            "url": "/use-cases/customer-service/",
+            "children": []
+          },
+          {
+            "menu_item_id": 92,
+            "label": "News- & Angebotskommunikation",
+            "url": "/use-cases/news-angebotskommunikation/",
+            "children": [],
+            "mega_label": "News- und Angebotskommunikation"
+          },
+          {
+            "menu_item_id": 88,
+            "label": "Brand Management",
+            "url": "/use-cases/brand-management/",
+            "children": []
+          },
+          {
+            "menu_item_id": 641,
+            "label": "Use Case: Local Recruiting mit OMlocal!",
+            "url": "/use-cases/local-recruiting/",
+            "children": [],
+            "mega_label": "Local Recruiting"
+          }
+        ],
+        "mega_panel": {
+          "template_id": 1447,
+          "width": "720px",
+          "heading_label": "Use cases",
+          "heading_url": "/use-cases/"
+        }
+      },
+      {
+        "menu_item_id": 518,
+        "label": "Branchen",
+        "url": "/branchen/",
+        "children": [
+          {
+            "menu_item_id": 532,
+            "label": "Apotheken",
+            "url": "/branchen/apotheken/",
+            "children": []
+          },
+          {
+            "menu_item_id": 531,
+            "label": "Automobilhandel",
+            "url": "/branchen/automobilhandel/",
+            "children": []
+          },
+          {
+            "menu_item_id": 530,
+            "label": "Autowerkstätten",
+            "url": "/branchen/autowerkstaetten/",
+            "children": []
+          },
+          {
+            "menu_item_id": 529,
+            "label": "Banken und Versicherungen",
+            "url": "/branchen/banken-versicherungen/",
+            "children": []
+          },
+          {
+            "menu_item_id": 528,
+            "label": "Bildungseinrichtungen",
+            "url": "/branchen/bildungseinrichtungen/",
+            "children": []
+          },
+          {
+            "menu_item_id": 1132,
+            "label": "Fachhandel",
+            "url": "/branchen/fachhandel/",
+            "children": []
+          },
+          {
+            "menu_item_id": 526,
+            "label": "Fashion- und Bekleidungshandel",
+            "url": "/branchen/fashion-und-bekleidungshandel/",
+            "children": []
+          },
+          {
+            "menu_item_id": 525,
+            "label": "Fitnessstudios",
+            "url": "/branchen/fitnessstudios/",
+            "children": []
+          },
+          {
+            "menu_item_id": 524,
+            "label": "Gastronomie",
+            "url": "/branchen/gastronomie/",
+            "children": []
+          },
+          {
+            "menu_item_id": 523,
+            "label": "Gesundheitsservices",
+            "url": "/branchen/gesundheitsservices/",
+            "children": []
+          },
+          {
+            "menu_item_id": 3939,
+            "label": "Hotels",
+            "url": "/branchen/hotels/",
+            "children": []
+          },
+          {
+            "menu_item_id": 522,
+            "label": "Lebensmitteleinzelhandel",
+            "url": "/branchen/lebensmitteleinzelhandel/",
+            "children": []
+          },
+          {
+            "menu_item_id": 527,
+            "label": "Post- und Lieferdienste",
+            "url": "/branchen/post-und-lieferdienste/",
+            "children": []
+          },
+          {
+            "menu_item_id": 521,
+            "label": "Spa- und Beauty-Services",
+            "url": "/branchen/spa-und-beauty-services/",
+            "children": []
+          },
+          {
+            "menu_item_id": 520,
+            "label": "Steuerberater",
+            "url": "/branchen/steuerberater/",
+            "children": [],
+            "mega_label": "Steuerberatungsunternehmen"
+          },
+          {
+            "menu_item_id": 519,
+            "label": "Zahnärzte",
+            "url": "/branchen/zahnaerzte/",
+            "children": [],
+            "mega_label": "Zahnarztpraxen"
+          }
+        ],
+        "mega_panel": {
+          "template_id": 1459,
+          "width": "720px",
+          "heading_label": "Branchen",
+          "heading_url": "/branchen/"
+        }
+      },
+      {
+        "menu_item_id": 93,
+        "label": "Services",
+        "url": "/services/",
+        "children": [
+          {
+            "menu_item_id": 94,
+            "label": "Implementierung",
+            "url": "/services/implementierung/",
+            "children": []
+          },
+          {
+            "menu_item_id": 95,
+            "label": "Individuelle Anpassung",
+            "url": "/services/individuelle-anpassung/",
+            "children": []
+          },
+          {
+            "menu_item_id": 97,
+            "label": "Local SEO",
+            "url": "/services/local-seo/",
+            "children": []
+          },
+          {
+            "menu_item_id": 96,
+            "label": "Local SEA",
+            "url": "/services/local-sea/",
+            "children": []
+          }
+        ],
+        "mega_panel": {
+          "template_id": 1463,
+          "width": "720px",
+          "heading_label": "Services",
+          "heading_url": "/services/"
+        }
+      },
+      {
+        "menu_item_id": 98,
+        "label": "Pricing",
+        "url": "/pricing/",
+        "children": []
+      },
+      {
+        "menu_item_id": 101,
+        "label": "Über uns",
+        "url": "/ueber-uns/",
+        "children": []
+      },
+      {
+        "menu_item_id": 102,
+        "label": "Kontakt",
+        "url": "/kontakt/",
+        "children": [],
+        "is_cta_button": true
+      }
+    ],
+    "cta": {
+      "label": "Kontakt",
+      "url": "/kontakt/",
+      "type": "menu_item_mit_css_klasse_ckontaktbtn",
+      "note": "Kein Elementor-Button-Widget im Header; CTA ist der letzte Menuepunkt mit Klasse ckontaktbtn."
+    },
+    "widgets_im_header": {
+      "theme-site-logo.default": 1,
+      "premium-nav-menu.default": 1,
+      "heading.default": 8,
+      "icon-box.default": 64,
+      "spacer.default": 8
+    }
+  },
+  "footer": {
+    "elementor_template_id": 154,
+    "source": "https://omlocal.de/ (Startseite, Stand 2026-12-28)",
+    "widgets_im_footer": {
+      "image.default": 1,
+      "button.default": 1,
+      "heading.default": 3,
+      "icon-list.default": 5,
+      "spacer.default": 1,
+      "text-editor.default": 1
+    },
+    "logo": {
+      "image": "https://omlocal.de/wp-content/uploads/omlocal-logo-weisst.svg",
+      "alt": "OMlocal! Logo weiss",
+      "url": "/"
+    },
+    "cta": {
+      "label": "Jetzt Demo-Termin buchen",
+      "url": "/terminbuchen/",
+      "widget": "button.default"
+    },
+    "columns": [
+      {
+        "heading": "Features",
+        "heading_url": "/features/",
+        "links": [
+          {
+            "label": "Local Listing Management",
+            "url": "/features/local-listing-management/"
+          },
+          {
+            "label": "Store Finder",
+            "url": "/features/storefinder/"
+          },
+          {
+            "label": "Local Pages",
+            "url": "/features/local-pages/"
+          },
+          {
+            "label": "Local Ads",
+            "url": "/features/local-ads/"
+          },
+          {
+            "label": "Reputation Management",
+            "url": "/features/reputation-management/"
+          },
+          {
+            "label": "Monitoring & Reporting",
+            "url": "/features/monitoring-reporting/"
+          },
+          {
+            "label": "Announcements",
+            "url": "/features/announcements/"
+          }
+        ]
+      },
+      {
+        "heading": "Use cases",
+        "heading_url": "/use-cases/",
+        "links": [
+          {
+            "label": "Filial-Marketing",
+            "url": "/use-cases/filial-marketing/"
+          },
+          {
+            "label": "Customer Service",
+            "url": "/use-cases/customer-service/"
+          },
+          {
+            "label": "News- & Angebotskommunikation",
+            "url": "/use-cases/news-angebotskommunikation/"
+          },
+          {
+            "label": "Brand Management",
+            "url": "/use-cases/brand-management/"
+          },
+          {
+            "label": "Local Recruiting",
+            "url": "/use-cases/local-recruiting/"
+          }
+        ]
+      },
+      {
+        "heading": "Services",
+        "heading_url": "/services/",
+        "links": [
+          {
+            "label": "Implementierung",
+            "url": "/services/implementierung/"
+          },
+          {
+            "label": "Individuelle Anpassung",
+            "url": "/services/individuelle-anpassung/"
+          },
+          {
+            "label": "Local SEO",
+            "url": "/services/local-seo/"
+          },
+          {
+            "label": "Local SEA",
+            "url": "/services/local-sea/"
+          }
+        ]
+      },
+      {
+        "heading": null,
+        "heading_url": null,
+        "links": [
+          {
+            "label": "Über uns",
+            "url": "/ueber-uns/"
+          },
+          {
+            "label": "Pricing",
+            "url": "/pricing/"
+          },
+          {
+            "label": "Branchen",
+            "url": "/branchen/"
+          },
+          {
+            "label": "Kontakt",
+            "url": "/kontakt/"
+          }
+        ],
+        "note": "4. Spalte ohne Ueberschrift: Über uns, Pricing, Branchen, Kontakt (unsortierte Reihenfolge, siehe Luecken)."
+      }
+    ],
+    "legal": {
+      "credit": {
+        "label": "Mit im Pott fabriziert (Link auf /ueber-uns/)",
+        "url": "/ueber-uns/"
+      },
+      "links": [
+        {
+          "label": "Impressum",
+          "url": "/impressum/"
+        },
+        {
+          "label": "Datenschutz",
+          "url": "/datenschutz/"
+        }
+      ],
+      "cookie_button": {
+        "label": "Cookie Einstellungen",
+        "type": "borlabs-cookie-open-dialog-preferences",
+        "widget": "text-editor.default (id acdf2a6, Klasse ctbtnborlabs)"
+      }
+    },
+    "weitere_links_im_footer": [],
+    "keine": [
+      "Social-Media-Links (LinkedIn/YouTube/TikTok/Instagram nicht im Footer)",
+      "Telefon/E-Mail/Adresse",
+      "AGB",
+      "Sprachumschalter",
+      "Suche"
+    ]
+  },
+  "mega_panel_differenzen": [
+    {
+      "typ": "label",
+      "menu": "Features",
+      "url": "/features/storefinder/",
+      "menu_label": "Store Finder",
+      "mega_label": "Storefinder"
+    },
+    {
+      "typ": "label",
+      "menu": "Use cases",
+      "url": "/use-cases/news-angebotskommunikation/",
+      "menu_label": "News- & Angebotskommunikation",
+      "mega_label": "News- und Angebotskommunikation"
+    },
+    {
+      "typ": "label",
+      "menu": "Use cases",
+      "url": "/use-cases/local-recruiting/",
+      "menu_label": "Use Case: Local Recruiting mit OMlocal!",
+      "mega_label": "Local Recruiting"
+    },
+    {
+      "typ": "label",
+      "menu": "Branchen",
+      "url": "/branchen/steuerberater/",
+      "menu_label": "Steuerberater",
+      "mega_label": "Steuerberatungsunternehmen"
+    },
+    {
+      "typ": "label",
+      "menu": "Branchen",
+      "url": "/branchen/zahnaerzte/",
+      "menu_label": "Zahnärzte",
+      "mega_label": "Zahnarztpraxen"
+    }
+  ],
+  "mobil": {
+    "menu_id": "menu-hauptmenue-1",
+    "breakpoint_px": 1024,
+    "layout": "slide",
+    "label_consistency": "identisch mit Desktop-Menue",
+    "items": [
+      {
+        "label": "Features",
+        "url": "/features/"
+      },
+      {
+        "label": "Local Listing Management",
+        "url": "/features/local-listing-management/"
+      },
+      {
+        "label": "Store Finder",
+        "url": "/features/storefinder/"
+      },
+      {
+        "label": "Local Pages",
+        "url": "/features/local-pages/"
+      },
+      {
+        "label": "Local Ads",
+        "url": "/features/local-ads/"
+      },
+      {
+        "label": "Reputation Management",
+        "url": "/features/reputation-management/"
+      },
+      {
+        "label": "Monitoring & Reporting",
+        "url": "/features/monitoring-reporting/"
+      },
+      {
+        "label": "Announcements",
+        "url": "/features/announcements/"
+      },
+      {
+        "label": "Use cases",
+        "url": "/use-cases/"
+      },
+      {
+        "label": "Filial-Marketing",
+        "url": "/use-cases/filial-marketing/"
+      },
+      {
+        "label": "Customer Service",
+        "url": "/use-cases/customer-service/"
+      },
+      {
+        "label": "News- & Angebotskommunikation",
+        "url": "/use-cases/news-angebotskommunikation/"
+      },
+      {
+        "label": "Brand Management",
+        "url": "/use-cases/brand-management/"
+      },
+      {
+        "label": "Use Case: Local Recruiting mit OMlocal!",
+        "url": "/use-cases/local-recruiting/"
+      },
+      {
+        "label": "Branchen",
+        "url": "/branchen/"
+      },
+      {
+        "label": "Apotheken",
+        "url": "/branchen/apotheken/"
+      },
+      {
+        "label": "Automobilhandel",
+        "url": "/branchen/automobilhandel/"
+      },
+      {
+        "label": "Autowerkstätten",
+        "url": "/branchen/autowerkstaetten/"
+      },
+      {
+        "label": "Banken und Versicherungen",
+        "url": "/branchen/banken-versicherungen/"
+      },
+      {
+        "label": "Bildungseinrichtungen",
+        "url": "/branchen/bildungseinrichtungen/"
+      },
+      {
+        "label": "Fachhandel",
+        "url": "/branchen/fachhandel/"
+      },
+      {
+        "label": "Fashion- und Bekleidungshandel",
+        "url": "/branchen/fashion-und-bekleidungshandel/"
+      },
+      {
+        "label": "Fitnessstudios",
+        "url": "/branchen/fitnessstudios/"
+      },
+      {
+        "label": "Gastronomie",
+        "url": "/branchen/gastronomie/"
+      },
+      {
+        "label": "Gesundheitsservices",
+        "url": "/branchen/gesundheitsservices/"
+      },
+      {
+        "label": "Hotels",
+        "url": "/branchen/hotels/"
+      },
+      {
+        "label": "Lebensmitteleinzelhandel",
+        "url": "/branchen/lebensmitteleinzelhandel/"
+      },
+      {
+        "label": "Post- und Lieferdienste",
+        "url": "/branchen/post-und-lieferdienste/"
+      },
+      {
+        "label": "Spa- und Beauty-Services",
+        "url": "/branchen/spa-und-beauty-services/"
+      },
+      {
+        "label": "Steuerberater",
+        "url": "/branchen/steuerberater/"
+      },
+      {
+        "label": "Zahnärzte",
+        "url": "/branchen/zahnaerzte/"
+      },
+      {
+        "label": "Services",
+        "url": "/services/"
+      },
+      {
+        "label": "Implementierung",
+        "url": "/services/implementierung/"
+      },
+      {
+        "label": "Individuelle Anpassung",
+        "url": "/services/individuelle-anpassung/"
+      },
+      {
+        "label": "Local SEO",
+        "url": "/services/local-seo/"
+      },
+      {
+        "label": "Local SEA",
+        "url": "/services/local-sea/"
+      },
+      {
+        "label": "Pricing",
+        "url": "/pricing/"
+      },
+      {
+        "label": "Über uns",
+        "url": "/ueber-uns/"
+      },
+      {
+        "label": "Kontakt",
+        "url": "/kontakt/"
+      }
+    ]
+  },
+  "luecken": [
+    "Header-CTA ist nur ein Menuepunkt mit CSS-Klasse ckontaktbtn, kein Button-Widget; Kontrast rot-auf-rot laut BRIEF (Design, nicht Struktur).",
+    "Footer-Spalte 4 (Über uns, Pricing, Branchen, Kontakt) hat keine Ueberschrift und ist nicht alphabetisch/menuekonform sortiert.",
+    "Footer enthaelt keine Social-Media-Links, keine Kontaktdaten (Telefon/E-Mail/Adresse), kein AGB.",
+    "Seite /pricing-rechner/ (ID 3235) ist weder im Hauptmenue noch im Footer verlinkt.",
+    "/terminbuchen/ ist nur ueber die beiden CTA-Buttons erreichbar, nicht ueber das Menue.",
+    "Label-Abweichungen zwischen WP-Menue und Mega-Panel-Templates (siehe mega_panel_differenzen), z. B. Store Finder vs. Storefinder, Steuerberater vs. Steuerberatungsunternehmen, Zahnärzte vs. Zahnarztpraxen, 'News- & Angebotskommunikation' vs. 'News- und Angebotskommunikation', 'Use Case: Local Recruiting mit OMlocal!' vs. 'Local Recruiting'.",
+    "Branchen-Menue enthaelt 16 Eintraege; /branchen/ existiert nur als Elternseite mit Mega-Panel, kein eigener Menuepunkt 'Alle Branchen'.",
+    "Mega-Panels sind Elementor-Templates (105, 1447, 1459, 1463) und damit doppelte Datenhaltung gegenueber dem WP-Menue - Aenderungen muessen an zwei Stellen erfolgen."
+  ]
+}

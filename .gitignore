@@ -61,3 +61,9 @@ node_modules/
 /.prod-turnstile.log
 /dev-formular.log
 /.proof-*
+
+# Frontend-Verifikation (lokal)
+/.verify
+/.build-frontend.log
+/.prod-frontend.log
+/.dev-frontend.log

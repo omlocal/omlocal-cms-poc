@@ -1092,6 +1092,16 @@ export interface Header {
         label: string;
         url: string;
         highlight?: boolean | null;
+        /**
+         * Einträge des Mega-Panels (IST: Templates 105/1447/1459/1463)
+         */
+        children?:
+          | {
+              label: string;
+              url: string;
+              id?: string | null;
+            }[]
+          | null;
         id?: string | null;
       }[]
     | null;
@@ -1121,6 +1131,18 @@ export interface Footer {
       }[]
     | null;
   legalText?: string | null;
+  ctaLabel?: string | null;
+  ctaUrl?: string | null;
+  creditLabel?: string | null;
+  creditUrl?: string | null;
+  legalLinks?:
+    | {
+        label: string;
+        url: string;
+        id?: string | null;
+      }[]
+    | null;
+  cookieLabel?: string | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1159,6 +1181,13 @@ export interface HeaderSelect<T extends boolean = true> {
         label?: T;
         url?: T;
         highlight?: T;
+        children?:
+          | T
+          | {
+              label?: T;
+              url?: T;
+              id?: T;
+            };
         id?: T;
       };
   ctaLabel?: T;
@@ -1187,6 +1216,18 @@ export interface FooterSelect<T extends boolean = true> {
         id?: T;
       };
   legalText?: T;
+  ctaLabel?: T;
+  ctaUrl?: T;
+  creditLabel?: T;
+  creditUrl?: T;
+  legalLinks?:
+    | T
+    | {
+        label?: T;
+        url?: T;
+        id?: T;
+      };
+  cookieLabel?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

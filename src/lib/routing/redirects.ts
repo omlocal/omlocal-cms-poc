@@ -1,0 +1,52 @@
+/**
+ * Redirect-Tabelle aus der Payload-Collection `redirects` (301/302/410).
+ * Wird von src/proxy.ts bei jedem Request gelesen, aber pro Prozess kurz gecacht.
+ */
+import { getPayloadClient } from '@/lib/cms/client'
+
+export type RedirectHit = { to: string; status: 301 | 302 | 410 }
+
+const TTL_MS = 60_000
+
+let cache: { at: number; map: Map<string, RedirectHit> } | null = null
+
+/** '/Test-Formular' -> '/test-formular/' (klein, fuehrender+abschliessender Slash) */
+export function normalizeFrom(from: string): string {
+  const s = (from ?? '').trim().toLowerCase()
+  if (!s) return ''
+  const withLead = s.startsWith('/') ? s : `/${s}`
+  return withLead.endsWith('/') ? withLead : `${withLead}/`
+}
+
+export async function getActiveRedirects(): Promise<Map<string, RedirectHit>> {
+  if (cache && Date.now() - cache.at < TTL_MS) return cache.map
+
+  const payload = await getPayloadClient()
+  const { docs } = await payload.find({
+    collection: 'redirects',
+    limit: 500,
+    pagination: false,
+    depth: 0,
+  })
+
+  const map = new Map<string, RedirectHit>()
+  for (const d of docs) {
+    const from = normalizeFrom(d.from)
+    const status = Number(d.status) as 301 | 302 | 410
+    const to = (d.to ?? '').trim()
+    if (!from) continue
+    if (status !== 410) {
+      if (!to) continue
+      if (normalizeFrom(to) === from) continue // Selbst-Redirect = Schleife -> verwerfen
+    }
+    map.set(from, { to, status })
+  }
+
+  cache = { at: Date.now(), map }
+  return map
+}
+
+/** Nur fuer Tests/Skripte */
+export function clearRedirectCache() {
+  cache = null
+}

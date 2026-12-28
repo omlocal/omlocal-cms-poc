@@ -1,0 +1,126 @@
+.section {
+  max-width: var(--om-container);
+  margin: 0 auto var(--om-widget-gap);
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+  width: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: start;
+}
+
+.grid[data-count='1'] {
+  grid-template-columns: minmax(0, 32rem);
+}
+
+.card {
+  background: var(--om-price);
+  box-shadow: var(--om-shadow-price);
+  border-radius: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card[data-highlighted='true'] {
+  outline: 3px solid var(--om-accent);
+  outline-offset: -3px;
+}
+
+.head {
+  background: var(--om-ink);
+  color: var(--om-white);
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--om-white);
+  margin: 0 0 10px;
+}
+
+.price {
+  margin: 0;
+  padding: 40px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 6px;
+  color: var(--om-white);
+}
+
+.amount {
+  font-size: 65px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.period {
+  font-size: var(--fs-body);
+  font-weight: 400;
+}
+
+.subheading {
+  margin: 10px 0 0;
+  font-size: var(--fs-body);
+}
+
+.features {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px 40px;
+  text-align: start;
+}
+
+.features li {
+  padding: 14px 0;
+  border-top: 2px solid var(--om-line-soft);
+  font-size: var(--fs-body);
+  line-height: 1.45;
+  color: var(--om-ink);
+}
+
+.features li:first-child {
+  border-top: 0;
+}
+
+.btnWrap {
+  padding: 0 20px 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: var(--om-radius-pill);
+  background: var(--om-accent);
+  color: var(--om-white);
+  font-family: var(--om-font);
+  font-size: var(--fs-button);
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--om-ink);
+}
+
+@media (max-width: 1024px) {
+  .head {
+    padding: 20px 10px;
+  }
+}

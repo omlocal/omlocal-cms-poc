@@ -1,0 +1,100 @@
+import type { ReactNode } from 'react'
+import { LinkOrA } from './LinkOrA'
+import s from './RichText.module.css'
+import type { RichTextBlockT } from './types'
+import { normalizeHref } from './url'
+
+/**
+ * Lexical -> JSX. Eigener, kleiner Konverter statt @payloadcms/richtext-lexical/react:
+ * die Importdaten enthalten nur paragraph/text/linebreak; list/listitem/link/heading/quote
+ * sind Vorsorge fuer den Editor. Kein dangerouslySetInnerHTML, alles React-Text.
+ */
+
+type LexicalNode = {
+  type?: string
+  text?: string
+  format?: number | string
+  tag?: string
+  url?: string
+  fields?: { url?: string; newTab?: boolean }
+  listType?: string
+  children?: LexicalNode[]
+}
+
+function renderText(node: LexicalNode, key: string): ReactNode {
+  if (node.type === 'linebreak') return <br key={key} />
+  const format = typeof node.format === 'number' ? node.format : 0
+  const text = node.text ?? ''
+  const strong = (format & 1) !== 0
+  const em = (format & 2) !== 0
+  const strike = (format & 4) !== 0
+  const underline = (format & 8) !== 0
+  const code = (format & 16) !== 0
+
+  let el: ReactNode = text
+  if (code) el = <code>{el}</code>
+  if (strike) el = <s>{el}</s>
+  if (underline) el = <u>{el}</u>
+  if (em) el = <em>{el}</em>
+  if (strong) el = <strong>{el}</strong>
+  return <span key={key}>{el}</span>
+}
+
+function renderChildren(nodes: LexicalNode[] | undefined, keyPrefix: string): ReactNode[] {
+  if (!nodes?.length) return []
+  return nodes.map((n, i) => renderNode(n, `${keyPrefix}-${i}`))
+}
+
+function renderNode(node: LexicalNode, key: string): ReactNode {
+  switch (node.type) {
+    case 'text':
+    case 'linebreak':
+      return renderText(node, key)
+    case 'paragraph': {
+      const children = renderChildren(node.children, key)
+      if (!children.length) return null
+      return <p key={key}>{children}</p>
+    }
+    case 'list': {
+      const children = renderChildren(node.children, key)
+      return node.listType === 'number' ? <ol key={key}>{children}</ol> : <ul key={key}>{children}</ul>
+    }
+    case 'listitem':
+      return <li key={key}>{renderChildren(node.children, key)}</li>
+    case 'link': {
+      const href = normalizeHref(node.fields?.url ?? node.url ?? null)
+      const children = renderChildren(node.children, key)
+      if (!href) return <span key={key}>{children}</span>
+      return (
+        <LinkOrA key={key} href={href}>
+          {children}
+        </LinkOrA>
+      )
+    }
+    case 'heading': {
+      const children = renderChildren(node.children, key)
+      const tag = node.tag === 'h4' ? 'h4' : 'h3'
+      const Tag = tag as 'h3' | 'h4'
+      return <Tag key={key}>{children}</Tag>
+    }
+    case 'quote':
+      return <blockquote key={key}>{renderChildren(node.children, key)}</blockquote>
+    default: {
+      const children = node.children?.length ? renderChildren(node.children, key) : null
+      if (children) return <div key={key}>{children}</div>
+      if (node.text) return <span key={key}>{node.text}</span>
+      return null
+    }
+  }
+}
+
+export function RichTextBlock({ block }: { block: RichTextBlockT }) {
+  const root = (block.content as { root?: LexicalNode } | undefined)?.root
+  const children = root?.children
+  if (!children?.length) return null
+  return (
+    <div className={s.rt} data-block="richText">
+      {renderChildren(children, 'rt')}
+    </div>
+  )
+}

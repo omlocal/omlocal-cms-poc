@@ -1,0 +1,46 @@
+.wrap {
+  max-width: var(--om-container);
+  margin: 0 auto var(--om-widget-gap);
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+  width: 100%;
+}
+
+.h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.h2 {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.h3 {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: 62ch;
+  margin: 0;
+}
+
+.h4 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--om-ink);
+  max-width: 62ch;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .h3 {
+    font-size: 20px;
+  }
+}

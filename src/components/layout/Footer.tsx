@@ -1,0 +1,98 @@
+import Link from 'next/link'
+import type { Footer as FooterGlobal } from '@/payload-types'
+import { mediaUrl } from '@/lib/seo/media'
+import s from './Footer.module.css'
+
+/**
+ * Footer (frontend-spec §3): #292929, Logo 222 px | CTA rechts, Link-Spalten
+ * (4. Spalte ohne Ueberschrift mit 30-px-Spacer), Bottom-Bar mit Credit,
+ * Rechtslinks und Cookie-Button (Borlabs-Hook: data-consent-open).
+ */
+export function Footer({ footer }: { footer: FooterGlobal }) {
+  const logo = footer.logo && typeof footer.logo === 'object' ? footer.logo : null
+  const logoSrc = mediaUrl(logo, { size: 'original' })
+  const columns = footer.columns ?? []
+  const ctaLabel = footer.ctaLabel?.trim() || 'Jetzt Demo-Termin buchen'
+  const ctaUrl = footer.ctaUrl?.trim() || '/terminbuchen/'
+  const legalLinks = footer.legalLinks ?? []
+  const creditLabel = footer.creditLabel?.trim() || 'Mit ♥ im Pott fabriziert'
+  const creditUrl = footer.creditUrl?.trim() || '/ueber-uns/'
+  const cookieLabel = footer.cookieLabel?.trim() || 'Cookie Einstellungen'
+
+  return (
+    <footer className={s.footer} data-site-footer>
+      <div className={s.inner}>
+        <div className={s.top}>
+          <Link href="/" className={s.logoLink} aria-label="OMlocal! Startseite">
+            {logoSrc ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={logoSrc} alt={logo?.alt || 'OMlocal! Logo'} className={s.logoImg} />
+            ) : (
+              <span className={s.logoText}>OMlocal!</span>
+            )}
+          </Link>
+          <div className={s.ctaWrap}>
+            <Link href={ctaUrl} className={s.cta}>
+              {ctaLabel}
+            </Link>
+          </div>
+        </div>
+
+        <div className={s.cols}>
+          {columns.map((col, i) => (
+            <div key={col.id ?? i}>
+              {col.heading?.trim() ? (
+                <h2 className={s.colHeading}>{col.heading}</h2>
+              ) : (
+                <div className={s.spacer} aria-hidden="true" />
+              )}
+              <ul className={s.links}>
+                {(col.links ?? []).map((l) => (
+                  <li key={l.id ?? l.url}>
+                    <Link href={l.url} className={s.link}>
+                      <span className={s.bullet} aria-hidden="true">
+                        ›
+                      </span>
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className={s.bottom}>
+        <div className={s.bottomInner}>
+          <ul className={s.legal}>
+            <li>
+              <Link href={creditUrl} className={`${s.link} ${s.creditLink}`}>
+                {creditLabel.split('♥').map((part, idx, arr) => (
+                  <span key={idx}>
+                    {part}
+                    {idx < arr.length - 1 ? (
+                      <span className={s.heart} aria-hidden="true">
+                        ♥
+                      </span>
+                    ) : null}
+                  </span>
+                ))}
+              </Link>
+            </li>
+            {legalLinks.map((l) => (
+              <li key={l.id ?? l.url}>
+                <Link href={l.url} className={s.link}>
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <button type="button" className={s.cookie} data-consent-open>
+            {cookieLabel}
+          </button>
+        </div>
+      </div>
+    </footer>
+  )
+}

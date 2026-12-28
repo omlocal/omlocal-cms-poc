@@ -1,0 +1,118 @@
+import type { ReactNode } from 'react'
+import { Accordion } from './Accordion'
+import { ButtonBlock } from './ButtonBlock'
+import { CardGrid } from './CardGrid'
+import { CtaBanner } from './CtaBanner'
+import { groupBlocks } from './groupBlocks'
+import { Heading } from './Heading'
+import { Hero } from './Hero'
+import { IconBoxGrid } from './IconBoxGrid'
+import { ImageBlock } from './ImageBlock'
+import { planHeadings } from './planHeadings'
+import { PriceTables } from './PriceTables'
+import { RichTextBlock } from './RichText'
+import { Testimonials } from './Testimonials'
+import type { PageBlock, Unit } from './types'
+
+function assertNever(x: never): null {
+  return null
+}
+
+/**
+ * Zuordnung Block -> Komponente (switch ueber blockType, unbekannter Typ -> null).
+ * Alle Renderer sind Server Components, kein 'use client'.
+ */
+function Block({ block, level, itemLevel, headingId }: { block: PageBlock; level?: 1 | 2 | 3 | 4; itemLevel?: 2 | 3 | 4; headingId?: string }) {
+  switch (block.blockType) {
+    case 'hero':
+      return <Hero block={block} level={level === 1 ? 1 : 2} />
+    case 'heading':
+      return (
+        <Heading
+          block={block}
+          level={level ?? 2}
+          styleLevel={level === 1 && block.level !== 'h1' ? 2 : (level ?? 2)}
+          id={headingId}
+        />
+      )
+    case 'richText':
+      return <RichTextBlock block={block} />
+    case 'image':
+      return <ImageBlock block={block} />
+    case 'button':
+      return <ButtonBlock block={block} />
+    case 'ctaBanner':
+      return <CtaBanner block={block} />
+    case 'iconBoxGrid':
+      return <IconBoxGrid block={block} titleLevel={level} itemLevel={itemLevel ?? 3} />
+    case 'accordion':
+      return <Accordion block={block} titleLevel={level} />
+    case 'priceTable':
+      return <PriceTables blocks={[block]} />
+    case 'testimonial':
+      return <Testimonials blocks={[block]} />
+    default:
+      return assertNever(block)
+  }
+}
+
+function RenderUnit({
+  unit,
+  plan,
+  labelledBy,
+}: {
+  unit: Unit
+  plan: ReturnType<typeof planHeadings>
+  labelledBy?: string
+}) {
+  switch (unit.kind) {
+    case 'cards':
+      return <CardGrid cards={unit.cards} labelledBy={labelledBy} />
+    case 'testimonials':
+      return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
+    case 'priceTables':
+      return <PriceTables blocks={unit.blocks} />
+    case 'block':
+      return (
+        <Block
+          block={unit.block}
+          level={plan.unitLevel[unit.key]}
+          itemLevel={plan.itemLevel[unit.key]}
+          headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
+        />
+      )
+    default:
+      return null
+  }
+}
+
+/**
+ * blocks: groupBlocks (Pre-Pass) -> Heading-Plan (H1-Guard) -> Einheiten rendern.
+ * Gruppen (Karten/Testimonials) bekommen aria-labelledby der vorangehenden Ueberschrift.
+ */
+export function Blocks({ blocks }: { blocks: PageBlock[] | null | undefined }) {
+  if (!blocks?.length) return null
+  const units = groupBlocks(blocks)
+  const plan = planHeadings(units)
+
+  let lastHeadingId: string | undefined
+  const rendered: ReactNode[] = []
+
+  units.forEach((unit) => {
+    if (unit.kind === 'block' && unit.block.blockType === 'heading' && unit.block.text?.trim()) {
+      lastHeadingId = `h-${unit.block.id}`
+      rendered.push(
+        <RenderUnit key={unit.key} unit={unit} plan={plan} />,
+      )
+      return
+    }
+    if ((unit.kind === 'cards' || unit.kind === 'testimonials') && lastHeadingId) {
+      rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} labelledBy={lastHeadingId} />)
+      lastHeadingId = undefined
+      return
+    }
+    rendered.push(<RenderUnit key={unit.key} unit={unit} plan={plan} />)
+  })
+
+  return <div className="blocks">{rendered}</div>
+}

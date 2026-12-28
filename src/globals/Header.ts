@@ -24,6 +24,16 @@ export const Header: GlobalConfig = {
         { name: 'label', type: 'text', required: true },
         { name: 'url', type: 'text', required: true },
         { name: 'highlight', type: 'checkbox', defaultValue: false, label: 'Pill-Button (schwarz)' },
+        {
+          name: 'children',
+          type: 'array',
+          label: 'Mega-Panel-Einträge',
+          admin: { description: 'Einträge des Mega-Panels (IST: Templates 105/1447/1459/1463)' },
+          fields: [
+            { name: 'label', type: 'text', required: true },
+            { name: 'url', type: 'text', required: true },
+          ],
+        },
       ],
     },
     {

@@ -1,0 +1,74 @@
+.cta {
+  background: var(--om-ink);
+  color: var(--om-white);
+  padding: var(--om-section-y) 0;
+}
+
+.light {
+  background: var(--om-surface);
+  color: var(--om-ink);
+}
+
+.inner {
+  max-width: var(--om-container);
+  margin: 0 auto;
+  padding: 0 var(--om-pad);
+}
+
+.title {
+  font-size: var(--fs-cta);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 0 0 20px;
+  max-width: 62ch;
+}
+
+.text {
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  white-space: pre-line;
+  max-width: 80ch;
+  margin: 0;
+}
+
+.list {
+  margin: 0.6em 0 0 1.2em;
+  padding: 0;
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  max-width: 80ch;
+}
+
+.list li {
+  margin-bottom: 0.35em;
+}
+
+.list li::marker {
+  color: var(--om-accent);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 15px 30px;
+  border-radius: var(--om-radius-pill);
+  background: var(--om-accent);
+  color: var(--om-white);
+  font-size: var(--fs-button);
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background: var(--om-accent-dark);
+  color: var(--om-white);
+}
+
+.btnOnDark:hover {
+  background: var(--om-white);
+  color: var(--om-ink);
+}

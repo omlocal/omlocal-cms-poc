@@ -1,0 +1,39 @@
+.wrap {
+  max-width: var(--om-container);
+  margin: 0 auto var(--om-widget-gap);
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 30px;
+  border-radius: var(--om-radius-pill);
+  font-size: var(--fs-button);
+  font-weight: 500;
+  line-height: 1.2;
+  background: var(--om-accent);
+  color: var(--om-white);
+  box-shadow: var(--om-shadow-card);
+  border: 0;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background: var(--om-ink);
+  color: var(--om-white);
+}
+
+.secondary {
+  background: var(--om-ink);
+}
+
+.secondary:hover {
+  background: var(--om-accent);
+}

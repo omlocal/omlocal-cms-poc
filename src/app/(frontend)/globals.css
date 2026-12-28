@@ -1,0 +1,238 @@
+/* ============================================================
+   OMlocal! – globals.css
+   Tokens 1:1 aus website/frontend-spec.md §1.7 (Werte belegt
+   aus dem Elementor-Kit post-10.css). Kein Tailwind.
+   ============================================================ */
+
+:root {
+  /* Farben */
+  --om-accent: #e50812;
+  --om-accent-dark: #b0060e;
+  --om-ink: #292929;
+  --om-ink-900: #181818;
+  --om-surface: #f6f6f6;
+  --om-white: #ffffff;
+  --om-muted: #666666;
+  --om-line: #bfbfbf;
+  --om-line-soft: #dddddd;
+  --om-line-field: #e6e6e6;
+  --om-price: #f9fafa;
+
+  /* Typo */
+  --om-font: var(--font-hk), 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-h1: 48px;
+  --lh-h1: 56px;
+  --fs-h2: 30px;
+  --fs-section: 40px;
+  --fs-cta: 40px;
+  --fs-body: 20px;
+  --fs-secondary: 22px;
+  --fs-button: 20px;
+
+  /* Layout */
+  --om-container: 1420px;
+  --om-pad: 10px;
+  --om-section-y: 80px;
+  --om-widget-gap: 20px;
+  --header-h: 80px;
+  --hero-min-h: 60vh;
+
+  /* Radien */
+  --om-radius-pill: 50px;
+  --om-radius-card: 20px;
+  --om-radius-tile: 10px;
+  --om-radius-field: 3px;
+
+  /* Schatten */
+  --om-shadow-card: 0 0 10px -5px rgba(0, 0, 0, 0.5);
+  --om-shadow-header: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+  --om-shadow-panel: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+  --om-shadow-price: 0 0 10px -4px rgba(0, 0, 0, 0.5);
+  --om-shadow-image: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+
+  /* Verläufe */
+  --om-grad-hero: radial-gradient(at bottom left, #292929 0%, #e50812 65%);
+  --om-grad-hero-sub: radial-gradient(at bottom left, #292929 0%, #e50812 60%);
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --fs-h1: 34px;
+    --lh-h1: 40px;
+    --fs-h2: 28px;
+    --fs-section: 35px;
+    --fs-cta: 35px;
+    --fs-button: 18px;
+    --om-container: 1024px;
+    --header-h: 77px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --fs-h1: 29px;
+    /* --lh-h1 bleibt 40px (Ist) */
+    --fs-h2: 25px;
+    --fs-section: 25px;
+    --fs-cta: 25px;
+    --fs-button: 18px;
+    --om-container: 767px;
+    --header-h: 100px;
+    --om-grad-hero-sub: radial-gradient(at bottom left, #292929 0%, #e50812 70%);
+  }
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--om-white);
+  color: var(--om-ink);
+  font-family: var(--om-font);
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+figure {
+  margin: 0;
+}
+
+ul[class],
+ol[class] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--om-accent);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* ---------- Fokus (nicht im Ist belegt -> Spec §1.10) ---------- */
+:focus-visible {
+  outline: 3px solid var(--om-ink);
+  outline-offset: 2px;
+}
+
+/* ---------- Skip-Link ---------- */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  background: var(--om-ink);
+  color: var(--om-white);
+  padding: 12px 20px;
+  border-radius: 0 0 var(--om-radius-tile) 0;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- Container ---------- */
+.om-container {
+  width: 100%;
+  max-width: var(--om-container);
+  margin: 0 auto;
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Fehlerseiten (404 / 500) ---------- */
+.errpage {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.errpage h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+  font-weight: 600;
+  color: var(--om-ink);
+  margin-bottom: 20px;
+}
+
+.errpage p {
+  font-size: var(--fs-body);
+  margin-bottom: 20px;
+}
+
+.errpage ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.errpage ul a {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: var(--om-radius-pill);
+  background: var(--om-ink);
+  color: var(--om-white);
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.errpage ul a:hover {
+  background: var(--om-accent);
+}

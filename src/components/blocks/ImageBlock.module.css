@@ -1,0 +1,24 @@
+.wrap {
+  max-width: var(--om-container);
+  margin: 0 auto var(--om-widget-gap);
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+  width: 100%;
+}
+
+.figure {
+  margin: 0;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: var(--om-shadow-image);
+}
+
+.caption {
+  margin-top: 8px;
+  font-size: 18px;
+  color: var(--om-muted);
+}
