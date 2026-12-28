@@ -39,25 +39,35 @@ body {
   margin: 1rem 0;
 }
 
-/* Buttons im Look des Original-Formulars: Pille (Radius 50 px), 20 px / 500,
-   Padding 20/40 -> ~60 px hoch (Original "Senden" 147x60, mobil 140x59). */
+/* Buttons im Look des Original-Formulars: Elementor-Button "Senden"
+   (gemessen: #69727D, Radius 5 px, Padding 20/40, 18 px/400, Hover transparent + scale(.9)). */
 .ff-submit {
   display: inline-block;
-  background: var(--om-red);
+  background: #69727d;
   color: #fff;
   border: 0;
-  border-radius: 50px;
+  border-radius: 5px;
   padding: 20px 40px;
   font: inherit;
-  font-size: 20px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 400;
   line-height: 1;
   cursor: pointer;
+  transition: transform 0.3s;
+}
+
+/* Original: Elementor animation-shrink -> Hover transparent + scale(.9) */
+.ff-submit:not(:disabled):hover,
+.ff-submit:not(:disabled):focus {
+  background: transparent;
+  transform: scale(0.9);
 }
 
 .ff-submit:disabled {
+  background: #69727d;
   opacity: 0.65;
   cursor: progress;
+  transform: none;
 }
 
 .ff-submit:focus-visible {
@@ -426,9 +436,11 @@ main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li
   max-width: 62ch;
 }
 
-.fbv a {
-  color: var(--om-red);
-  text-decoration: underline;
+/* In-Text-Link in den Datenschutz-Hinweisen (Original: schwarz, nicht unterstrichen) */
+.fbv a,
+.fbook-hint a {
+  color: #000;
+  text-decoration: none;
 }
 
 .fbv-legal {

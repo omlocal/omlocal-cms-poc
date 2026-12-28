@@ -54,21 +54,23 @@
   margin-top: 30px;
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
-  background: var(--om-accent);
+  /* Original (CTA-Button): #292929, Border 2px #3F444B, Schatten, transition all .3s */
+  background: var(--om-ink);
+  border: 2px solid #3f444b;
+  box-shadow: var(--om-shadow-card);
   color: var(--om-white);
   font-size: var(--fs-button);
   font-weight: 500;
   line-height: 1.2;
   text-decoration: none;
-  transition: background-color 0.3s;
+  transition: background-color 0.3s, border-color 0.3s, color 0.3s;
 }
 
-.btn:hover {
-  background: var(--om-accent-dark);
+.btn:hover,
+.btn:focus,
+.btnOnDark:hover,
+.btnOnDark:focus {
+  background: var(--om-accent);
+  border-color: var(--om-accent);
   color: var(--om-white);
-}
-
-.btnOnDark:hover {
-  background: var(--om-white);
-  color: var(--om-ink);
 }
