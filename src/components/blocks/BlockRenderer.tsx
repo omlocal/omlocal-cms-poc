@@ -12,6 +12,7 @@ import { IconList } from './IconList'
 import { ImageBlock } from './ImageBlock'
 import { LogoStrip } from './LogoStrip'
 import { planHeadings } from './planHeadings'
+import { PriceCalculator } from './PriceCalculator'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
 import { Testimonials } from './Testimonials'
@@ -75,10 +76,25 @@ function Block({
     case 'iconList':
       return <IconList block={block} />
     case 'embed':
-      return <Embed block={block} />
+      return renderEmbed(block)
     default:
       return assertNever(block)
   }
+}
+
+/**
+ * embed-Sonderfaelle Preisrechner (/pricing-rechner/, aus dem WP-Import):
+ *  - Slider-Markup (#locationRange) -> echte Client-Komponente PriceCalculator
+ *    (ins HTML injizierte <script> laufen bei dangerouslySetInnerHTML nicht).
+ *  - reiner Script-Block mit priceData/updatePrices -> weglassen, die Logik
+ *    steckt jetzt in PriceCalculator und wird dort einmal gebunden.
+ * Alles andere (z. B. Terminbuchung/Bookings) bleibt beim Embed-Block.
+ */
+function renderEmbed(block: Extract<PageBlock, { blockType: 'embed' }>) {
+  const html = block.html ?? ''
+  if (/\bid\s*=\s*["']locationRange["']/.test(html)) return <PriceCalculator />
+  if (/\bconst\s+priceData\b|\bfunction\s+updatePrices\b/.test(html)) return null
+  return <Embed block={block} />
 }
 
 function RenderUnit({
