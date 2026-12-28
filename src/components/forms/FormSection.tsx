@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react'
 import { BrevoKontaktForm } from '@/components/forms/BrevoKontaktForm'
+import { KontaktAnsprechpartner } from '@/components/forms/KontaktAnsprechpartner'
 import { TerminChoice } from '@/components/forms/TerminChoice'
+import type { ImageBlockT } from '@/components/blocks/types'
 
 /**
  * Formular-Insel fuer /kontakt/ und /terminbuchen/.
@@ -22,10 +24,13 @@ import { TerminChoice } from '@/components/forms/TerminChoice'
 export function FormSection({
   variant,
   wenigerIntro,
+  ansprechpartner,
 }: {
   variant: 'kontakt' | 'terminbuchen'
   /** /terminbuchen/: Warteliste-Ueberschrift + Text, im Original im <20-Container (erst nach Auswahl sichtbar). */
   wenigerIntro?: ReactNode
+  /** /kontakt/: Ansprechpartner-Karte (Portraet + h3 aus dem Seiteninhalt), rechts neben dem Formular. */
+  ansprechpartner?: { image?: ImageBlockT | null; caption?: string | null }
 }) {
   if (variant === 'terminbuchen') {
     return (
@@ -51,8 +56,15 @@ export function FormSection({
       data-form-variant="kontakt"
       aria-label="Kontaktformular"
     >
-      <div className="fp">
-        <BrevoKontaktForm />
+      <div className="om-kontakt">
+        <div className="om-kontakt__form">
+          <div className="fp">
+            <BrevoKontaktForm />
+          </div>
+        </div>
+        {ansprechpartner ? (
+          <KontaktAnsprechpartner image={ansprechpartner.image} caption={ansprechpartner.caption} />
+        ) : null}
       </div>
     </section>
   )

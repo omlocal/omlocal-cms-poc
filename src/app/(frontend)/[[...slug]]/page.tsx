@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Blocks } from '@/components/blocks/BlockRenderer'
+import type { ImageBlockT } from '@/components/blocks/types'
 import { groupBlocks } from '@/components/blocks/groupBlocks'
 import { planHasH1, planHeadings } from '@/components/blocks/planHeadings'
 import { FormSection } from '@/components/forms/FormSection'
@@ -70,6 +71,24 @@ export default async function Page({ params }: Params) {
     }
   }
 
+  // /kontakt/: Portraet-Bild + h3 "Dein persoenlicher Ansprechpartner" stehen im Original
+  // nicht als eigene Bloecke ueber dem Formular, sondern in der Ansprechpartner-Karte
+  // rechts daneben -> aus der Blockliste ziehen und an die Formular-Insel geben.
+  let ansprechpartner: { image?: ImageBlockT | null; caption?: string | null } | undefined
+  if (pageSlug === 'kontakt') {
+    const img = pageBlocks.find((b) => b.blockType === 'image')
+    const cap = pageBlocks.find(
+      (b) => b.blockType === 'heading' && (b.text ?? '').includes('Ansprechpartner'),
+    )
+    if (img) {
+      ansprechpartner = {
+        image: img as ImageBlockT,
+        caption: cap && cap.blockType === 'heading' ? (cap.text ?? null) : null,
+      }
+      pageBlocks = pageBlocks.filter((b) => b !== img && b !== cap)
+    }
+  }
+
   return (
     <main
       id="hauptinhalt"
@@ -82,6 +101,7 @@ export default async function Page({ params }: Params) {
         <FormSection
           variant={pageSlug === 'terminbuchen' ? 'terminbuchen' : 'kontakt'}
           wenigerIntro={wenigerIntro}
+          ansprechpartner={ansprechpartner}
         />
       ) : null}
     </main>
