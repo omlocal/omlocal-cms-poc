@@ -479,3 +479,15 @@
 :global(main[data-page-slug='services/local-sea']) .bandMuted {
   background: var(--om-white);
 }
+
+/* fix/localsea: dunkles Band "Unterschied zwischen ..." (live omlocal.de 1440 + 390):
+   Liste ohne UA-Margin (Titelblock -> erste LI = Gap 20, letzte LI -> Bandende = Padding 80),
+   LI 20/30 weiss statt 16/24. Mobil 871 -> 1067, Desktop 392 -> 420 = Original. */
+:global(main[data-page-slug='services/local-sea']) .band:not(.bandMuted) .bandInner ul {
+  margin: 0;
+}
+
+:global(main[data-page-slug='services/local-sea']) .band:not(.bandMuted) .bandInner li {
+  font-size: 20px;
+  line-height: 30px;
+}
