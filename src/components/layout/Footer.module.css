@@ -273,13 +273,15 @@
 @media (max-width: 767px) {
   .top {
     grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
+    /* Original (orig-Mirror 390): Logo 61 px, darunter Button-Block mit 10 px Padding
+       oben/unten (78 px), kein Grid-Gap. */
+    gap: 0;
   }
 
-  /* Mobil: CTA zentriert (Orig x 44..345 bei 390) */
+  /* Mobil: CTA zentriert (Orig x 44..345 bei 390) im 10-px-Padding-Block */
   .ctaWrap {
     text-align: center;
-    padding: 0;
+    padding: 10px 0;
   }
 
   .logoLink {
@@ -290,10 +292,25 @@
   .cols {
     grid-template-columns: minmax(0, 1fr);
     padding-right: 0;
+    /* Original: 40 px unter dem CTA-Block, Nav-Innenabstand 10/10, Zeilenabstand 30 */
+    margin-top: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
   }
 
   .colHeading {
     font-size: 25px;
+    line-height: 25px;
+    margin-bottom: 20px;
+  }
+
+  .spacer {
+    height: 25px;
+    margin-bottom: 20px;
+  }
+
+  .links li {
+    padding-bottom: 1.5px;
   }
 
   .cta {
@@ -311,6 +328,8 @@
   }
 
   .bottomInner {
+    /* Original: 40 oben / 80 unten */
     padding-top: 40px;
+    padding-bottom: 80px;
   }
 }
