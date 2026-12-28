@@ -57,6 +57,15 @@ export function IconBoxGrid({
   const TitleTag = `h${titleLevel ?? 2}` as 'h2' | 'h3' | 'h4'
   const titleId = title ? `ibg-${block.id ?? 'x'}` : undefined
 
+  // Vorteile/Checkmark-Listen im Original: Icon-Boxen mit Haken-Icon sind eine
+  // vertikale Liste (grosse rote Checks), kein Karten-Grid.
+  const checkCount = items.filter((it) => itemIsCheck(it as unknown as ItemWithIcon)).length
+  const isChecklist = items.length >= 2 && checkCount >= Math.ceil(items.length * 0.6)
+  // Einzelne Icon-Box ohne Text (z. B. "Was sind Local Ads?"): Titel mit rotem Icon-Quadrat.
+  const isSolo = !isChecklist && items.length === 1 && !(items[0].text ?? '').trim()
+
+  const sectionClass = `${s.section}${isSolo ? ` ${s.solo}` : ''}`
+
   const body = (
     <div className={s.inner}>
       {title ? (
@@ -65,46 +74,69 @@ export function IconBoxGrid({
         </TitleTag>
       ) : null}
       {intro ? <p className={s.intro}>{intro}</p> : null}
-      <ul className={s.grid} data-count={items.length} style={{ ['--cols' as string]: cols }}>
-        {items.map((it, i) => {
-          const href = normalizeHref(it.linkUrl)
-          const label = it.linkLabel?.trim()
-          const svg = itemIconSvg(it as unknown as ItemWithIcon)
-          const font = svg ? null : itemIconFont(it as unknown as ItemWithIcon)
-          return (
-            <li key={it.id ?? i} className={s.card}>
-              {svg ? (
+      {isChecklist ? (
+        <ul className={s.checklist} data-count={items.length}>
+          {items.map((it, i) => {
+            const svg = itemIconSvg(it as unknown as ItemWithIcon)
+            const iconHtml = svg ?? DEFAULT_CHECK_SVG
+            return (
+              <li key={it.id ?? i} className={s.checkItem}>
                 <span
-                  className={s.icon}
+                  className={s.checkIcon}
                   aria-hidden="true"
-                  dangerouslySetInnerHTML={{ __html: svg }}
+                  dangerouslySetInnerHTML={{ __html: iconHtml }}
                 />
-              ) : font ? (
-                <span className={`${s.icon} ${s.iconFont}`} aria-hidden="true">
-                  <i className={font} />
-                </span>
-              ) : null}
-              {it.title?.trim() ? <ItemTag className={s.itemTitle}>{it.title}</ItemTag> : null}
-              {it.text?.trim() ? <p className={s.text}>{it.text}</p> : null}
-              {href ? (
-                <LinkOrA href={href} className={s.link}>
-                  {label || it.title?.trim()}
-                </LinkOrA>
-              ) : label ? (
-                <span className={s.text}>{label}</span>
-              ) : null}
-            </li>
-          )
-        })}
-      </ul>
+                <div className={s.checkBody}>
+                  {it.title?.trim() ? <ItemTag className={s.checkTitle}>{it.title}</ItemTag> : null}
+                  {it.text?.trim() ? <p className={s.text}>{it.text}</p> : null}
+                </div>
+              </li>
+            )
+          })}
+        </ul>
+      ) : (
+        <ul className={s.grid} data-count={items.length} style={{ ['--cols' as string]: cols }}>
+          {items.map((it, i) => {
+            const href = normalizeHref(it.linkUrl)
+            const label = it.linkLabel?.trim()
+            const svg = itemIconSvg(it as unknown as ItemWithIcon)
+            const font = svg ? null : itemIconFont(it as unknown as ItemWithIcon)
+            return (
+              <li key={it.id ?? i} className={s.card}>
+                {svg ? (
+                  <span
+                    className={s.icon}
+                    aria-hidden="true"
+                    dangerouslySetInnerHTML={{ __html: svg }}
+                  />
+                ) : font ? (
+                  <span className={`${s.icon} ${s.iconFont}`} aria-hidden="true">
+                    <i className={font} />
+                  </span>
+                ) : null}
+                {it.title?.trim() ? <ItemTag className={s.itemTitle}>{it.title}</ItemTag> : null}
+                {it.text?.trim() ? <p className={s.text}>{it.text}</p> : null}
+                {href ? (
+                  <LinkOrA href={href} className={s.link}>
+                    {label || it.title?.trim()}
+                  </LinkOrA>
+                ) : label ? (
+                  <span className={s.text}>{label}</span>
+                ) : null}
+              </li>
+            )
+          })}
+        </ul>
+      )}
     </div>
   )
 
   if (!title) {
     return (
       <div
-        className={s.section}
+        className={sectionClass}
         data-block="iconBoxGrid"
+        data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : 'cards'}
         data-columns={cols}
         data-count={items.length}
       >
@@ -115,8 +147,9 @@ export function IconBoxGrid({
 
   return (
     <section
-      className={s.section}
+      className={sectionClass}
       data-block="iconBoxGrid"
+      data-layout={isChecklist ? 'checklist' : isSolo ? 'solo' : 'cards'}
       data-columns={cols}
       data-count={items.length}
       aria-labelledby={titleId}
@@ -125,3 +158,14 @@ export function IconBoxGrid({
     </section>
   )
 }
+
+/** Haken-Icon einer Icon-Box? (Original: Elementor icon-box mit fas fa-check) */
+function itemIsCheck(item: ItemWithIcon): boolean {
+  const raw = `${item.iconSvg ?? ''} ${item.icon ?? ''}`
+  if (/check/i.test(raw)) return true
+  // Bereinigte SVGs verlieren ihre class; die FA-Check-Pfadkennung bleibt.
+  return /M173\.898\s+439\.404/.test(item.iconSvg ?? '')
+}
+
+const DEFAULT_CHECK_SVG =
+  '<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M173.898 439.404l-166.4-166.4c-9.997-9.997-9.997-26.206 0-36.204l36.203-36.204c9.997-9.998 26.207-9.998 36.204 0L192 312.69 432.095 72.596c9.997-9.997 26.207-9.997 36.204 0l36.203 36.204c9.997 9.997 9.997 26.206 0 36.204l-294.4 294.401c-9.998 9.997-26.207 9.997-36.204-.001z"/></svg>'

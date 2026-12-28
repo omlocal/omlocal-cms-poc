@@ -14,6 +14,7 @@ import { LogoStrip } from './LogoStrip'
 import { planHeadings } from './planHeadings'
 import { PriceTables } from './PriceTables'
 import { RichTextBlock } from './RichText'
+import { SplitSection } from './SplitSection'
 import { Testimonials } from './Testimonials'
 import type { LogoStripBlockT, PageBlock, Unit } from './types'
 
@@ -97,6 +98,17 @@ function RenderUnit({
       return <Testimonials blocks={unit.blocks} labelledBy={labelledBy} />
     case 'priceTables':
       return <PriceTables blocks={unit.blocks} />
+    case 'split':
+      return (
+        <SplitSection
+          blocks={unit.blocks}
+          image={unit.image}
+          imageSide={unit.imageSide}
+          feature={unit.feature}
+        />
+      )
+    case 'cta':
+      return <CtaBanner block={unit.block} image={unit.image} imageSide={unit.imageSide} />
     case 'block':
       return (
         <Block

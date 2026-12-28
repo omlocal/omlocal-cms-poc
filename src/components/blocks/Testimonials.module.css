@@ -69,14 +69,14 @@
   display: block;
   font-size: 21px;
   font-weight: 600;
-  color: var(--om-ink);
+  color: #212121;
 }
 
 .role {
   display: block;
   font-size: 18px;
-  font-weight: 400;
-  color: var(--om-muted);
+  font-weight: 500;
+  color: #212121;
 }
 
 @media (max-width: 1024px) {

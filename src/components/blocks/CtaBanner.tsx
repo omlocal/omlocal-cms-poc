@@ -1,14 +1,25 @@
 import s from './CtaBanner.module.css'
 import { LinkOrA } from './LinkOrA'
-import type { CtaBannerBlockT } from './types'
+import { BlockImage, resolveImage } from './media'
+import type { CtaBannerBlockT, ImageBlockT } from './types'
 import { normalizeHref, splitBullets } from './url'
 
 /**
- * ctaBanner: dunkles Band (#292929) bzw. light (#F6F6F6).
+ * ctaBanner: Im Original eine helle Karte (#F9FAFA, Padding ~70/140) auf dunklem
+ * Band (#666666), mit Bildspalte rechts (Elementor call-to-action classic, image-right)
+ * und schwarzem Pill-Button. `background: 'light'` -> helles Band, weisse Karte.
+ * Das Bild ist ein direkt davorstehendes image-Block (groupBlocks: kind 'cta').
  * "• "-Aufzaehlungen im Textfeld werden zu echten <ul>-Listen (splitBullets).
- * <section> nur mit Titel (aria-labelledby), sonst <div>.
  */
-export function CtaBanner({ block }: { block: CtaBannerBlockT }) {
+export function CtaBanner({
+  block,
+  image,
+  imageSide = 'right',
+}: {
+  block: CtaBannerBlockT
+  image?: ImageBlockT
+  imageSide?: 'left' | 'right'
+}) {
   const title = block.title?.trim()
   const raw = block.text?.trim()
   if (!title && !raw) return null
@@ -18,31 +29,51 @@ export function CtaBanner({ block }: { block: CtaBannerBlockT }) {
   const label = block.buttonLabel?.trim()
   const dark = (block.background ?? 'dark') === 'dark'
   const titleId = title ? `cta-${block.id ?? 'x'}` : undefined
+  const hasImage = !!image && !!resolveImage(image.image, image.externalUrl)
 
   const body = (
-    <div className={s.inner}>
-      {title ? (
-        <h2 id={titleId} className={s.title}>
-          {title}
-        </h2>
-      ) : null}
-      {lead ? <p className={s.text}>{lead}</p> : null}
-      {bullets.length > 0 ? (
-        <ul className={s.list}>
-          {bullets.map((b, i) => (
-            <li key={i}>{b}</li>
-          ))}
-        </ul>
-      ) : null}
-      {label && href ? (
-        <LinkOrA href={href} className={`${s.btn} ${dark ? s.btnOnDark : ''}`}>
-          {label}
-        </LinkOrA>
-      ) : null}
+    <div className={s.cardWrap}>
+      <div className={s.card} data-image-side={hasImage ? imageSide : 'none'}>
+        <div className={s.inner}>
+          {title ? (
+            <h2 id={titleId} className={s.title}>
+              {title}
+            </h2>
+          ) : null}
+          {lead ? <p className={s.text}>{lead}</p> : null}
+          {bullets.length > 0 ? (
+            <ul className={s.list}>
+              {bullets.map((b, i) => (
+                <li key={i}>{b}</li>
+              ))}
+            </ul>
+          ) : null}
+          {label && href ? (
+            <div className={s.btnRow}>
+              <LinkOrA href={href} className={s.btn}>
+                {label}
+              </LinkOrA>
+            </div>
+          ) : null}
+        </div>
+        {hasImage ? (
+          <div className={s.media}>
+            <BlockImage
+              media={image!.image}
+              externalUrl={image!.externalUrl}
+              alt={image!.alt}
+              sizes="(max-width:1024px) 100vw, 42vw"
+              className={s.img}
+            />
+          </div>
+        ) : (
+          <div className={s.mediaEmpty} aria-hidden="true" />
+        )}
+      </div>
     </div>
   )
 
-  const className = dark ? s.cta : `${s.cta} ${s.light}`
+  const className = dark ? `${s.cta} ${s.dark}` : `${s.cta} ${s.light}`
   if (!title) {
     return (
       <div className={className} data-block="ctaBanner" data-background={dark ? 'dark' : 'light'}>
@@ -51,7 +82,12 @@ export function CtaBanner({ block }: { block: CtaBannerBlockT }) {
     )
   }
   return (
-    <section className={className} data-block="ctaBanner" data-background={dark ? 'dark' : 'light'} aria-labelledby={titleId}>
+    <section
+      className={className}
+      data-block="ctaBanner"
+      data-background={dark ? 'dark' : 'light'}
+      aria-labelledby={titleId}
+    >
       {body}
     </section>
   )

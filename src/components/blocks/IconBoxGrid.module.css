@@ -103,6 +103,81 @@
   text-decoration: underline;
 }
 
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.checkItem {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+/* Original: grosse rote Haken, kein Kasten, Titel fett + Text darunter. */
+.checkIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--om-accent);
+}
+
+.checkIcon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+.checkTitle {
+  font-size: var(--fs-body);
+  font-weight: 600;
+  color: var(--om-ink);
+  margin: 0 0 4px;
+  line-height: 1.35;
+}
+
+.checkBody .text {
+  margin: 0;
+}
+
+/* Einzelne Icon-Box (Feature-Seiten): rotes 60x60-Icon-Quadrat + Titel, keine Karte. */
+.solo .card {
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+
+.solo .icon {
+  width: 60px;
+  height: 60px;
+  padding: 10px;
+  border-radius: var(--om-radius-tile);
+  background: var(--om-accent);
+  color: var(--om-white);
+}
+
+.solo .iconFont {
+  font-size: 32px;
+}
+
+.solo .itemTitle {
+  font-size: var(--fs-section);
+  line-height: 1.2;
+}
+
 @media (max-width: 1024px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -112,5 +187,9 @@
 @media (max-width: 767px) {
   .grid {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .solo .itemTitle {
+    font-size: var(--fs-h2);
   }
 }

@@ -7,6 +7,8 @@ import { normalizeHref } from './url'
 /**
  * CardGrid: Loop-Karten aus Bild+Button-Laeufen (block-renderer-spec §2.4 Nr. 7).
  * Kein Slider – das IST-Karussell ist als image/button-Lauf importiert.
+ * Original: 3 Spalten, Karten ohne Rahmen/Schatten, Titel 23/600 zentriert;
+ * die Branchen-Sektion liegt auf einem hellgrauen Band (#F6F6F6, Padding 90).
  */
 export function CardGrid({
   cards,
@@ -17,9 +19,10 @@ export function CardGrid({
 }) {
   const usable = cards.filter((c) => normalizeHref(c.button.url) && c.button.label?.trim())
   if (!usable.length) return null
+  const branchen = usable.length > 6
   return (
     <section
-      className={s.section}
+      className={branchen ? `${s.section} ${s.branchen}` : s.section}
       data-block="cards"
       data-group="cards"
       data-count={usable.length}
@@ -33,7 +36,7 @@ export function CardGrid({
                 media={image.image}
                 externalUrl={image.externalUrl}
                 alt={image.alt}
-                sizes="(max-width:767px) 100vw, (max-width:1024px) 33vw, 25vw"
+                sizes="(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw"
                 className={s.img}
               />
               <figcaption className={s.caption}>
