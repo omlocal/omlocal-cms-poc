@@ -176,7 +176,8 @@
 .bottomInner {
   max-width: calc(var(--om-container) + 2 * var(--om-pad));
   margin: 0 auto;
-  padding: 47px var(--om-pad) 63px;
+  /* fix/footer: unten 80 statt 63 (orig-jina 1440: Cookie-Button-Ende 630 -> Footer-Ende 710) */
+  padding: 47px var(--om-pad) 80px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -296,6 +297,9 @@
     margin-top: 40px;
     padding-top: 10px;
     padding-bottom: 10px;
+    /* fix/footer: Spaltenabstand 28 statt 30 gleicht die hoeheren li (Pitch 33) aus;
+       Spaltenstarts orig-jina 272/575/812/1066 vs. POC 271/577/815/1066 */
+    row-gap: 28px;
   }
 
   .colHeading {
@@ -309,8 +313,10 @@
     margin-bottom: 20px;
   }
 
+  /* fix/footer: Zeilen-Pitch 33 wie orig-jina 390 (319/351/384/417 ...); der Mirror (1396)
+     zeigte 31,5 - orig-jina ist Referenz. */
   .links li {
-    padding-bottom: 1.5px;
+    padding-bottom: 3px;
   }
 
   .cta {
