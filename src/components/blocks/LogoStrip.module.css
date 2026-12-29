@@ -156,6 +156,8 @@
 
 /* fix/localsea: live omlocal.de /services/local-sea/ 1440 + 390: Logo-Band volle Breite
    (x 0, 1440 bzw. 390), kein Abstand zum folgenden dunklen Band (vorher +20 px). */
-:global(main[data-page-slug='services/local-sea']) .section {
+:global(main[data-page-slug='services/local-sea']) .section,
+/* fix/ctaradius: /services/local-seo/ hatte dieselbe +20-px-Luecke. */
+:global(main[data-page-slug='services/local-seo']) .section {
   margin: 0;
 }
