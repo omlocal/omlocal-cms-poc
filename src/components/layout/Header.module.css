@@ -509,8 +509,31 @@
   }
 }
 
+/* fix/tokens-mobilheader (orig live 390): Logo 165x45 wie Desktop; Hamburger = Font-Awesome
+   fa-bars 22px (Glyph 448x512 -> 19.25 px breit, Balken 64/512 -> 2.75 px dick, Abstand 6.9 px,
+   abgerundet), Icon-Box 30 px. */
 @media (max-width: 767px) {
   .logoImg {
-    width: 130px;
+    width: 165px;
+  }
+
+  .burgerIcon,
+  .burgerIcon::before,
+  .burgerIcon::after {
+    width: 19.25px;
+    height: 2.75px;
+    border-radius: 1.4px;
+  }
+
+  .burgerIcon {
+    margin: 0 5.4px;
+  }
+
+  .burgerIcon::before {
+    top: -6.9px;
+  }
+
+  .burgerIcon::after {
+    top: 6.9px;
   }
 }

@@ -1,10 +1,17 @@
+import sys
 from playwright.sync_api import sync_playwright
+base,tag=sys.argv[1],sys.argv[2]
+P={"home":"/","apotheken":"/branchen/apotheken/","local-ads":"/features/local-ads/"}
 with sync_playwright() as p:
-  br=p.chromium.launch(executable_path='C:/Program Files/Google/Chrome/Application/chrome.exe')
-  for n,base in [('orig','https://omlocal.de'),('poc','http://localhost:3501')]:
-    for vw,y in [(1440,1850),(390,2000)]:
-      pg=br.new_page(viewport={'width':vw,'height':1100})
-      pg.goto(base+'/',wait_until='networkidle')
-      pg.evaluate("document.querySelectorAll('[id*=cookie i],[class*=cookie i],[class*=borlabs i],#BorlabsCookieBox,[id*=consent i]').forEach(e=>e.remove())")
-      pg.evaluate(f"window.scrollTo(0,{y})");pg.wait_for_timeout(600)
-      pg.screenshot(path=f'shots/home-{n}-{vw}.png')
+  b=p.chromium.launch(executable_path="C:/Program Files/Google/Chrome/Application/chrome.exe")
+  pg=b.new_page(viewport={"width":390,"height":844})
+  for n,u in P.items():
+    pg.goto(base+u,wait_until="networkidle");pg.wait_for_timeout(1000)
+    pg.add_style_tag(content="[id*=cookie i],[class*=cookie i],[class*=consent i],#BorlabsCookieBox{display:none!important}")
+    pg.screenshot(path=f"shots/{tag}-{n}-top.png")
+    if n!="home":
+      el=pg.locator("text=Hervorragende Sichtbarkeit" if n=="apotheken" else "text=Geografisch zielgerichtet").first
+      el.scroll_into_view_if_needed();pg.wait_for_timeout(500);pg.screenshot(path=f"shots/{tag}-{n}-list.png")
+    else:
+      pg.locator("text=Konsistente Daten").first.scroll_into_view_if_needed();pg.wait_for_timeout(500);pg.screenshot(path=f"shots/{tag}-{n}-list.png")
+  b.close()

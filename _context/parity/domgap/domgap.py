@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).parent
-ORIG, POC = "https://omlocal.de", "http://localhost:3501"
+ORIG, POC = "https://omlocal.de", os.environ.get("POC_BASE", "https://cms-poc.omlocal.de")
 WIDTHS = {1440: 900, 390: 844}
 CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe"
 
