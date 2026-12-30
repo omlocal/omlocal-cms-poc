@@ -47,8 +47,15 @@ export type H1Source = 'hero' | 'heading' | 'none'
  * 5) Block-Titel zaehlen mit (ctaBanner/accordion/iconBoxGrid/logoStrip = h2, Grid-Items h3)
  * 6) Seiten ganz ohne Ueberschrift (Loop-Hubs) bekommen den sr-only-Fallback aus page.title
  */
-export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean } = {}): HeadingPlan {
+export function planHeadings(
+  units: Unit[],
+  opts: { allowH1Promotion?: boolean; labelAfterHero?: boolean } = {},
+): HeadingPlan {
   const allowH1Promotion = opts.allowH1Promotion ?? true
+  // /kontakt/, /terminbuchen/ (fix/kontakt2): die grosse Zeile direkt unter dem Eyebrow-H1
+  // ("Dein Weg zu erfolgreichem Local Marketing" / "Buche jetzt Deinen Demo-Termin") ist im
+  // Original ein <div class="elementor-heading-title">, keine Ueberschrift.
+  const labelAfterHero = opts.labelAfterHero ?? false
   const hasHero = units.some(
     (u) =>
       u.kind === 'block' &&
@@ -104,6 +111,16 @@ export function planHeadings(units: Unit[], opts: { allowH1Promotion?: boolean }
       //  - h2 gefolgt von h3-heading (Feature-Name ueber Unterzeile)
       //  - h2 gefolgt von iconList (Intro-Zeile ueber der Liste)
       //  - h2 gefolgt von h2-heading und selbst kurz (<= 40 Zeichen, Kicker)
+      const prev = units[i - 1]
+      if (
+        labelAfterHero &&
+        prev?.kind === 'block' &&
+        (prev.block.blockType as string) === 'hero'
+      ) {
+        labelKeys[u.key] = true
+        unitLevel[u.key] = 2
+        continue
+      }
       const next = units[i + 1]
       // fix/sektionen gruppiert Inhalte in 'split'-Einheiten: fuer die Label-Signatur
       // zaehlt dann der erste Block der Split-Einheit (z. B. Icon-Badge/iconList).

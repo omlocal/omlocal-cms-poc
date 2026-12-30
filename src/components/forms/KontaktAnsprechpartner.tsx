@@ -26,18 +26,24 @@ export function KontaktAnsprechpartner({
   const name = image.alt?.trim() || KONTAKT_ANSPRECHPARTNER.name
   return (
     <aside className="om-kontakt-card" data-block="kontaktAnsprechpartner" aria-label={name}>
-      <div className="om-kontakt-card__portrait">
-        <BlockImage
-          media={image.image}
-          externalUrl={image.externalUrl}
-          alt={image.alt ?? name}
-          sizes="192px"
-          className="om-kontakt-card__img"
-        />
-      </div>
-      <p className="om-kontakt-card__name">{name}</p>
-      <p className="om-kontakt-card__role">{KONTAKT_ANSPRECHPARTNER.role}</p>
-      {caption ? <p className="om-kontakt-card__caption">{caption}</p> : null}
+      {/* Original: <figure> mit Bild + figcaption "Name<br><b>Funktion</b>", darunter h3. */}
+      <figure className="om-kontakt-card__figure">
+        <div className="om-kontakt-card__portrait">
+          <BlockImage
+            media={image.image}
+            externalUrl={image.externalUrl}
+            alt={image.alt ?? name}
+            sizes="200px"
+            className="om-kontakt-card__img"
+          />
+        </div>
+        <figcaption className="om-kontakt-card__figcaption">
+          {name}
+          <br />
+          <b>{KONTAKT_ANSPRECHPARTNER.role}</b>
+        </figcaption>
+      </figure>
+      {caption ? <h3 className="om-kontakt-card__caption">{caption}</h3> : null}
     </aside>
   )
 }

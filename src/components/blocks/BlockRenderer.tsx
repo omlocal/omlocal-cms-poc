@@ -213,8 +213,11 @@ export function Blocks({
   accordionOpenFirst = true,
   framedCards = false,
   textSection = false,
+  labelAfterHero = false,
 }: {
   blocks: PageBlock[] | null | undefined
+  /** true auf /kontakt/ + /terminbuchen/: heading direkt nach dem Hero ist im Original ein <div>. */
+  labelAfterHero?: boolean
   /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
   allowH1Promotion?: boolean
   /** true auf der Startseite: Karten-Lauf als Branchen-Karussell (fix/p1rest). */
@@ -230,7 +233,7 @@ export function Blocks({
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
   const units = groupBlocks(blocks, { textSection })
-  const plan = planHeadings(units, { allowH1Promotion })
+  const plan = planHeadings(units, { allowH1Promotion, labelAfterHero })
 
   let lastHeadingId: string | undefined
   let anchorPending = false
