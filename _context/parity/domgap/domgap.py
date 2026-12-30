@@ -3,8 +3,8 @@ import json, re, sys, os, urllib.request
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-ROOT = Path(__file__).parent
-ORIG, POC = "https://omlocal.de", os.environ.get("POC_BASE", "https://cms-poc.omlocal.de")
+ROOT = Path(os.environ.get("DG_ROOT") or Path(__file__).parent)
+ORIG, POC = "https://omlocal.de", os.environ.get("DG_POC","https://cms-poc.omlocal.de")
 WIDTHS = {1440: 900, 390: 844}
 CHROME = "C:/Program Files/Google/Chrome/Application/chrome.exe"
 

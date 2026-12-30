@@ -92,6 +92,12 @@
   filter: var(--om-shadow-image);
 }
 
+/* Branchen-Detailseiten: Feature-Bilder im Original border-radius 20px am img,
+   drop-shadow 0 0 5px am Wrapper (orig live 1440 + 390, /branchen/apotheken/). */
+:global(main[data-page-type='branchen']) .img {
+  border-radius: 20px;
+}
+
 /* --- Inhaltsbloecke in der Textspalte: eigene Seitenraender/Max-Breiten aushebeln --- */
 
 .content [data-block='heading'] {

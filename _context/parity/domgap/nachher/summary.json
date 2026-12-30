@@ -1,189 +1,17 @@
 {
- "pages": 12,
+ "pages": 8,
  "totals": {
-  "FEHLT": 122,
-  "ZUSATZ": 180,
-  "GEOMETRIE": 718,
-  "STIL": 726
+  "FEHLT": 32,
+  "ZUSATZ": 86,
+  "GEOMETRIE": 313,
+  "STIL": 500
  },
  "results": {
-  "branchen-1440": {
-   "counts": {
-    "FEHLT": 21,
-    "ZUSATZ": 21,
-    "GEOMETRIE": 52,
-    "STIL": 70
-   },
-   "pairs": 95,
-   "orig_elements": 116,
-   "poc_elements": 116,
-   "orig_height": 3842,
-   "poc_height": 3844,
-   "score": 58.1,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Apotheken",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Automobilhandel",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Autowerkstätten",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Banken und Versicherungen",
-     "detail": "orig y=1588 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Bildungseinrichtungen",
-     "detail": "orig y=1588 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fachhandel",
-     "detail": "orig y=1588 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fashion- und Bekleidungshandel",
-     "detail": "orig y=1960 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fitnessstudios",
-     "detail": "orig y=1960 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Gastronomie",
-     "detail": "orig y=1960 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Gesundheitsservices",
-     "detail": "orig y=2332 391x20"
-    }
-   ]
-  },
-  "branchen-390": {
-   "counts": {
-    "FEHLT": 21,
-    "ZUSATZ": 22,
-    "GEOMETRIE": 4,
-    "STIL": 60
-   },
-   "pairs": 85,
-   "orig_elements": 106,
-   "poc_elements": 107,
-   "orig_height": 8140,
-   "poc_height": 8141,
-   "score": 53.3,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Apotheken",
-     "detail": "orig y=1063 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Automobilhandel",
-     "detail": "orig y=1435 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Autowerkstätten",
-     "detail": "orig y=1807 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Banken und Versicherungen",
-     "detail": "orig y=2179 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Bildungseinrichtungen",
-     "detail": "orig y=2551 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fachhandel",
-     "detail": "orig y=2923 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fashion- und Bekleidungshandel",
-     "detail": "orig y=3295 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Fitnessstudios",
-     "detail": "orig y=3667 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Gastronomie",
-     "detail": "orig y=4039 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Gesundheitsservices",
-     "detail": "orig y=4411 308x20"
-    }
-   ]
-  },
   "branchen_apotheken-1440": {
    "counts": {
     "FEHLT": 4,
     "ZUSATZ": 9,
-    "GEOMETRIE": 70,
+    "GEOMETRIE": 69,
     "STIL": 68
    },
    "pairs": 112,
@@ -191,7 +19,7 @@
    "poc_elements": 121,
    "orig_height": 8861,
    "poc_height": 8861,
-   "score": 45.1,
+   "score": 41.8,
    "top10": [
     {
      "type": "FEHLT",
@@ -229,13 +57,6 @@
      "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
     },
     {
-     "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "h2",
-     "text": "Vorteile von OMlocal! für Apotheken",
-     "detail": "orig 205,6983 1030x32 -> poc 20,6983 1400x32 (dx-185 dy+0 dw+370 dh+0)"
-    },
-    {
      "type": "STIL",
      "sev": 95,
      "tag": "li",
@@ -262,6 +83,13 @@
      "tag": "img",
      "text": "Local Marketing Referenz",
      "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=417 422x120"
     }
    ]
   },
@@ -269,7 +97,7 @@
    "counts": {
     "FEHLT": 4,
     "ZUSATZ": 10,
-    "GEOMETRIE": 11,
+    "GEOMETRIE": 12,
     "STIL": 58
    },
    "pairs": 102,
@@ -277,7 +105,7 @@
    "poc_elements": 112,
    "orig_height": 13108,
    "poc_height": 13106,
-   "score": 31.7,
+   "score": 29.9,
    "top10": [
     {
      "type": "FEHLT",
@@ -351,484 +179,133 @@
     }
    ]
   },
-  "features_local-ads-1440": {
-   "counts": {
-    "FEHLT": 10,
-    "ZUSATZ": 7,
-    "GEOMETRIE": 82,
-    "STIL": 63
-   },
-   "pairs": 96,
-   "orig_elements": 106,
-   "poc_elements": 103,
-   "orig_height": 5181,
-   "poc_height": 5189,
-   "score": 58.0,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Erhöhte Sichtbarkeit in der lokalen Suche",
-     "detail": "orig y=2621 374x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Local Ads sorgen dafür, dass Dein Unternehmen in den relevanten Suchergebnissen ",
-     "detail": "orig y=2677 781x90"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Effiziente Budgetnutzung",
-     "detail": "orig y=2812 222x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Mehr Ladenbesucher und Online-Konversionen",
-     "detail": "orig y=2865 423x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Verbesserte Markenwahrnehmung",
-     "detail": "orig y=2918 311x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Optimierte lokale Werbung",
-     "detail": "orig y=2971 244x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=4862 355x32"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=4862 355x30"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=5074 188x27"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=5074 187x27"
-    }
-   ]
-  },
-  "features_local-ads-390": {
-   "counts": {
-    "FEHLT": 10,
-    "ZUSATZ": 8,
-    "GEOMETRIE": 72,
-    "STIL": 53
-   },
-   "pairs": 86,
-   "orig_elements": 96,
-   "poc_elements": 94,
-   "orig_height": 8612,
-   "poc_height": 8600,
-   "score": 40.6,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Erhöhte Sichtbarkeit in der lokalen Suche",
-     "detail": "orig y=4473 243x46"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Local Ads sorgen dafür, dass Dein Unternehmen in den relevanten Suchergebnissen ",
-     "detail": "orig y=4538 314x210"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Effiziente Budgetnutzung",
-     "detail": "orig y=4781 222x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Mehr Ladenbesucher und Online-Konversionen",
-     "detail": "orig y=4828 230x46"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Verbesserte Markenwahrnehmung",
-     "detail": "orig y=4895 197x46"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Optimierte lokale Werbung",
-     "detail": "orig y=4962 244x26"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=7919 370x32"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=7919 370x30"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=8478 188x27"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=8478 187x27"
-    }
-   ]
-  },
-  "home-1440": {
-   "counts": {
-    "FEHLT": 14,
-    "ZUSATZ": 34,
-    "GEOMETRIE": 127,
-    "STIL": 72
-   },
-   "pairs": 127,
-   "orig_elements": 141,
-   "poc_elements": 161,
-   "orig_height": 9798,
-   "poc_height": 9819,
-   "score": 79.0,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h2",
-     "text": "Apotheken",
-     "detail": "orig y=8089 418x28"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h2",
-     "text": "Automobilhandel",
-     "detail": "orig y=8089 418x28"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h2",
-     "text": "Autowerkstätten",
-     "detail": "orig y=8089 418x28"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Patrick Grunwald",
-     "detail": "orig y=8976 162x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Teamlead SEO | C&A",
-     "detail": "orig y=9012 166x22"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Nico Schlottmann",
-     "detail": "orig y=8856 171x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Product Owner | bikes.de",
-     "detail": "orig y=8892 205x22"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Nicolas Sacotte",
-     "detail": "orig y=8916 146x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Inhaber | Contentking.de",
-     "detail": "orig y=8952 203x22"
-    },
-    {
-     "type": "ZUSATZ",
-     "sev": 120,
-     "tag": "h2",
-     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
-     "detail": "poc y=1169 1400x80"
-    }
-   ]
-  },
-  "home-390": {
-   "counts": {
-    "FEHLT": 12,
-    "ZUSATZ": 31,
-    "GEOMETRIE": 88,
-    "STIL": 60
-   },
-   "pairs": 115,
-   "orig_elements": 127,
-   "poc_elements": 146,
-   "orig_height": 14822,
-   "poc_height": 14736,
-   "score": 61.1,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h2",
-     "text": "Apotheken",
-     "detail": "orig y=10610 328x28"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Patrick Grunwald",
-     "detail": "orig y=11636 162x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Teamlead SEO | C&A",
-     "detail": "orig y=11671 166x22"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Nico Schlottmann",
-     "detail": "orig y=12273 171x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Product Owner | bikes.de",
-     "detail": "orig y=12308 205x22"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h3",
-     "text": "Nicolas Sacotte",
-     "detail": "orig y=13210 146x25"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 150,
-     "tag": "h4",
-     "text": "Inhaber | Contentking.de",
-     "detail": "orig y=13245 203x22"
-    },
-    {
-     "type": "ZUSATZ",
-     "sev": 120,
-     "tag": "h2",
-     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
-     "detail": "poc y=1573 370x125"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Apotheken",
-     "detail": "orig y=10315 368x343"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=14129 370x32"
-    }
-   ]
-  },
-  "pricing-1440": {
+  "branchen_fachhandel-1440": {
    "counts": {
     "FEHLT": 4,
     "ZUSATZ": 9,
-    "GEOMETRIE": 85,
-    "STIL": 62
+    "GEOMETRIE": 69,
+    "STIL": 68
    },
-   "pairs": 91,
-   "orig_elements": 95,
-   "poc_elements": 100,
-   "orig_height": 4534,
-   "poc_height": 4597,
-   "score": 66.2,
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8861,
+   "score": 41.7,
    "top10": [
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "li",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=4215 355x32"
+     "detail": "orig y=8542 355x32"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=4215 355x30"
+     "detail": "orig y=8542 355x30"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "li",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=4427 188x27"
+     "detail": "orig y=8754 188x27"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=4427 187x27"
+     "detail": "orig y=8754 187x27"
     },
     {
      "type": "GEOMETRIE",
      "sev": 99,
      "tag": "h2",
      "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
-     "detail": "orig 10,1147 1420x30 -> poc 349,1147 742x30 (dx+339 dy+0 dw-678 dh+0)"
+     "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
     },
     {
      "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "h2",
-     "text": "Individuelle Lösungen für Dein Unternehmen",
-     "detail": "orig 83,1487 1347x38 -> poc 83,1507 638x38 (dx+0 dy+20 dw-709 dh+0)"
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1015 200x130 -> poc 105,1027 200x130 (dx+85 dy+12 dw+0 dh+0)"
     },
     {
      "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "h3",
-     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
-     "detail": "orig 437,1709 631x34 -> poc 437,1729 520x34 (dx+0 dy+20 dw-111 dh+0)"
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
     },
     {
-     "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "h2",
-     "text": "Dein Budget im Blick – Optimierung ohne Kompromisse",
-     "detail": "orig 10,2053 827x32 -> poc 20,2043 670x74 (dx+10 dy-10 dw-157 dh+42)"
-    },
-    {
-     "type": "GEOMETRIE",
-     "sev": 99,
+     "type": "ZUSATZ",
+     "sev": 80,
      "tag": "p",
-     "text": "Wir verstehen, dass Kosteneffizienz entscheidend ist. Deshalb suchen wir kontinu",
-     "detail": "orig 10,2105 827x120 -> poc 20,2132 670x150 (dx+10 dy+27 dw-157 dh+30)"
-    },
-    {
-     "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "p",
-     "text": "So funktioniert es:",
-     "detail": "orig 10,2240 827x30 -> poc 20,2302 670x30 (dx+10 dy+62 dw-157 dh+0)"
+     "text": "Erreiche Deine Kunden gezielt vor Ort mit optimierten Local Pages, standortbasie",
+     "detail": "poc y=432 422x90"
     }
    ]
   },
-  "pricing-390": {
+  "branchen_fachhandel-390": {
    "counts": {
     "FEHLT": 4,
     "ZUSATZ": 10,
-    "GEOMETRIE": 71,
-    "STIL": 52
+    "GEOMETRIE": 12,
+    "STIL": 58
    },
-   "pairs": 81,
-   "orig_elements": 85,
-   "poc_elements": 91,
-   "orig_height": 7233,
-   "poc_height": 7222,
-   "score": 44.3,
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13316,
+   "poc_height": 13314,
+   "score": 29.9,
    "top10": [
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "li",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=6540 370x32"
+     "detail": "orig y=12623 370x32"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=6540 370x30"
+     "detail": "orig y=12623 370x30"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "li",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=7099 188x27"
+     "detail": "orig y=13182 188x27"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=7099 187x27"
-    },
-    {
-     "type": "GEOMETRIE",
-     "sev": 99,
-     "tag": "h2",
-     "text": "Warum OMlocal!?",
-     "detail": "orig 10,4726 370x38 -> poc 66,4714 259x38 (dx+56 dy-12 dw-111 dh+0)"
+     "detail": "orig y=13182 187x27"
     },
     {
      "type": "STIL",
@@ -848,187 +325,80 @@
      "type": "ZUSATZ",
      "sev": 80,
      "tag": "p",
-     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
-     "detail": "poc y=320 370x120"
+     "text": "Erreiche Deine Kunden gezielt vor Ort mit optimierten Local Pages, standortbasie",
+     "detail": "poc y=250 370x120"
     },
     {
      "type": "ZUSATZ",
      "sev": 80,
-     "tag": "li",
-     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
-     "detail": "poc y=2223 330x132"
+     "tag": "p",
+     "text": "Fachhandel",
+     "detail": "poc y=2275 308x20"
     },
     {
      "type": "ZUSATZ",
      "sev": 80,
-     "tag": "li",
-     "text": "Optional Google Maps Alternative (30% günstiger)",
-     "detail": "poc y=2375 330x166"
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2655 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erfahre, wie OMlocal! speziell für den Fachhandel entwickelt wurde, um Deine Ges",
+     "detail": "poc y=11331 296x420"
     }
    ]
   },
-  "use-cases-1440": {
+  "branchen_hotels-1440": {
    "counts": {
-    "FEHLT": 9,
-    "ZUSATZ": 9,
-    "GEOMETRIE": 52,
-    "STIL": 59
+    "FEHLT": 4,
+    "ZUSATZ": 19,
+    "GEOMETRIE": 58,
+    "STIL": 64
    },
-   "pairs": 74,
-   "orig_elements": 83,
-   "poc_elements": 83,
-   "orig_height": 2354,
-   "poc_height": 2356,
-   "score": 53.6,
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 121,
+   "orig_height": 8792,
+   "poc_height": 8792,
+   "score": 47.8,
    "top10": [
     {
      "type": "FEHLT",
      "sev": 100,
-     "tag": "p",
-     "text": "Brand Management",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Customer Service",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Filial-Marketing",
-     "detail": "orig y=1216 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Local Recruiting",
-     "detail": "orig y=1588 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "News- und Angebotskommunikation",
-     "detail": "orig y=1588 391x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
      "tag": "li",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=2035 355x32"
+     "detail": "orig y=8473 355x32"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=2035 355x30"
+     "detail": "orig y=8473 355x30"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "li",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=2247 188x27"
+     "detail": "orig y=8685 188x27"
     },
     {
      "type": "FEHLT",
      "sev": 100,
      "tag": "a",
      "text": "Mit im Pott fabriziert",
-     "detail": "orig y=2247 187x27"
+     "detail": "orig y=8685 187x27"
     },
     {
-     "type": "STIL",
-     "sev": 95,
-     "tag": "li",
-     "text": "Kontakt",
-     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
-    }
-   ]
-  },
-  "use-cases-390": {
-   "counts": {
-    "FEHLT": 9,
-    "ZUSATZ": 10,
-    "GEOMETRIE": 4,
-    "STIL": 49
-   },
-   "pairs": 64,
-   "orig_elements": 73,
-   "poc_elements": 74,
-   "orig_height": 4148,
-   "poc_height": 4149,
-   "score": 46.9,
-   "top10": [
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Brand Management",
-     "detail": "orig y=1063 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Customer Service",
-     "detail": "orig y=1455 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Filial-Marketing",
-     "detail": "orig y=1847 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "Local Recruiting",
-     "detail": "orig y=2239 308x20"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "p",
-     "text": "News- und Angebotskommunikation",
-     "detail": "orig y=2631 308x40"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=3455 370x32"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "News- & Angebots­kommunikation",
-     "detail": "orig y=3455 370x30"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "li",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=4014 188x27"
-    },
-    {
-     "type": "FEHLT",
-     "sev": 100,
-     "tag": "a",
-     "text": "Mit im Pott fabriziert",
-     "detail": "orig y=4014 187x27"
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,885 1420x30 -> poc 349,886 742x30 (dx+339 dy+1 dw-678 dh+0)"
     },
     {
      "type": "STIL",
@@ -1036,6 +406,292 @@
      "tag": "a",
      "text": "Jetzt Demo-Termin buchen",
      "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.1,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,945 200x130 -> poc 105,956 200x130 (dx+85 dy+11 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.1,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,945 200x130 -> poc 1135,956 200x130 (dx-85 dy+11 dw+0 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 143x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 152x24"
+    }
+   ]
+  },
+  "branchen_hotels-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13449,
+   "poc_height": 13447,
+   "score": 29.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12756 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12756 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13315 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13315 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Sorge dafür, dass Deine Hotels regional sichtbar werden – mit professionell opti",
+     "detail": "poc y=250 370x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Hotels",
+     "detail": "poc y=2116 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! profitierst Du von...",
+     "detail": "poc y=2678 288x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lerne die Vorteile kennen, die OMlocal! speziell für Hotels entwickelt hat, um D",
+     "detail": "poc y=11524 296x360"
+    }
+   ]
+  },
+  "branchen_zahnaerzte-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 69,
+    "STIL": 68
+   },
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8861,
+   "score": 41.7,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1015 200x130 -> poc 105,1027 200x130 (dx+85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erreiche mehr Patienten durch gezielte lokale Anzeigen, standortoptimierte Webse",
+     "detail": "poc y=417 422x120"
+    }
+   ]
+  },
+  "branchen_zahnaerzte-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13436,
+   "poc_height": 13434,
+   "score": 29.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12743 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12743 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13302 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13302 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erreiche mehr Patienten durch gezielte lokale Anzeigen, standortoptimierte Webse",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Zahnarztpraxen",
+     "detail": "poc y=2279 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2719 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erfahre, wie OMlocal! speziell für Zahnarztpraxen mit mehreren Standorten entwic",
+     "detail": "poc y=11481 296x390"
     }
    ]
   }
