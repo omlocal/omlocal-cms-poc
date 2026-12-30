@@ -130,3 +130,142 @@
     padding: 20px 10px;
   }
 }
+
+/* ---- Rechner-Karten /pricing-rechner/ (Original Elementor price-table) ---- */
+.section[data-calc='true'] {
+  margin-bottom: 100px;
+}
+
+@media (min-width: 1025px) {
+  .section[data-calc='true'] {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.section[data-calc='true'] .grid {
+  align-items: stretch;
+}
+
+.section[data-calc='true'] .card {
+  background: #f9fafa;
+}
+
+.calcHead {
+  background: #292929;
+  padding: 30px 20px;
+  text-align: center;
+  line-height: 24px;
+}
+
+.calcTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28.8px;
+  color: #fff;
+}
+
+.calcSub {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #fff;
+}
+
+.calcPrice {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  font-size: 65px;
+  font-weight: 600;
+  line-height: 97.5px;
+  color: #555;
+}
+
+.calcInteger {
+  display: block;
+  line-height: 52px;
+}
+
+.calcCurrency {
+  display: block;
+  font-size: 19.5px;
+  line-height: 19.5px;
+  margin: 0 3px 0 0;
+  align-self: flex-start;
+  margin-top: 17px;
+}
+
+.calcPeriod {
+  display: block;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #292929;
+  text-align: center;
+}
+
+ul.calcFeatures {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 40px;
+  font-size: 20px;
+  line-height: 20px;
+  color: #292929;
+  text-align: start;
+}
+
+.calcFeatures li + li::before {
+  content: '';
+  display: block;
+  width: 75%;
+  margin: 15px auto;
+  border-top: 2px solid #ddd;
+}
+
+.calcFeature {
+  margin: 0 10%;
+}
+
+.section[data-calc='true'] .card:nth-child(2) .calcFeature {
+  width: 45%;
+  margin: 0 auto;
+}
+
+.calcCheck {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  margin-right: 10px;
+  vertical-align: baseline;
+  color: #292929;
+}
+
+/* Text 3 px hoeher als die Grundlinie des Icons (Original: Icon oben, Text +3) */
+.calcFeature span {
+  position: relative;
+  top: -3px;
+}
+
+/* Original mobil: die Spalte der zweiten Karte ist im Elementor-Container 614 px
+   hoch (Tabelle 568 + 46 px Leerraum unter der Liste) -> gleiche Mindesthoehe. */
+@media (max-width: 767px) {
+  .section[data-calc='true'] .card:nth-child(2) {
+    min-height: 614px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .calcHead {
+    padding: 10px;
+  }
+
+  .section[data-calc='true'] .card:nth-child(2) .calcFeature {
+    width: auto;
+    margin: 0 10%;
+  }
+}

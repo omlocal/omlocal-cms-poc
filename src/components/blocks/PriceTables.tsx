@@ -10,8 +10,17 @@ export function PriceTables({ blocks }: { blocks: PriceTableBlockT[] }) {
   const usable = blocks.filter((b) => b.heading?.trim() || b.price?.trim())
   if (!usable.length) return null
 
+  // Rechner-Karten (/pricing-rechner/): Original-Elementor-Layout (Kopf 119,
+  // separater Preisblock 153, Haken-Liste mit Trennern) -> CSS-Variante data-calc.
+  const calc = usable.some((b) => b.priceId?.trim())
+
   return (
-    <section className={s.section} data-block="priceTable" data-group="priceTables">
+    <section
+      className={s.section}
+      data-block="priceTable"
+      data-group="priceTables"
+      data-calc={calc ? 'true' : undefined}
+    >
       <ul className={s.grid} data-count={usable.length}>
         {usable.map((b) => (
           <li key={b.id} className={s.card} data-highlighted={b.highlighted ? 'true' : 'false'}>
