@@ -148,6 +148,10 @@
   font-weight: 600;
   line-height: 38.4px;
   overflow-wrap: break-word;
+  /* Original: elementor-icon-box-content ist ein Block ueber die Restbreite (1347 px),
+     nicht auf Textbreite geschrumpft (fix/pricing2). */
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .bandInner p {
@@ -336,6 +340,11 @@
   color: var(--om-ink);
 }
 
+/* /pricing-rechner/ "Individuelle Entwicklungen ..." (live omlocal.de): Vision-Stil auf #F6F6F6. */
+.bandVision.bandGrey {
+  background: var(--om-surface);
+}
+
 /* Belegte Ausnahme /features/local-pages/ (orig-Mirror 1440): weisse Sektion ohne
    vertikales Aussen-Padding (Inhalt 10/0), Logo-Quadrat 100x100 (#292929, Radius 0,
    Padding 25, Glyph 50), direkt daneben der Titel 32/38.4 #292929 (kein Gap),
@@ -467,6 +476,11 @@
     gap: 13px;
     margin: 0;
     text-align: center;
+  }
+
+  /* Titel-Block ueber die volle Breite (Original 390: 370 ab x10), Icon bleibt zentriert. */
+  .bandHead .bandTitle {
+    align-self: stretch;
   }
 
   .bandCtaBtn {

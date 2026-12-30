@@ -39,7 +39,11 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
     // (#F6F6F6) mit schwarzem Kreis-Icon;
     // /ueber-uns/ "Unsere Vision" weiss mit rotem Quadrat und dunklem Text (+ CTA).
     const light = /^Was sind Local Pages/i.test(title)
-    const vision = /^Unsere Vision/i.test(title)
+    // fix/pricing2 (live omlocal.de /pricing-rechner/): "Berechne jetzt Deinen OMlocal!-Preis"
+    // steht weiss, "Individuelle Entwicklungen und Modifikationen" hellgrau (#F6F6F6) - beide mit
+    // rotem Icon-Quadrat und dunklem Text (= Vision-Stil), nicht dunkel.
+    const grey = /^Individuelle Entwicklungen und Modifikationen/i.test(title)
+    const vision = grey || /^Unsere Vision/i.test(title) || /^Berechne jetzt Deinen OMlocal/i.test(title)
     // fix/akkordeonzone: im Original sind ALLE Baender mit Ausrufezeichen-Icon (fa-exclamation,
     // viewBox 0 0 192 512) hellgrau mit schwarzem Kreis - live omlocal.de: features/*
     // "Warum ist ... so wichtig?", services/local-seo "Ganzheitliche Loesung", /pricing/,
@@ -54,7 +58,7 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
           light
             ? `${s.band} ${s.bandLight}`
             : vision
-              ? `${s.band} ${s.bandVision}`
+              ? `${s.band} ${s.bandVision}${grey ? ` ${s.bandGrey}` : ''}`
               : muted
                 ? `${s.band} ${s.bandMuted}`
                 : pricing
