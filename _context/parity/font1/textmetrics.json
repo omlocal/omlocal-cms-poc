@@ -1,0 +1,300 @@
+[
+ {
+  "base": "https://omlocal.de",
+  "path": "/",
+  "w": 552.78,
+  "txt": "OMlocal! – Die All-in-One",
+  "t": "OMlocal! – Die All-in-One-Lösu",
+  "h": 175,
+  "lines": 3,
+  "box": 599,
+  "fs": "48px",
+  "lh": "56px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/",
+  "w": 333.97,
+  "txt": "OMlocal! – Die All-in-One",
+  "t": "OMlocal! – Die All-in-One-Lösu",
+  "h": 118,
+  "lines": 3,
+  "box": 370,
+  "fs": "29px",
+  "lh": "40px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/",
+  "w": 741.78,
+  "txt": "Erfolgreiches Local Marketing",
+  "t": "Erfolgreiches Local Marketing ",
+  "h": 39,
+  "lines": 1,
+  "box": 1420,
+  "fs": "30px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/",
+  "w": 370,
+  "txt": "Local Ads",
+  "t": "Local Ads",
+  "h": 30,
+  "lines": 2,
+  "box": 370,
+  "fs": "16px",
+  "lh": "24px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/features/local-ads/",
+  "w": 695.14,
+  "txt": "Die Bedeutung von Local Ads",
+  "t": "Die Bedeutung von Local Ads fü",
+  "h": 74,
+  "lines": 2,
+  "box": 827,
+  "fs": "32px",
+  "lh": "32px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/features/local-ads/",
+  "w": 364.88,
+  "txt": "Local Ads sind standortba",
+  "t": "Local Ads sind standortbasiert",
+  "h": 416,
+  "lines": 14,
+  "box": 370,
+  "fs": "20px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/ueber-uns/",
+  "w": 362.5,
+  "txt": "Wir haben es uns zur Aufg",
+  "t": "Wir haben es uns zur Aufgabe g",
+  "h": 236,
+  "lines": 8,
+  "box": 370,
+  "fs": "20px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "https://omlocal.de",
+  "path": "/ueber-uns/",
+  "w": 218.45,
+  "txt": "Unsere Mission",
+  "t": "Unsere Mission",
+  "h": 42,
+  "lines": 1,
+  "box": 1347,
+  "fs": "32px",
+  "lh": "38.4px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/",
+  "w": 705.31,
+  "txt": "OMlocal! – Die All-in-One",
+  "t": "OMlocal! – Die All-in-One-Lösu",
+  "h": 175,
+  "lines": 3,
+  "box": 748,
+  "fs": "48px",
+  "lh": "56px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/",
+  "w": 333.97,
+  "txt": "OMlocal! – Die All-in-One",
+  "t": "OMlocal! – Die All-in-One-Lösu",
+  "h": 118,
+  "lines": 3,
+  "box": 370,
+  "fs": "29px",
+  "lh": "40px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/",
+  "w": 741.78,
+  "txt": "Erfolgreiches Local Marketing",
+  "t": "Erfolgreiches Local Marketing ",
+  "h": 39,
+  "lines": 1,
+  "box": 741.78,
+  "fs": "30px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/",
+  "w": 189.39,
+  "txt": "Local Ads",
+  "t": "Local Ads",
+  "h": 60,
+  "lines": 3,
+  "box": 370,
+  "fs": "16px",
+  "lh": "24px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/features/local-ads/",
+  "w": 560.97,
+  "txt": "Die Bedeutung von Local Ads",
+  "t": "Die Bedeutung von Local Ads fü",
+  "h": 74,
+  "lines": 2,
+  "box": 670,
+  "fs": "32px",
+  "lh": "32px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/features/local-ads/",
+  "w": 364.88,
+  "txt": "Local Ads sind standortba",
+  "t": "Local Ads sind standortbasiert",
+  "h": 416,
+  "lines": 14,
+  "box": 370,
+  "fs": "20px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/ueber-uns/",
+  "w": 362.5,
+  "txt": "Wir haben es uns zur Aufg",
+  "t": "Wir haben es uns zur Aufgabe g",
+  "h": 236,
+  "lines": 8,
+  "box": 370,
+  "fs": "20px",
+  "lh": "30px",
+  "ls": "normal",
+  "fw": "400"
+ },
+ {
+  "base": "http://localhost:3513",
+  "path": "/ueber-uns/",
+  "w": 218.45,
+  "txt": "Unsere Mission",
+  "t": "Unsere Mission",
+  "h": 42,
+  "lines": 1,
+  "box": 218.45,
+  "fs": "32px",
+  "lh": "38.4px",
+  "ls": "normal",
+  "fw": "600"
+ },
+ {
+  "base": "https://omlocal.de",
+  "bullets": [
+   {
+    "t": "Gezielte Werbung: Richte Deine Kampagnen auf die L",
+    "lines": 3,
+    "h": 90,
+    "box": 254.41,
+    "txtw": 254.38,
+    "fs": "20px"
+   },
+   {
+    "t": "Budgeteffizienz: Investiere Dein Werbebudget dort,",
+    "lines": 4,
+    "h": 120,
+    "box": 254.41,
+    "txtw": 246.91,
+    "fs": "20px"
+   },
+   {
+    "t": "Erfolgsmessung: Verfolge die Ergebnisse Deiner Kam",
+    "lines": 5,
+    "h": 150,
+    "box": 254.41,
+    "txtw": 239.89,
+    "fs": "20px"
+   },
+   {
+    "t": "Local Ads",
+    "lines": 2,
+    "h": 31.5,
+    "box": 370,
+    "txtw": 370,
+    "fs": "16px"
+   }
+  ]
+ },
+ {
+  "base": "http://localhost:3513",
+  "bullets": [
+   {
+    "t": "FeaturesFeaturesLocal Listing ManagementStore Find",
+    "lines": 2,
+    "h": 66,
+    "box": 331.5,
+    "txtw": 331.5,
+    "fs": "16px"
+   },
+   {
+    "t": "Gezielte Werbung: Richte Deine Kampagnen auf die L",
+    "lines": 3,
+    "h": 90,
+    "box": 254.41,
+    "txtw": 254.38,
+    "fs": "20px"
+   },
+   {
+    "t": "Budgeteffizienz: Investiere Dein Werbebudget dort,",
+    "lines": 4,
+    "h": 120,
+    "box": 254.41,
+    "txtw": 246.91,
+    "fs": "20px"
+   },
+   {
+    "t": "Erfolgsmessung: Verfolge die Ergebnisse Deiner Kam",
+    "lines": 5,
+    "h": 150,
+    "box": 254.41,
+    "txtw": 239.89,
+    "fs": "20px"
+   }
+  ]
+ }
+]

@@ -1,0 +1,870 @@
+{
+ "/@1440": {
+  "H": 9863,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "hk grotesk|900|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: swiper-icons; src: url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAA",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! – Die All-in-One-Lösung für erf",
+    "w": 552.78,
+    "h": 175,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 741.78,
+    "h": 39,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die All-in-One-Lösung für Multi-Location",
+    "w": 694.55,
+    "h": 39,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Sichtbarkeit optimieren:  Effizientes Lo",
+    "w": 432.44,
+    "h": 100,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Local Listing Management",
+    "w": 233.25,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Storefinder",
+    "w": 100.77,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Local Pages",
+    "w": 105.64,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 727.75,
+    "h": 396,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 720,
+    "h": 336,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 720,
+    "h": 696,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200",
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200",
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200"
+  ]
+ },
+ "/@390": {
+  "H": 14887,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "hk grotesk|900|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: swiper-icons; src: url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAA",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! – Die All-in-One-Lösung für erf",
+    "w": 333.97,
+    "h": 118,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 335.89,
+    "h": 58,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die All-in-One-Lösung für Multi-Location",
+    "w": 354.16,
+    "h": 58,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Sichtbarkeit optimieren:  Effizientes Lo",
+    "w": 270.27,
+    "h": 63,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Wichtiger Partner",
+    "w": 192.14,
+    "h": 31,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "“OMlocal! hat sich in den letzten Jahren",
+    "w": 286.03,
+    "h": 447,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Individuelle Lösungen",
+    "w": 232.73,
+    "h": 31,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200",
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200",
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200"
+  ]
+ },
+ "/features/local-ads/@1440": {
+  "H": 5245,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm"
+  ],
+  "h1": [
+   {
+    "t": "Local Ads",
+    "w": 210.02,
+    "h": 63,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 741.78,
+    "h": 39,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Was sind Local Ads?",
+    "w": 293,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die Bedeutung von Local Ads für Multi-Lo",
+    "w": 695.14,
+    "h": 74,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Local Listing Management",
+    "w": 233.25,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Storefinder",
+    "w": 100.77,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Local Pages",
+    "w": 105.64,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 727.75,
+    "h": 396,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 720,
+    "h": 336,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 720,
+    "h": 696,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200",
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200",
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200"
+  ]
+ },
+ "/features/local-ads/@390": {
+  "H": 8676,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm"
+  ],
+  "h1": [
+   {
+    "t": "Local Ads",
+    "w": 126.89,
+    "h": 38,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 335.89,
+    "h": 58,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Was sind Local Ads?",
+    "w": 293,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die Bedeutung von Local Ads für Multi-Lo",
+    "w": 330.16,
+    "h": 106,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Local Ads sind standortbasierte Werbeanz",
+    "w": 364.88,
+    "h": 416,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Für Unternehmen mit mehreren Standorten ",
+    "w": 347.19,
+    "h": 296,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Mit Local Ads kannst Du:",
+    "w": 219.63,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200",
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200",
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200"
+  ]
+ },
+ "/ueber-uns/@1440": {
+  "H": 4778,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm",
+   "@font-face { font-family: swiper-icons; src: url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAA"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! | OMfire!",
+    "w": 390.69,
+    "h": 63,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Unsere Mission",
+    "w": 218.45,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Vision",
+    "w": 197.45,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Werte",
+    "w": 198.19,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Local Listing Management",
+    "w": 233.25,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Storefinder",
+    "w": 100.77,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Local Pages",
+    "w": 105.64,
+    "h": 26,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 727.75,
+    "h": 396,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 720,
+    "h": 336,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 720,
+    "h": 696,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200",
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200",
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200"
+  ]
+ },
+ "/ueber-uns/@390": {
+  "H": 7844,
+  "ff": [
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "Font Awesome 5 Free|900|normal|block|U+0-10FFFF",
+   "hk grotesk|normal|normal|auto|U+0-10FFFF",
+   "hk grotesk|bold|normal|auto|U+0-10FFFF",
+   "hk grotesk|400|normal|auto|U+0-10FFFF",
+   "hk grotesk|500|normal|auto|U+0-10FFFF",
+   "hk grotesk|600|normal|auto|U+0-10FFFF",
+   "hk grotesk|700|normal|auto|U+0-10FFFF",
+   "icomoon|normal|normal|block|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: dashicons; src: url(\"data:application/x-font-woff;charset=utf-8;base64,d09GRgABAAAAAHvwAAsAAAAA3EgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABHU1VCAAABCAAAADMAAABCsP6z7U9TLzIAAAE8AAAAQAAAAFZAuk8lY21hcAAAAXwAAAk/AAAU9l+BPsxnbHlmAAAKvAAAYwIAAKlAcWTMRWhlYWQAAG3AAAAALwAAADYXkmaRaGhlYQAAbfA",
+   "@font-face { font-family: \"Font Awesome 5 Brands\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 400; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/l",
+   "@font-face { font-family: \"Font Awesome 5 Free\"; font-style: normal; font-weight: 900; font-display: block; src: url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"https://omlocal.de/wp-content/plugins/elementor/assets/lib",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: normal; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: bold; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: normal; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 100; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 200; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 300; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 400; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 500; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 600; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 700; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 800; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: \"hk grotesk\"; font-style: italic; font-weight: 900; font-display: auto; src: url(\"https://omlocal.de/wp-content/uploads/HankenGrotesk-Italic-VariableFont_wght.woff2\") format(\"woff2\"); }",
+   "@font-face { font-family: icomoon; src: url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh\") format(\"truetype\"), url(\"https://omlocal.de/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.woff?k0jpoh\") format(\"woff\"); font-weight: norm",
+   "@font-face { font-family: swiper-icons; src: url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAAAFxAAAAFAAAABm2fPczU9TLzIAAAHcAAAASgAAAGBP9V5RY21hcAAAA"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! | OMfire!",
+    "w": 236.05,
+    "h": 38,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Unsere Mission",
+    "w": 218.45,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Vision",
+    "w": 197.45,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Werte",
+    "w": 198.19,
+    "h": 42,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Thorsten Loth, Gründer und Geschäftsführ",
+    "w": 355.27,
+    "h": 506,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Christoph Ehrke, Gründer und Geschäftsfü",
+    "w": 369.69,
+    "h": 506,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Wir haben es uns zur Aufgabe gemacht, Un",
+    "w": 362.5,
+    "h": 236,
+    "ff": "\"hk grotesk\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "Features\n\n\tLocal Listing Management\n\tSto",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Use cases\n\n\tFilial-Marketing\n\tCustomer S",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   },
+   {
+    "t": "Branchen\n\n\tApotheken\n\tAutomobilhandel\n\tA",
+    "w": 261,
+    "h": 66,
+    "ff": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2 200",
+   "/wp-content/uploads/HankenGrotesk-VariableFont_wght.woff2 200",
+   "/wp-content/uploads/elementor/custom-icons/icomoon-1/fonts/icomoon.ttf?k0jpoh 200"
+  ]
+ }
+}

@@ -18,9 +18,8 @@
   --om-price: #f9fafa;
 
   /* Typo */
-  /* @font-face-Familie ist 'Hanken Grotesk' (layout.tsx, localFont mit declarations).
-     --font-hk wird bewusst nicht verwendet (Turbopack setzt sie auf "hk" -> nicht existent). */
-  --om-font: 'Hanken Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Familie + Stack wie Original (computed: "hk grotesk", sans-serif); @font-face in fonts.css. */
+  --om-font: 'hk grotesk', sans-serif;
   --fs-h1: 48px;
   --lh-h1: 56px;
   /* Abschnitts-H2: 32/32 in beiden Viewports (N1); Logo-Leiste/Token-30 = --fs-h2-token (N2) */

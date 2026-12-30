@@ -24,7 +24,7 @@ export const Settings: GlobalConfig = {
         { name: 'accent', type: 'text', defaultValue: '#E50812' },
         { name: 'primary', type: 'text', defaultValue: '#292929' },
         { name: 'surface', type: 'text', defaultValue: '#F6F6F6' },
-        { name: 'font', type: 'text', defaultValue: 'Hanken Grotesk' },
+        { name: 'font', type: 'text', defaultValue: 'hk grotesk' },
         { name: 'radius', type: 'text', defaultValue: '50px (Buttons) / 20px (Karten)' },
         { name: 'containerWidth', type: 'text', defaultValue: '1420px' },
       ],
