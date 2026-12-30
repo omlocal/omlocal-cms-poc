@@ -125,6 +125,7 @@ export default async function Page({ params }: Params) {
         }
         framedCards={pageSlug === 'services'}
         textSection={pageSlug === 'services/implementierung'}
+        labelAfterHero={isFormPage}
       />
       {isFormPage ? (
         <FormSection

@@ -58,7 +58,7 @@
   gap: 8px;
   width: 328px;
   height: 60px;
-  padding: 0 20px;
+  padding: 20px 30px; /* Original: 20px 30px (fix/kontakt2) */
   border-radius: var(--om-radius-pill);
   background: var(--om-accent);
   color: var(--om-white);
@@ -334,7 +334,7 @@
     width: auto;
     min-width: 302px;
     height: 58px;
-    padding: 0 20px;
+    padding: 20px 30px;
     font-size: 18px;
   }
 
