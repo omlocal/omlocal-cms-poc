@@ -899,3 +899,24 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 33px 25px 46px; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 12px; }
 }
+
+/* fix/tokens-mobilheader (orig live 390 + 1440):
+   - Feature-Karten-Bullets #3f444b auch mobil (bisher nur >= 768).
+   - Karussell-Kopf „Alle Branchen" 32/38.4 500 #333 an allen Breiten;
+     „Erstklassige Referenzen" mobil ebenfalls 32/38.4 500 (Desktop-Regel existiert schon). */
+main[data-page-type='start'] [data-block='ctaBanner'] li::marker {
+  color: #3f444b;
+}
+
+main[data-page-type='start'] [data-block='cards'] h2 {
+  font-weight: 500;
+  line-height: 38.4px;
+  color: #333333;
+}
+
+@media (max-width: 1024px) {
+  main[data-page-type='start'] .blocks > [data-block='heading']:has(+ [data-block='testimonial']) h2 {
+    line-height: 38.4px;
+    font-weight: 500;
+  }
+}

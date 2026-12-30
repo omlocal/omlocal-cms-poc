@@ -342,6 +342,20 @@
     gap: 15px;
   }
 
+  /* fix/tokens-mobilheader (orig live 390, /branchen/apotheken/ „Vorteile", /features/local-ads/):
+     Elementor-Icon-Box mobil zentriert (wrapper text-align center, Icon mittig ueber Titel). */
+  :global(main[data-page-type='branchen']) .checkItem,
+  :global(main[data-page-type='features']) .checkItem {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
+
+  :global(main[data-page-type='branchen']) .checkBody,
+  :global(main[data-page-type='features']) .checkBody {
+    width: 100%;
+  }
+
   /* Use-Cases mobil: Icon-Box 50 px ueber Titel/Absatz, 15 px Abstand. */
   :global(main[data-page-slug^='use-cases']) .checkItem {
     grid-template-columns: minmax(0, 1fr);

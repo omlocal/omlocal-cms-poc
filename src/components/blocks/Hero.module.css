@@ -480,15 +480,27 @@
   /* /branchen/-Hub mobil (orig-Mirror 390, Elementor d34f159/25f4cb2):
      Copy-Spalte padding 10 px rundum (180..318 = 138 px, H1 y=190 x=10 w=370),
      Spalten-Gap Copy->Bild 20 px (Zeile bleibt 392), Button volle Breite 370 (y=260). */
-  :global(main[data-page-slug='branchen']) .hub .inner {
+  :global(main[data-page-slug='branchen']) .hub .inner,
+  :global(main[data-page-slug='use-cases']) .hub .inner {
     gap: 20px;
   }
 
-  :global(main[data-page-slug='branchen']) .hub .copy {
+  /* /use-cases/-Hub nutzt dasselbe Elementor-Template (d34f/25f4, orig live 390: CTA x=10 w=370 y=260). */
+  :global(main[data-page-slug='branchen']) .hub .copy,
+  :global(main[data-page-slug='use-cases']) .hub .copy {
     padding: 10px;
   }
 
   :global(main[data-page-slug='branchen']) .hub .btn {
+    width: 100%;
+  }
+}
+
+/* fix/tokens-mobilheader (orig live 390: /, /use-cases/, /branchen/, /branchen/apotheken/,
+   /features/local-ads/, /pricing/ -> „Jetzt Demo-Termin buchen" x=10 w=370):
+   Hero-CTA mobil immer volle Breite. */
+@media (max-width: 767px) {
+  .btn {
     width: 100%;
   }
 }

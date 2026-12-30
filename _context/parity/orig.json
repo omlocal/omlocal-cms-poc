@@ -1,0 +1,807 @@
+{
+ "/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 100.000 Fil",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "center",
+    "y": 912
+   },
+   {
+    "t": "Die All-in-One-Lösung für Multi-Location-Marketing",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 1514
+   },
+   {
+    "t": "Sichtbarkeit optimieren:\nEffizientes Local SEO",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 2136
+   },
+   {
+    "t": "Dein Geschäft im Fokus:\nIntuitiver Store Finder",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 3265
+   },
+   {
+    "t": "Lokale Präsenz stärken:\nIndividuelle Webseiten für",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 4455
+   },
+   {
+    "t": "Treffsicher werben:\nEffektive lokale Anzeigen",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 5704
+   },
+   {
+    "t": "Markenimage schützen:\nProaktives Reputation Manage",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 6834
+   },
+   {
+    "t": "Immer informiert:\nPräzises Monitoring & Reporting",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 8054
+   },
+   {
+    "t": "Werde gehört:\nEffektive Ankündigungen an Deine Kun",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 9303
+   },
+   {
+    "t": "Alle Branchen",
+    "fs": "32px",
+    "fw": "500",
+    "ta": "left",
+    "y": 10225
+   },
+   {
+    "t": "Zahnarztpraxen",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Apotheken",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Automobilhandel",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Autowerkstätten",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Banken und Versicherungen",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Bildungseinrichtungen",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Fashion- und Bekleidungshandel",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Fitnessstudios",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Gastronomie",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Gesundheitsservices",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Lebensmitteleinzelhandel",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Post- und Lieferdienste",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Spa- und Beauty",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Steuerberatungs­unternehmen",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Zahnarztpraxen",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Apotheken",
+    "fs": "23px",
+    "fw": "600",
+    "ta": "center",
+    "y": 10610
+   },
+   {
+    "t": "Erstklassige Referenzen",
+    "fs": "32px",
+    "fw": "500",
+    "ta": "left",
+    "y": 10856
+   },
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Konsistente Daten: Einheitliche Informat",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 2361
+   },
+   {
+    "t": "Bessere Kundenerfahrung: Ermögliche es D",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 3460
+   },
+   {
+    "t": "Lokale Relevanz: Steigere die Auffindbar",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 4710
+   },
+   {
+    "t": "Gezielte Werbung: Richte Deine Kampagnen",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 5899
+   },
+   {
+    "t": "Echtzeit-Überwachung: Behalte Kundenbewe",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 7059
+   },
+   {
+    "t": "Regionale Einblicke: Verstehe, welche St",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 8339
+   },
+   {
+    "t": "Zielgerichtete Kommunikation: Erreiche D",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 88,
+    "w": 254,
+    "marker": "rgb(63, 68, 75)|disc",
+    "before": null,
+    "icon": null,
+    "y": 9558
+   },
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 470
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ },
+ "/use-cases/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 260
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ },
+ "/branchen/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 260
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ },
+ "/branchen/apotheken/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 100.000 Fil",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "center",
+    "y": 941
+   },
+   {
+    "t": "Warum lokales Online-Marketing für Apotheken mit m",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 1573
+   },
+   {
+    "t": "Wie OMlocal! Apothekenketten beim lokalen Marketin",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 2256
+   },
+   {
+    "t": "Vorteile von OMlocal! für Apotheken",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 9768
+   },
+   {
+    "t": "Nutze die Chance\nBuche Deine Demo",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 11142
+   },
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 430
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ },
+ "/features/local-ads/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 100.000 Fil",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "center",
+    "y": 949
+   },
+   {
+    "t": "Was sind Local Ads?",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "center",
+    "y": 1624
+   },
+   {
+    "t": "Die Bedeutung von Local Ads für Multi-Location-Unt",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 2454
+   },
+   {
+    "t": "Vorteile von Local Ads mit OMlocal!",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 4377
+   },
+   {
+    "t": "Wie OMlocal! Deine Local Ads optimiert",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 5210
+   },
+   {
+    "t": "Fazit: Steigere Deinen lokalen Erfolg mit OMlocal!",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 6585
+   },
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 430
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ },
+ "/pricing/": {
+  "logo": {
+   "w": 165,
+   "h": 45,
+   "x": 10
+  },
+  "menuLabel": "Menu",
+  "menuFont": "16px/400",
+  "burgerSvg": {
+   "w": 0,
+   "h": 0,
+   "strokeW": "1px",
+   "fill": "rgb(229, 8, 18)"
+  },
+  "burgerSvgHtml": "<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-angle-right\" viewBox=\"0 0 256 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M224.3 273l-136 136c-9.4 9.4-24.6 9.4-33.9 0l-22.6-22.6c-9.4-9.4-9.4-24.6 0-33.9l96.4-96.4-96.4-96.4c-9.4-9.4-9.4-24.6 0-33.9L54.3 103c9.4-9.4 24.6-9.4 33.9 0l136 136c9",
+  "burgerIcon": {
+   "cls": "fas fa-bars",
+   "w": 30,
+   "h": 33,
+   "fs": "22px",
+   "before": "\"\"",
+   "bh": "auto"
+  },
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 100.000 Fil",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "center",
+    "y": 1046
+   },
+   {
+    "t": "Individuelle Lösungen für Dein Unternehmen",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "center",
+    "y": 1721
+   },
+   {
+    "t": "Dein Budget im Blick – Optimierung ohne Kompromiss",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "start",
+    "y": 2994
+   },
+   {
+    "t": "Warum OMlocal!?",
+    "fs": "32px",
+    "fw": "600",
+    "ta": "center",
+    "y": 4726
+   },
+   {
+    "t": "Nutze OMlocal! – Deine Demo-Session wartet",
+    "fs": "25px",
+    "fw": "600",
+    "ta": "start",
+    "y": 5356
+   },
+   {
+    "t": "Cookie-Einstellungen",
+    "fs": "21px",
+    "fw": "700",
+    "ta": "start",
+    "y": 32
+   }
+  ],
+  "lists": [
+   {
+    "t": "Essenziell",
+    "ta": "start",
+    "ulTa": "start",
+    "jc": "normal",
+    "x": 36,
+    "w": 318,
+    "marker": "rgb(41, 41, 41)|none",
+    "before": null,
+    "icon": null,
+    "y": 572
+   }
+  ],
+  "ctas": [
+   {
+    "t": "Jetzt Demo-Termin buchen",
+    "x": 10,
+    "w": 370,
+    "h": 48,
+    "y": 470
+   },
+   {
+    "t": "Ich akzeptiere alle",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 700
+   },
+   {
+    "t": "Einwilligung speichern",
+    "x": 32,
+    "w": 326,
+    "h": 45,
+    "y": 753
+   }
+  ]
+ }
+}
