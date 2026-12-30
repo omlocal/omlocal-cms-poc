@@ -92,8 +92,20 @@
 }
 
 .title {
-  flex: 1 1 auto;
+  /* Original: a.elementor-accordion-title ist so breit wie der Text (fix/services2). */
+  flex: 0 1 auto;
   min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Absaetze im Content-Panel (Original: <p>); Abstand bleibt am Panel (padding-bottom). */
+.para {
+  margin: 0;
+}
+
+.para + .para {
+  margin-top: 14.4px;
 }
 
 .content {

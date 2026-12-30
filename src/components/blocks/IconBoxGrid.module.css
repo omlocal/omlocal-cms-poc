@@ -348,3 +348,60 @@
     gap: 15px;
   }
 }
+
+/* fix/services2: /services/individuelle-anpassung/ "Der Customizing-Prozess" steht im
+   Original als eigene weisse Sektion (orig-Mirror 1440: e-con-inner x 205, w 1030,
+   padding 140/0; Icon-Boxen Icon 50x50 rot, 15 px Abstand, Titel 28/33.6, Text 20/30,
+   20 px zwischen den Eintraegen; Sektion 886 hoch). Im POC sind Heading + Icon-Box-Gruppe
+   lose Top-Level-Bloecke -> Breite 1400 (2-zeilige Absaetze) und nur 20 px Abstand unten
+   (-232 px). Nur die lose Gruppe (direktes Kind von .blocks), nicht die Vorteils-Liste im Split. */
+:global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section .checklist {
+  gap: 20px;
+}
+
+:global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section .checkItem {
+  grid-template-columns: 50px minmax(0, 1fr);
+  gap: 15px;
+}
+
+:global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section .checkIcon {
+  width: 50px;
+  height: 50px;
+}
+
+:global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section .checkTitle {
+  font-size: 28px;
+  line-height: 33.6px;
+  margin: 0;
+}
+
+:global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section {
+  margin-bottom: 140px;
+}
+
+@media (min-width: 768px) {
+  :global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section {
+    max-width: 1030px;
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* fix/services2: Vorteils-Split auf /services/individuelle-anpassung/: die Icon-Box-Gruppe
+   ist letztes Element der Spalte, im Original ohne Widget-Nachlauf (Split 806 statt 826). */
+/* Gleiches Muster auf /services/local-seo/ ("Unser SEO-Prozess": orig 896, POC 916). */
+:global(main[data-page-slug='services/individuelle-anpassung'] [data-block='split']) .section:last-child,
+:global(main[data-page-slug='services/local-seo'] [data-block='split']) .section:last-child {
+  margin-bottom: 0;
+}
+
+/* Mobil (orig 390, elementor-mobile-position-block-start): Icon ueber Titel/Absatz,
+   Text volle Breite (370). */
+@media (max-width: 767px) {
+  :global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .section .checkItem {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+  }
+}

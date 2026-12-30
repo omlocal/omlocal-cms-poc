@@ -50,6 +50,16 @@
   line-height: 1;
 }
 
+/* fix/services2: Titel-Absatz wie im Original (p.elementor-heading-title 20/20 600). */
+.cardTitle {
+  flex: 1 1 auto;
+  margin: 0;
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 600;
+  color: var(--om-ink);
+}
+
 .branchen .cardBtn {
   font-size: 20px;
   line-height: 1;

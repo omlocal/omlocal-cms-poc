@@ -161,3 +161,10 @@
 :global(main[data-page-slug='services/local-seo']) .section {
   margin: 0;
 }
+
+/* fix/services2: im Original schliesst die Info-Box-Sektion ("Deine Anforderungen, Deine
+   Loesung" u. a. auf /services/*) direkt an das Logo-Band an (orig 1440: Band 1077/300,
+   Sektion ab 1377; POC lag 20 px tiefer durch den Widget-Abstand). */
+.band:has(+ [data-block='infoBox']) {
+  margin-bottom: 0;
+}
