@@ -1,0 +1,19 @@
+1440 apotheken OK
+1440 zahnaerzte OK
+1440 fachhandel OK
+1440 hotels OK
+1440 gastronomie OK
+1440 fitnessstudios OK
+1440 steuerberater OK
+1440 spa-und-beauty-services OK
+1440 autowerkstaetten OK
+390 apotheken OK
+390 zahnaerzte OK
+390 fachhandel OK
+390 hotels OK
+390 gastronomie OK
+390 fitnessstudios OK
+390 steuerberater OK
+390 spa-und-beauty-services OK
+390 autowerkstaetten OK
+pages with diffs 0

@@ -1,0 +1,699 @@
+{
+ "pages": 8,
+ "totals": {
+  "FEHLT": 32,
+  "ZUSATZ": 86,
+  "GEOMETRIE": 317,
+  "STIL": 500
+ },
+ "results": {
+  "branchen_apotheken-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 70,
+    "STIL": 68
+   },
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8859,
+   "score": 45.0,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Vorteile von OMlocal! für Apotheken",
+     "detail": "orig 205,6983 1030x32 -> poc 20,6982 1400x32 (dx-185 dy-1 dw+370 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1015 200x130 -> poc 105,1027 200x130 (dx+85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
+    }
+   ]
+  },
+  "branchen_apotheken-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13108,
+   "poc_height": 13107,
+   "score": 32.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12415 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12415 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=12974 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=12974 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Apothekenketten",
+     "detail": "poc y=2217 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2722 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lass Dich von den Vorteilen überzeugen, die OMlocal! speziell für Apotheken mit ",
+     "detail": "poc y=11215 296x330"
+    }
+   ]
+  },
+  "branchen_fachhandel-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 70,
+    "STIL": 68
+   },
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8859,
+   "score": 44.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Vorteile von OMlocal! für den Fachhandel",
+     "detail": "orig 205,6953 1030x32 -> poc 20,6952 1400x32 (dx-185 dy-1 dw+370 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1015 200x130 -> poc 105,1027 200x130 (dx+85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
+    }
+   ]
+  },
+  "branchen_fachhandel-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13316,
+   "poc_height": 13315,
+   "score": 32.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12623 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12623 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13182 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13182 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erreiche Deine Kunden gezielt vor Ort mit optimierten Local Pages, standortbasie",
+     "detail": "poc y=250 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Fachhandel",
+     "detail": "poc y=2275 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2656 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erfahre, wie OMlocal! speziell für den Fachhandel entwickelt wurde, um Deine Ges",
+     "detail": "poc y=11332 296x420"
+    }
+   ]
+  },
+  "branchen_hotels-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 19,
+    "GEOMETRIE": 59,
+    "STIL": 64
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 121,
+   "orig_height": 8792,
+   "poc_height": 8791,
+   "score": 51.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8473 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8473 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8685 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8685 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,885 1420x30 -> poc 349,886 742x30 (dx+339 dy+1 dw-678 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Vorteile von OMlocal! für Hotels und Hotelketten",
+     "detail": "orig 205,6914 1030x32 -> poc 20,6913 1400x32 (dx-185 dy-1 dw+370 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.1,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,945 200x130 -> poc 105,956 200x130 (dx+85 dy+11 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.1,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,945 200x130 -> poc 1135,956 200x130 (dx-85 dy+11 dw+0 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 143x24"
+    }
+   ]
+  },
+  "branchen_hotels-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13449,
+   "poc_height": 13448,
+   "score": 32.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12756 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12756 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13315 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13315 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Sorge dafür, dass Deine Hotels regional sichtbar werden – mit professionell opti",
+     "detail": "poc y=250 370x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Hotels",
+     "detail": "poc y=2116 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! profitierst Du von...",
+     "detail": "poc y=2678 288x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lerne die Vorteile kennen, die OMlocal! speziell für Hotels entwickelt hat, um D",
+     "detail": "poc y=11525 296x360"
+    }
+   ]
+  },
+  "branchen_zahnaerzte-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 70,
+    "STIL": 68
+   },
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8859,
+   "score": 45.1,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8754 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,955 1420x30 -> poc 349,957 742x30 (dx+339 dy+2 dw-678 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Vorteile von OMlocal! für Zahnarztpraxen",
+     "detail": "orig 205,6983 1030x32 -> poc 20,6982 1400x32 (dx-185 dy-1 dw+370 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1015 200x130 -> poc 105,1027 200x130 (dx+85 dy+12 dw+0 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.2,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,1015 200x130 -> poc 1135,1027 200x130 (dx-85 dy+12 dw+0 dh+0)"
+    }
+   ]
+  },
+  "branchen_zahnaerzte-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 12,
+    "STIL": 58
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13436,
+   "poc_height": 13435,
+   "score": 32.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12743 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12743 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13302 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=13302 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erreiche mehr Patienten durch gezielte lokale Anzeigen, standortoptimierte Webse",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Zahnarztpraxen",
+     "detail": "poc y=2279 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2720 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erfahre, wie OMlocal! speziell für Zahnarztpraxen mit mehreren Standorten entwic",
+     "detail": "poc y=11483 296x390"
+    }
+   ]
+  }
+ }
+}

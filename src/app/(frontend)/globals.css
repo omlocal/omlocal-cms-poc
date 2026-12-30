@@ -290,6 +290,16 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] {
   margin-bottom: 0;
 }
 
+/* Vorteils-H2 der Branchen-Detailseiten steht im Original in der zentrierten 1030-px-Spalte
+   der Icon-Box-Liste (orig live 1440, /branchen/apotheken/: H2 x 205, w 1030). */
+@media (min-width: 768px) {
+  main[data-page-type='branchen'] .blocks > [data-block='heading']:has(+ [data-block='iconBoxGrid'][data-layout='checklist']) h2 {
+    max-width: 1030px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block='heading'] {
   margin-top: 110px;
 }

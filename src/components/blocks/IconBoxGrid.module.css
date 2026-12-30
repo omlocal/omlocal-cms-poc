@@ -261,6 +261,16 @@
   margin: 0;
 }
 
+/* Branchen-Vorteilsliste mobil: Original-Icon-Box (mobile-position-block-start) steht
+   zentriert - Haken mittig ueber Titel + Absatz, text-align center
+   (orig live 390, /branchen/apotheken/: Icon x 170, Titel/Absatz center). */
+@media (max-width: 767px) {
+  :global(main[data-page-type='branchen']) .checkItem {
+    justify-items: center;
+    text-align: center;
+  }
+}
+
 /* Use-Cases-Detailseiten: Icon-Boxen (Herausforderungen + Vorteile) wie im Original
    (orig-Mirror 1440/390): Icon 50x50 rot, 15 px Abstand, Titel 28/33.6, Absatz 20/30,
    Eintraege 20 px auseinander; mobil Icon ueber dem Text (Spalte, 15 px). */
