@@ -47,8 +47,8 @@ export function Testimonials({
                 <p>{b.quote.trim()}</p>
               </blockquote>
               <figcaption className={s.caption}>
-                <span className={s.name}>{b.name.trim()}</span>
-                {b.role?.trim() ? <span className={s.role}>{b.role.trim()}</span> : null}
+                <h3 className={s.name}>{b.name.trim()}</h3>
+                {b.role?.trim() ? <h4 className={s.role}>{b.role.trim()}</h4> : null}
               </figcaption>
             </figure>
           </li>

@@ -108,3 +108,17 @@
     padding: 0;
   }
 }
+
+/* fix/home2: Name/Rolle sind wie im Original h3/h4 (premium-testimonial-person-name/-job). */
+h3.name {
+  margin: 20px 0 0;
+}
+
+h4.role {
+  margin: 10px 0 0;
+}
+
+.caption:has(h3.name) {
+  margin-top: 0;
+  gap: 0;
+}

@@ -122,3 +122,61 @@
     width: 100%;
   }
 }
+
+/* fix/home2: Karussell-Karte wie Original (Live 1440/390): Widget-Container 1px #bfbfbf,
+   Radius 20 (460x345), Bild 275 hoch, Inhalt padding 20 auf #f9fafa, Titel <h2> 23/27.6 600 #3f444b.
+   Doppelte Klasse (.track > .slide), weil CardGrid.module.css `.card { border:0 }` je nach
+   Chunk-Reihenfolge spaeter geladen wird. */
+.track > .slide {
+  border: 1px solid var(--om-line, #bfbfbf);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #f9fafa;
+}
+
+.track > .slide img {
+  display: block;
+  width: 100%;
+  height: 275px;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.track > .slide figcaption {
+  padding: 20px;
+  background: #f9fafa;
+  text-align: left;
+}
+
+.slideTitle {
+  margin: 0;
+  font-size: 23px;
+  line-height: 27.6px;
+  font-weight: 600;
+  color: #3f444b;
+}
+
+.slideLink {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.slideLink:focus-visible {
+  outline: 2px solid var(--om-accent);
+  outline-offset: -2px;
+}
+
+.slideLink:hover .slideTitle {
+  color: var(--om-accent);
+}
+
+/* Zeile im Original 1420 breit (10 px Gutter) -> Karten 460 statt 453. */
+@media (min-width: 1025px) {
+  .inner {
+    max-width: none;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}

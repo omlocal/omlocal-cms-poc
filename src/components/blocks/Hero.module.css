@@ -492,3 +492,40 @@
     width: 100%;
   }
 }
+
+/* fix/home2: Startseiten-Hero = Elementor-Template wie 2272 (Live-Messung omlocal.de 1440):
+   Hero padding 150/10, Zeile 1420, Spalten 45/55, Copy padding-right 40 (H1 x=10 w=599),
+   Bildspalte padding-left 40, Bild volle Spaltenbreite (689,230 741x448) -> Hero 748. */
+@media (min-width: 1025px) {
+  :global(main[data-page-type='start']) .hero.home.withImage {
+    padding: 150px 10px;
+  }
+
+  :global(main[data-page-type='start']) .home.withImage .inner {
+    max-width: 100%;
+    padding: 0;
+    grid-template-columns: 45% 55%;
+    align-items: center;
+    gap: 0;
+  }
+
+  :global(main[data-page-type='start']) .home.withImage .copy {
+    padding-right: 40px;
+  }
+
+  :global(main[data-page-type='start']) .home.withImage .media {
+    justify-content: flex-end;
+    padding-left: 40px;
+  }
+
+  :global(main[data-page-type='start']) .home.withImage .imgSized {
+    width: 100%;
+  }
+}
+
+/* fix/home2 mobil (Original 390): Hero-CTA volle Breite (370), Bild Radius 20. */
+@media (max-width: 767px) {
+  :global(main[data-page-type='start']) .home .btn {
+    width: 100%;
+  }
+}
