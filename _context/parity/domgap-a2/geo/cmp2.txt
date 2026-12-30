@@ -1,0 +1,36 @@
+1440/ LOGOS x/w/h OK | band w/h orig [1420, 300] poc [1420, 300] | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 9695, 18, 18] poc [40, 9714, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+1440/branchen/apotheken/ LOGOS x/w/h OK | band w/h orig [1420, 300] poc [1420, 300] | logo-relY ([110, 110, 110, 139, 110, 110], [110, 110, 110, 140, 110, 110])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 8758, 18, 18] poc [40, 8760, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+1440/pricing/ LOGOS x/w/h OK | band w/h orig [1420, 300] poc [1420, 300] | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 4431, 18, 18] poc [40, 4497, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+1440/features/local-ads/ LOGOS x/w/h OK | band w/h orig [1420, 300] poc [1420, 300] | logo-relY ([110, 110, 110, 140, 110, 110], [110, 110, 110, 139, 110, 110])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 5077, 18, 18] poc [40, 5089, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+1440/ueber-uns/ LOGOS x/w/h OK | band w/h orig None poc None | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 4610, 18, 18] poc [40, 4613, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+1440/kontakt/ LOGOS x/w/h OK | band w/h orig None poc None | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 2229, 18, 18] poc [40, 2193, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 337, 100, 0)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 336, 100, 0)])
+390/ LOGOS x/w/h OK | band w/h orig [370, 572] poc [370, 573] | logo-relY ([130, 130, 270, 285, 411, 411], [130, 130, 271, 286, 412, 412])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 14692, 18, 18] poc [40, 14598, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
+390/branchen/apotheken/ LOGOS x/w/h OK | band w/h orig [370, 572] poc [370, 573] | logo-relY ([130, 130, 271, 285, 411, 411], [130, 130, 271, 286, 412, 412])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 12978, 18, 18] poc [40, 12979, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
+390/pricing/ LOGOS x/w/h OK | band w/h orig [370, 572] poc [370, 573] | logo-relY ([130, 130, 271, 285, 411, 411], [130, 130, 271, 286, 412, 412])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 7103, 18, 18] poc [40, 7094, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
+390/features/local-ads/ LOGOS x/w/h OK | band w/h orig [370, 572] poc [370, 573] | logo-relY ([130, 130, 270, 285, 411, 411], [130, 130, 271, 286, 412, 412])
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 8481, 18, 18] poc [40, 8472, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
+390/ueber-uns/ LOGOS x/w/h OK | band w/h orig None poc None | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 7649, 18, 18] poc [40, 7614, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
+390/kontakt/ LOGOS x/w/h OK | band w/h orig None poc None | logo-relY OK
+   FOOTER-Icons [(('Mit  im Po', 40, 18, 18, 10, 187), ('Mit  im Po', 40, 18, 18, 64, 188))] n=21/21
+   heart orig [40, 3703, 18, 18] poc [40, 3576, 18, 18] | legal ([('Mit  i', 10, 187, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)], [('Mit  i', 10, 188, 0), ('Impres', 223, 88, 0), ('Datens', 10, 100, 27)])
