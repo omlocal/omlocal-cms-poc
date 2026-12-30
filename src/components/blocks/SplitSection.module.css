@@ -845,3 +845,33 @@
     max-width: 100% !important;
   }
 }
+
+/* fix/featuremob3 (live omlocal.de 390, features/local-ads|reputation-management|storefinder|
+   monitoring-reporting): erste Text/Bild-Sektion mobil mit Sektions-Padding 60/60 (POC hatte 0
+   -> je Seite -120 px), Spalten 10 px; Textspalte als Elementor-Spalte mit 20 px Widget-Abstand:
+   H2 -> 20 -> Text (Absaetze 14,4 px Nachlauf) -> 20 -> Icon-Boxen -> 20 + 20 -> Button 58.
+   Beleg local-ads: Sektion 2197-3970 (1773), H2 2454, H3 3014, Button 3842. */
+@media (max-width: 767px) {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] {
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content > [data-block],
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='heading'] {
+    margin: 0;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] p {
+    margin: 0 0 14.4px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content > [data-block='button'] {
+    margin-top: 20px;
+  }
+}

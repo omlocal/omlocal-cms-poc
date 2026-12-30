@@ -898,15 +898,48 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
    Anker orig-jina 390: Was-H2 1551, Warum-H2 2044, Wie-H2 4037, Fazit 5355,
    Footer 5980. Desktop unveraendert. Messung: parity/featureshub/tune_lp.py.
    ========================================================================== */
+/* fix/featuremob3: gegen LIVE omlocal.de 390 nachgemessen (die Anker oben stimmen, die
+   Abstaende darunter wichen nach fix/featuresdetail ab: +171 px). Live-Werte (local-pages 390):
+   Was-Band x10 w370; Warum: H2 2044 -> 20 -> Text (14,4 Nachlauf) -> 20 -> Button 42 hoch
+   (Padding 12, 18 px) -> 20 -> Bild 350x297 (x20) -> Sektion 10; Vorteile: Sektion 10/10,
+   Bild 3004, 20 Abstand, Akkordeon im Elementor-Standardlook (1 px #D5D8DC, ohne Gap,
+   Titel transparent 20/20 700, Panel 7/15); Wie-H2 4036 (10 unter der Sektion), Text +34,4,
+   Icon-Boxen ohne Icon-Titel-Abstand (H3-Ende -> naechste H3 70); Fazit: Sektion 10/10,
+   leerer 200-px-Bildslot, Karte #F9FAFA Padding 35, Titel 23/27.6/500, Button 15 px
+   12/24 Rand 2. Footer live 5980. Desktop (>=768) unberuehrt. */
 @media (max-width: 767px) {
   main[data-page-slug='features/local-pages'] [data-block='infoBox'] { padding-top: 0; padding-bottom: 0; margin-top: 0; }
-  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] > [class*='inner'] { padding-top: 10px; padding-bottom: 20px; }
-  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] { background: transparent; padding-top: 0; padding-bottom: 0; }
-  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 32px; }
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] { padding: 0 10px; background: transparent; }
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='media'] { display: none; }
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 33px 25px 46px; }
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 12px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] [class*='InfoBox_bandInner'] { padding-left: 10px; padding-right: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] > [class*='inner'] { padding-top: 10px; padding-bottom: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='heading'] { margin-bottom: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='richText'] { margin-bottom: 0; display: flow-root; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='richText'] p { margin: 0 0 14.4px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='button'] { margin-top: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='button'] a { padding: 12px 24px; gap: 5px; font-size: 18px; line-height: 18px; font-weight: 500; background: #e50812; box-shadow: none; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_media'] { margin-top: 20px; padding: 10px 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'][data-has-accordion='true'] { background: transparent; padding-top: 10px; padding-bottom: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'][data-has-accordion='true'] [class*='SplitSection_content'] { margin-top: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_list'] { gap: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] details[class*='Accordion_item'] { border: 1px solid #d5d8dc; background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] details[class*='Accordion_item'] + details[class*='Accordion_item'] { border-top: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] summary[class*='Accordion_summary'] { background: transparent; color: #292929; font-size: 20px; line-height: 20px; padding: 12px 15px; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_icon'],
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] details[open] [class*='Accordion_icon'] svg { color: #292929; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_content'] { border-top: 1px solid #d5d8dc; background: transparent; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 10px; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] { padding-bottom: 10px !important; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] li[class*='IconBoxGrid_checkItem'] { gap: 0; text-align: center; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] li[class*='IconBoxGrid_checkItem'] h3 { text-align: center; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] [class*='IconBoxGrid_checkIcon'] { color: #292929; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] { padding: 10px; background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_cardWrap'] { padding: 0; max-width: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_card_'] { padding: 0; background: transparent; box-shadow: none; border-radius: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_media'] { background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_inner'] { padding: 35px; background: #f9fafa; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] h2 { font-size: 23px; line-height: 27.6px; font-weight: 500; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 15px; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { background: transparent; color: #3f444b; border: 2px solid #3f444b; border-radius: 50px; box-shadow: none; font-size: 15px; line-height: 15px; font-weight: 400; padding: 12px 24px; }
 }
 
 /* ---------- A1 Tokens (Original live gemessen, omlocal.de 1440 + 390) ----------
@@ -1035,4 +1068,21 @@ main[data-page-type='start'] [data-block='cards'] [class*='_top_'] {
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] h2 { font-size: 23px; line-height: 27.6px; font-weight: 500; max-width: none; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_btn_'],
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { background: transparent; color: #3f444b; border: 1px solid #3f444b; border-radius: 50px; font-size: 15px; line-height: 15px; padding: 13px 30px; }
+}
+
+/* ==========================================================================
+   fix/featuremob3: Features-Detailseiten mobil (live omlocal.de 390).
+   - Logo-Band hat live keinen 20-px-Abstand zur folgenden "Was ist"-Sektion
+     (live 899-1471 -> 1471; POC 1472 -> 1492).
+   - Fazit-CTA: live steht der 200-px-Bildslot leer (kein sichtbares Bild),
+     der POC zeigte dort die Produkt-Illustration 370x200.
+   ========================================================================== */
+@media (max-width: 767px) {
+  main[data-page-slug^='features/'] [data-block='logoStrip'] { margin-bottom: 0; }
+  main[data-page-slug^='features/'] [data-block='ctaBanner'] [class*='CtaBanner_media'] img { visibility: hidden; }
+}
+/* "Wie OMlocal! ..."-Sektion: Text-Widget live mit 14,4 px p-Nachlauf + 20 px Widget-Abstand
+   bis zur ersten Icon-Box (live local-ads P-Ende 5473 -> Box 5508; POC 20 -> -14 px). */
+@media (max-width: 767px) {
+  main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
 }

@@ -505,3 +505,18 @@
   font-size: 20px;
   line-height: 30px;
 }
+
+/* fix/featuremob3: Band-Titel mobil volle Spaltenbreite wie Elementor-Icon-Box-Titel
+   (live 390: "Was sind Local Ads?" x10 w370; POC schrumpfte auf 293 px). */
+@media (max-width: 767px) {
+  .bandHead .bandTitle {
+    align-self: stretch;
+  }
+}
+
+/* Desktop: Titel fuellt die Zeile neben dem Icon (live local-ads 1440: 1347 = 1420 - 60 - 13). */
+@media (min-width: 768px) {
+  :global(main[data-page-slug^='features/']) .bandHead .bandTitle {
+    flex: 1 1 auto;
+  }
+}

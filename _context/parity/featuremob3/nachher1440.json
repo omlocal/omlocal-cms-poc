@@ -1,0 +1,970 @@
+{
+ "local-pages": {
+  "orig": {
+   "H": 4936,
+   "secs": [
+    {
+     "y": 80,
+     "h": 839,
+     "t": "Local Pages"
+    },
+    {
+     "y": 919,
+     "h": 318,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1237,
+     "h": 274,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "y": 1511,
+     "h": 856,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "y": 2368,
+     "h": 1029,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "y": 3397,
+     "h": 496,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "y": 3893,
+     "h": 398,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 17,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 347,
+     "x": 288,
+     "w": 425,
+     "h": 56,
+     "t": "Local Pages"
+    },
+    {
+     "tag": "IMG",
+     "y": 230,
+     "x": 803,
+     "w": 637,
+     "h": 509,
+     "t": "OMlocal! Software Local Pages"
+    },
+    {
+     "tag": "H2",
+     "y": 979,
+     "x": 20,
+     "w": 1400,
+     "h": 30,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1039,
+     "x": 30,
+     "w": 197,
+     "h": 128,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1039,
+     "x": 267,
+     "w": 197,
+     "h": 128,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1039,
+     "x": 503,
+     "w": 197,
+     "h": 128,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1068,
+     "x": 773,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1039,
+     "x": 977,
+     "w": 197,
+     "h": 128,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1039,
+     "x": 1213,
+     "w": 197,
+     "h": 128,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1247,
+     "x": 110,
+     "w": 1320,
+     "h": 38,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "tag": "H2",
+     "y": 1531,
+     "x": 20,
+     "w": 1400,
+     "h": 32,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "tag": "IMG",
+     "y": 1792,
+     "x": 393,
+     "w": 655,
+     "h": 556,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "IMG",
+     "y": 2388,
+     "x": 323,
+     "w": 794,
+     "h": 505,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "H2",
+     "y": 2933,
+     "x": 20,
+     "w": 1400,
+     "h": 32,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "tag": "H2",
+     "y": 3407,
+     "x": 10,
+     "w": 1420,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 3553,
+     "x": 60,
+     "w": 1370,
+     "h": 34,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "tag": "H3",
+     "y": 3623,
+     "x": 60,
+     "w": 1370,
+     "h": 34,
+     "t": "Interaktive Karten für eine einfache Weg"
+    },
+    {
+     "tag": "H3",
+     "y": 3693,
+     "x": 60,
+     "w": 1370,
+     "h": 34,
+     "t": "Kundenbewertungen und Empfehlungen"
+    },
+    {
+     "tag": "H3",
+     "y": 3763,
+     "x": 60,
+     "w": 1370,
+     "h": 34,
+     "t": "Buchungs- oder Kontaktmöglichkeiten für "
+    },
+    {
+     "tag": "H3",
+     "y": 3833,
+     "x": 60,
+     "w": 1370,
+     "h": 34,
+     "t": "Lokale Sonderangebote und Aktionen"
+    },
+    {
+     "tag": "H2",
+     "y": 3938,
+     "x": 45,
+     "w": 640,
+     "h": 55,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    },
+    {
+     "tag": "IMG",
+     "y": 4371,
+     "x": 10,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 5002,
+   "secs": [
+    {
+     "y": 80,
+     "h": 841,
+     "t": "Local Pages"
+    },
+    {
+     "y": 921,
+     "h": 300,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1241,
+     "h": 274,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "y": 1515,
+     "h": 844,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "y": 2360,
+     "h": 1023,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "y": 3406,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "y": 3458,
+     "h": 60,
+     "t": "OMlocal! erstellt für jede Filiale eine "
+    },
+    {
+     "y": 3538,
+     "h": 355,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "y": 3893,
+     "h": 398,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 17,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 347,
+     "x": 288,
+     "w": 422,
+     "h": 56,
+     "t": "Local Pages"
+    },
+    {
+     "tag": "IMG",
+     "y": 230,
+     "x": 801,
+     "w": 639,
+     "h": 511,
+     "t": "OMlocal! Software Local Pages"
+    },
+    {
+     "tag": "H2",
+     "y": 971,
+     "x": 349,
+     "w": 742,
+     "h": 30,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 105,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 325,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 545,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1070,
+     "x": 765,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 915,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 1135,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1251,
+     "x": 110,
+     "w": 1320,
+     "h": 38,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "tag": "H2",
+     "y": 1531,
+     "x": 30,
+     "w": 1380,
+     "h": 32,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "tag": "IMG",
+     "y": 1783,
+     "x": 392,
+     "w": 655,
+     "h": 556,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "IMG",
+     "y": 2380,
+     "x": 323,
+     "w": 794,
+     "h": 505,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "H2",
+     "y": 2915,
+     "x": 30,
+     "w": 1380,
+     "h": 32,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "tag": "H2",
+     "y": 3406,
+     "x": 10,
+     "w": 1420,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 3553,
+     "x": 75,
+     "w": 1355,
+     "h": 34,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "tag": "H3",
+     "y": 3623,
+     "x": 75,
+     "w": 1355,
+     "h": 34,
+     "t": "Interaktive Karten für eine einfache Weg"
+    },
+    {
+     "tag": "H3",
+     "y": 3693,
+     "x": 75,
+     "w": 1355,
+     "h": 34,
+     "t": "Kundenbewertungen und Empfehlungen"
+    },
+    {
+     "tag": "H3",
+     "y": 3763,
+     "x": 75,
+     "w": 1355,
+     "h": 34,
+     "t": "Buchungs- oder Kontaktmöglichkeiten für "
+    },
+    {
+     "tag": "H3",
+     "y": 3833,
+     "x": 75,
+     "w": 1355,
+     "h": 34,
+     "t": "Lokale Sonderangebote und Aktionen"
+    },
+    {
+     "tag": "H2",
+     "y": 3938,
+     "x": 45,
+     "w": 640,
+     "h": 55,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    },
+    {
+     "tag": "IMG",
+     "y": 4372,
+     "x": 10,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": 97,
+     "x": 456,
+     "w": 528,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ },
+ "local-ads": {
+  "orig": {
+   "H": 5181,
+   "secs": [
+    {
+     "y": 80,
+     "h": 839,
+     "t": "Local Ads"
+    },
+    {
+     "y": 919,
+     "h": 300,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1219,
+     "h": 374,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "y": 1594,
+     "h": 874,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "y": 2467,
+     "h": 632,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "y": 3099,
+     "h": 717,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "y": 3816,
+     "h": 720,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 17,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 347,
+     "x": 288,
+     "w": 425,
+     "h": 56,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 230,
+     "x": 803,
+     "w": 637,
+     "h": 509,
+     "t": "OMlocal! Software Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 969,
+     "x": 10,
+     "w": 1420,
+     "h": 30,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 20,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 260,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 500,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1059,
+     "x": 775,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 980,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 1220,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1310,
+     "x": 83,
+     "w": 1347,
+     "h": 38,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "tag": "H2",
+     "y": 1664,
+     "x": 10,
+     "w": 827,
+     "h": 64,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "tag": "H3",
+     "y": 1946,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Geografisch zielgerichtet werben"
+    },
+    {
+     "tag": "H3",
+     "y": 2060,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Lokale Angebote bewerben"
+    },
+    {
+     "tag": "H3",
+     "y": 2174,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Mehr Kundenkontakt generieren"
+    },
+    {
+     "tag": "IMG",
+     "y": 1901,
+     "x": 887,
+     "w": 543,
+     "h": 260,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 2537,
+     "x": 10,
+     "w": 543,
+     "h": 492,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 2554,
+     "x": 603,
+     "w": 827,
+     "h": 32,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 3239,
+     "x": 205,
+     "w": 1030,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 3385,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "tag": "H3",
+     "y": 3469,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Automatisierte Standortdaten"
+    },
+    {
+     "tag": "H3",
+     "y": 3582,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Erfolgsmessung in Echtzeit"
+    },
+    {
+     "tag": "H2",
+     "y": 3986,
+     "x": 152,
+     "w": 568,
+     "h": 96,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    },
+    {
+     "tag": "IMG",
+     "y": 4616,
+     "x": 10,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 5184,
+   "secs": [
+    {
+     "y": 80,
+     "h": 841,
+     "t": "Local Ads"
+    },
+    {
+     "y": 921,
+     "h": 300,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1241,
+     "h": 374,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "y": 1615,
+     "h": 805,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "y": 2420,
+     "h": 632,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "y": 3192,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "y": 3244,
+     "h": 60,
+     "t": "OMlocal! ermöglicht es Dir, alle Deine l"
+    },
+    {
+     "y": 3324,
+     "h": 431,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "y": 3754,
+     "h": 720,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 17,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 347,
+     "x": 288,
+     "w": 422,
+     "h": 56,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 230,
+     "x": 801,
+     "w": 639,
+     "h": 511,
+     "t": "OMlocal! Software Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 971,
+     "x": 349,
+     "w": 742,
+     "h": 30,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 105,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 325,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 545,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1070,
+     "x": 765,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 915,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1041,
+     "x": 1135,
+     "w": 200,
+     "h": 130,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1332,
+     "x": 83,
+     "w": 1347,
+     "h": 38,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "tag": "H2",
+     "y": 1665,
+     "x": 10,
+     "w": 827,
+     "h": 64,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "tag": "H3",
+     "y": 1934,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Geografisch zielgerichtet werben"
+    },
+    {
+     "tag": "H3",
+     "y": 2048,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Lokale Angebote bewerben"
+    },
+    {
+     "tag": "H3",
+     "y": 2162,
+     "x": 75,
+     "w": 762,
+     "h": 34,
+     "t": "Mehr Kundenkontakt generieren"
+    },
+    {
+     "tag": "IMG",
+     "y": 1888,
+     "x": 887,
+     "w": 543,
+     "h": 260,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 2490,
+     "x": 10,
+     "w": 543,
+     "h": 492,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 2507,
+     "x": 603,
+     "w": 827,
+     "h": 32,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 3192,
+     "x": 205,
+     "w": 1030,
+     "h": 32,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 3324,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "tag": "H3",
+     "y": 3407,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Automatisierte Standortdaten"
+    },
+    {
+     "tag": "H3",
+     "y": 3521,
+     "x": 270,
+     "w": 965,
+     "h": 34,
+     "t": "Erfolgsmessung in Echtzeit"
+    },
+    {
+     "tag": "H2",
+     "y": 3924,
+     "x": 152,
+     "w": 568,
+     "h": 96,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    },
+    {
+     "tag": "IMG",
+     "y": 3814,
+     "x": 862,
+     "w": 568,
+     "h": 600,
+     "t": "OMlocal! Software Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 4554,
+     "x": 10,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": 97,
+     "x": 456,
+     "w": 528,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ }
+}
