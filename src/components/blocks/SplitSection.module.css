@@ -742,3 +742,82 @@
     padding: 10px;
   }
 }
+
+/* fix/featuresdetail (live omlocal.de 1440/390, features/local-ads|storefinder|
+   monitoring-reporting|reputation-management|...): Split-Bilder Radius 20, kein Schatten
+   (local-pages: Radius 0). Erste Text/Bild-Sektion (ohne Akkordeon) wie die Akkordeon-Zone
+   60/40 ohne Gap: Text x10 827 breit (Spalten-Padding 10 25 10 0), Bild ab x887 543 breit.
+   Mobil: Bild UEBER dem Text, Sektion 10 + Spalte 10 Padding (Text/Bild 350 breit). */
+:global(main[data-page-slug^='features/']) .img {
+  border-radius: 20px;
+  filter: none;
+}
+
+@media (min-width: 768px) {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .inner {
+    grid-template-columns: 60% 40%;
+    gap: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content {
+    padding: 10px 25px 10px 0;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .media {
+    padding: 10px 0 10px 25px;
+  }
+}
+
+@media (max-width: 767px) {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .inner {
+    padding: 0 10px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content,
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .media {
+    padding: 10px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .media {
+    order: 1;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content {
+    order: 2;
+  }
+}
+
+/* /features/local-pages/: im Original kein Zickzack, sondern gestapelt - H2+Text volle
+   Breite (x20 1400), beide Illustrationen zentriert in natuerlicher Groesse (655/794),
+   "Die Vorteile" + Akkordeon volle Breite (Balken 1398). */
+:global(main[data-page-slug='features/local-pages']) .img {
+  border-radius: 0;
+}
+
+@media (min-width: 768px) {
+  :global(main[data-page-slug='features/local-pages']) .split .inner,
+  :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'][data-media-side='left'] .inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0 !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+
+  :global(main[data-page-slug='features/local-pages']) .split .content,
+  :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'] .content,
+  :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'][data-media-side='left'] .content {
+    padding: 10px !important;
+  }
+
+  :global(main[data-page-slug='features/local-pages']) .split .media,
+  :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'][data-media-side='left'] .media {
+    padding: 20px 10px !important;
+  }
+
+  :global(main[data-page-slug='features/local-pages']) .split .img {
+    width: auto !important;
+    max-width: 100% !important;
+  }
+}

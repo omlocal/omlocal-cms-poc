@@ -899,3 +899,34 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 33px 25px 46px; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 12px; }
 }
+
+/* ==========================================================================
+   fix/featuresdetail: /features/local-pages/ Desktop (>=768) wie live omlocal.de 1440.
+   Gestapeltes Layout (s. SplitSection.module.css): Sektionen weiss ohne Band-Padding,
+   Bild->Bild 40, Bild->Vorteile-H2 40, Akkordeon->Wie-H2 31; Wie-Sektion volle Breite
+   (H2/P x10 1420, H3 x60); Fazit als helle Karte 710 breit ohne Bild (bg #F9FAFA,
+   Padding 35, H2 23/27.6 500, Button 15 px Outline-Pill).
+   ========================================================================== */
+@media (min-width: 768px) {
+  main[data-page-slug='features/local-pages'] [data-block='split'] { padding-top: 6px !important; padding-bottom: 0 !important; background: transparent !important; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] { padding-top: 0 !important; }
+  main[data-page-slug='features/local-pages'] [data-block='split'] > [class*='inner'] { padding-left: 0 !important; padding-right: 0 !important; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] [class*='media'] { padding: 20px 10px 30px !important; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']),
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']),
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] { max-width: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] { padding: 10px; background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='cardWrap'] { max-width: none; padding: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_card_'] { grid-template-columns: minmax(0, 1fr); max-width: 710px; background: #f9fafa; border-radius: 0; box-shadow: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='media'] { display: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 35px; }
+  /* live: Akkordeon-Ende -> "Wie"-H2 ~34, letzte H3 -> Fazit-Karte ~26, Karte inhaltshoch */
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 24px; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] { padding-top: 15px !important; padding-bottom: 10px !important; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_card_'] { min-height: 0; height: auto; align-items: start; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 15px; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { box-shadow: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] h2 { font-size: 23px; line-height: 27.6px; font-weight: 500; max-width: none; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_btn_'],
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { background: transparent; color: #3f444b; border: 1px solid #3f444b; border-radius: 50px; font-size: 15px; line-height: 15px; padding: 13px 30px; }
+}
