@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import s from './Header.module.css'
-import { AngleRightIcon, featureIconClass } from './navIcons'
+import { AngleDownIcon, AngleRightIcon, featureIconClass } from './navIcons'
 
 export type NavChild = { label: string; url: string }
 export type NavItem = { label: string; url: string; children: NavChild[] }
@@ -166,7 +166,7 @@ export function SiteHeader({ logoSrc, logoWidth, logoHeight, logoAlt, nav, ctaLa
                         }}
                       >
                         {item.label}
-                        <AngleRightIcon className={s.chevron} />
+                        <AngleDownIcon className={s.chevron} />
                       </a>
                       <div id={panelId} className={`${s.panel} ${open ? s.panelOpen : ''}`}>
                         <Link href={item.url} className={s.panelHead} onClick={close}>

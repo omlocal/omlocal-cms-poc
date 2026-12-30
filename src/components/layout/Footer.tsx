@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { Fragment } from 'react'
 import type { Footer as FooterGlobal } from '@/payload-types'
 import { ConsentOpenButton } from '@/components/consent/ConsentOpenButton'
 import { resolveLogo } from './logo'
@@ -116,8 +117,11 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
           <ul className={s.legal}>
             <li>
               <Link href={creditUrl} className={`${s.link} ${s.creditLink}`}>
+                {/* Ein einziger Text-Span wie im Original (<span>Mit <i/> im Pott fabriziert</span>):
+                    innerText = "Mit  im Pott fabriziert" (zwei Leerzeichen, kein Umbruch). */}
+                <span className={s.linkLabel}>
                 {creditLabel.split('♥').map((part, idx, arr) => (
-                  <span key={idx}>
+                  <Fragment key={idx}>
                     {part}
                     {idx < arr.length - 1 ? (
                       <svg className={s.heart} viewBox="0 0 512 512" aria-hidden="true" focusable="false">
@@ -127,14 +131,15 @@ export function Footer({ footer }: { footer: FooterGlobal }) {
                         />
                       </svg>
                     ) : null}
-                  </span>
+                  </Fragment>
                 ))}
+                </span>
               </Link>
             </li>
             {legalLinks.map((l) => (
               <li key={l.id ?? l.url}>
                 <Link href={l.url} className={`${s.link} ${s.legalLink}`}>
-                  {l.label}
+                  <span className={s.linkLabel}>{l.label}</span>
                 </Link>
               </li>
             ))}

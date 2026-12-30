@@ -1,0 +1,871 @@
+{
+ "pages": 10,
+ "totals": {
+  "FEHLT": 59,
+  "ZUSATZ": 133,
+  "GEOMETRIE": 607,
+  "STIL": 102
+ },
+ "results": {
+  "branchen-1440": {
+   "counts": {
+    "FEHLT": 17,
+    "ZUSATZ": 17,
+    "GEOMETRIE": 8,
+    "STIL": 20
+   },
+   "pairs": 99,
+   "orig_elements": 116,
+   "poc_elements": 116,
+   "orig_height": 3842,
+   "poc_height": 3844,
+   "score": 30.3,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Apotheken",
+     "detail": "orig y=1216 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Automobilhandel",
+     "detail": "orig y=1216 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Autowerkstätten",
+     "detail": "orig y=1216 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Banken und Versicherungen",
+     "detail": "orig y=1588 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Bildungseinrichtungen",
+     "detail": "orig y=1588 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fachhandel",
+     "detail": "orig y=1588 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fashion- und Bekleidungshandel",
+     "detail": "orig y=1960 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fitnessstudios",
+     "detail": "orig y=1960 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Gastronomie",
+     "detail": "orig y=1960 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Gesundheitsservices",
+     "detail": "orig y=2332 391x20"
+    }
+   ]
+  },
+  "branchen-390": {
+   "counts": {
+    "FEHLT": 17,
+    "ZUSATZ": 18,
+    "GEOMETRIE": 1,
+    "STIL": 17
+   },
+   "pairs": 89,
+   "orig_elements": 106,
+   "poc_elements": 107,
+   "orig_height": 8140,
+   "poc_height": 8140,
+   "score": 31.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Apotheken",
+     "detail": "orig y=1063 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Automobilhandel",
+     "detail": "orig y=1435 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Autowerkstätten",
+     "detail": "orig y=1807 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Banken und Versicherungen",
+     "detail": "orig y=2179 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Bildungseinrichtungen",
+     "detail": "orig y=2551 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fachhandel",
+     "detail": "orig y=2923 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fashion- und Bekleidungshandel",
+     "detail": "orig y=3295 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Fitnessstudios",
+     "detail": "orig y=3667 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Gastronomie",
+     "detail": "orig y=4039 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Gesundheitsservices",
+     "detail": "orig y=4411 308x20"
+    }
+   ]
+  },
+  "home-1440": {
+   "counts": {
+    "FEHLT": 9,
+    "ZUSATZ": 32,
+    "GEOMETRIE": 132,
+    "STIL": 17
+   },
+   "pairs": 132,
+   "orig_elements": 141,
+   "poc_elements": 164,
+   "orig_height": 9798,
+   "poc_height": 9819,
+   "score": 55.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=8089 418x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Automobilhandel",
+     "detail": "orig y=8089 418x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Autowerkstätten",
+     "detail": "orig y=8089 418x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Patrick Grunwald",
+     "detail": "orig y=8976 162x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Teamlead SEO | C&A",
+     "detail": "orig y=9012 166x22"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Nico Schlottmann",
+     "detail": "orig y=8856 171x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Product Owner | bikes.de",
+     "detail": "orig y=8892 205x22"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Nicolas Sacotte",
+     "detail": "orig y=8916 146x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Inhaber | Contentking.de",
+     "detail": "orig y=8952 203x22"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1169 1400x80"
+    }
+   ]
+  },
+  "home-390": {
+   "counts": {
+    "FEHLT": 8,
+    "ZUSATZ": 27,
+    "GEOMETRIE": 92,
+    "STIL": 11
+   },
+   "pairs": 119,
+   "orig_elements": 127,
+   "poc_elements": 146,
+   "orig_height": 14822,
+   "poc_height": 14735,
+   "score": 41.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=10610 328x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Patrick Grunwald",
+     "detail": "orig y=11636 162x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Teamlead SEO | C&A",
+     "detail": "orig y=11671 166x22"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Nico Schlottmann",
+     "detail": "orig y=12273 171x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Product Owner | bikes.de",
+     "detail": "orig y=12308 205x22"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Nicolas Sacotte",
+     "detail": "orig y=13210 146x25"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h4",
+     "text": "Inhaber | Contentking.de",
+     "detail": "orig y=13245 203x22"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1573 370x125"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=10315 368x343"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2932 295x30 -> poc 90,2933 139x30 (dx+5 dy+1 dw-156 dh+0)"
+    }
+   ]
+  },
+  "kontakt-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 65,
+    "STIL": 5
+   },
+   "pairs": 71,
+   "orig_elements": 73,
+   "poc_elements": 80,
+   "orig_height": 2153,
+   "poc_height": 2293,
+   "score": 31.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Dein persönlicher Ansprechpartner",
+     "detail": "orig y=923 412x56"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Dein Weg zu erfolgreichem Local Marketing",
+     "detail": "poc y=216 1400x56"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=1358 147x60"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h1",
+     "text": "Kontakt",
+     "detail": "orig 20,170 1400x20 -> poc 160,170 560x24 (dx+140 dy+0 dw-840 dh+4)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 212,1277 201x26 -> poc 20,1565 157x21 (dx-192 dy+288 dw-44 dh-5)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=648 694x124"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=796 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=874 556x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=899 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=1540 820x48"
+    }
+   ]
+  },
+  "kontakt-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 58,
+    "STIL": 2
+   },
+   "pairs": 61,
+   "orig_elements": 63,
+   "poc_elements": 71,
+   "orig_height": 3579,
+   "poc_height": 3702,
+   "score": 32.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h3",
+     "text": "Dein persönlicher Ansprechpartner",
+     "detail": "orig y=987 350x56"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Dein Weg zu erfolgreichem Local Marketing",
+     "detail": "poc y=236 370x80"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=2054 140x59"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 85.7,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "orig 145,831 100x100 -> poc 103,814 184x184 (dx-42 dy-17 dw+84 dh+84)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=1212 370x217"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=1453 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=1531 370x72"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=1580 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=2214 370x72"
+    }
+   ]
+  },
+  "pricing-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 83,
+    "STIL": 11
+   },
+   "pairs": 95,
+   "orig_elements": 95,
+   "poc_elements": 100,
+   "orig_height": 4534,
+   "poc_height": 4597,
+   "score": 28.3,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+     "detail": "orig 10,1147 1420x30 -> poc 349,1147 742x30 (dx+339 dy+0 dw-678 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Individuelle Lösungen für Dein Unternehmen",
+     "detail": "orig 83,1487 1347x38 -> poc 83,1507 638x38 (dx+0 dy+20 dw-709 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "orig 437,1709 631x34 -> poc 437,1729 520x34 (dx+0 dy+20 dw-111 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Dein Budget im Blick – Optimierung ohne Kompromisse",
+     "detail": "orig 10,2053 827x32 -> poc 20,2043 670x74 (dx+10 dy-10 dw-157 dh+42)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Wir verstehen, dass Kosteneffizienz entscheidend ist. Deshalb suchen wir kontinu",
+     "detail": "orig 10,2105 827x120 -> poc 20,2132 670x150 (dx+10 dy+27 dw-157 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "So funktioniert es:",
+     "detail": "orig 10,2240 827x30 -> poc 20,2302 670x30 (dx+10 dy+62 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Unverbindliche Demo-Session buchen",
+     "detail": "orig 75,2304 762x34 -> poc 85,2352 605x34 (dx+10 dy+48 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Lerne in einer individuellen Demo die OMlocal!-Plattform und ihre umfangreichen ",
+     "detail": "orig 75,2338 762x90 -> poc 85,2385 605x120 (dx+10 dy+47 dw-157 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Beratung und Feature-Set auswählen",
+     "detail": "orig 75,2448 762x34 -> poc 85,2525 605x34 (dx+10 dy+77 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Wir beraten Dich persönlich, um das passende Feature-Set für Deine Standorte zu ",
+     "detail": "orig 75,2481 762x60 -> poc 85,2559 605x90 (dx+10 dy+78 dw-157 dh+30)"
+    }
+   ]
+  },
+  "pricing-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 75,
+    "STIL": 8
+   },
+   "pairs": 85,
+   "orig_elements": 85,
+   "poc_elements": 91,
+   "orig_height": 7233,
+   "poc_height": 7221,
+   "score": 17.0,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Warum OMlocal!?",
+     "detail": "orig 10,4726 370x38 -> poc 66,4714 259x38 (dx+56 dy-12 dw-111 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=320 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=2223 330x132"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=2375 330x166"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=5419 296x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=5107 370x200"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 60.0,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "orig 20,2771 350x203 -> poc 10,4276 370x215 (dx-10 dy+1505 dw+20 dh+12)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 49.3,
+     "tag": "p",
+     "text": "Wir verstehen, dass Kosteneffizienz entscheidend ist. Deshalb suchen wir kontinu",
+     "detail": "orig 20,3110 350x300 -> poc 10,2917 370x270 (dx-10 dy-193 dw+20 dh-30)"
+    }
+   ]
+  },
+  "ueber-uns-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 17,
+    "STIL": 7
+   },
+   "pairs": 89,
+   "orig_elements": 91,
+   "poc_elements": 93,
+   "orig_height": 4713,
+   "poc_height": 4713,
+   "score": 15.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1101 685x240"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1101 682x270"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Unsere Mission",
+     "detail": "orig 83,1546 1347x38 -> poc 83,1546 218x38 (dx+0 dy+0 dw-1129 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Unsere Vision",
+     "detail": "orig 83,1861 1347x38 -> poc 83,1861 197x38 (dx+0 dy+0 dw-1150 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Mehr über unsere Services erfahren",
+     "detail": "orig 152,3764 322x26 -> poc 152,3762 568x30 (dx+0 dy-2 dw+246 dh+4)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.5,
+     "tag": "img",
+     "text": "OMfire! und OMlocal! Büro",
+     "detail": "orig 803,230 637x297 -> poc 720,265 700x326 (dx-83 dy+35 dw+63 dh+29)"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=306 422x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1101 685x240"
+    }
+   ]
+  },
+  "ueber-uns-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 76,
+    "STIL": 4
+   },
+   "pairs": 79,
+   "orig_elements": 81,
+   "poc_elements": 84,
+   "orig_height": 7779,
+   "poc_height": 7741,
+   "score": 16.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1196 370x510"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1966 370x510"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Unsere Mission",
+     "detail": "orig 10,2713 370x38 -> poc 86,2675 218x38 (dx+76 dy-38 dw-152 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Unsere Vision",
+     "detail": "orig 10,3259 370x38 -> poc 96,3221 197x38 (dx+86 dy-38 dw-173 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=250 370x270"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1188 370x480"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer von OMlocal!, kombiniert technische Expertise mit um",
+     "detail": "poc y=1927 370x510"
+    }
+   ]
+  }
+ }
+}
