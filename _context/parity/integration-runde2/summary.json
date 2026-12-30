@@ -1,0 +1,1903 @@
+{
+ "pages": 22,
+ "totals": {
+  "FEHLT": 56,
+  "ZUSATZ": 195,
+  "GEOMETRIE": 1041,
+  "STIL": 1297
+ },
+ "results": {
+  "branchen-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 14,
+    "STIL": 70
+   },
+   "pairs": 112,
+   "orig_elements": 116,
+   "poc_elements": 116,
+   "orig_height": 3842,
+   "poc_height": 3844,
+   "score": 23.5,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=2704 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=2701 270x26"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=3523 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=3523 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=2706 391x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=2706 270x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=3525 355x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=3525 355x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local Recruiting",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    }
+   ]
+  },
+  "branchen-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 3,
+    "STIL": 61
+   },
+   "pairs": 102,
+   "orig_elements": 106,
+   "poc_elements": 107,
+   "orig_height": 8140,
+   "poc_height": 8141,
+   "score": 23.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=6271 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=6268 270x26"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7447 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7447 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=6271 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=6271 270x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=7448 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=7448 370x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    }
+   ]
+  },
+  "branchen_apotheken-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 110,
+    "STIL": 67
+   },
+   "pairs": 114,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8881,
+   "score": 28.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8542 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=417 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Apothekenketten",
+     "detail": "poc y=1614 968x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=1840 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lass Dich von den Vorteilen überzeugen, die OMlocal! speziell für Apotheken mit ",
+     "detail": "poc y=7797 568x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "poc y=7576 568x600"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=8562 355x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=8562 355x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    }
+   ]
+  },
+  "branchen_apotheken-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 3,
+    "STIL": 58
+   },
+   "pairs": 104,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13108,
+   "poc_height": 13106,
+   "score": 24.1,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12415 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=12415 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Apothekenketten",
+     "detail": "poc y=2217 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2721 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lass Dich von den Vorteilen überzeugen, die OMlocal! speziell für Apotheken mit ",
+     "detail": "poc y=11213 296x330"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "poc y=10901 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=12413 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=12413 370x30"
+    }
+   ]
+  },
+  "features_local-ads-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 49,
+    "STIL": 67
+   },
+   "pairs": 104,
+   "orig_elements": 106,
+   "poc_elements": 109,
+   "orig_height": 5181,
+   "poc_height": 5189,
+   "score": 37.5,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4862 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4862 355x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h2",
+     "text": "Die Bedeutung von Local Ads für Multi-Location-Unternehmen",
+     "detail": "orig 10,1664 827x64 -> poc 20,1655 670x64 (dx+10 dy-9 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Für Unternehmen mit mehreren Standorten ist es entscheidend, lokal angepasste We",
+     "detail": "orig 10,1748 827x120 -> poc 20,1734 670x150 (dx+10 dy-14 dw-157 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Mit Local Ads kannst Du:",
+     "detail": "orig 10,1882 827x30 -> poc 20,1904 670x30 (dx+10 dy+22 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Geografisch zielgerichtet werben",
+     "detail": "orig 75,1946 762x34 -> poc 85,1954 605x34 (dx+10 dy+8 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Schalte Anzeigen für ein klar definiertes geografisches Gebiet, damit Deine Werb",
+     "detail": "orig 75,1980 762x60 -> poc 85,1988 605x90 (dx+10 dy+8 dw-157 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Lokale Angebote bewerben",
+     "detail": "orig 75,2060 762x34 -> poc 85,2098 605x34 (dx+10 dy+38 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Bewerbe lokale Aktionen und Events spezifisch für einzelne Standorte, um mehr Ku",
+     "detail": "orig 75,2094 762x60 -> poc 85,2132 605x60 (dx+10 dy+38 dw-157 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Mehr Kundenkontakt generieren",
+     "detail": "orig 75,2174 762x34 -> poc 85,2212 605x34 (dx+10 dy+38 dw-157 dh+0)"
+    }
+   ]
+  },
+  "features_local-ads-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 82,
+    "STIL": 58
+   },
+   "pairs": 94,
+   "orig_elements": 96,
+   "poc_elements": 100,
+   "orig_height": 8612,
+   "poc_height": 8580,
+   "score": 34.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7919 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7919 370x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 94.5,
+     "tag": "a",
+     "text": "Verbesserte Markenwahrnehmung",
+     "detail": "orig 62,4895 197x46 -> poc 62,4880 290x40 (dx+0 dy-15 dw+93 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreich",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Local Ads bieten eine effektive Möglichkeit, Kunden genau dort zu erreichen, wo ",
+     "detail": "poc y=6657 296x360"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Software Local Ads",
+     "detail": "poc y=6315 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=7887 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=7887 370x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 61.5,
+     "tag": "a",
+     "text": "Mehr Ladenbesucher und Online-Konversionen",
+     "detail": "orig 62,4828 230x46 -> poc 62,4813 290x40 (dx+0 dy-15 dw+60 dh-6)"
+    }
+   ]
+  },
+  "home-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 31,
+    "GEOMETRIE": 100,
+    "STIL": 69
+   },
+   "pairs": 139,
+   "orig_elements": 141,
+   "poc_elements": 170,
+   "orig_height": 9798,
+   "poc_height": 9811,
+   "score": 52.1,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1247 1400x80"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=9479 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=9479 355x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,938 200x130 -> poc 1120,938 180x130 (dx-100 dy+0 dw-20 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Listing Management",
+     "detail": "orig 85,1423 1345x48 -> poc 90,1423 466x48 (dx+5 dy+0 dw-879 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2277 1345x48 -> poc 90,2277 222x48 (dx+5 dy+0 dw-1123 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,3130 1345x48 -> poc 90,3131 211x48 (dx+5 dy+1 dw-1134 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,4032 1345x48 -> poc 90,4033 175x48 (dx+5 dy+1 dw-1170 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Reputation Management",
+     "detail": "orig 85,4886 1345x48 -> poc 90,4887 440x48 (dx+5 dy+1 dw-905 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Monitoring & Reporting",
+     "detail": "orig 85,5788 1345x48 -> poc 90,5789 419x48 (dx+5 dy+1 dw-926 dh+0)"
+    }
+   ]
+  },
+  "home-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 30,
+    "GEOMETRIE": 96,
+    "STIL": 55
+   },
+   "pairs": 123,
+   "orig_elements": 127,
+   "poc_elements": 153,
+   "orig_height": 14822,
+   "poc_height": 14878,
+   "score": 49.3,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=10610 328x28"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1573 370x125"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Automobilhandel",
+     "detail": "poc y=10644 328x38"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=10315 368x343"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=14129 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=14129 370x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2932 295x30 -> poc 90,2933 139x30 (dx+5 dy+1 dw-156 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,4122 295x30 -> poc 90,4123 132x30 (dx+5 dy+1 dw-163 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,5372 295x30 -> poc 90,5373 109x30 (dx+5 dy+1 dw-186 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Announcements",
+     "detail": "orig 85,8970 295x30 -> poc 90,9003 183x30 (dx+5 dy+33 dw-112 dh+0)"
+    }
+   ]
+  },
+  "kontakt-1440": {
+   "counts": {
+    "FEHLT": 3,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 16,
+    "STIL": 55
+   },
+   "pairs": 70,
+   "orig_elements": 73,
+   "poc_elements": 77,
+   "orig_height": 2153,
+   "poc_height": 2153,
+   "score": 38.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=1358 147x60"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=1834 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=1834 355x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 212,1277 201x26 -> poc 20,1425 157x21 (dx-192 dy+148 dw-44 dh-5)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=678 694x124"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=826 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=904 556x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=929 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=1400 820x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=1834 355x33"
+    }
+   ]
+  },
+  "kontakt-390": {
+   "counts": {
+    "FEHLT": 3,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 7,
+    "STIL": 46
+   },
+   "pairs": 60,
+   "orig_elements": 63,
+   "poc_elements": 68,
+   "orig_height": 3579,
+   "poc_height": 3579,
+   "score": 41.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=2054 140x59"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2886 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2886 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=1104 370x217"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=1345 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=1423 370x72"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=1472 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=2090 370x72"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=2886 370x33"
+    }
+   ]
+  },
+  "pricing-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 86,
+    "STIL": 61
+   },
+   "pairs": 93,
+   "orig_elements": 95,
+   "poc_elements": 100,
+   "orig_height": 4534,
+   "poc_height": 4554,
+   "score": 33.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4215 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4215 355x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "orig 437,1709 631x34 -> poc 437,1729 520x34 (dx+0 dy+20 dw-111 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=597 599x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=1721 696x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=1791 696x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=3485 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=3249 568x600"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=4235 355x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=4235 355x30"
+    }
+   ]
+  },
+  "pricing-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 3,
+    "STIL": 52
+   },
+   "pairs": 83,
+   "orig_elements": 85,
+   "poc_elements": 91,
+   "orig_height": 7233,
+   "poc_height": 7234,
+   "score": 30.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6540 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6540 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=320 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=2203 330x132"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=2355 330x166"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=5431 296x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=5119 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=6541 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=6541 370x30"
+    }
+   ]
+  },
+  "pricing-rechner-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 12,
+    "GEOMETRIE": 102,
+    "STIL": 73
+   },
+   "pairs": 106,
+   "orig_elements": 108,
+   "poc_elements": 118,
+   "orig_height": 5629,
+   "poc_height": 5683,
+   "score": 47.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5310 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5310 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=582 599x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "poc y=2302 286x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt aufnehmen",
+     "detail": "poc y=2302 222x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Alle Preise ansehen",
+     "detail": "poc y=2302 220x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "All-In-One Local-Marketing-Lösung",
+     "detail": "poc y=2443 650x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "145 € Monatlich",
+     "detail": "poc y=2473 650x105"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Tool Suite + Storefinder + Local Pages",
+     "detail": "poc y=2443 650x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "218 € Monatlich",
+     "detail": "poc y=2473 650x105"
+    }
+   ]
+  },
+  "pricing-rechner-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 82,
+    "STIL": 64
+   },
+   "pairs": 96,
+   "orig_elements": 98,
+   "poc_elements": 109,
+   "orig_height": 8857,
+   "poc_height": 8926,
+   "score": 50.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8164 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8164 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=320 370x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "poc y=3000 370x44"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt aufnehmen",
+     "detail": "poc y=3055 370x46"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Alle Preise ansehen",
+     "detail": "poc y=3113 370x46"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "All-In-One Local-Marketing-Lösung",
+     "detail": "poc y=3242 350x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "145 € Monatlich",
+     "detail": "poc y=3272 350x105"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Tool Suite + Storefinder + Local Pages",
+     "detail": "poc y=3864 350x30"
+    }
+   ]
+  },
+  "services-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 12,
+    "GEOMETRIE": 7,
+    "STIL": 55
+   },
+   "pairs": 68,
+   "orig_elements": 70,
+   "poc_elements": 80,
+   "orig_height": 2354,
+   "poc_height": 2350,
+   "score": 40.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2035 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2035 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 143x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 152x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 149x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 141x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    }
+   ]
+  },
+  "services-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 5,
+    "STIL": 49
+   },
+   "pairs": 68,
+   "orig_elements": 70,
+   "poc_elements": 71,
+   "orig_height": 3676,
+   "poc_height": 3677,
+   "score": 29.3,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2983 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2983 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=2984 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=2984 370x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local Recruiting",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local SEA",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 36.0,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "fontSize 16px -> 18px; color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    }
+   ]
+  },
+  "services_individuelle-anpassung-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 100,
+    "STIL": 66
+   },
+   "pairs": 105,
+   "orig_elements": 107,
+   "poc_elements": 110,
+   "orig_height": 5656,
+   "poc_height": 5675,
+   "score": 31.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5337 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5337 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Passe OMlocal! genau an Deine Bedürfnisse an und integriere individuelle Workflo",
+     "detail": "poc y=615 599x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Jedes Unternehmen ist einzigartig – und mit OMlocal! kannst Du sicherstellen, da",
+     "detail": "poc y=4630 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "poc y=4370 568x600"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=5356 355x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=5356 355x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Maßgeschneiderte Workflows",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "services_individuelle-anpassung-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 67,
+    "STIL": 57
+   },
+   "pairs": 95,
+   "orig_elements": 97,
+   "poc_elements": 101,
+   "orig_height": 9917,
+   "poc_height": 9928,
+   "score": 29.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=9224 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=9224 370x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Passe OMlocal! genau an Deine Bedürfnisse an und integriere individuelle Workflo",
+     "detail": "poc y=360 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Jedes Unternehmen ist einzigartig – und mit OMlocal! kannst Du sicherstellen, da",
+     "detail": "poc y=8065 296x300"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "poc y=7693 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=9235 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=9235 370x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    }
+   ]
+  },
+  "ueber-uns-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 18,
+    "STIL": 57
+   },
+   "pairs": 87,
+   "orig_elements": 91,
+   "poc_elements": 93,
+   "orig_height": 4713,
+   "poc_height": 4713,
+   "score": 34.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1101 685x240"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1101 682x270"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4394 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4394 355x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Mehr über unsere Services erfahren",
+     "detail": "orig 152,3764 322x26 -> poc 152,3762 568x30 (dx+0 dy-2 dw+246 dh+4)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.5,
+     "tag": "img",
+     "text": "OMfire! und OMlocal! Büro",
+     "detail": "orig 803,230 637x297 -> poc 720,265 700x326 (dx-83 dy+35 dw+63 dh+29)"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=306 422x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1101 685x240"
+    }
+   ]
+  },
+  "ueber-uns-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 74,
+    "STIL": 48
+   },
+   "pairs": 77,
+   "orig_elements": 81,
+   "poc_elements": 84,
+   "orig_height": 7779,
+   "poc_height": 7742,
+   "score": 37.7,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1196 370x510"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1966 370x510"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7086 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7086 370x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=250 370x270"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1188 370x480"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer von OMlocal!, kombiniert technische Expertise mit um",
+     "detail": "poc y=1927 370x510"
+    }
+   ]
+  },
+  "use-cases-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 2,
+    "GEOMETRIE": 14,
+    "STIL": 59
+   },
+   "pairs": 81,
+   "orig_elements": 83,
+   "poc_elements": 83,
+   "orig_height": 2354,
+   "poc_height": 2356,
+   "score": 27.0,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2035 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=2035 355x30"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=2037 355x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=2037 355x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local Recruiting",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local SEA",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 36.0,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "fontSize 16px -> 18px; color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 36.0,
+     "tag": "li",
+     "text": "Impressum",
+     "detail": "fontSize 16px -> 18px; color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    }
+   ]
+  },
+  "use-cases-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 3,
+    "STIL": 50
+   },
+   "pairs": 71,
+   "orig_elements": 73,
+   "poc_elements": 74,
+   "orig_height": 4148,
+   "poc_height": 4149,
+   "score": 28.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=3455 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=3455 370x30"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 84.3,
+     "tag": "a",
+     "text": "News- und Angebotskommunikation",
+     "detail": "orig 41,2628 224x46 -> poc 41,2631 308x40 (dx+0 dy+3 dw+84 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=3456 370x33"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=3456 370x30"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Announcements",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local Recruiting",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Local SEA",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    },
+    {
+     "type": "STIL",
+     "sev": 39.0,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255); paddingBottom 0px -> 3px"
+    }
+   ]
+  }
+ }
+}
