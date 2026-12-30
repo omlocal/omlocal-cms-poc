@@ -15,7 +15,7 @@ function gone(): NextResponse {
   const html = `<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Seite dauerhaft entfernt – OMlocal!</title>
-<style>body{margin:0;font-family:"Hanken Grotesk",system-ui,sans-serif;color:#292929;background:#fff}
+<style>body{margin:0;font-family:"hk grotesk",sans-serif;color:#292929;background:#fff}
 main{max-width:720px;margin:0 auto;padding:80px 20px}h1{font-size:40px;line-height:1.2;font-weight:600;margin:0 0 20px}
 p{font-size:20px;margin:0 0 24px}a{display:inline-block;padding:15px 30px;border-radius:50px;background:#E50812;color:#fff;text-decoration:none;font-size:20px;font-weight:500}
 a:hover{background:#292929}</style></head>

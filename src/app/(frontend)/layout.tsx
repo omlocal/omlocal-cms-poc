@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import localFont from 'next/font/local'
 import type { ReactNode } from 'react'
 import { ConsentRoot } from '@/components/consent/ConsentRoot'
 import { Footer } from '@/components/layout/Footer'
@@ -7,21 +6,10 @@ import { Header } from '@/components/layout/Header'
 import { ImgRetry } from '@/components/blocks/ImgRetry'
 import { TrackingScripts } from '@/components/tracking/TrackingScripts'
 import { getGlobals } from '@/lib/cms/getGlobals'
+import './fonts.css'
 import './globals.css'
 import './formular.css'
 import './icons.css'
-
-const hk = localFont({
-  src: [{ path: '../../fonts/HankenGrotesk-Variable.woff2', weight: '100 900', style: 'normal' }],
-  // next/font (Turbopack) leitet den @font-face-Familiennamen sonst vom Variablennamen (const hk) ab -> "hk".
-  // Alle font-family-Deklarationen im Projekt fragen aber "Hanken Grotesk" an (Original: "hk grotesk").
-  // Deshalb die Familie explizit auf "Hanken Grotesk" festnageln. Die CSS-Variable --font-hk wird NICHT
-  // verwendet: Turbopack setzt sie weiter auf "hk" (nicht existent) -> globals.css fragt direkt an.
-  declarations: [{ prop: 'font-family', value: 'Hanken Grotesk' }],
-  display: 'swap',
-  preload: true,
-  fallback: ['system-ui', 'sans-serif'],
-})
 
 /**
  * Google Consent Mode v2 Default. Muss vor jedem Skript laufen und im <head> stehen.

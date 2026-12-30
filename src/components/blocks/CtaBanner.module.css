@@ -51,8 +51,11 @@
   order: -1;
 }
 
+/* Original-Elementor-CTA: Innenabstand prozentual zur Textspalte (gemessen 1440/1024/768:
+   141.797/850.81 = 16.667 %, oben 70.89 = 8.333 %; mobil 36.797/368 = 10 %). Feste px-Werte
+   (142/37) runden ab -> mobil 254 statt 254.41 px Bullet-Breite -> 4 statt 3 Zeilen. */
 .inner {
-  padding: 71px 142px;
+  padding: 8.3333% 16.6667%;
   min-width: 0;
   align-self: center;
 }
@@ -199,12 +202,6 @@
   background: var(--om-surface);
 }
 
-@media (max-width: 1024px) {
-  .inner {
-    padding: 45px 50px;
-  }
-}
-
 @media (max-width: 767px) {
   .cta {
     padding: 60px 0;
@@ -226,7 +223,7 @@
   }
 
   .inner {
-    padding: 37px;
+    padding: 10%;
   }
 
   .mediaEmpty {

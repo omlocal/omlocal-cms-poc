@@ -3,8 +3,7 @@ import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
 import { NOT_FOUND_TITLE, NotFoundContent } from '@/components/seo/NotFoundContent'
 import { getGlobals } from '@/lib/cms/getGlobals'
-// Import registriert die @font-face-Deklaration fuer "Hanken Grotesk" (wie im Frontend-Layout).
-import { hk } from '@/lib/font'
+import './(frontend)/fonts.css'
 import './(frontend)/globals.css'
 import './(frontend)/formular.css'
 import './(frontend)/icons.css'
@@ -38,7 +37,7 @@ export default async function GlobalNotFound() {
 
   return (
     <html lang="de">
-      <body className={hk.className}>
+      <body>
         <a className="skip-link" href="#hauptinhalt">
           Zum Inhalt springen
         </a>

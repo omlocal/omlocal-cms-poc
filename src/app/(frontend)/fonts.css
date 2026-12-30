@@ -1,0 +1,157 @@
+/* Original-Schrift von omlocal.de 1:1 (Elementor Custom Font "hk grotesk").
+   Dateien byte-identisch aus https://omlocal.de/wp-content/uploads/ (SIL OFL 1.1, Hanken Grotesk),
+   self-hosted unter /fonts/hk/. Regeln, Reihenfolge, Gewichte, font-display:auto wie im Original. */
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: normal;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: normal;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: bold;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: bold;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 100;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 200;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 300;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 600;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 800;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: normal;
+  font-weight: 900;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 100;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 200;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 300;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 400;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 500;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 600;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 700;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 800;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}
+@font-face {
+  font-family: "hk grotesk";
+  font-style: italic;
+  font-weight: 900;
+  font-display: auto;
+  src: url("/fonts/hk/HankenGrotesk-Italic-VariableFont_wght.woff2") format("woff2");
+}

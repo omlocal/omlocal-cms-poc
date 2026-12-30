@@ -1,0 +1,566 @@
+{
+ "/@1440": {
+  "H": 9879,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! – Die All-in-One-Lösung für erf",
+    "w": 705.31,
+    "h": 175,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 741.78,
+    "h": 39,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die All-in-One-Lösung für Multi-Location",
+    "w": 694.55,
+    "h": 39,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "OMlocal! vereinfacht das Management und ",
+    "w": 1254.83,
+    "h": 92,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Verbessere Deine lokale SEO, steigere de",
+    "w": 646.53,
+    "h": 56,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Verwalte alle Deine Standorte zentral, u",
+    "w": 560.75,
+    "h": 56,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Führe Deine Kunden direkt zu Deinem näch",
+    "w": 517.53,
+    "h": 56,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 727.75,
+    "h": 388,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Local Listing Management",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Store Finder",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200",
+   "/fonts/icomoon/icomoon.woff 200"
+  ]
+ },
+ "/@390": {
+  "H": 14790,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! – Die All-in-One-Lösung für erf",
+    "w": 333.97,
+    "h": 118,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 335.89,
+    "h": 58,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die All-in-One-Lösung für Multi-Location",
+    "w": 354.16,
+    "h": 58,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "OMlocal! vereinfacht das Management und ",
+    "w": 348,
+    "h": 133,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Verbessere Deine lokale SEO, steigere de",
+    "w": 352.91,
+    "h": 116,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Verwalte alle Deine Standorte zentral, u",
+    "w": 289.7,
+    "h": 116,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Führe Deine Kunden direkt zu Deinem näch",
+    "w": 262.67,
+    "h": 86,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Use casesUse casesFilial-MarketingCustom",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "BranchenBranchenApothekenAutomobilhandel",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200",
+   "/fonts/icomoon/icomoon.woff 200"
+  ]
+ },
+ "/features/local-ads/@1440": {
+  "H": 5254,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "Local Ads",
+    "w": 210.02,
+    "h": 63,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 741.78,
+    "h": 39,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Was sind Local Ads?",
+    "w": 293,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die Bedeutung von Local Ads für Multi-Lo",
+    "w": 560.97,
+    "h": 74,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Nutze standortbasierte Anzeigen, um gezi",
+    "w": 391.56,
+    "h": 116,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Local Ads sind standortbasierte Werbeanz",
+    "w": 1415.05,
+    "h": 116,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Für Unternehmen mit mehreren Standorten ",
+    "w": 650.84,
+    "h": 146,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 727.75,
+    "h": 388,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Local Listing Management",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Store Finder",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200",
+   "/fonts/icomoon/icomoon.woff 200"
+  ]
+ },
+ "/features/local-ads/@390": {
+  "H": 8665,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "Local Ads",
+    "w": 126.89,
+    "h": 38,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Erfolgreiches Local Marketing für über 1",
+    "w": 335.89,
+    "h": 58,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Was sind Local Ads?",
+    "w": 293,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Die Bedeutung von Local Ads für Multi-Lo",
+    "w": 330.16,
+    "h": 106,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "Nutze standortbasierte Anzeigen, um gezi",
+    "w": 342.84,
+    "h": 146,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Local Ads sind standortbasierte Werbeanz",
+    "w": 364.88,
+    "h": 416,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Für Unternehmen mit mehreren Standorten ",
+    "w": 347.19,
+    "h": 296,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Use casesUse casesFilial-MarketingCustom",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "BranchenBranchenApothekenAutomobilhandel",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/fonts/icomoon/icomoon.woff 200",
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200"
+  ]
+ },
+ "/ueber-uns/@1440": {
+  "H": 4778,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! | OMfire!",
+    "w": 390.69,
+    "h": 63,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Unsere Mission",
+    "w": 218.45,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Vision",
+    "w": 197.45,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Werte",
+    "w": 198.19,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "OMlocal! und OMfire! stehen gemeinsam fü",
+    "w": 403.84,
+    "h": 236,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Gründer und Geschäftsführer der Online-M",
+    "w": 678.81,
+    "h": 236,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Gründer und Geschäftsführer von OMlocal!",
+    "w": 683.64,
+    "h": 266,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 727.75,
+    "h": 388,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Local Listing Management",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Store Finder",
+    "w": 320,
+    "h": 60,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200",
+   "/fonts/icomoon/icomoon.woff 200"
+  ]
+ },
+ "/ueber-uns/@390": {
+  "H": 7807,
+  "ff": [
+   "icomoon|400|normal|block|U+0-10FFFF",
+   "Hanken Grotesk|100 900|normal|swap|U+0-10FFFF"
+  ],
+  "faces": [
+   "@font-face { font-family: icomoon; src: url(\"/fonts/icomoon/icomoon.woff\") format(\"woff\"), url(\"/fonts/icomoon/icomoon.ttf\") format(\"truetype\"); font-weight: 400; font-style: normal; font-display: block; }",
+   "@font-face { font-family: \"Hanken Grotesk\"; src: url(\"/_next/static/media/80c04d5a11c5d2d4-s.p.woff2\") format(\"woff2\"); font-display: swap; font-weight: 100 900; font-style: normal; }",
+   "@font-face { font-family: \"Hanken Grotesk Fallback\"; src: local(\"Arial\"); ascent-override: 98.46%; descent-override: 29.83%; line-gap-override: 0%; size-adjust: 101.56%; }"
+  ],
+  "h1": [
+   {
+    "t": "OMlocal! | OMfire!",
+    "w": 236.05,
+    "h": 38,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "h2": [
+   {
+    "t": "Unsere Mission",
+    "w": 218.45,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Vision",
+    "w": 197.45,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   },
+   {
+    "t": "Unsere Werte",
+    "w": 198.19,
+    "h": 42,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "600"
+   }
+  ],
+  "p": [
+   {
+    "t": "OMlocal! und OMfire! stehen gemeinsam fü",
+    "w": 361.77,
+    "h": 266,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Gründer und Geschäftsführer der Online-M",
+    "w": 369.47,
+    "h": 476,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Gründer und Geschäftsführer von OMlocal!",
+    "w": 362.2,
+    "h": 506,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "li": [
+   {
+    "t": "FeaturesFeaturesLocal Listing Management",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "Use casesUse casesFilial-MarketingCustom",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   },
+   {
+    "t": "BranchenBranchenApothekenAutomobilhandel",
+    "w": 331.5,
+    "h": 66,
+    "ff": "\"Hanken Grotesk\", system-ui, -apple-system, \"Segoe UI\", sans-serif",
+    "fw": "400"
+   }
+  ],
+  "req": [
+   "/fonts/icomoon/icomoon.woff 200",
+   "/_next/static/media/80c04d5a11c5d2d4-s.p.woff2 200"
+  ]
+ }
+}
