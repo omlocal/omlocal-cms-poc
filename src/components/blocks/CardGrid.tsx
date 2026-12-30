@@ -44,6 +44,28 @@ export function CardGrid({
         ? { width: media.width, height: media.height }
         : imageDimsFromUrl(image.externalUrl ?? '')
     const ratio = dims ? `${dims.width} / ${dims.height}` : undefined
+    if (carousel) {
+      // Original-Karussell (/): die ganze Karte ist ein <a class="elementor-cta"> (458x343),
+      // der Titel darin ein <h2> (elementor-cta__title) -> Gliederung + Linkflaeche wie live.
+      return (
+        <li key={button.id ?? image.id ?? button.url} className={`${s.card} ${cs.slide}`}>
+          <LinkOrA href={normalizeHref(button.url)!} className={cs.slideLink}>
+            <figure className={s.figure}>
+              <BlockImage
+                media={image.image}
+                externalUrl={image.externalUrl}
+                alt={image.alt}
+                sizes="(max-width:767px) 100vw, (max-width:1024px) 50vw, 33vw"
+                className={s.img}
+              />
+              <figcaption className={s.caption}>
+                <h2 className={cs.slideTitle}>{button.label?.trim()}</h2>
+              </figcaption>
+            </figure>
+          </LinkOrA>
+        </li>
+      )
+    }
     return (
       <li
         key={button.id ?? image.id ?? button.url}
