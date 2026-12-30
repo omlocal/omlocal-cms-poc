@@ -148,8 +148,9 @@
   justify-content: center;
   padding: 15px 30px;
   border-radius: var(--om-radius-pill);
-  /* Original (CTA-Button): #292929, Border 2px #3F444B, Schatten, transition all .3s */
-  background: var(--om-ink);
+  /* Original live (CTA-Kartenbutton): #000, Border 2px #3F444B, Schatten 0 0 10px -5px.
+     Nur der erste Start-Feature-Button ist #292929 (globals.css, A1). */
+  background: #000000;
   border: 2px solid #3f444b;
   box-shadow: var(--om-shadow-card);
   color: var(--om-white);

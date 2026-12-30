@@ -18,7 +18,7 @@
   padding: 30px;
   background: var(--om-surface);
   border: 1px solid var(--om-line);
-  border-radius: 15px;
+  border-radius: var(--om-radius-card);
 }
 
 .label {

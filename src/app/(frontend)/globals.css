@@ -434,14 +434,14 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
     padding-top: 80px;
   }
 
-  /* Feature-Karten: Band ohne eigenes Padding, Karte 1 px #292929, Radius 20 */
+  /* Feature-Karten: Band ohne eigenes Padding, Karte 1 px #bfbfbf, Radius 20 */
   main[data-page-type='start'] .blocks > [data-block='ctaBanner'] {
     padding: 0;
     background: transparent;
   }
 
   main[data-page-type='start'] [data-block='ctaBanner'] > div > div {
-    border: 1px solid var(--om-ink);
+    border: 1px solid var(--om-line);
     border-radius: 20px;
   }
 
@@ -482,7 +482,6 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
 
   /* Karussell-Karte: 345 px hoch (Bild 275, Titelzeile 68), Rahmen/Radius 20 */
   main[data-page-type='start'] [data-block='cards'] li {
-    border: 1px solid var(--om-ink);
     border-radius: 20px;
     overflow: hidden;
   }
@@ -898,4 +897,26 @@ main[data-page-type='features'] [data-block='split'][class*='accordionSection'] 
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='media'] { display: none; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 33px 25px 46px; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 12px; }
+}
+
+/* ---------- A1 Tokens (Original live gemessen, omlocal.de 1440 + 390) ----------
+   Start-Feature-Karten: 1 px #bfbfbf, Radius 20, Schatten 0 0 10px -5px.
+   Erster CTA-Button der Startseite #292929, alle folgenden CTA-Kartenbuttons #000.
+   Branchen-Karussell-Kachel: 1 px #bfbfbf, Radius 20, Schatten 0 0 10px -5px. */
+main[data-page-type='start'] .blocks > [data-block='ctaBanner'] > div > div {
+  /* Grund bleibt #f9fafa (= Original-Textspalte .elementor-cta__content) */
+  border: 1px solid var(--om-line);
+  border-radius: var(--om-radius-card);
+  box-shadow: var(--om-shadow-card);
+}
+
+main[data-page-type='start'] .blocks > [data-block='ctaBanner']:not([data-block='ctaBanner'] ~ [data-block='ctaBanner']) a[class*='btn']:not(:hover):not(:focus) {
+  background: var(--om-ink);
+}
+
+main[data-page-type='start'] [data-block='cards'] li {
+  border: 1px solid var(--om-line);
+  border-radius: var(--om-radius-card);
+  box-shadow: var(--om-shadow-card);
+  overflow: hidden;
 }
