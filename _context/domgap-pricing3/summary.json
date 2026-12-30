@@ -1,0 +1,355 @@
+{
+ "pages": 4,
+ "totals": {
+  "FEHLT": 16,
+  "ZUSATZ": 34,
+  "GEOMETRIE": 118,
+  "STIL": 228
+ },
+ "results": {
+  "pricing-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 9,
+    "GEOMETRIE": 53,
+    "STIL": 62
+   },
+   "pairs": 91,
+   "orig_elements": 95,
+   "poc_elements": 100,
+   "orig_height": 4534,
+   "poc_height": 4534,
+   "score": 44.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4215 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=4215 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=4427 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=4427 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "orig 437,1709 631x34 -> poc 437,1709 520x34 (dx+0 dy+0 dw-111 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=597 599x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=1701 696x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=1771 696x50"
+    }
+   ]
+  },
+  "pricing-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 5,
+    "STIL": 52
+   },
+   "pairs": 81,
+   "orig_elements": 85,
+   "poc_elements": 91,
+   "orig_height": 7233,
+   "poc_height": 7234,
+   "score": 37.3,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6540 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6540 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=7099 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=7099 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=320 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=2203 330x132"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=2355 330x166"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=5431 296x240"
+    }
+   ]
+  },
+  "pricing-rechner-1440": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 55,
+    "STIL": 62
+   },
+   "pairs": 104,
+   "orig_elements": 108,
+   "poc_elements": 111,
+   "orig_height": 5629,
+   "poc_height": 5630,
+   "score": 37.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5310 355x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=5310 355x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=5522 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=5522 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); backgroundColor rgb(41, 41, 41) -> rgb(229, 8, 18); borderRadius 50px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=582 599x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt Deine kostenlose Demo-Session und erlebe, wie OMlocal! Dir den entsc",
+     "detail": "poc y=4615 568x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=4325 568x600"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=5311 335x33"
+    }
+   ]
+  },
+  "pricing-rechner-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 5,
+    "STIL": 52
+   },
+   "pairs": 94,
+   "orig_elements": 98,
+   "poc_elements": 102,
+   "orig_height": 8857,
+   "poc_height": 8857,
+   "score": 30.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8164 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8164 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8723 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8723 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=320 370x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt Deine kostenlose Demo-Session und erlebe, wie OMlocal! Dir den entsc",
+     "detail": "poc y=7144 296x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=6772 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=8164 370x33"
+    }
+   ]
+  }
+ }
+}

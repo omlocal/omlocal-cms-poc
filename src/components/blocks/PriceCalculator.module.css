@@ -1,138 +1,94 @@
+/* Rechner im Original: liegt im selben weissen Container wie "Berechne jetzt …"
+   (Text-Widget endet, 20 px Widget-Abstand, dann Icon-Box). Das InfoBox-Band
+   davor traegt 80 px Bodenpolster -> -60 px zieht den Rechner auf 20 px heran. */
 .section {
   max-width: var(--om-container);
-  margin: 0 auto 24px;
-  padding-left: var(--om-pad);
-  padding-right: var(--om-pad);
+  margin: -60px auto 21px;
+  padding: 0 var(--om-pad);
   width: 100%;
   box-sizing: border-box;
+  position: relative;
 }
 
-.labelBox {
-  display: inline-flex;
+@media (min-width: 1025px) {
+  .section {
+    padding: 0;
+  }
+}
+
+/* Icon-Box: Icon 50x50 oben zentriert, Titel 20/30 darunter (80 px), dann 20 px */
+.iconBox {
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 10px;
-  padding: 10px 16px;
-  margin: 0 0 14px;
-  border: 1px solid var(--om-line);
-  border-radius: var(--om-radius-card);
-  background: var(--om-surface);
-  color: var(--om-ink);
-  max-width: 100%;
+  text-align: center;
+  margin: 0 0 20px;
 }
 
 .icon {
   display: inline-flex;
-  color: var(--om-accent);
-  flex: 0 0 auto;
+  width: 50px;
+  height: 50px;
+  color: #292929;
 }
 
-.labelTitle {
-  font-size: var(--fs-body);
-  font-weight: 600;
-  line-height: 1.3;
+.icon svg {
+  display: block;
+  width: 50px;
+  height: 50px;
+}
+
+.iconTitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+  color: #292929;
+  width: 100%;
 }
 
 .countLine {
-  margin: 0 0 12px;
+  margin: 0 0 18px;
   text-align: left;
   font-size: 22px;
   font-weight: 500;
-  color: var(--om-ink);
+  line-height: 33px;
+  color: #333;
 }
 
 .rangeWrap {
   width: 100%;
-  max-width: 100%;
+  height: 20px;
 }
 
 .range {
   display: block;
   width: 100%;
-  max-width: 100%;
-  accent-color: var(--om-accent);
+  height: 15px;
+  margin: 0;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  background: #d3d3d3;
+  border-radius: 10px;
+  outline: none;
   cursor: pointer;
 }
 
-.scale {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 2px;
-  font-size: 14px;
-  color: var(--om-muted);
-}
-
-.selectRow {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px;
-  margin: 14px 0 0;
-}
-
-.selectLabel {
-  font-size: var(--fs-body);
-  color: var(--om-ink);
-}
-
-.select {
-  font: inherit;
-  padding: 10px 12px;
-  border: 1px solid var(--om-line);
-  border-radius: var(--om-radius-card);
-  background: var(--om-white);
-  color: var(--om-ink);
-  max-width: 100%;
-}
-
-.ctas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin: 22px 0 0;
-}
-
-.ctaPrimary,
-.ctaSecondary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 22px;
-  border-radius: var(--om-radius-pill);
-  font-size: var(--fs-button);
-  font-weight: 500;
-  line-height: 1.1;
-  text-decoration: none;
-  text-align: center;
-  max-width: 100%;
-  box-sizing: border-box;
-}
-
-.ctaPrimary {
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
   background: var(--om-accent);
-  color: var(--om-white);
+  cursor: pointer;
 }
 
-.ctaPrimary:hover {
-  background: var(--om-ink);
-}
-
-.ctaSecondary {
-  background: transparent;
-  color: var(--om-ink);
-  border: 1px solid var(--om-line);
-}
-
-.ctaSecondary:hover {
-  border-color: var(--om-ink);
-}
-
-@media (max-width: 480px) {
-  .countLine {
-    font-size: 20px;
-  }
-
-  .ctas {
-    flex-direction: column;
-    align-items: stretch;
-  }
+.range::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--om-accent);
+  cursor: pointer;
 }

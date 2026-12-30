@@ -1,0 +1,462 @@
+{
+ "orig-1440": {
+  "H": 5694,
+  "iconTitle": [
+   593,
+   2047,
+   254,
+   26
+  ],
+  "count": [
+   10,
+   2095,
+   1420,
+   33
+  ],
+  "countFs": "22px",
+  "range": [
+   10,
+   2146,
+   1420,
+   15
+  ],
+  "card1": [
+   10,
+   2187,
+   700,
+   646
+  ],
+  "card2": [
+   730,
+   2187,
+   700,
+   585
+  ],
+  "head1": [
+   10,
+   2187,
+   700,
+   119
+  ],
+  "h3fs": "24px",
+  "price1": [
+   298,
+   2328,
+   109,
+   85
+  ],
+  "priceFs": "65px",
+  "priceColor": "rgb(85, 85, 85)",
+  "lis1": [
+   29,
+   46,
+   46,
+   46,
+   46,
+   46
+  ],
+  "lis2": [
+   29,
+   46,
+   46,
+   46,
+   46
+  ],
+  "h2": [
+   [
+    "Erfolgreiches Local Marke",
+    1147
+   ],
+   [
+    "Flexibel und fair – ohne ",
+    1487
+   ],
+   [
+    "Berechne jetzt Deinen OMl",
+    1832
+   ],
+   [
+    "Individuelle Entwicklunge",
+    3023
+   ],
+   [
+    "So funktioniert es:",
+    3317
+   ],
+   [
+    "Warum OMlocal!?",
+    4040
+   ],
+   [
+    "Mach Schluss mit intransp",
+    4455
+   ],
+   [
+    "Cookie-Einstellungen",
+    110
+   ]
+  ],
+  "prices": {
+   "10": [
+    "10",
+    "145",
+    "218"
+   ],
+   "100": [
+    "100",
+    "789",
+    "1183"
+   ],
+   "150": [
+    "150",
+    "600",
+    "900"
+   ],
+   "1000": [
+    "1000",
+    "2000",
+    "3000"
+   ],
+   "2200": [
+    "2200",
+    "2860",
+    "4290"
+   ],
+   "5000": [
+    "5000",
+    "4000",
+    "6000"
+   ]
+  },
+  "pricingH": 4599
+ },
+ "poc-1440": {
+  "H": 5695,
+  "iconTitle": [
+   593,
+   2047,
+   254,
+   26
+  ],
+  "count": [
+   10,
+   2095,
+   1420,
+   33
+  ],
+  "countFs": "22px",
+  "range": [
+   10,
+   2146,
+   1420,
+   15
+  ],
+  "card1": [
+   10,
+   2187,
+   700,
+   646
+  ],
+  "card2": [
+   730,
+   2187,
+   700,
+   646
+  ],
+  "head1": [
+   10,
+   2187,
+   700,
+   119
+  ],
+  "h3fs": "24px",
+  "price1": [
+   298,
+   2329,
+   109,
+   85
+  ],
+  "priceFs": "65px",
+  "priceColor": "rgb(85, 85, 85)",
+  "lis1": [
+   29,
+   46,
+   46,
+   46,
+   46,
+   46
+  ],
+  "lis2": [
+   29,
+   46,
+   46,
+   46,
+   46
+  ],
+  "h2": [
+   [
+    "Erfolgreiches Local Marke",
+    1147
+   ],
+   [
+    "Flexibel und fair – ohne ",
+    1487
+   ],
+   [
+    "Berechne jetzt Deinen OMl",
+    1832
+   ],
+   [
+    "Individuelle Entwicklunge",
+    3024
+   ],
+   [
+    "So funktioniert es:",
+    3317
+   ],
+   [
+    "Warum OMlocal!?",
+    4041
+   ],
+   [
+    "Mach Schluss mit intransp",
+    4456
+   ],
+   [
+    "Cookie-Einstellungen",
+    97
+   ]
+  ],
+  "prices": {
+   "10": [
+    "10",
+    "145",
+    "218"
+   ],
+   "100": [
+    "100",
+    "789",
+    "1183"
+   ],
+   "150": [
+    "150",
+    "600",
+    "900"
+   ],
+   "1000": [
+    "1000",
+    "2000",
+    "3000"
+   ],
+   "2200": [
+    "2200",
+    "2860",
+    "4290"
+   ],
+   "5000": [
+    "5000",
+    "4000",
+    "6000"
+   ]
+  },
+  "pricingH": 4599
+ },
+ "orig-390": {
+  "H": 8922,
+  "iconTitle": [
+   68,
+   2767,
+   254,
+   26
+  ],
+  "count": [
+   10,
+   2815,
+   370,
+   33
+  ],
+  "countFs": "22px",
+  "range": [
+   10,
+   2865,
+   370,
+   15
+  ],
+  "card1": [
+   10,
+   2906,
+   370,
+   629
+  ],
+  "card2": [
+   10,
+   3555,
+   370,
+   568
+  ],
+  "head1": [
+   10,
+   2906,
+   370,
+   79
+  ],
+  "h3fs": "24px",
+  "price1": [
+   133,
+   3008,
+   109,
+   85
+  ],
+  "priceFs": "65px",
+  "priceColor": "rgb(85, 85, 85)",
+  "lis1": [
+   52,
+   46,
+   46,
+   46,
+   46,
+   46
+  ],
+  "lis2": [
+   29,
+   69,
+   46,
+   46,
+   46
+  ],
+  "h2": [
+   [
+    "Erfolgreiches Local Marke",
+    1106
+   ],
+   [
+    "Flexibel und fair – ohne ",
+    1781
+   ],
+   [
+    "Berechne jetzt Deinen OMl",
+    2434
+   ],
+   [
+    "Individuelle Entwicklunge",
+    4422
+   ],
+   [
+    "So funktioniert es:",
+    5125
+   ],
+   [
+    "Warum OMlocal!?",
+    6381
+   ],
+   [
+    "Mach Schluss mit intransp",
+    7010
+   ],
+   [
+    "Cookie-Einstellungen",
+    32
+   ]
+  ],
+  "pricingH": 7298
+ },
+ "poc-390": {
+  "H": 8922,
+  "iconTitle": [
+   68,
+   2768,
+   254,
+   26
+  ],
+  "count": [
+   10,
+   2816,
+   370,
+   33
+  ],
+  "countFs": "22px",
+  "range": [
+   10,
+   2867,
+   370,
+   15
+  ],
+  "card1": [
+   10,
+   2908,
+   370,
+   626
+  ],
+  "card2": [
+   10,
+   3553,
+   370,
+   614
+  ],
+  "head1": [
+   10,
+   2908,
+   370,
+   79
+  ],
+  "h3fs": "24px",
+  "price1": [
+   133,
+   3009,
+   109,
+   85
+  ],
+  "priceFs": "65px",
+  "priceColor": "rgb(85, 85, 85)",
+  "lis1": [
+   49,
+   46,
+   46,
+   46,
+   46,
+   46
+  ],
+  "lis2": [
+   29,
+   66,
+   46,
+   46,
+   46
+  ],
+  "h2": [
+   [
+    "Erfolgreiches Local Marke",
+    1106
+   ],
+   [
+    "Flexibel und fair – ohne ",
+    1782
+   ],
+   [
+    "Berechne jetzt Deinen OMl",
+    2434
+   ],
+   [
+    "Individuelle Entwicklunge",
+    4420
+   ],
+   [
+    "So funktioniert es:",
+    5123
+   ],
+   [
+    "Warum OMlocal!?",
+    6379
+   ],
+   [
+    "Mach Schluss mit intransp",
+    7009
+   ],
+   [
+    "Cookie-Einstellungen",
+    -34
+   ]
+  ],
+  "pricingH": 7299
+ }
+}
