@@ -55,10 +55,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  /* live: 5px Icon->Text */
+  gap: 5px;
   width: 328px;
   height: 60px;
-  padding: 20px 30px; /* Original: 20px 30px (fix/kontakt2) */
+  /* live 1440: padding 20px 30px (Box bleibt 328x60, Inhalt zentriert) */
+  padding: 20px 30px;
+  white-space: nowrap;
   border-radius: var(--om-radius-pill);
   background: var(--om-accent);
   color: var(--om-white);
@@ -86,17 +89,17 @@
   grid-template-columns: repeat(4, minmax(0, 1fr));
   /* fix/tokens-logofooter (live 1440): Spalten 355 breit ohne Spaltenabstand, x 10/365/720/1075 */
   gap: 30px 0;
-  margin-top: 55px;
+  margin-top: 60px;
   padding-right: 0;
 }
 
 .colHeading {
-  font-size: var(--fs-h2);
-  line-height: 1.2;
+  /* live 1440: 30px/30px, 600, Abstand zur Liste 20 (p y 210, ul y 260) */
+  font-size: 30px;
   font-weight: 600;
-  line-height: 39px;
+  line-height: 30px;
   color: var(--om-surface);
-  margin: 0 0 16px;
+  margin: 0 0 20px;
 }
 
 .colHeading a {
@@ -109,10 +112,10 @@
   text-decoration: underline;
 }
 
-/* Platzhalter Spalte 4: gleiche Hoehe wie Ueberschrift + Abstand (39 + 16) */
+/* Platzhalter Spalte 4: gleiche Hoehe wie Ueberschrift + Abstand (30 + 20) */
 .spacer {
-  height: 39px;
-  margin-bottom: 16px;
+  height: 30px;
+  margin-bottom: 20px;
 }
 
 .links {
@@ -121,8 +124,23 @@
   padding: 0;
 }
 
-.links li {
+/* ersetzt das fruehere pb 3 des letzten li (live: letztes li pb 0): Footer 710 bzw. 1441
+   bleiben. .cols-Praefix, weil globals.css `ul[class]{padding:0}` sonst gewinnt. */
+.cols .links {
   padding-bottom: 3px;
+}
+
+/* Elementor-Icon-List: pb 1.5 (nicht beim letzten) + mt 1.5 (nicht beim ersten) = Pitch 33.
+   li selbst wie live #333/16px (unsichtbar, der Link setzt Farbe/Groesse). */
+.links li {
+  color: #333;
+  font-size: 16px;
+}
+.links li:not(:last-child) {
+  padding-bottom: 1.5px;
+}
+.links li + li {
+  margin-top: 1.5px;
 }
 
 /* Zeilen-Pitch 33 (Zeile 30 + 3) */
@@ -145,30 +163,53 @@
   text-decoration: none;
 }
 
-/* fix/tokens-logofooter (live 1440+390): icomoon-Icon 22 px, Box 28x22, Text bei +28 */
+/* Wie Elementor live: <a> traegt die Theme-Linkfarbe (rot), der Text-Span ist weiss;
+   Hover faerbt nur den Text-Span (#292929). Sichtbar identisch, DOM-Stil identisch. */
+.links .link,
+.legal .creditLink,
+.legal .legalLink {
+  color: var(--om-accent);
+}
+.links .link .linkLabel,
+.legal .creditLink .linkLabel,
+.legal .legalLink .linkLabel {
+  color: var(--om-white);
+  transition: color 0.3s;
+}
+.links .link:hover .linkLabel,
+.legal .creditLink:hover .linkLabel,
+.legal .legalLink:hover .linkLabel {
+  color: var(--om-ink);
+}
+
+/* live 1440+390 (Playwright omlocal.de): Icon-Box 27.5 (22 + 5.5), Text-Span padding-left 5 -> Text bei +32.5 */
 .markerFont {
   display: inline-flex;
   align-items: center;
   justify-content: flex-start;
-  flex: 0 0 28px;
-  width: 28px;
+  flex: 0 0 27.5px;
+  width: 27.5px;
   height: 22px;
   font-size: 22px;
   line-height: 1;
   color: var(--om-accent);
 }
 
-/* angle-right-SVG 22x22 (viewBox 256x512), 6 px bis zum Text (Text bei +28) */
+/* angle-right-SVG 22x22 (viewBox 256x512), margin-right 5.5 wie live */
 .markerSvg {
   flex: 0 0 22px;
   width: 22px;
   height: 22px;
-  margin-right: 6px;
+  margin-right: 5.5px;
   color: var(--om-accent);
 }
 
 .linkLabel {
   min-width: 0;
+}
+
+.links .linkLabel {
+  padding-left: 5px;
 }
 
 /* kein border-top: Original hat keine Trennlinie ueber der Bottom-Bar */
@@ -200,21 +241,31 @@
 .legal li {
   display: flex;
   align-items: center;
-  font-size: 18px;
+  /* li wie live #333/16px; Link (.legal a) setzt 18px/weiss */
+  font-size: 16px;
   font-weight: 400;
   line-height: 27px;
-  color: var(--om-white);
+  color: #333;
 }
 
 /* Trenner HINTER dem Eintrag (wie Elementor): beim Umbruch bleibt er am Zeilenende,
    die Folgezeile beginnt bei x 10 (live 390: Datenschutz x 10). */
+.legal li:not(:last-child) {
+  position: relative;
+  /* live: li-Breite = Linkbreite, 25px Abstand, Trenner mittig absolut (Elementor inline list) */
+  margin-right: 25px;
+}
+
 .legal li:not(:last-child)::after {
   content: '';
-  display: inline-block;
-  height: 18px;
+  position: absolute;
+  top: 50%;
+  right: -12.5px;
+  /* live: 13.5px hoch, border-left 1px #ddd */
+  height: 13.5px;
   width: 1px;
+  transform: translateY(-50%);
   background: var(--om-line-soft);
-  margin: 0 12px;
 }
 
 .legal a {
@@ -242,6 +293,8 @@
   width: 18px;
   height: 18px;
   vertical-align: middle;
+  /* live: Herz-Oberkante 4px unter Link-Oberkante (middle ergibt 6.6) */
+  transform: translateY(-2.5px);
   color: var(--om-accent);
 }
 
@@ -320,28 +373,42 @@
   }
 
   .spacer {
-    height: 25px;
+    /* +5: Spalte 4 startet live bei 1063 (Spalte 1-3 enden je 1px frueher, s. .cols .links) */
+    height: 30px;
     margin-bottom: 20px;
+  }
+
+  /* live 390: Spaltenabstand 30 = row-gap 28 + 2 */
+  .cols .links {
+    padding-bottom: 2px;
   }
 
   /* fix/footer: Zeilen-Pitch 33 wie orig-jina 390 (319/351/384/417 ...); der Mirror (1396)
      zeigte 31,5 - orig-jina ist Referenz. */
-  .links li {
-    padding-bottom: 3px;
+  .links li:not(:last-child) {
+    padding-bottom: 1.5px;
   }
 
   .cta {
     width: auto;
     min-width: 302px;
     height: 58px;
+    /* live 390: padding 20px 30px */
     padding: 20px 30px;
     font-size: 18px;
   }
 
+  /* live 390: Kalender-Icon 18x18 */
+  .ctaIcon {
+    width: 18px;
+    height: 18px;
+    flex-basis: 18px;
+  }
+
 
   .bottomInner {
-    /* Original: 40 oben / 80 unten */
-    padding-top: 40px;
+    /* Original: 40 oben / 80 unten; -2 gleicht die Spaltenkorrektur aus (Legal live y 1242, Footer 1440.8) */
+    padding-top: 38px;
     padding-bottom: 80px;
   }
 }

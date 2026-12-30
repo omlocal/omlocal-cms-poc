@@ -122,13 +122,15 @@
   color: var(--om-white);
 }
 
-/* Font-Awesome angle-down (hier: angle-right-Pfad, 90 Grad gedreht), Box 10x16 */
+/* Font-Awesome 5 angle-down, Box 10x16, 5px Abstand zum Label (live gemessen) */
+.trigger {
+  gap: 0;
+}
 .chevron {
   width: 10px;
   height: 16px;
   flex: 0 0 auto;
   margin-left: 5px;
-  transform: rotate(90deg);
   color: inherit;
 }
 
