@@ -449,48 +449,51 @@
    Bild links): Padding 60/60, Spalten 60/40 (Text/Bild) bzw. 40/60, Spalten-Padding
    10/25, kein Spalten-Gap; H2 32/32; Abstaende zwischen den Inhaltsbloecken 20 px.
    Mobil: Bild ueber dem Text (Original-Reihenfolge), Spalten 10 px Padding. */
-:global(main[data-page-slug^='use-cases']) .split,
-:global(main[data-page-slug^='use-cases']) .split.accordionSection {
+/* fix/pricing2: /pricing/ ("Dein Budget im Blick") und /pricing-rechner/ ("So funktioniert es:")
+   haben im Original exakt dieselbe Split-Struktur (live 1440: Text 827 ab x10, Bild 543 ab x887,
+   H2 32/32 einzeilig, Bloecke 20 px, Button 40 px unter dem Absatz; 390: Bild oben, Rand 20). */
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split,
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split.accordionSection {
   padding: 60px 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .inner {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .inner {
   grid-template-columns: 60% 40%;
   gap: 0;
   padding-left: 0;
   padding-right: 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .inner {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .inner {
   grid-template-columns: 40% 60%;
 }
 
-:global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .content {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='right'] .content {
   padding: 10px 25px 10px 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .media {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='right'] .media {
   padding: 10px 0 10px 25px;
 }
 
-:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .media {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .media {
   padding: 10px 25px 10px 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .content {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .content {
   padding: 10px 0 10px 25px;
 }
 
-:global(main[data-page-slug^='use-cases']) .content {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content {
   display: flex;
   flex-direction: column;
   gap: 20px;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='heading'],
-:global(main[data-page-slug^='use-cases']) .content [data-block='richText'],
-:global(main[data-page-slug^='use-cases']) .content [data-block='iconBoxGrid'],
-:global(main[data-page-slug^='use-cases']) .content [data-block='accordion'] {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='heading'],
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='richText'],
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='iconBoxGrid'],
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='accordion'] {
   margin: 0;
 }
 
@@ -498,73 +501,73 @@
    (Text-Widget 20/30: 3 Zeilen = 104 statt 90) - gleiche Widget-Hoehe hier.
    Der POC-Absatz hat 1em margin-bottom; im Flex-Container wuerde der mitzaehlen,
    darum letztes <p> ohne Margin + 14 px Padding. */
-:global(main[data-page-slug^='use-cases']) .content [data-block='richText'] {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='richText'] {
   padding-bottom: 14px;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='richText'] p:last-child {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='richText'] p:last-child {
   margin-bottom: 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='heading'] {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='heading'] {
   margin: 0;
 }
 
-:global(main[data-page-slug^='use-cases']) .content h2 {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content h2 {
   line-height: 1;
 }
 
-:global(main[data-page-slug^='use-cases']) .content h3 {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content h3 {
   font-size: 28px;
   line-height: 33.6px;
 }
 
 /* Button-Widget: Spalten-Gap 20 + Widget-Margin 20 = 40 px bis zum Button (Original). */
-:global(main[data-page-slug^='use-cases']) .content [data-block='button'] {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='button'] {
   margin-top: 20px;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='button'] a {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='button'] a {
   padding-top: 20px;
   padding-bottom: 20px;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='button'] a svg {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='button'] a svg {
   height: 1em;
 }
 
-:global(main[data-page-slug^='use-cases']) .content [data-block='accordion'] {
+:global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='accordion'] {
   margin-top: 0;
 }
 
 @media (max-width: 767px) {
-  :global(main[data-page-slug^='use-cases']) .split,
-  :global(main[data-page-slug^='use-cases']) .split.accordionSection {
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split.accordionSection {
     padding: 60px 0;
   }
 
-  :global(main[data-page-slug^='use-cases']) .inner,
-  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .inner {
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .inner,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .inner {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;
     padding: 0 10px;
   }
 
-  :global(main[data-page-slug^='use-cases']) .content,
-  :global(main[data-page-slug^='use-cases']) .media,
-  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .content,
-  :global(main[data-page-slug^='use-cases']) .split[data-media-side='left'] .media,
-  :global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .content,
-  :global(main[data-page-slug^='use-cases']) .split[data-media-side='right'] .media {
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .media,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .content,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='left'] .media,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='right'] .content,
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .split[data-media-side='right'] .media {
     padding: 10px;
   }
 
   /* Original mobil: Bild steht bei beiden Splits ueber dem Text. */
-  :global(main[data-page-slug^='use-cases']) .media {
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .media {
     order: 1;
   }
 
-  :global(main[data-page-slug^='use-cases']) .content {
+  :global(main:is([data-page-slug^='use-cases'], [data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content {
     order: 2;
   }
 }
@@ -741,4 +744,19 @@
   :global(main[data-page-slug='services/local-sea']) .processSection[data-media-side='left'] .content {
     padding: 10px;
   }
+}
+
+/* fix/pricing2 (live omlocal.de 1440 + 390, /pricing/ + /pricing-rechner/): Text-Widget mit
+   zwei Absaetzen -> Original-p-Rand 14.4 px auch zwischen den Absaetzen (POC 20 -> +5 px),
+   Button-Icon-Abstand 5 px wie Elementor (POC 15 -> Button 312/338 statt 302/328). */
+:global(main:is([data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='richText'] p {
+  margin-bottom: 14.4px;
+}
+
+:global(main:is([data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='richText'] p:last-child {
+  margin-bottom: 0;
+}
+
+:global(main:is([data-page-slug='pricing'], [data-page-slug='pricing-rechner'])) .content [data-block='button'] a {
+  gap: 5px;
 }

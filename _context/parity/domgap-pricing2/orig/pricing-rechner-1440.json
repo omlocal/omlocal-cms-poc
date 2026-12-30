@@ -1,0 +1,3103 @@
+{
+ "url": "https://omlocal.de/pricing-rechner/",
+ "height": 5629,
+ "elements": [
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "OMlocal! Logo weiß",
+   "box": {
+    "x": 10,
+    "y": 68,
+    "w": 165,
+    "h": 45
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Features",
+   "box": {
+    "x": 494,
+    "y": 71,
+    "w": 143,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Use cases",
+   "box": {
+    "x": 637,
+    "y": 71,
+    "w": 152,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Branchen",
+   "box": {
+    "x": 789,
+    "y": 71,
+    "w": 149,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Services",
+   "box": {
+    "x": 938,
+    "y": 71,
+    "w": 141,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Pricing",
+   "box": {
+    "x": 1079,
+    "y": 71,
+    "w": 109,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Pricing",
+   "box": {
+    "x": 1079,
+    "y": 71,
+    "w": 109,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Über uns",
+   "box": {
+    "x": 1188,
+    "y": 71,
+    "w": 125,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Über uns",
+   "box": {
+    "x": 1188,
+    "y": 71,
+    "w": 125,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Kontakt",
+   "box": {
+    "x": 1313,
+    "y": 71,
+    "w": 117,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "50px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Kontakt",
+   "box": {
+    "x": 1313,
+    "y": 71,
+    "w": 117,
+    "h": 40
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "600",
+    "lineHeight": "24px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h1",
+   "text": "OMlocal! – Klare Preise, starke Technologie, schnelle Erfolge.",
+   "box": {
+    "x": 10,
+    "y": 394,
+    "w": 599,
+    "h": 168
+   },
+   "style": {
+    "fontSize": "48px",
+    "fontWeight": "600",
+    "lineHeight": "56px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Jetzt Demo-Termin buchen",
+   "box": {
+    "x": 10,
+    "y": 732,
+    "w": 337,
+    "h": 50
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "500",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "50px",
+    "paddingTop": "15px",
+    "paddingBottom": "15px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Kaufvertrag - Pricing",
+   "box": {
+    "x": 689,
+    "y": 230,
+    "w": 741,
+    "h": 717
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Erfolgreiches Local Marketing für über 100.000 Filialen",
+   "box": {
+    "x": 10,
+    "y": 1147,
+    "w": 1420,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 20,
+    "y": 1207,
+    "w": 200,
+    "h": 130
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 260,
+    "y": 1207,
+    "w": 200,
+    "h": 130
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 500,
+    "y": 1207,
+    "w": 200,
+    "h": 130
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 775,
+    "y": 1236,
+    "w": 130,
+    "h": 71
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 980,
+    "y": 1207,
+    "w": 200,
+    "h": 130
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Local Marketing Referenz",
+   "box": {
+    "x": 1220,
+    "y": 1207,
+    "w": 200,
+    "h": 130
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Flexibel und fair – ohne Abstriche bei der Qualität",
+   "box": {
+    "x": 83,
+    "y": 1487,
+    "w": 1347,
+    "h": 38
+   },
+   "style": {
+    "fontSize": "32px",
+    "fontWeight": "600",
+    "lineHeight": "38.4px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Während andere Anbieter Dich für jedes kleine Feature zur Kasse bitten, steht be",
+   "box": {
+    "x": 10,
+    "y": 1557,
+    "w": 1420,
+    "h": 90
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "14.4px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Berechne jetzt Deinen OMlocal!-Preis",
+   "box": {
+    "x": 83,
+    "y": 1832,
+    "w": 1347,
+    "h": 38
+   },
+   "style": {
+    "fontSize": "32px",
+    "fontWeight": "600",
+    "lineHeight": "38.4px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Wähle über den Schieberegler die Anzahl Deiner Fillialen, die Du mit OMlocal! ve",
+   "box": {
+    "x": 10,
+    "y": 1901,
+    "w": 1420,
+    "h": 60
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "14.4px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Anzahl Standorte: 10",
+   "box": {
+    "x": 10,
+    "y": 2095,
+    "w": 1420,
+    "h": 33
+   },
+   "style": {
+    "fontSize": "22px",
+    "fontWeight": "500",
+    "lineHeight": "33px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "14.4px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "text": "Tool Suite",
+   "box": {
+    "x": 30,
+    "y": 2217,
+    "w": 660,
+    "h": 29
+   },
+   "style": {
+    "fontSize": "24px",
+    "fontWeight": "600",
+    "lineHeight": "28.8px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Komplettpaket mit allen aktuellen und künftigen Features",
+   "box": {
+    "x": 10,
+    "y": 2458,
+    "w": 700,
+    "h": 29
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Listing Management",
+   "box": {
+    "x": 10,
+    "y": 2502,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Ads",
+   "box": {
+    "x": 10,
+    "y": 2563,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Reputation Management",
+   "box": {
+    "x": 10,
+    "y": 2624,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Monitoring & Reporting",
+   "box": {
+    "x": 10,
+    "y": 2685,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Announcements",
+   "box": {
+    "x": 10,
+    "y": 2746,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "text": "Tool Suite + OnSite",
+   "box": {
+    "x": 750,
+    "y": 2217,
+    "w": 660,
+    "h": 29
+   },
+   "style": {
+    "fontSize": "24px",
+    "fontWeight": "600",
+    "lineHeight": "28.8px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Alle Features der Tool Suite",
+   "box": {
+    "x": 730,
+    "y": 2458,
+    "w": 700,
+    "h": 29
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Storefinder für alle Standorte",
+   "box": {
+    "x": 730,
+    "y": 2502,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Pages",
+   "box": {
+    "x": 730,
+    "y": 2563,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "CDN – Hosted in Germany",
+   "box": {
+    "x": 730,
+    "y": 2624,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Pages Announcements",
+   "box": {
+    "x": 730,
+    "y": 2685,
+    "w": 700,
+    "h": 46
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Individuelle Entwicklungen und Modifikationen",
+   "box": {
+    "x": 83,
+    "y": 3023,
+    "w": 1347,
+    "h": 38
+   },
+   "style": {
+    "fontSize": "32px",
+    "fontWeight": "600",
+    "lineHeight": "38.4px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Auf Wunsch passen wir unsere Software exakt an deine Anforderungen an – mit indi",
+   "box": {
+    "x": 10,
+    "y": 3092,
+    "w": 1420,
+    "h": 60
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "14.4px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "So funktioniert es:",
+   "box": {
+    "x": 10,
+    "y": 3317,
+    "w": 827,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "32px",
+    "fontWeight": "600",
+    "lineHeight": "32px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "text": "Unverbindliche Demo-Session buchen",
+   "box": {
+    "x": 75,
+    "y": 3369,
+    "w": 762,
+    "h": 34
+   },
+   "style": {
+    "fontSize": "28px",
+    "fontWeight": "600",
+    "lineHeight": "33.6px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Erlebe in einer persönlichen Online-Demo, wie OMlocal! Dein lokales Marketing st",
+   "box": {
+    "x": 75,
+    "y": 3402,
+    "w": 762,
+    "h": 90
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "text": "Passendes Paket auswählen",
+   "box": {
+    "x": 75,
+    "y": 3512,
+    "w": 762,
+    "h": 34
+   },
+   "style": {
+    "fontSize": "28px",
+    "fontWeight": "600",
+    "lineHeight": "33.6px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Je nach Deinen Anforderungen empfehlen wir Dir das richtige Paket. Brauchst Du s",
+   "box": {
+    "x": 75,
+    "y": 3546,
+    "w": 762,
+    "h": 90
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h3",
+   "text": "Starten und durchstarten",
+   "box": {
+    "x": 75,
+    "y": 3656,
+    "w": 762,
+    "h": 34
+   },
+   "style": {
+    "fontSize": "28px",
+    "fontWeight": "600",
+    "lineHeight": "33.6px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Nach der Paketwahl erhältst Du ein transparentes Angebot. Sobald Du grünes Licht",
+   "box": {
+    "x": 75,
+    "y": 3690,
+    "w": 762,
+    "h": 90
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Jetzt Demo-Termin buchen",
+   "box": {
+    "x": 10,
+    "y": 3820,
+    "w": 328,
+    "h": 60
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "600",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(24, 24, 24)",
+    "borderRadius": "50px",
+    "paddingTop": "20px",
+    "paddingBottom": "20px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "Rabatt in Prozent - Pricing",
+   "box": {
+    "x": 887,
+    "y": 3441,
+    "w": 543,
+    "h": 315
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "20px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Warum OMlocal!?",
+   "box": {
+    "x": 83,
+    "y": 4040,
+    "w": 1347,
+    "h": 38
+   },
+   "style": {
+    "fontSize": "32px",
+    "fontWeight": "600",
+    "lineHeight": "38.4px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(24, 24, 24)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "OMlocal! steht nicht nur für innovative Lösungen, sondern auch für faire Preisge",
+   "box": {
+    "x": 10,
+    "y": 4110,
+    "w": 1420,
+    "h": 60
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(41, 41, 41)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "14.4px"
+   }
+  },
+  {
+   "kind": "heading",
+   "tag": "h2",
+   "text": "Mach Schluss mit intransparenten Modulen und komplizierten Preisstrukturen.",
+   "box": {
+    "x": 152,
+    "y": 4455,
+    "w": 568,
+    "h": 144
+   },
+   "style": {
+    "fontSize": "40px",
+    "fontWeight": "600",
+    "lineHeight": "48px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(63, 68, 75)",
+    "backgroundColor": "rgb(249, 250, 250)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "15px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Jetzt Demo buchen",
+   "box": {
+    "x": 152,
+    "y": 4739,
+    "w": 238,
+    "h": 54
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "500",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(0, 0, 0)",
+    "borderRadius": "50px",
+    "paddingTop": "15px",
+    "paddingBottom": "15px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "img",
+   "tag": "img",
+   "text": "OMlocal! Logo weiß",
+   "box": {
+    "x": 10,
+    "y": 5064,
+    "w": 222,
+    "h": 61
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Jetzt Demo-Termin buchen",
+   "box": {
+    "x": 1092,
+    "y": 5074,
+    "w": 328,
+    "h": 60
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "600",
+    "lineHeight": "20px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgb(229, 8, 18)",
+    "borderRadius": "50px",
+    "paddingTop": "20px",
+    "paddingBottom": "20px",
+    "paddingLeft": "30px",
+    "paddingRight": "30px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Features",
+   "box": {
+    "x": 10,
+    "y": 5194,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Features",
+   "box": {
+    "x": 10,
+    "y": 5189,
+    "w": 118,
+    "h": 39
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Listing Management",
+   "box": {
+    "x": 10,
+    "y": 5244,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local Listing Management",
+   "box": {
+    "x": 10,
+    "y": 5244,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Store Finder",
+   "box": {
+    "x": 10,
+    "y": 5277,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Store Finder",
+   "box": {
+    "x": 10,
+    "y": 5277,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Pages",
+   "box": {
+    "x": 10,
+    "y": 5310,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local Pages",
+   "box": {
+    "x": 10,
+    "y": 5310,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Ads",
+   "box": {
+    "x": 10,
+    "y": 5343,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local Ads",
+   "box": {
+    "x": 10,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Reputation Management",
+   "box": {
+    "x": 10,
+    "y": 5376,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Reputation Management",
+   "box": {
+    "x": 10,
+    "y": 5376,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Monitoring & Reporting",
+   "box": {
+    "x": 10,
+    "y": 5409,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Monitoring & Reporting",
+   "box": {
+    "x": 10,
+    "y": 5409,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Announcements",
+   "box": {
+    "x": 10,
+    "y": 5442,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Announcements",
+   "box": {
+    "x": 10,
+    "y": 5442,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Use cases",
+   "box": {
+    "x": 365,
+    "y": 5194,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Use cases",
+   "box": {
+    "x": 365,
+    "y": 5189,
+    "w": 134,
+    "h": 39
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Filial-Marketing",
+   "box": {
+    "x": 365,
+    "y": 5244,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Filial-Marketing",
+   "box": {
+    "x": 365,
+    "y": 5244,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Customer Service",
+   "box": {
+    "x": 365,
+    "y": 5277,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Customer Service",
+   "box": {
+    "x": 365,
+    "y": 5277,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "News- & Angebots­kommunikation",
+   "box": {
+    "x": 365,
+    "y": 5310,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "News- & Angebots­kommunikation",
+   "box": {
+    "x": 365,
+    "y": 5310,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Brand Management",
+   "box": {
+    "x": 365,
+    "y": 5343,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Brand Management",
+   "box": {
+    "x": 365,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local Recruiting",
+   "box": {
+    "x": 365,
+    "y": 5376,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local Recruiting",
+   "box": {
+    "x": 365,
+    "y": 5376,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "p",
+   "text": "Services",
+   "box": {
+    "x": 720,
+    "y": 5194,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Services",
+   "box": {
+    "x": 720,
+    "y": 5189,
+    "w": 115,
+    "h": 39
+   },
+   "style": {
+    "fontSize": "30px",
+    "fontWeight": "600",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(246, 246, 246)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Implementierung",
+   "box": {
+    "x": 720,
+    "y": 5244,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Implementierung",
+   "box": {
+    "x": 720,
+    "y": 5244,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Individuelle Anpassung",
+   "box": {
+    "x": 720,
+    "y": 5277,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Individuelle Anpassung",
+   "box": {
+    "x": 720,
+    "y": 5277,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local SEO",
+   "box": {
+    "x": 720,
+    "y": 5310,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local SEO",
+   "box": {
+    "x": 720,
+    "y": 5310,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Local SEA",
+   "box": {
+    "x": 720,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Local SEA",
+   "box": {
+    "x": 720,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Über uns",
+   "box": {
+    "x": 1075,
+    "y": 5244,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Über uns",
+   "box": {
+    "x": 1075,
+    "y": 5244,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Pricing",
+   "box": {
+    "x": 1075,
+    "y": 5277,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Pricing",
+   "box": {
+    "x": 1075,
+    "y": 5277,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Branchen",
+   "box": {
+    "x": 1075,
+    "y": 5310,
+    "w": 355,
+    "h": 32
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "1.5px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Branchen",
+   "box": {
+    "x": 1075,
+    "y": 5310,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Kontakt",
+   "box": {
+    "x": 1075,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "1.5px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Kontakt",
+   "box": {
+    "x": 1075,
+    "y": 5343,
+    "w": 355,
+    "h": 30
+   },
+   "style": {
+    "fontSize": "20px",
+    "fontWeight": "400",
+    "lineHeight": "30px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Mit im Pott fabriziert",
+   "box": {
+    "x": 10,
+    "y": 5522,
+    "w": 188,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Mit im Pott fabriziert",
+   "box": {
+    "x": 10,
+    "y": 5522,
+    "w": 187,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "18px",
+    "fontWeight": "400",
+    "lineHeight": "27px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Impressum",
+   "box": {
+    "x": 223,
+    "y": 5522,
+    "w": 89,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Impressum",
+   "box": {
+    "x": 223,
+    "y": 5522,
+    "w": 88,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "18px",
+    "fontWeight": "400",
+    "lineHeight": "27px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "text",
+   "tag": "li",
+   "text": "Datenschutz",
+   "box": {
+    "x": 337,
+    "y": 5522,
+    "w": 100,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "cta",
+   "tag": "a",
+   "text": "Datenschutz",
+   "box": {
+    "x": 337,
+    "y": 5522,
+    "w": 100,
+    "h": 27
+   },
+   "style": {
+    "fontSize": "18px",
+    "fontWeight": "400",
+    "lineHeight": "27px",
+    "fontFamily": "hk grotesk",
+    "color": "rgb(229, 8, 18)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  }
+ ],
+ "sections": [
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "OMlocal! – Klare Preise, starke Technologie, schne",
+   "box": {
+    "x": 0,
+    "y": 80,
+    "w": 1440,
+    "h": 1017
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Erfolgreiches Local Marketing für über 100.000 Fil",
+   "box": {
+    "x": 0,
+    "y": 1097,
+    "w": 1440,
+    "h": 300
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Flexibel und fair – ohne Abstriche bei der Qualitä",
+   "box": {
+    "x": 0,
+    "y": 1397,
+    "w": 1440,
+    "h": 344
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(41, 41, 41)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Berechne jetzt Deinen OMlocal!-Preis",
+   "box": {
+    "x": 0,
+    "y": 1741,
+    "w": 1440,
+    "h": 1192
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Individuelle Entwicklungen und Modifikationen",
+   "box": {
+    "x": 0,
+    "y": 2932,
+    "w": 1440,
+    "h": 314
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "So funktioniert es:",
+   "box": {
+    "x": 0,
+    "y": 3247,
+    "w": 1440,
+    "h": 703
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Warum OMlocal!?",
+   "box": {
+    "x": 0,
+    "y": 3950,
+    "w": 1440,
+    "h": 314
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(246, 246, 246)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "div",
+   "text": "Mach Schluss mit intransparenten Modulen und kompl",
+   "box": {
+    "x": 0,
+    "y": 4264,
+    "w": 1440,
+    "h": 720
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(102, 102, 102)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "10px",
+    "paddingRight": "10px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  },
+  {
+   "kind": "section",
+   "tag": "footer",
+   "text": "Jetzt Demo-Termin buchen Features Local Listing Ma",
+   "box": {
+    "x": 0,
+    "y": 4984,
+    "w": 1440,
+    "h": 645
+   },
+   "style": {
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "lineHeight": "24px",
+    "fontFamily": "-apple-system",
+    "color": "rgb(51, 51, 51)",
+    "backgroundColor": "rgb(255, 255, 255)",
+    "borderRadius": "0px",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "paddingLeft": "0px",
+    "paddingRight": "0px",
+    "marginTop": "0px",
+    "marginBottom": "0px"
+   }
+  }
+ ],
+ "header": {
+  "kind": "section",
+  "tag": "header",
+  "text": "Features Use cases Branchen Services Pricing Über uns Kontakt Schließen Features",
+  "box": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 80
+  },
+  "style": {
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "fontFamily": "-apple-system",
+   "color": "rgb(51, 51, 51)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "0px",
+   "paddingRight": "0px",
+   "marginTop": "0px",
+   "marginBottom": "0px"
+  }
+ },
+ "footer": {
+  "kind": "section",
+  "tag": "footer",
+  "text": "Jetzt Demo-Termin buchen Features Local Listing Management Store Finder Local Pa",
+  "box": {
+   "x": 0,
+   "y": 4984,
+   "w": 1440,
+   "h": 645
+  },
+  "style": {
+   "fontSize": "16px",
+   "fontWeight": "400",
+   "lineHeight": "24px",
+   "fontFamily": "-apple-system",
+   "color": "rgb(51, 51, 51)",
+   "backgroundColor": "rgb(255, 255, 255)",
+   "borderRadius": "0px",
+   "paddingTop": "0px",
+   "paddingBottom": "0px",
+   "paddingLeft": "0px",
+   "paddingRight": "0px",
+   "marginTop": "0px",
+   "marginBottom": "0px"
+  }
+ },
+ "status": "ok"
+}

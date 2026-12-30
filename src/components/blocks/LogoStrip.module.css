@@ -21,6 +21,40 @@
   padding: 50px;
 }
 
+/* fix/pricing2 (live omlocal.de 1440/390): das Band ist im Original eine volle Sektion
+   (#f6f6f6 ueber 1440, Padding 50/10) ohne Widget-Abstand darunter - die naechste Sektion
+   schliesst direkt an (POC: 20 px weisse Luecke -> alles darunter +20 px). Die H2 ist ein
+   Block ueber die volle Inhaltsbreite (1420 ab x10), Text zentriert (POC: dx+339). */
+.band {
+  margin-bottom: 0;
+}
+
+.band .bandHeading {
+  align-self: stretch;
+}
+
+@media (min-width: 1025px) {
+  .band {
+    max-width: none;
+    margin: 0;
+    padding: 50px 10px 60px;
+    min-height: 0;
+    justify-content: flex-start;
+    gap: 30px;
+  }
+
+  /* Original: 6 Logo-Zellen a 200 px, Abstand 40, ueber die Breite verteilt (x 20/260/.../1220),
+     nicht eng zentriert; Band 300 = 50 + 30 (H2) + 30 + 130 (Logos) + 60. */
+  .band .list {
+    display: grid;
+    grid-template-columns: repeat(6, 200px);
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    gap: 40px;
+  }
+}
+
 .bandHeading {
   font-size: 30px;
   line-height: 1;
