@@ -34,6 +34,9 @@ export function CardGrid({
   const usable = cards.filter((c) => normalizeHref(c.button.url) && c.button.label?.trim())
   if (!usable.length) return null
 
+  // fix/services2: statisches Raster ohne <ul>/<li> (Original: div.elementor-loop-container >
+  // div.e-loop-item, Titel als p.elementor-heading-title > a); Listen-Semantik via role.
+  const Item = carousel ? 'li' : 'div'
   const items = usable.map(({ image, button }) => {
     // Seitenverhaeltnis der Kachel = Verhaeltnis des EIGENEN Bildes (fix/bilder, B6):
     // frueher fix 768/597 + object-fit:cover -> 3:2-Bilder wurden beschnitten.
@@ -67,9 +70,10 @@ export function CardGrid({
       )
     }
     return (
-      <li
+      <Item
         key={button.id ?? image.id ?? button.url}
         className={carousel ? `${s.card} ${cs.slide}` : s.card}
+        {...(carousel ? {} : { role: 'listitem' })}
       >
         <figure className={s.figure}>
           <BlockImage
@@ -85,12 +89,20 @@ export function CardGrid({
             style={ratio ? ({ ['--card-ratio' as string]: ratio } as CSSProperties) : undefined}
           />
           <figcaption className={s.caption}>
-            <LinkOrA href={normalizeHref(button.url)!} className={s.cardBtn}>
-              {button.label?.trim()}
-            </LinkOrA>
+            {carousel ? (
+              <LinkOrA href={normalizeHref(button.url)!} className={s.cardBtn}>
+                {button.label?.trim()}
+              </LinkOrA>
+            ) : (
+              <p className={s.cardTitle}>
+                <LinkOrA href={normalizeHref(button.url)!} className={s.cardBtn}>
+                  {button.label?.trim()}
+                </LinkOrA>
+              </p>
+            )}
           </figcaption>
         </figure>
-      </li>
+      </Item>
     )
   })
 
@@ -122,7 +134,9 @@ export function CardGrid({
       data-count={usable.length}
       {...(labelledBy ? { 'aria-labelledby': labelledBy } : { 'aria-label': 'Übersicht' })}
     >
-      <ul className={s.grid}>{items}</ul>
+      <div className={s.grid} role="list">
+        {items}
+      </div>
     </section>
   )
 }

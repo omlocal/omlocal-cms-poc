@@ -62,9 +62,18 @@ export function Accordion({
                       <path d="M143 352.3L7 216.3c-9.4-9.4-9.4-24.6 0-33.9l22.6-22.6c9.4-9.4 24.6-9.4 33.9 0l96.4 96.4 96.4-96.4c9.4-9.4 24.6-9.4 33.9 0l22.6 22.6c9.4 9.4 9.4 24.6 0 33.9l-136 136c-9.2 9.4-24.4 9.4-33.8 0z" />
                     </svg>
                   </span>
-                  <span className={s.title}>{it.title}</span>
+                  {/* fix/services2: Original-Markup a.elementor-accordion-title (ohne href,
+                      nicht interaktiv -> innerhalb <summary> zulaessig). */}
+                  <a className={s.title}>{it.title}</a>
                 </summary>
-                <div className={s.content}>{content}</div>
+                {/* fix/services2: Absaetze als <p> wie im Original (elementor-tab-content > p). */}
+                <div className={s.content}>
+                  {content.split(/\n\s*\n/).map((para, k) => (
+                    <p key={k} className={s.para}>
+                      {para.trim()}
+                    </p>
+                  ))}
+                </div>
               </details>
             )
           })

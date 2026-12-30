@@ -85,3 +85,13 @@
 .kickerInk .hl {
   color: var(--om-accent);
 }
+
+/* fix/services2: Ueberschrift der losen Prozess-Sektion auf /services/individuelle-anpassung/
+   (Original: Container 1030 zentriert, x 205). Partner-Regel in IconBoxGrid.module.css. */
+@media (min-width: 768px) {
+  :global(main[data-page-slug='services/individuelle-anpassung'] .blocks) > .wrap:has(+ [data-block='iconBoxGrid']) {
+    max-width: 1030px;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
