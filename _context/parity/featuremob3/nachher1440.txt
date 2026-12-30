@@ -1,0 +1,20 @@
+== local-pages W1440: orig 4936 poc 5002 diff 66
+     80   839 Local Pages                  |    80   841 Local Pages
+    919   318 Erfolgreiches Local Marketin |   921   300 Erfolgreiches Local Marketin
+   1237   274 Was sind Local Pages?        |  1241   274 Was sind Local Pages?
+   1511   856 Warum sind Local Pages wicht |  1515   844 Warum sind Local Pages wicht
+   2368  1029 Die Vorteile von Local Pages |  2360  1023 Die Vorteile von Local Pages
+   3397   496 Wie OMlocal! Deine Local Pag |  3406    32 Wie OMlocal! Deine Local Pag
+   3893   398 Fazit: Verbessere die Sichtb |  3458    60 OMlocal! erstellt für jede F
+                                           |  3538   355 Standortbasierte Information
+                                           |  3893   398 Fazit: Verbessere die Sichtb
+== local-ads W1440: orig 5181 poc 5184 diff 3
+     80   839 Local Ads                    |    80   841 Local Ads
+    919   300 Erfolgreiches Local Marketin |   921   300 Erfolgreiches Local Marketin
+   1219   374 Was sind Local Ads?          |  1241   374 Was sind Local Ads?
+   1594   874 Die Bedeutung von Local Ads  |  1615   805 Die Bedeutung von Local Ads 
+   2467   632 Vorteile von Local Ads mit O |  2420   632 Vorteile von Local Ads mit O
+   3099   717 Wie OMlocal! Deine Local Ads |  3192    32 Wie OMlocal! Deine Local Ads
+   3816   720 Fazit: Steigere Deinen lokal |  3244    60 OMlocal! ermöglicht es Dir, 
+                                           |  3324   431 Zentrale Verwaltung
+                                           |  3754   720 Fazit: Steigere Deinen lokal

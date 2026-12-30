@@ -1,0 +1,50 @@
+== local-pages orig 4936 poc 5002
+  IMG     17 165x45   OMlocal! Logo weiß                 |    17 165x45   dy+0
+  H1     347 425x56   Local Pages                        |   347 422x56   dy+0
+  IMG    230 637x509  OMlocal! Software Local Pages      |   230 639x511  dy+0
+  H2     979 1400x30   Erfolgreiches Local Marketing für  |   971 742x30   dy-8
+  IMG   1039 197x128  Local Marketing Referenz           |  1041 200x130  dy+2
+  IMG   1039 197x128  Local Marketing Referenz           |  1041 200x130  dy+2
+  IMG   1039 197x128  Local Marketing Referenz           |  1041 200x130  dy+2
+  IMG   1068 130x71   Local Marketing Referenz           |  1070 130x71   dy+2
+  IMG   1039 197x128  Local Marketing Referenz           |  1041 200x130  dy+2
+  IMG   1039 197x128  Local Marketing Referenz           |  1041 200x130  dy+2
+  H2    1247 1320x38   Was sind Local Pages?              |  1251 1320x38   dy+4
+  H2    1531 1400x32   Warum sind Local Pages wichtig für |  1531 1380x32   dy+0
+  IMG   1792 655x556  Local Pages - Seitenaufbau         |  1783 655x556  dy-9
+  IMG   2388 794x505  Local Pages - Seitenaufbau         |  2380 794x505  dy-8
+  H2    2933 1400x32   Die Vorteile von Local Pages mit O |  2915 1380x32   dy-18
+  H2    3407 1420x32   Wie OMlocal! Deine Local Pages opt |  3406 1420x32   dy-1
+  H3    3553 1370x34   Standortbasierte Informationen (Ad |  3553 1355x34   dy+0
+  H3    3623 1370x34   Interaktive Karten für eine einfac |  3623 1355x34   dy+0
+  H3    3693 1370x34   Kundenbewertungen und Empfehlungen |  3693 1355x34   dy+0
+  H3    3763 1370x34   Buchungs- oder Kontaktmöglichkeite |  3763 1355x34   dy+0
+  H3    3833 1370x34   Lokale Sonderangebote und Aktionen |  3833 1355x34   dy+0
+  H2    3938 640x55   Fazit: Verbessere die Sichtbarkeit |  3938 640x55   dy+0
+  IMG   4371 222x61   OMlocal! Logo weiß                 |  4372 222x61   dy+1
+== local-ads orig 5181 poc 5184
+  IMG     17 165x45   OMlocal! Logo weiß                 |    17 165x45   dy+0
+  H1     347 425x56   Local Ads                          |   347 422x56   dy+0
+  IMG    230 637x509  OMlocal! Software Local Ads        |   230 639x511  dy+0
+  H2     969 1420x30   Erfolgreiches Local Marketing für  |   971 742x30   dy+2
+  IMG   1029 200x130  Local Marketing Referenz           |  1041 200x130  dy+12
+  IMG   1029 200x130  Local Marketing Referenz           |  1041 200x130  dy+12
+  IMG   1029 200x130  Local Marketing Referenz           |  1041 200x130  dy+12
+  IMG   1059 130x71   Local Marketing Referenz           |  1070 130x71   dy+11
+  IMG   1029 200x130  Local Marketing Referenz           |  1041 200x130  dy+12
+  IMG   1029 200x130  Local Marketing Referenz           |  1041 200x130  dy+12
+  H2    1310 1347x38   Was sind Local Ads?                |  1332 1347x38   dy+22
+  H2    1664 827x64   Die Bedeutung von Local Ads für Mu |  1665 827x64   dy+1
+  H3    1946 762x34   Geografisch zielgerichtet werben   |  1934 762x34   dy-12
+  H3    2060 762x34   Lokale Angebote bewerben           |  2048 762x34   dy-12
+  H3    2174 762x34   Mehr Kundenkontakt generieren      |  2162 762x34   dy-12
+  IMG   1901 543x260  Local Ads                          |  1888 543x260  dy-13
+  IMG   2537 543x492  Local Ads                          |  2490 543x492  dy-47
+  H2    2554 827x32   Vorteile von Local Ads mit OMlocal |  2507 827x32   dy-47
+  H2    3239 1030x32   Wie OMlocal! Deine Local Ads optim |  3192 1030x32   dy-47
+  H3    3385 965x34   Zentrale Verwaltung                |  3324 965x34   dy-61
+  H3    3469 965x34   Automatisierte Standortdaten       |  3407 965x34   dy-62
+  H3    3582 965x34   Erfolgsmessung in Echtzeit         |  3521 965x34   dy-61
+  H2    3986 568x96   Fazit: Steigere Deinen lokalen Erf |  3924 568x96   dy-62
+  IMG   4616 222x61   OMlocal! Logo weiß                 |  4554 222x61   dy-62
+  EXTRA IMG 3814 568x600 OMlocal! Software Local Ads

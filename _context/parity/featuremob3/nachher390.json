@@ -1,0 +1,2435 @@
+{
+ "local-pages": {
+  "orig": {
+   "H": 7356,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Local Pages"
+    },
+    {
+     "y": 869,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1441,
+     "h": 583,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "y": 2024,
+     "h": 960,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "y": 2984,
+     "h": 1042,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "y": 4026,
+     "h": 1119,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "y": 5144,
+     "h": 836,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 27,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Local Pages"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Local Pages"
+    },
+    {
+     "tag": "H2",
+     "y": 929,
+     "x": 20,
+     "w": 350,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1009,
+     "x": 30,
+     "w": 145,
+     "h": 94,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1009,
+     "x": 215,
+     "w": 145,
+     "h": 94,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1143,
+     "x": 30,
+     "w": 145,
+     "h": 94,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1154,
+     "x": 223,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1277,
+     "x": 30,
+     "w": 145,
+     "h": 94,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1277,
+     "x": 215,
+     "w": 145,
+     "h": 94,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1551,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "tag": "H2",
+     "y": 2044,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "tag": "IMG",
+     "y": 2667,
+     "x": 20,
+     "w": 350,
+     "h": 297,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "IMG",
+     "y": 3004,
+     "x": 20,
+     "w": 350,
+     "h": 223,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "H2",
+     "y": 3266,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "tag": "H2",
+     "y": 4036,
+     "x": 10,
+     "w": 370,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 4384,
+     "x": 10,
+     "w": 370,
+     "h": 134,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "tag": "H3",
+     "y": 4588,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Interaktive Karten für eine einfache Weg"
+    },
+    {
+     "tag": "H3",
+     "y": 4726,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Kundenbewertungen und Empfehlungen"
+    },
+    {
+     "tag": "H3",
+     "y": 4863,
+     "x": 10,
+     "w": 370,
+     "h": 134,
+     "t": "Buchungs- oder Kontaktmöglichkeiten für "
+    },
+    {
+     "tag": "H3",
+     "y": 5067,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Lokale Sonderangebote und Aktionen"
+    },
+    {
+     "tag": "H2",
+     "y": 5389,
+     "x": 45,
+     "w": 300,
+     "h": 83,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    },
+    {
+     "tag": "IMG",
+     "y": 6060,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 7422,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Local Pages"
+    },
+    {
+     "y": 869,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1442,
+     "h": 583,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "y": 2024,
+     "h": 960,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "y": 2984,
+     "h": 1042,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "y": 4036,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "y": 4120,
+     "h": 214,
+     "t": "OMlocal! erstellt für jede Filiale eine "
+    },
+    {
+     "y": 4334,
+     "h": 810,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "y": 5145,
+     "h": 836,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 32,
+     "x": 10,
+     "w": 130,
+     "h": 36,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Local Pages"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Local Pages"
+    },
+    {
+     "tag": "H2",
+     "y": 919,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1140,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1155,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1552,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was sind Local Pages?"
+    },
+    {
+     "tag": "H2",
+     "y": 2044,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum sind Local Pages wichtig für Dein "
+    },
+    {
+     "tag": "IMG",
+     "y": 2667,
+     "x": 20,
+     "w": 350,
+     "h": 297,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "IMG",
+     "y": 3004,
+     "x": 20,
+     "w": 350,
+     "h": 223,
+     "t": "Local Pages - Seitenaufbau"
+    },
+    {
+     "tag": "H2",
+     "y": 3267,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Die Vorteile von Local Pages mit OMlocal"
+    },
+    {
+     "tag": "H2",
+     "y": 4036,
+     "x": 10,
+     "w": 370,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Pages optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 4384,
+     "x": 10,
+     "w": 370,
+     "h": 134,
+     "t": "Standortbasierte Informationen (Adresse,"
+    },
+    {
+     "tag": "H3",
+     "y": 4589,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Interaktive Karten für eine einfache Weg"
+    },
+    {
+     "tag": "H3",
+     "y": 4726,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Kundenbewertungen und Empfehlungen"
+    },
+    {
+     "tag": "H3",
+     "y": 4863,
+     "x": 10,
+     "w": 370,
+     "h": 134,
+     "t": "Buchungs- oder Kontaktmöglichkeiten für "
+    },
+    {
+     "tag": "H3",
+     "y": 5068,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Lokale Sonderangebote und Aktionen"
+    },
+    {
+     "tag": "H2",
+     "y": 5390,
+     "x": 45,
+     "w": 300,
+     "h": 83,
+     "t": "Fazit: Verbessere die Sichtbarkeit Deine"
+    },
+    {
+     "tag": "IMG",
+     "y": 6061,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": -57,
+     "x": 40,
+     "w": 310,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ },
+ "local-ads": {
+  "orig": {
+   "H": 8611,
+   "secs": [
+    {
+     "y": 100,
+     "h": 799,
+     "t": "Local Ads"
+    },
+    {
+     "y": 899,
+     "h": 572,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1471,
+     "h": 726,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "y": 2197,
+     "h": 1773,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "y": 3970,
+     "h": 1100,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "y": 5070,
+     "h": 1218,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "y": 6287,
+     "h": 948,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 27,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 508,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 949,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1169,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1184,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1310,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1310,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1624,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "tag": "H2",
+     "y": 2454,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "tag": "H3",
+     "y": 3014,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Geografisch zielgerichtet werben"
+    },
+    {
+     "tag": "H3",
+     "y": 3316,
+     "x": 20,
+     "w": 350,
+     "h": 34,
+     "t": "Lokale Angebote bewerben"
+    },
+    {
+     "tag": "H3",
+     "y": 3555,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Mehr Kundenkontakt generieren"
+    },
+    {
+     "tag": "IMG",
+     "y": 2267,
+     "x": 20,
+     "w": 350,
+     "h": 167,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 4040,
+     "x": 20,
+     "w": 350,
+     "h": 316,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 4376,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 5210,
+     "x": 10,
+     "w": 370,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 5573,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "tag": "H3",
+     "y": 5752,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Automatisierte Standortdaten"
+    },
+    {
+     "tag": "H3",
+     "y": 6024,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Erfolgsmessung in Echtzeit"
+    },
+    {
+     "tag": "H2",
+     "y": 6584,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    },
+    {
+     "tag": "IMG",
+     "y": 7315,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 8678,
+   "secs": [
+    {
+     "y": 100,
+     "h": 799,
+     "t": "Local Ads"
+    },
+    {
+     "y": 899,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1472,
+     "h": 726,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "y": 2197,
+     "h": 1773,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "y": 3971,
+     "h": 1100,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "y": 5211,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "y": 5295,
+     "h": 214,
+     "t": "OMlocal! ermöglicht es Dir, alle Deine l"
+    },
+    {
+     "y": 5509,
+     "h": 779,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "y": 6289,
+     "h": 948,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 32,
+     "x": 10,
+     "w": 130,
+     "h": 36,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 508,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 949,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1170,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1185,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1311,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1311,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1625,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was sind Local Ads?"
+    },
+    {
+     "tag": "H2",
+     "y": 2455,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Die Bedeutung von Local Ads für Multi-Lo"
+    },
+    {
+     "tag": "H3",
+     "y": 3015,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Geografisch zielgerichtet werben"
+    },
+    {
+     "tag": "H3",
+     "y": 3317,
+     "x": 20,
+     "w": 350,
+     "h": 34,
+     "t": "Lokale Angebote bewerben"
+    },
+    {
+     "tag": "H3",
+     "y": 3555,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Mehr Kundenkontakt generieren"
+    },
+    {
+     "tag": "IMG",
+     "y": 2267,
+     "x": 20,
+     "w": 350,
+     "h": 167,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "IMG",
+     "y": 4041,
+     "x": 20,
+     "w": 350,
+     "h": 317,
+     "t": "Local Ads"
+    },
+    {
+     "tag": "H2",
+     "y": 4377,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Vorteile von Local Ads mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 5211,
+     "x": 10,
+     "w": 370,
+     "h": 64,
+     "t": "Wie OMlocal! Deine Local Ads optimiert"
+    },
+    {
+     "tag": "H3",
+     "y": 5574,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Zentrale Verwaltung"
+    },
+    {
+     "tag": "H3",
+     "y": 5753,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Automatisierte Standortdaten"
+    },
+    {
+     "tag": "H3",
+     "y": 6025,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Erfolgsmessung in Echtzeit"
+    },
+    {
+     "tag": "H2",
+     "y": 6586,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Fazit: Steigere Deinen lokalen Erfolg mi"
+    },
+    {
+     "tag": "IMG",
+     "y": 7317,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": -57,
+     "x": 40,
+     "w": 310,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ },
+ "reputation-management": {
+  "orig": {
+   "H": 8541,
+   "secs": [
+    {
+     "y": 100,
+     "h": 799,
+     "t": "Reputation Management"
+    },
+    {
+     "y": 899,
+     "h": 572,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1471,
+     "h": 764,
+     "t": "Was ist Reputation Management?"
+    },
+    {
+     "y": 2235,
+     "h": 1133,
+     "t": "Warum ist Reputation Management wichtig "
+    },
+    {
+     "y": 3368,
+     "h": 827,
+     "t": "Vorteile von Reputation Management mit O"
+    },
+    {
+     "y": 4195,
+     "h": 1430,
+     "t": "Wie OMlocal! Dein Reputation Management "
+    },
+    {
+     "y": 5625,
+     "h": 683,
+     "t": "Warum aktives Reputation Management so w"
+    },
+    {
+     "y": 6307,
+     "h": 858,
+     "t": "Fazit: Baue eine starke Online-Reputatio"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 27,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Reputation Management"
+    },
+    {
+     "tag": "IMG",
+     "y": 508,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Reputation Management"
+    },
+    {
+     "tag": "H2",
+     "y": 949,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1169,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1184,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1310,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1310,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1624,
+     "x": 10,
+     "w": 370,
+     "h": 77,
+     "t": "Was ist Reputation Management?"
+    },
+    {
+     "tag": "H2",
+     "y": 2559,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum ist Reputation Management wichtig "
+    },
+    {
+     "tag": "IMG",
+     "y": 2305,
+     "x": 20,
+     "w": 350,
+     "h": 234,
+     "t": "Sterne Bewertung"
+    },
+    {
+     "tag": "IMG",
+     "y": 3438,
+     "x": 20,
+     "w": 350,
+     "h": 293,
+     "t": "Sterne Bewertungen"
+    },
+    {
+     "tag": "H2",
+     "y": 3751,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Vorteile von Reputation Management mit O"
+    },
+    {
+     "tag": "H2",
+     "y": 4335,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie OMlocal! Dein Reputation Management "
+    },
+    {
+     "tag": "H3",
+     "y": 4820,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Individuelle Standortanalyse"
+    },
+    {
+     "tag": "H3",
+     "y": 5059,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Einfacher Umgang mit negativen Bewertung"
+    },
+    {
+     "tag": "H3",
+     "y": 5331,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Automatisierte Prozesse"
+    },
+    {
+     "tag": "H2",
+     "y": 5778,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Warum aktives Reputation Management so w"
+    },
+    {
+     "tag": "H2",
+     "y": 6604,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Fazit: Baue eine starke Online-Reputatio"
+    },
+    {
+     "tag": "IMG",
+     "y": 7245,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 8608,
+   "secs": [
+    {
+     "y": 100,
+     "h": 799,
+     "t": "Reputation Management"
+    },
+    {
+     "y": 899,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1472,
+     "h": 764,
+     "t": "Was ist Reputation Management?"
+    },
+    {
+     "y": 2236,
+     "h": 1133,
+     "t": "Warum ist Reputation Management wichtig "
+    },
+    {
+     "y": 3369,
+     "h": 827,
+     "t": "Vorteile von Reputation Management mit O"
+    },
+    {
+     "y": 4336,
+     "h": 96,
+     "t": "Wie OMlocal! Dein Reputation Management "
+    },
+    {
+     "y": 4452,
+     "h": 304,
+     "t": "OMlocal! bietet eine einfache Möglichkei"
+    },
+    {
+     "y": 4756,
+     "h": 869,
+     "t": "Individuelle Standortanalyse"
+    },
+    {
+     "y": 5626,
+     "h": 683,
+     "t": "Warum aktives Reputation Management so w"
+    },
+    {
+     "y": 6308,
+     "h": 858,
+     "t": "Fazit: Baue eine starke Online-Reputatio"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 32,
+     "x": 10,
+     "w": 130,
+     "h": 36,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Reputation Management"
+    },
+    {
+     "tag": "IMG",
+     "y": 508,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Reputation Management"
+    },
+    {
+     "tag": "H2",
+     "y": 949,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1029,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1170,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1185,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1311,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1311,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1625,
+     "x": 10,
+     "w": 370,
+     "h": 77,
+     "t": "Was ist Reputation Management?"
+    },
+    {
+     "tag": "H2",
+     "y": 2560,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum ist Reputation Management wichtig "
+    },
+    {
+     "tag": "IMG",
+     "y": 2306,
+     "x": 20,
+     "w": 350,
+     "h": 234,
+     "t": "Sterne Bewertung"
+    },
+    {
+     "tag": "IMG",
+     "y": 3439,
+     "x": 20,
+     "w": 350,
+     "h": 293,
+     "t": "Sterne Bewertungen"
+    },
+    {
+     "tag": "H2",
+     "y": 3752,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Vorteile von Reputation Management mit O"
+    },
+    {
+     "tag": "H2",
+     "y": 4336,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie OMlocal! Dein Reputation Management "
+    },
+    {
+     "tag": "H3",
+     "y": 4821,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Individuelle Standortanalyse"
+    },
+    {
+     "tag": "H3",
+     "y": 5060,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Einfacher Umgang mit negativen Bewertung"
+    },
+    {
+     "tag": "H3",
+     "y": 5332,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Automatisierte Prozesse"
+    },
+    {
+     "tag": "H2",
+     "y": 5779,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Warum aktives Reputation Management so w"
+    },
+    {
+     "tag": "H2",
+     "y": 6605,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Fazit: Baue eine starke Online-Reputatio"
+    },
+    {
+     "tag": "IMG",
+     "y": 7246,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": -57,
+     "x": 40,
+     "w": 310,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ },
+ "storefinder": {
+  "orig": {
+   "H": 9324,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Store Finder"
+    },
+    {
+     "y": 869,
+     "h": 572,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1441,
+     "h": 800,
+     "t": "Was ist der Store Finder?"
+    },
+    {
+     "y": 2241,
+     "h": 1564,
+     "t": "Herausforderungen ohne einen Store Finde"
+    },
+    {
+     "y": 3805,
+     "h": 1331,
+     "t": "Vorteile des Store Finders mit OMlocal!"
+    },
+    {
+     "y": 5136,
+     "h": 1280,
+     "t": "Wie funktioniert der Store Finder mit OM"
+    },
+    {
+     "y": 6416,
+     "h": 674,
+     "t": "Warum ist der Store Finder so wichtig?"
+    },
+    {
+     "y": 7090,
+     "h": 858,
+     "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 27,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Store Finder"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Storefinder"
+    },
+    {
+     "tag": "H2",
+     "y": 919,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1139,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1154,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1280,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1280,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1594,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was ist der Store Finder?"
+    },
+    {
+     "tag": "H2",
+     "y": 2610,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Herausforderungen ohne einen Store Finde"
+    },
+    {
+     "tag": "H3",
+     "y": 2943,
+     "x": 20,
+     "w": 350,
+     "h": 34,
+     "t": "Verpasste Chancen"
+    },
+    {
+     "tag": "H3",
+     "y": 3182,
+     "x": 20,
+     "w": 350,
+     "h": 34,
+     "t": "Zeitaufwand für Kunden"
+    },
+    {
+     "tag": "H3",
+     "y": 3450,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Unzureichende Kundenbindung"
+    },
+    {
+     "tag": "IMG",
+     "y": 2311,
+     "x": 20,
+     "w": 350,
+     "h": 279,
+     "t": "Storefinder"
+    },
+    {
+     "tag": "IMG",
+     "y": 3875,
+     "x": 20,
+     "w": 350,
+     "h": 309,
+     "t": "Storefinder"
+    },
+    {
+     "tag": "H2",
+     "y": 4205,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Vorteile des Store Finders mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 5276,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie funktioniert der Store Finder mit OM"
+    },
+    {
+     "tag": "H3",
+     "y": 5582,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Automatische Standortsuche"
+    },
+    {
+     "tag": "H3",
+     "y": 5820,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Interaktive Karten"
+    },
+    {
+     "tag": "H3",
+     "y": 6089,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Optimierte Benutzererfahrung"
+    },
+    {
+     "tag": "H2",
+     "y": 6569,
+     "x": 10,
+     "w": 370,
+     "h": 77,
+     "t": "Warum ist der Store Finder so wichtig?"
+    },
+    {
+     "tag": "H2",
+     "y": 7387,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+    },
+    {
+     "tag": "IMG",
+     "y": 8028,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 9391,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Store Finder"
+    },
+    {
+     "y": 869,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1442,
+     "h": 800,
+     "t": "Was ist der Store Finder?"
+    },
+    {
+     "y": 2242,
+     "h": 1564,
+     "t": "Herausforderungen ohne einen Store Finde"
+    },
+    {
+     "y": 3806,
+     "h": 1331,
+     "t": "Vorteile des Store Finders mit OMlocal!"
+    },
+    {
+     "y": 5277,
+     "h": 96,
+     "t": "Wie funktioniert der Store Finder mit OM"
+    },
+    {
+     "y": 5393,
+     "h": 124,
+     "t": "OMlocal! stellt sicher, dass der Store F"
+    },
+    {
+     "y": 5518,
+     "h": 899,
+     "t": "Automatische Standortsuche"
+    },
+    {
+     "y": 6417,
+     "h": 674,
+     "t": "Warum ist der Store Finder so wichtig?"
+    },
+    {
+     "y": 7091,
+     "h": 858,
+     "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 32,
+     "x": 10,
+     "w": 130,
+     "h": 36,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Store Finder"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Storefinder"
+    },
+    {
+     "tag": "H2",
+     "y": 919,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1140,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1155,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1595,
+     "x": 10,
+     "w": 370,
+     "h": 38,
+     "t": "Was ist der Store Finder?"
+    },
+    {
+     "tag": "H2",
+     "y": 2610,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Herausforderungen ohne einen Store Finde"
+    },
+    {
+     "tag": "H3",
+     "y": 2944,
+     "x": 20,
+     "w": 245,
+     "h": 34,
+     "t": "Verpasste Chancen"
+    },
+    {
+     "tag": "H3",
+     "y": 3182,
+     "x": 20,
+     "w": 305,
+     "h": 34,
+     "t": "Zeitaufwand für Kunden"
+    },
+    {
+     "tag": "H3",
+     "y": 3451,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Unzureichende Kundenbindung"
+    },
+    {
+     "tag": "IMG",
+     "y": 2312,
+     "x": 20,
+     "w": 350,
+     "h": 279,
+     "t": "Storefinder"
+    },
+    {
+     "tag": "IMG",
+     "y": 3876,
+     "x": 20,
+     "w": 350,
+     "h": 309,
+     "t": "Storefinder"
+    },
+    {
+     "tag": "H2",
+     "y": 4206,
+     "x": 20,
+     "w": 350,
+     "h": 64,
+     "t": "Vorteile des Store Finders mit OMlocal!"
+    },
+    {
+     "tag": "H2",
+     "y": 5277,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie funktioniert der Store Finder mit OM"
+    },
+    {
+     "tag": "H3",
+     "y": 5583,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Automatische Standortsuche"
+    },
+    {
+     "tag": "H3",
+     "y": 5821,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Interaktive Karten"
+    },
+    {
+     "tag": "H3",
+     "y": 6090,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Optimierte Benutzererfahrung"
+    },
+    {
+     "tag": "H2",
+     "y": 6570,
+     "x": 10,
+     "w": 370,
+     "h": 77,
+     "t": "Warum ist der Store Finder so wichtig?"
+    },
+    {
+     "tag": "H2",
+     "y": 7388,
+     "x": 47,
+     "w": 296,
+     "h": 90,
+     "t": "Erhöhe die Sichtbarkeit Deiner Standorte"
+    },
+    {
+     "tag": "IMG",
+     "y": 8029,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": -57,
+     "x": 40,
+     "w": 310,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ },
+ "monitoring-reporting": {
+  "orig": {
+   "H": 9661,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Monitoring & Reporting"
+    },
+    {
+     "y": 869,
+     "h": 572,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1441,
+     "h": 803,
+     "t": "Was ist Monitoring & Reporting im lokale"
+    },
+    {
+     "y": 2243,
+     "h": 1808,
+     "t": "Warum ist Monitoring & Reporting für lok"
+    },
+    {
+     "y": 4051,
+     "h": 1418,
+     "t": "Vorteile von Monitoring & Reporting mit "
+    },
+    {
+     "y": 5469,
+     "h": 1125,
+     "t": "Wie OMlocal! Dein lokales Marketing opti"
+    },
+    {
+     "y": 6595,
+     "h": 773,
+     "t": "Warum ist Monitoring & Reporting im loka"
+    },
+    {
+     "y": 7367,
+     "h": 918,
+     "t": "Fazit: Setze auf datenbasierte Entscheid"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 27,
+     "x": 10,
+     "w": 165,
+     "h": 45,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Monitoring & Reporting"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Monitoring und Reporti"
+    },
+    {
+     "tag": "H2",
+     "y": 919,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1139,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1154,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1280,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1280,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1594,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Was ist Monitoring & Reporting im lokale"
+    },
+    {
+     "tag": "H2",
+     "y": 2638,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum ist Monitoring & Reporting für lok"
+    },
+    {
+     "tag": "H3",
+     "y": 3244,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Regionale Unterschiede erkennen"
+    },
+    {
+     "tag": "H3",
+     "y": 3636,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Verbindung zwischen Marketing und Umsatz"
+    },
+    {
+     "tag": "IMG",
+     "y": 2313,
+     "x": 20,
+     "w": 350,
+     "h": 305,
+     "t": "Monitoring - Local Statistiken"
+    },
+    {
+     "tag": "IMG",
+     "y": 4121,
+     "x": 20,
+     "w": 350,
+     "h": 246,
+     "t": "Monitoring - Local Statistiken"
+    },
+    {
+     "tag": "H2",
+     "y": 4388,
+     "x": 20,
+     "w": 350,
+     "h": 128,
+     "t": "Vorteile von Monitoring & Reporting mit "
+    },
+    {
+     "tag": "H2",
+     "y": 5609,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie OMlocal! Dein lokales Marketing opti"
+    },
+    {
+     "tag": "H3",
+     "y": 5790,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Zentrale Steuerung"
+    },
+    {
+     "tag": "H3",
+     "y": 6029,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Datenvisualisierung"
+    },
+    {
+     "tag": "H3",
+     "y": 6268,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Automatisierte Berichterstattung"
+    },
+    {
+     "tag": "H2",
+     "y": 6748,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Warum ist Monitoring & Reporting im loka"
+    },
+    {
+     "tag": "H2",
+     "y": 7664,
+     "x": 47,
+     "w": 296,
+     "h": 120,
+     "t": "Fazit: Setze auf datenbasierte Entscheid"
+    },
+    {
+     "tag": "IMG",
+     "y": 8365,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    }
+   ]
+  },
+  "poc": {
+   "H": 9728,
+   "secs": [
+    {
+     "y": 100,
+     "h": 769,
+     "t": "Monitoring & Reporting"
+    },
+    {
+     "y": 869,
+     "h": 573,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "y": 1442,
+     "h": 803,
+     "t": "Was ist Monitoring & Reporting im lokale"
+    },
+    {
+     "y": 2244,
+     "h": 1808,
+     "t": "Warum ist Monitoring & Reporting für lok"
+    },
+    {
+     "y": 4052,
+     "h": 1419,
+     "t": "Vorteile von Monitoring & Reporting mit "
+    },
+    {
+     "y": 5611,
+     "h": 96,
+     "t": "Wie OMlocal! Dein lokales Marketing opti"
+    },
+    {
+     "y": 5727,
+     "h": 869,
+     "t": "Zentrale Steuerung"
+    },
+    {
+     "y": 6596,
+     "h": 773,
+     "t": "Warum ist Monitoring & Reporting im loka"
+    },
+    {
+     "y": 7369,
+     "h": 918,
+     "t": "Fazit: Setze auf datenbasierte Entscheid"
+    }
+   ],
+   "els": [
+    {
+     "tag": "IMG",
+     "y": 32,
+     "x": 10,
+     "w": 130,
+     "h": 36,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H1",
+     "y": 190,
+     "x": 10,
+     "w": 370,
+     "h": 40,
+     "t": "Monitoring & Reporting"
+    },
+    {
+     "tag": "IMG",
+     "y": 478,
+     "x": 20,
+     "w": 351,
+     "h": 281,
+     "t": "OMlocal! Software Monitoring und Reporti"
+    },
+    {
+     "tag": "H2",
+     "y": 919,
+     "x": 10,
+     "w": 370,
+     "h": 50,
+     "t": "Erfolgreiches Local Marketing für über 1"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 999,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1140,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1155,
+     "x": 228,
+     "w": 130,
+     "h": 71,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 20,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "IMG",
+     "y": 1281,
+     "x": 215,
+     "w": 155,
+     "h": 101,
+     "t": "Local Marketing Referenz"
+    },
+    {
+     "tag": "H2",
+     "y": 1595,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Was ist Monitoring & Reporting im lokale"
+    },
+    {
+     "tag": "H2",
+     "y": 2639,
+     "x": 20,
+     "w": 350,
+     "h": 96,
+     "t": "Warum ist Monitoring & Reporting für lok"
+    },
+    {
+     "tag": "H3",
+     "y": 3245,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Regionale Unterschiede erkennen"
+    },
+    {
+     "tag": "H3",
+     "y": 3637,
+     "x": 20,
+     "w": 350,
+     "h": 67,
+     "t": "Verbindung zwischen Marketing und Umsatz"
+    },
+    {
+     "tag": "IMG",
+     "y": 2314,
+     "x": 20,
+     "w": 350,
+     "h": 305,
+     "t": "Monitoring - Local Statistiken"
+    },
+    {
+     "tag": "IMG",
+     "y": 4122,
+     "x": 20,
+     "w": 350,
+     "h": 247,
+     "t": "Monitoring - Local Statistiken"
+    },
+    {
+     "tag": "H2",
+     "y": 4389,
+     "x": 20,
+     "w": 350,
+     "h": 128,
+     "t": "Vorteile von Monitoring & Reporting mit "
+    },
+    {
+     "tag": "H2",
+     "y": 5611,
+     "x": 10,
+     "w": 370,
+     "h": 96,
+     "t": "Wie OMlocal! Dein lokales Marketing opti"
+    },
+    {
+     "tag": "H3",
+     "y": 5792,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Zentrale Steuerung"
+    },
+    {
+     "tag": "H3",
+     "y": 6030,
+     "x": 10,
+     "w": 370,
+     "h": 34,
+     "t": "Datenvisualisierung"
+    },
+    {
+     "tag": "H3",
+     "y": 6269,
+     "x": 10,
+     "w": 370,
+     "h": 67,
+     "t": "Automatisierte Berichterstattung"
+    },
+    {
+     "tag": "H2",
+     "y": 6749,
+     "x": 10,
+     "w": 370,
+     "h": 115,
+     "t": "Warum ist Monitoring & Reporting im loka"
+    },
+    {
+     "tag": "H2",
+     "y": 7666,
+     "x": 47,
+     "w": 296,
+     "h": 120,
+     "t": "Fazit: Setze auf datenbasierte Entscheid"
+    },
+    {
+     "tag": "IMG",
+     "y": 8367,
+     "x": 84,
+     "w": 222,
+     "h": 61,
+     "t": "OMlocal! Logo weiß"
+    },
+    {
+     "tag": "H2",
+     "y": -57,
+     "x": 40,
+     "w": 310,
+     "h": 43,
+     "t": "Cookie-Einstellungen"
+    }
+   ]
+  }
+ }
+}

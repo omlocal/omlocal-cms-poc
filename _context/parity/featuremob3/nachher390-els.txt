@@ -1,0 +1,128 @@
+== local-pages orig 7356 poc 7422
+  IMG     27 165x45   OMlocal! Logo weiß                 |    32 130x36   dy+5
+  H1     190 370x40   Local Pages                        |   190 370x40   dy+0
+  IMG    478 351x281  OMlocal! Software Local Pages      |   478 351x281  dy+0
+  H2     929 350x50   Erfolgreiches Local Marketing für  |   919 370x50   dy-10
+  IMG   1009 145x94   Local Marketing Referenz           |   999 155x101  dy-10
+  IMG   1009 145x94   Local Marketing Referenz           |   999 155x101  dy-10
+  IMG   1143 145x94   Local Marketing Referenz           |  1140 155x101  dy-3
+  IMG   1154 130x71   Local Marketing Referenz           |  1155 130x71   dy+1
+  IMG   1277 145x94   Local Marketing Referenz           |  1281 155x101  dy+4
+  IMG   1277 145x94   Local Marketing Referenz           |  1281 155x101  dy+4
+  H2    1551 370x38   Was sind Local Pages?              |  1552 370x38   dy+1
+  H2    2044 350x96   Warum sind Local Pages wichtig für |  2044 350x96   dy+0
+  IMG   2667 350x297  Local Pages - Seitenaufbau         |  2667 350x297  dy+0
+  IMG   3004 350x223  Local Pages - Seitenaufbau         |  3004 350x223  dy+0
+  H2    3266 350x64   Die Vorteile von Local Pages mit O |  3267 350x64   dy+1
+  H2    4036 370x64   Wie OMlocal! Deine Local Pages opt |  4036 370x64   dy+0
+  H3    4384 370x134  Standortbasierte Informationen (Ad |  4384 370x134  dy+0
+  H3    4588 370x67   Interaktive Karten für eine einfac |  4589 370x67   dy+1
+  H3    4726 370x67   Kundenbewertungen und Empfehlungen |  4726 370x67   dy+0
+  H3    4863 370x134  Buchungs- oder Kontaktmöglichkeite |  4863 370x134  dy+0
+  H3    5067 370x67   Lokale Sonderangebote und Aktionen |  5068 370x67   dy+1
+  H2    5389 300x83   Fazit: Verbessere die Sichtbarkeit |  5390 300x83   dy+1
+  IMG   6060 222x61   OMlocal! Logo weiß                 |  6061 222x61   dy+1
+  EXTRA H2 -57 310x43 Cookie-Einstellungen
+== local-ads orig 8611 poc 8678
+  IMG     27 165x45   OMlocal! Logo weiß                 |    32 130x36   dy+5
+  H1     190 370x40   Local Ads                          |   190 370x40   dy+0
+  IMG    508 351x281  OMlocal! Software Local Ads        |   508 351x281  dy+0
+  H2     949 370x50   Erfolgreiches Local Marketing für  |   949 370x50   dy+0
+  IMG   1029 155x101  Local Marketing Referenz           |  1029 155x101  dy+0
+  IMG   1029 155x101  Local Marketing Referenz           |  1029 155x101  dy+0
+  IMG   1169 155x101  Local Marketing Referenz           |  1170 155x101  dy+1
+  IMG   1184 130x71   Local Marketing Referenz           |  1185 130x71   dy+1
+  IMG   1310 155x101  Local Marketing Referenz           |  1311 155x101  dy+1
+  IMG   1310 155x101  Local Marketing Referenz           |  1311 155x101  dy+1
+  H2    1624 370x38   Was sind Local Ads?                |  1625 370x38   dy+1
+  H2    2454 350x96   Die Bedeutung von Local Ads für Mu |  2455 350x96   dy+1
+  H3    3014 350x67   Geografisch zielgerichtet werben   |  3015 350x67   dy+1
+  H3    3316 350x34   Lokale Angebote bewerben           |  3317 350x34   dy+1
+  H3    3555 350x67   Mehr Kundenkontakt generieren      |  3555 350x67   dy+0
+  IMG   2267 350x167  Local Ads                          |  2267 350x167  dy+0
+  IMG   4040 350x316  Local Ads                          |  4041 350x317  dy+1
+  H2    4376 350x64   Vorteile von Local Ads mit OMlocal |  4377 350x64   dy+1
+  H2    5210 370x64   Wie OMlocal! Deine Local Ads optim |  5211 370x64   dy+1
+  H3    5573 370x34   Zentrale Verwaltung                |  5574 370x34   dy+1
+  H3    5752 370x67   Automatisierte Standortdaten       |  5753 370x67   dy+1
+  H3    6024 370x34   Erfolgsmessung in Echtzeit         |  6025 370x34   dy+1
+  H2    6584 296x90   Fazit: Steigere Deinen lokalen Erf |  6586 296x90   dy+2
+  IMG   7315 222x61   OMlocal! Logo weiß                 |  7317 222x61   dy+2
+  EXTRA H2 -57 310x43 Cookie-Einstellungen
+== reputation-management orig 8541 poc 8608
+  IMG     27 165x45   OMlocal! Logo weiß                 |    32 130x36   dy+5
+  H1     190 370x40   Reputation Management              |   190 370x40   dy+0
+  IMG    508 351x281  OMlocal! Software Reputation Manag |   508 351x281  dy+0
+  H2     949 370x50   Erfolgreiches Local Marketing für  |   949 370x50   dy+0
+  IMG   1029 155x101  Local Marketing Referenz           |  1029 155x101  dy+0
+  IMG   1029 155x101  Local Marketing Referenz           |  1029 155x101  dy+0
+  IMG   1169 155x101  Local Marketing Referenz           |  1170 155x101  dy+1
+  IMG   1184 130x71   Local Marketing Referenz           |  1185 130x71   dy+1
+  IMG   1310 155x101  Local Marketing Referenz           |  1311 155x101  dy+1
+  IMG   1310 155x101  Local Marketing Referenz           |  1311 155x101  dy+1
+  H2    1624 370x77   Was ist Reputation Management?     |  1625 370x77   dy+1
+  H2    2559 350x96   Warum ist Reputation Management wi |  2560 350x96   dy+1
+  IMG   2305 350x234  Sterne Bewertung                   |  2306 350x234  dy+1
+  IMG   3438 350x293  Sterne Bewertungen                 |  3439 350x293  dy+1
+  H2    3751 350x96   Vorteile von Reputation Management |  3752 350x96   dy+1
+  H2    4335 370x96   Wie OMlocal! Dein Reputation Manag |  4336 370x96   dy+1
+  H3    4820 370x34   Individuelle Standortanalyse       |  4821 370x34   dy+1
+  H3    5059 370x67   Einfacher Umgang mit negativen Bew |  5060 370x67   dy+1
+  H3    5331 370x34   Automatisierte Prozesse            |  5332 370x34   dy+1
+  H2    5778 370x115  Warum aktives Reputation Managemen |  5779 370x115  dy+1
+  H2    6604 296x90   Fazit: Baue eine starke Online-Rep |  6605 296x90   dy+1
+  IMG   7245 222x61   OMlocal! Logo weiß                 |  7246 222x61   dy+1
+  EXTRA H2 -57 310x43 Cookie-Einstellungen
+== storefinder orig 9324 poc 9391
+  IMG     27 165x45   OMlocal! Logo weiß                 |    32 130x36   dy+5
+  H1     190 370x40   Store Finder                       |   190 370x40   dy+0
+  IMG    478 351x281  OMlocal! Software Storefinder      |   478 351x281  dy+0
+  H2     919 370x50   Erfolgreiches Local Marketing für  |   919 370x50   dy+0
+  IMG    999 155x101  Local Marketing Referenz           |   999 155x101  dy+0
+  IMG    999 155x101  Local Marketing Referenz           |   999 155x101  dy+0
+  IMG   1139 155x101  Local Marketing Referenz           |  1140 155x101  dy+1
+  IMG   1154 130x71   Local Marketing Referenz           |  1155 130x71   dy+1
+  IMG   1280 155x101  Local Marketing Referenz           |  1281 155x101  dy+1
+  IMG   1280 155x101  Local Marketing Referenz           |  1281 155x101  dy+1
+  H2    1594 370x38   Was ist der Store Finder?          |  1595 370x38   dy+1
+  H2    2610 350x64   Herausforderungen ohne einen Store |  2610 350x64   dy+0
+  H3    2943 350x34   Verpasste Chancen                  |  2944 245x34   dy+1
+  H3    3182 350x34   Zeitaufwand für Kunden             |  3182 305x34   dy+0
+  H3    3450 350x67   Unzureichende Kundenbindung        |  3451 350x67   dy+1
+  IMG   2311 350x279  Storefinder                        |  2312 350x279  dy+1
+  IMG   3875 350x309  Storefinder                        |  3876 350x309  dy+1
+  H2    4205 350x64   Vorteile des Store Finders mit OMl |  4206 350x64   dy+1
+  H2    5276 370x96   Wie funktioniert der Store Finder  |  5277 370x96   dy+1
+  H3    5582 370x34   Automatische Standortsuche         |  5583 370x34   dy+1
+  H3    5820 370x34   Interaktive Karten                 |  5821 370x34   dy+1
+  H3    6089 370x67   Optimierte Benutzererfahrung       |  6090 370x67   dy+1
+  H2    6569 370x77   Warum ist der Store Finder so wich |  6570 370x77   dy+1
+  H2    7387 296x90   Erhöhe die Sichtbarkeit Deiner Sta |  7388 296x90   dy+1
+  IMG   8028 222x61   OMlocal! Logo weiß                 |  8029 222x61   dy+1
+  EXTRA H2 -57 310x43 Cookie-Einstellungen
+== monitoring-reporting orig 9661 poc 9728
+  IMG     27 165x45   OMlocal! Logo weiß                 |    32 130x36   dy+5
+  H1     190 370x40   Monitoring & Reporting             |   190 370x40   dy+0
+  IMG    478 351x281  OMlocal! Software Monitoring und R |   478 351x281  dy+0
+  H2     919 370x50   Erfolgreiches Local Marketing für  |   919 370x50   dy+0
+  IMG    999 155x101  Local Marketing Referenz           |   999 155x101  dy+0
+  IMG    999 155x101  Local Marketing Referenz           |   999 155x101  dy+0
+  IMG   1139 155x101  Local Marketing Referenz           |  1140 155x101  dy+1
+  IMG   1154 130x71   Local Marketing Referenz           |  1155 130x71   dy+1
+  IMG   1280 155x101  Local Marketing Referenz           |  1281 155x101  dy+1
+  IMG   1280 155x101  Local Marketing Referenz           |  1281 155x101  dy+1
+  H2    1594 370x115  Was ist Monitoring & Reporting im  |  1595 370x115  dy+1
+  H2    2638 350x96   Warum ist Monitoring & Reporting f |  2639 350x96   dy+1
+  H3    3244 350x67   Regionale Unterschiede erkennen    |  3245 350x67   dy+1
+  H3    3636 350x67   Verbindung zwischen Marketing und  |  3637 350x67   dy+1
+  IMG   2313 350x305  Monitoring - Local Statistiken     |  2314 350x305  dy+1
+  IMG   4121 350x246  Monitoring - Local Statistiken     |  4122 350x247  dy+1
+  H2    4388 350x128  Vorteile von Monitoring & Reportin |  4389 350x128  dy+1
+  H2    5609 370x96   Wie OMlocal! Dein lokales Marketin |  5611 370x96   dy+2
+  H3    5790 370x34   Zentrale Steuerung                 |  5792 370x34   dy+2
+  H3    6029 370x34   Datenvisualisierung                |  6030 370x34   dy+1
+  H3    6268 370x67   Automatisierte Berichterstattung   |  6269 370x67   dy+1
+  H2    6748 370x115  Warum ist Monitoring & Reporting i |  6749 370x115  dy+1
+  H2    7664 296x120  Fazit: Setze auf datenbasierte Ent |  7666 296x120  dy+2
+  IMG   8365 222x61   OMlocal! Logo weiß                 |  8367 222x61   dy+2
+  EXTRA H2 -57 310x43 Cookie-Einstellungen

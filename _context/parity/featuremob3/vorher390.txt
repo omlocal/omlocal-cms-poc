@@ -1,0 +1,52 @@
+== local-pages W390: orig 7356 poc 7592 diff 236
+    100   769 Local Pages                  |   100   769 Local Pages
+    869   573 Erfolgreiches Local Marketin |   869   573 Erfolgreiches Local Marketin
+   1441   583 Was sind Local Pages?        |  1462   583 Was sind Local Pages?
+   2024   960 Warum sind Local Pages wicht |  2044   968 Warum sind Local Pages wicht
+   2984  1042 Die Vorteile von Local Pages |  3013  1166 Die Vorteile von Local Pages
+   4026  1119 Wie OMlocal! Deine Local Pag |  4211    64 Wie OMlocal! Deine Local Pag
+   5144   836 Fazit: Verbessere die Sichtb |  4295   180 OMlocal! erstellt für jede F
+                                           |  4495  1015 Standortbasierte Information
+                                           |  5510   640 Fazit: Verbessere die Sichtb
+== local-ads W390: orig 8611 poc 8535 diff -76
+    100   799 Local Ads                    |   100   799 Local Ads
+    899   572 Erfolgreiches Local Marketin |   899   573 Erfolgreiches Local Marketin
+   1471   726 Was sind Local Ads?          |  1492   726 Was sind Local Ads?
+   2197  1773 Die Bedeutung von Local Ads  |  2217  1624 Die Bedeutung von Local Ads 
+   3970  1100 Vorteile von Local Ads mit O |  3842  1100 Vorteile von Local Ads mit O
+   5070  1218 Wie OMlocal! Deine Local Ads |  5082    64 Wie OMlocal! Deine Local Ads
+   6287   948 Fazit: Steigere Deinen lokal |  5166   180 OMlocal! ermöglicht es Dir, 
+                                           |  5366   779 Zentrale Verwaltung
+                                           |  6145   948 Fazit: Steigere Deinen lokal
+== reputation-management W390: orig 8541 poc 8459 diff -82
+    100   799 Reputation Management        |   100   799 Reputation Management
+    899   572 Erfolgreiches Local Marketin |   899   573 Erfolgreiches Local Marketin
+   1471   764 Was ist Reputation Managemen |  1492   764 Was ist Reputation Managemen
+   2235  1133 Warum ist Reputation Managem |  2256   978 Warum ist Reputation Managem
+   3368   827 Vorteile von Reputation Mana |  3234   827 Vorteile von Reputation Mana
+   4195  1430 Wie OMlocal! Dein Reputation |  4201    96 Wie OMlocal! Dein Reputation
+   5625   683 Warum aktives Reputation Man |  4317   270 OMlocal! bietet eine einfach
+   6307   858 Fazit: Baue eine starke Onli |  4607   869 Individuelle Standortanalyse
+                                           |  5477   683 Warum aktives Reputation Man
+                                           |  6159   858 Fazit: Baue eine starke Onli
+== storefinder W390: orig 9324 poc 9242 diff -82
+    100   769 Store Finder                 |   100   769 Store Finder
+    869   572 Erfolgreiches Local Marketin |   869   573 Erfolgreiches Local Marketin
+   1441   800 Was ist der Store Finder?    |  1462   800 Was ist der Store Finder?
+   2241  1564 Herausforderungen ohne einen |  2262  1410 Herausforderungen ohne einen
+   3805  1331 Vorteile des Store Finders m |  3672  1331 Vorteile des Store Finders m
+   5136  1280 Wie funktioniert der Store F |  5143    96 Wie funktioniert der Store F
+   6416   674 Warum ist der Store Finder s |  5259    90 OMlocal! stellt sicher, dass
+   7090   858 Erhöhe die Sichtbarkeit Dein |  5369   899 Automatische Standortsuche
+                                           |  6268   674 Warum ist der Store Finder s
+                                           |  6942   858 Erhöhe die Sichtbarkeit Dein
+== monitoring-reporting W390: orig 9661 poc 9594 diff -67
+    100   769 Monitoring & Reporting       |   100   769 Monitoring & Reporting
+    869   572 Erfolgreiches Local Marketin |   869   573 Erfolgreiches Local Marketin
+   1441   803 Was ist Monitoring & Reporti |  1462   803 Was ist Monitoring & Reporti
+   2243  1808 Warum ist Monitoring & Repor |  2264  1653 Warum ist Monitoring & Repor
+   4051  1418 Vorteile von Monitoring & Re |  3918  1419 Vorteile von Monitoring & Re
+   5469  1125 Wie OMlocal! Dein lokales Ma |  5476    96 Wie OMlocal! Dein lokales Ma
+   6595   773 Warum ist Monitoring & Repor |  5592   869 Zentrale Steuerung
+   7367   918 Fazit: Setze auf datenbasier |  6462   773 Warum ist Monitoring & Repor
+                                           |  7234   918 Fazit: Setze auf datenbasier

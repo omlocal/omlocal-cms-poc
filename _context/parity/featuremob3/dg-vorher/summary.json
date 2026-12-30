@@ -1,0 +1,441 @@
+{
+ "pages": 5,
+ "totals": {
+  "FEHLT": 20,
+  "ZUSATZ": 44,
+  "GEOMETRIE": 411,
+  "STIL": 294
+ },
+ "results": {
+  "features_local-ads-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 83,
+    "STIL": 58
+   },
+   "pairs": 92,
+   "orig_elements": 96,
+   "poc_elements": 100,
+   "orig_height": 8612,
+   "poc_height": 8470,
+   "score": 47.0,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7919 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7919 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8478 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8478 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Verbesserte Markenwahrnehmung",
+     "detail": "orig 62,4895 197x46 -> poc 62,4770 290x40 (dx+0 dy-125 dw+93 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 80.5,
+     "tag": "a",
+     "text": "Effiziente Budgetnutzung",
+     "detail": "orig 62,4781 222x26 -> poc 62,4656 290x20 (dx+0 dy-125 dw+68 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreich",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Local Ads bieten eine effektive Möglichkeit, Kunden genau dort zu erreichen, wo ",
+     "detail": "poc y=6547 296x360"
+    }
+   ]
+  },
+  "features_local-pages-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 12,
+    "GEOMETRIE": 81,
+    "STIL": 60
+   },
+   "pairs": 84,
+   "orig_elements": 88,
+   "poc_elements": 96,
+   "orig_height": 7356,
+   "poc_height": 7527,
+   "score": 59.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6663 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=6663 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=7222 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=7222 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "fontWeight 500 -> 600; backgroundColor rgb(229, 8, 18) -> rgb(24, 24, 24); paddingTop 12px -> 20px; paddingBottom 12px -> 20px; paddingLeft 24px -> 30px; paddingRight 24px -> 30px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo buchen",
+     "detail": "fontSize 15px -> 20px; fontWeight 400 -> 500; color rgb(63, 68, 75) -> rgb(255, 255, 255); backgroundColor rgb(249, 250, 250) -> rgb(41, 41, 41); paddingTop 12px -> 15px; paddingBottom 12px -> 15px; paddingLeft 24px -> 30px; paddingRight 24px -> 30px"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 82.4,
+     "tag": "a",
+     "text": "Verbesserte lokale SEO",
+     "detail": "orig 60,3360 214x26 -> poc 62,3424 290x20 (dx+2 dy+64 dw+76 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobi",
+     "detail": "poc y=250 370x120"
+    }
+   ]
+  },
+  "features_monitoring-reporting-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 82,
+    "STIL": 58
+   },
+   "pairs": 91,
+   "orig_elements": 95,
+   "poc_elements": 99,
+   "orig_height": 9662,
+   "poc_height": 9529,
+   "score": 45.5,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8969 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8969 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=9528 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=9528 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Erhöhung der lokalen Sichtbarkeit",
+     "detail": "orig 62,5275 194x46 -> poc 62,5144 290x40 (dx+0 dy-131 dw+96 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 84.1,
+     "tag": "a",
+     "text": "Optimierung der lokalen Werbeausgaben",
+     "detail": "orig 62,5208 219x46 -> poc 62,5077 290x40 (dx+0 dy-131 dw+71 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasi",
+     "detail": "poc y=250 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Monitoring & Reporting mit OMlocal! hilft Dir, Dein lokales Marketing effektiv z",
+     "detail": "poc y=7666 296x300"
+    }
+   ]
+  },
+  "features_reputation-management-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 77,
+    "STIL": 58
+   },
+   "pairs": 86,
+   "orig_elements": 90,
+   "poc_elements": 94,
+   "orig_height": 8541,
+   "poc_height": 8394,
+   "score": 47.7,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7848 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=7848 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8407 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=8407 187x27"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertr",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze OMlocal! für effektives Reputation Management und sorge dafür, dass Dein U",
+     "detail": "poc y=6561 296x270"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Software Reputation Management",
+     "detail": "poc y=6219 370x200"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "News- & Angebotskommunikation",
+     "detail": "poc y=7701 370x33"
+    }
+   ]
+  },
+  "features_storefinder-390": {
+   "counts": {
+    "FEHLT": 4,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 88,
+    "STIL": 60
+   },
+   "pairs": 97,
+   "orig_elements": 101,
+   "poc_elements": 105,
+   "orig_height": 9324,
+   "poc_height": 9177,
+   "score": 48.3,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8631 370x32"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "News- & Angebots­kommunikation",
+     "detail": "orig y=8631 370x30"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=9190 188x27"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig y=9190 187x27"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Verpasste Chancen",
+     "detail": "orig 20,2943 350x34 -> poc 20,2884 245x34 (dx+0 dy-59 dw-105 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Mobile-Optimierung",
+     "detail": "orig 62,4794 180x26 -> poc 62,4663 290x20 (dx+0 dy-131 dw+110 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Verbesserung der SEO",
+     "detail": "orig 62,4888 204x26 -> poc 62,4757 290x20 (dx+0 dy-131 dw+86 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "IT-unabhängig",
+     "detail": "orig 62,5029 127x26 -> poc 62,4898 290x20 (dx+0 dy-131 dw+163 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "paddingTop 20px -> 0px; paddingBottom 20px -> 0px; paddingLeft 30px -> 20px; paddingRight 30px -> 20px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 88.1,
+     "tag": "a",
+     "text": "Wertvolle Dateninsights",
+     "detail": "orig 62,4935 215x26 -> poc 62,4804 290x20 (dx+0 dy-131 dw+75 dh-6)"
+    }
+   ]
+  }
+ }
+}
