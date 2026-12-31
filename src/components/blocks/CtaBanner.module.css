@@ -107,7 +107,9 @@
 }
 
 .textLink {
-  display: block;
+  /* Original: reines Inline-<a> in der Textspalte -> Box nur so breit wie der Text
+     (Live 1440: 152,3764 322x26; display:block machte 568x30 daraus). */
+  display: inline;
   font-size: var(--fs-body);
   line-height: 30px;
   font-weight: 400;

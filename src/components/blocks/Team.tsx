@@ -11,9 +11,9 @@ import type { TeamMemberT } from './types'
  * rundes Portrait (150x150, zentriert) -> Name (20 px, zentriert) -> kurze rote Linie
  * (~272 px, 3 px) -> linksbuendige Bio (18/28 px).
  *
- * Der Name steht genau EINMAL: als Bildunterschrift (figcaption) unter dem Portrait. Der
- * doppelte Name am Bio-Anfang ("**Thorsten Loth**, Gruender ...") wird beim Import entfernt
- * (src/seed/import-all.ts, normalizeTeamSection) - im POC stand der Name sonst zweimal.
+ * Der Name steht unter dem Portrait (figcaption) UND - wie im Original - noch einmal fett am
+ * Anfang der Bio ("<strong>Thorsten Loth</strong>, Gruender ..."). Der Import
+ * (src/seed/import-all.ts, normalizeTeamSection) laesst diesen ersten Textknoten unveraendert.
  *
  * Die Einheit entsteht in groupBlocks() aus der Folge [image mit caption, richText] x >= 2
  * (der Import baut die Elementor-Spalten auf diese zwei Blocktypen um).

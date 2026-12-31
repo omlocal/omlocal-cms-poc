@@ -191,22 +191,10 @@ function normalizeTeamSection(blocks: any[]): { members: string[] } {
   const replaced = new Map<number, any[]>()
   for (const t of run) {
     const bio = blocks[t.at + 2]
-    // Fuehrenden, fett gesetzten Namen aus der Bio entfernen (der Name steht als Bild-Caption).
-    const para = bio?.content?.root?.children?.[0]
-    const kids: any[] = Array.isArray(para?.children) ? para.children : []
-    if (
-      kids[0]?.type === 'text' &&
-      typeof kids[0].format === 'number' &&
-      (kids[0].format & 1) !== 0 &&
-      clean(kids[0].text ?? '') === t.name
-    ) {
-      kids.shift()
-      const next = kids[0]
-      if (next?.type === 'text' && typeof next.text === 'string') {
-        next.text = next.text.replace(/^[,\s]+/, '')
-      }
-      para.children = kids
-    }
+    // Die Bio beginnt im Original mit dem fett gesetzten Namen ("**Thorsten Loth**, Gruender
+    // und Geschaeftsfuehrer ...") - genau so uebernehmen (Live-Messung 1440: erster Textknoten
+    // <strong>Thorsten Loth</strong>). Frueher wurde der Name hier entfernt; im POC fehlte er
+    // dadurch komplett und die Bio brach eine Zeile frueher um.
     replaced.set(t.at, [
       {
         blockType: 'image',

@@ -200,16 +200,71 @@
   display: block;
 }
 
-/* /ueber-uns/ (Original 1440 + 390, Elementor 21e02e0/3f2a91d/d34f159):
-   Hero-Reihe hat 30 px Margin unten, Textspalte 288 px links eingerueckt (1440),
-   Button volle Breite (390), Bildspalte 20 px Gap. */
+/* /ueber-uns/ (Live-Messung 1440/1024/390, Elementor 21e02e0/3f2a91d/d34f159/515397c):
+   Hero-Reihe volle Breite (kein 1420er-Container, kein Innenabstand) mit 30 px Margin
+   unten; Spalten 713 / 707 mit 20 px Gap; Textspalte 288 px links eingerueckt (1440);
+   Bildspalte rechtsbuendig, Bild 90 % der Spalte mit linkem Radius 20 px (1440:
+   803,230 637x297). Tablet/Mobil einspaltig, Bild 90 % zentriert mit Radius 20 px
+   (1024: 61,502 913x425; 390: 20,628 351x163). */
 :global(main[data-page-type='ueber-uns']) .inner {
   margin-bottom: 30px;
+  max-width: none;
+  padding: 0;
+  column-gap: 20px;
+  align-items: start;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1025px) {
+  :global(main[data-page-type='ueber-uns']) .inner {
+    grid-template-columns: minmax(0, 713fr) minmax(0, 707fr);
+  }
+
   :global(main[data-page-type='ueber-uns']) .copy {
-    padding-left: 278px;
+    padding-left: 288px;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .media {
+    justify-content: flex-end;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .img {
+    width: 90%;
+    max-width: 90%;
+    height: auto;
+    border-radius: 20px 0 0 20px;
+    color: #333;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  :global(main[data-page-type='ueber-uns']) .inner {
+    padding-left: 10px;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .copy {
+    padding: 10px;
+  }
+
+  /* Original 1024/768: Lead laeuft ueber die ganze Spalte (994 px, kein 62ch-Limit),
+     CTA-Button volle Breite. */
+  :global(main[data-page-type='ueber-uns']) .sub {
+    max-width: none;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .btn {
+    width: 100%;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .media {
+    justify-content: center;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .img {
+    width: 90%;
+    max-width: 90%;
+    height: auto;
+    border-radius: 20px;
+    color: #333;
   }
 }
 
@@ -224,7 +279,7 @@
   }
 
   :global(main[data-page-type='ueber-uns']) .copy {
-    padding: 10px 0;
+    padding: 10px;
   }
 
   :global(main[data-page-type='ueber-uns']) .btn {
@@ -232,7 +287,16 @@
   }
 
   :global(main[data-page-type='ueber-uns']) .media {
-    padding: 0 5%;
+    padding: 0;
+    justify-content: center;
+  }
+
+  :global(main[data-page-type='ueber-uns']) .img {
+    width: 90%;
+    max-width: 90%;
+    height: auto;
+    border-radius: 20px;
+    color: #333;
   }
 }
 
