@@ -38,21 +38,24 @@
   .band {
     max-width: none;
     margin: 0;
-    padding: 50px 10px 60px;
+    /* fix/logoband20 (live omlocal.de 1440, /pricing/ u. a.): Band 300 = 50 + 30 (H2) + 20
+       + 150 (Zellen 220 inkl. 10 Padding) + 50. Vorher Gap 30 + Padding-Bottom 60 -> 320,
+       alles darunter +20 px. */
+    padding: 50px 10px;
     min-height: 0;
     justify-content: flex-start;
-    gap: 30px;
+    gap: 20px;
   }
 
   /* Original: 6 Logo-Zellen a 200 px, Abstand 40, ueber die Breite verteilt (x 20/260/.../1220),
      nicht eng zentriert; Band 300 = 50 + 30 (H2) + 30 + 130 (Logos) + 60. */
   .band .list {
     display: grid;
-    grid-template-columns: repeat(6, 200px);
+    grid-template-columns: repeat(6, 220px);
     justify-content: center;
     justify-items: center;
     align-items: center;
-    gap: 40px;
+    gap: 20px;
   }
 }
 
