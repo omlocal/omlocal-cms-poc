@@ -1,0 +1,183 @@
+{
+ "pages": 2,
+ "totals": {
+  "FEHLT": 4,
+  "ZUSATZ": 59,
+  "GEOMETRIE": 41,
+  "STIL": 21
+ },
+ "results": {
+  "home-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 31,
+    "GEOMETRIE": 31,
+    "STIL": 13
+   },
+   "pairs": 139,
+   "orig_elements": 141,
+   "poc_elements": 170,
+   "orig_height": 9798,
+   "poc_height": 9798,
+   "score": 37.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=8089 418x28"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1247 1400x80"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Banken und Versicherungen",
+     "detail": "poc y=8089 418x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=7794 458x343"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,938 200x130 -> poc 1120,938 180x130 (dx-100 dy+0 dw-20 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Listing Management",
+     "detail": "orig 85,1423 1345x48 -> poc 90,1423 466x48 (dx+5 dy+0 dw-879 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2277 1345x48 -> poc 90,2277 222x48 (dx+5 dy+0 dw-1123 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,3130 1345x48 -> poc 90,3130 211x48 (dx+5 dy+0 dw-1134 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,4032 1345x48 -> poc 90,4032 175x48 (dx+5 dy+0 dw-1170 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Reputation Management",
+     "detail": "orig 85,4886 1345x48 -> poc 90,4886 440x48 (dx+5 dy+0 dw-905 dh+0)"
+    }
+   ]
+  },
+  "home-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 28,
+    "GEOMETRIE": 10,
+    "STIL": 8
+   },
+   "pairs": 125,
+   "orig_elements": 127,
+   "poc_elements": 153,
+   "orig_height": 14822,
+   "poc_height": 14822,
+   "score": 27.1,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=10610 328x28"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1573 370x125"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Automobilhandel",
+     "detail": "poc y=10610 328x28"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=10315 368x343"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2932 295x30 -> poc 90,2933 139x30 (dx+5 dy+1 dw-156 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,4122 295x30 -> poc 90,4122 132x30 (dx+5 dy+0 dw-163 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,5372 295x30 -> poc 90,5372 109x30 (dx+5 dy+0 dw-186 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Announcements",
+     "detail": "orig 85,8970 295x30 -> poc 90,8971 183x30 (dx+5 dy+1 dw-112 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verbessere Deine lokale SEO, steigere den Kundenfluss und pflege Deine Reputatio",
+     "detail": "poc y=320 370x120"
+    }
+   ]
+  }
+ }
+}
