@@ -295,7 +295,7 @@ main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-ty
 }
 
 main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
-  padding-bottom: 100px;
+  padding-bottom: 106px; /* fix/kontakt4: Original-Hero endet y=420 (1440) / 554 (390) */
 }
 
 main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:not(:first-of-type):has(> h2) {
@@ -733,13 +733,15 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
 
 /* /kontakt/ (fix/kontakt2): Platzhalter vor dem Consent-Klick so hoch wie das native
    Original-Formular (Felder + "Senden"), damit Sektion/Footer an der Original-Position
-   stehen. Der Brevo-iframe selbst behaelt nach dem Klick seine 900/1010 px. */
+   stehen. Der Brevo-iframe selbst behaelt nach dem Klick seine 900/1010 px.
+   fix/kontakt4: Live-Formular wuchs seit kontakt2 (reCAPTCHA-Consent-Box) auf 971/1304 px,
+   Seite live 2397/3898 -> Platzhalter 903/1243. */
 .om-formsection--kontakt .fbv-placeholder {
-  min-height: 730px;
+  min-height: 903px;
 }
 
 @media (max-width: 767px) {
   .om-formsection--kontakt .fbv-placeholder {
-    min-height: 994px;
+    min-height: 1243px;
   }
 }
