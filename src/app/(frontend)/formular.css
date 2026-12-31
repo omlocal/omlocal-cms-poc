@@ -284,6 +284,24 @@ main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-ty
   margin: 0;
 }
 
+/* fix/terminbuchen6: Original-Seitenzeile y=210 (Hero 2 px kuerzer); Wrapper = Elementor-
+   Widget 1ea69b0: x=20, ohne Padding, Farbe #333 (Titel selbst #292929). */
+main[data-page-slug='terminbuchen'] [data-block='hero'] {
+  padding-bottom: 20px;
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type {
+  max-width: 1400px;
+  width: auto;
+  margin: 0 max(20px, calc((100% - 1400px) / 2));
+  padding: 0;
+  color: #333;
+}
+
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type > * {
+  color: #292929;
+}
+
 /* /terminbuchen/: Abstand Intro -> graues Band setzt der iconBoxGrid-Block (margin-top 101 px). */
 main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
   margin-bottom: 0;
@@ -310,8 +328,9 @@ main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:not(:first-
    Beide #f6f6f6, ohne Abstand dazwischen -> ein durchgehendes Band wie im Original. */
 main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] {
   max-width: none;
-  margin: 101px 0 0;
-  padding: 41px var(--om-pad) 21px;
+  /* fix/terminbuchen6: Original-Band y=420, Icon-Box y=460 (50 hoch), Karte y=530. */
+  margin: 108px 0 0;
+  padding: 40px var(--om-pad) 20px;
   background: var(--om-light);
 }
 
@@ -333,40 +352,45 @@ main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li
 }
 
 main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li > span {
-  width: 48px;
-  height: 48px;
+  width: 50px;
+  height: 50px;
 }
 
-main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li h3 {
+/* Titel ist ein h2 (Original elementor-icon-box-title, 32/38.4). */
+main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li :is(h2, h3) {
   font-size: 32px;
-  line-height: 38px;
+  line-height: 38.4px;
   margin: 0;
 }
 
 @media (max-width: 767px) {
   /* Original: Icon ueber der Ueberschrift (elementor-mobile-position-block-start). */
   main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] {
-    margin-top: 100px;
-    padding: 41px var(--om-pad) 21px;
+    margin-top: 104px;
+    padding: 40px var(--om-pad) 21px;
   }
 
   main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li {
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
   }
 }
 
 .om-formsection--termin {
   width: 100%;
   background: var(--om-light);
-  padding: 0 0 40px;
+  padding: 0 10px 40px; /* Original-Container f1602ac: x=10, 1420 breit */
 }
 
-/* Weisse Karte 500 px (mobil volle Breite minus 10 px Rand), 1 px #bfbfbf,
+.om-formsection--termin .ftermin {
+  color: #333; /* Original-Container f1602ac */
+}
+
+/* Weisse Karte 500 px (mobil volle Containerbreite), 1 px #bfbfbf,
    Padding 12/20/20 -> Select 458x41 (Original). */
 .om-formsection--termin .fcard {
   width: 500px;
-  max-width: calc(100% - 20px);
+  max-width: 100%;
   margin: 0 auto;
   padding: 12px 20px 20px;
   background: #fff;
@@ -406,7 +430,7 @@ main[data-page-slug='terminbuchen'] > .blocks > div[data-block='iconBoxGrid'] li
    darin die hellgraue Flaeche mit dem Inhalt. Ohne Auswahl ist der Container leer
    (height:0) und damit unsichtbar. */
 #ctinhalt {
-  margin-top: 40px;
+  margin: 40px -10px 0; /* Sektion hat 10 px Seitenpadding -> rotes Band weiter vollbreit */
   background: var(--om-accent);
   padding: 80px var(--om-pad);
 }
@@ -710,9 +734,18 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
   .om-formsection--termin .fcard {
     width: 100%;
     max-width: 100%;
-    border-left: 0;
-    border-right: 0;
-    padding: 12px var(--om-pad) 20px;
+    padding: 12px 20px 20px; /* fix/terminbuchen6: Original x=10, 370 breit, Rahmen + 20 px */
+  }
+
+  /* fix/terminbuchen6: Original mobil H1 + Intro x=20 (350 breit), Intro 20 px unter der Zeile. */
+  main[data-page-slug='terminbuchen'] [data-block='hero'] :has(> h1) {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type + div[data-block='richText'] {
+    margin-top: 20px;
+    padding: 0 20px;
   }
 
   .om-formsection--kontakt {
