@@ -38,21 +38,21 @@
   .band {
     max-width: none;
     margin: 0;
-    padding: 50px 10px 60px;
+    padding: 50px 10px;
     min-height: 0;
     justify-content: flex-start;
-    gap: 30px;
+    gap: 20px;
   }
 
-  /* Original: 6 Logo-Zellen a 200 px, Abstand 40, ueber die Breite verteilt (x 20/260/.../1220),
-     nicht eng zentriert; Band 300 = 50 + 30 (H2) + 30 + 130 (Logos) + 60. */
+  /* Original (live 1440): 6 Logo-Zellen a 220 px mit 10 px Innenabstand (= Logo 200x130),
+     Gap 20, x 10..1430; Band 300 = 50 + 30 (H2) + 20 + 150 (Logo-Reihe) + 50. */
   .band .list {
     display: grid;
-    grid-template-columns: repeat(6, 200px);
+    grid-template-columns: repeat(6, 220px);
     justify-content: center;
     justify-items: center;
     align-items: center;
-    gap: 40px;
+    gap: 20px;
   }
 }
 

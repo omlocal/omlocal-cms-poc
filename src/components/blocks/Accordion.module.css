@@ -172,13 +172,15 @@
    3 Zeilen). Titel features 20/20 700 (auch mobil), services 16/16 700. */
 :global(main[data-page-slug^='features/']) .list,
 :global(main[data-page-slug^='services/local-se']) .list,
-:global(main[data-page-slug='services/individuelle-anpassung']) .list {
+:global(main[data-page-slug='services/individuelle-anpassung']) .list,
+:global(main[data-page-slug='services/implementierung']) .list {
   gap: 0;
 }
 
 :global(main[data-page-slug^='features/']) .list > * + *,
 :global(main[data-page-slug^='services/local-se']) .list > * + *,
-:global(main[data-page-slug='services/individuelle-anpassung']) .list > * + * {
+:global(main[data-page-slug='services/individuelle-anpassung']) .list > * + *,
+:global(main[data-page-slug='services/implementierung']) .list > * + * {
   border-top: 0;
 }
 
@@ -190,12 +192,14 @@
 
 :global(main[data-page-slug^='features/']) .content,
 :global(main[data-page-slug^='services/local-se']) .content,
-:global(main[data-page-slug='services/individuelle-anpassung']) .content {
+:global(main[data-page-slug='services/individuelle-anpassung']) .content,
+:global(main[data-page-slug='services/implementierung']) .content {
   padding-bottom: 29.4px;
 }
 
 :global(main[data-page-slug^='services/local-se']) .summary,
-:global(main[data-page-slug='services/individuelle-anpassung']) .summary {
+:global(main[data-page-slug='services/individuelle-anpassung']) .summary,
+:global(main[data-page-slug='services/implementierung']) .summary {
   font-size: 16px;
   line-height: 17px;
 }
@@ -207,7 +211,8 @@
 
   :global(main[data-page-slug^='features/']) .content,
   :global(main[data-page-slug^='services/local-se']) .content,
-  :global(main[data-page-slug='services/individuelle-anpassung']) .content {
+  :global(main[data-page-slug='services/individuelle-anpassung']) .content,
+  :global(main[data-page-slug='services/implementierung']) .content {
     padding-bottom: 21.4px;
   }
 }

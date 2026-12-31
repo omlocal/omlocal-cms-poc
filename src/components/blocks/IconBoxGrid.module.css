@@ -371,6 +371,20 @@
     grid-template-columns: minmax(0, 1fr);
     gap: 15px;
   }
+
+  /* /services/implementierung/ mobil (live 390): Icon-Boxen stehen wie bei den Branchen
+     untereinander - Icon 50 px mittig ueber Titel/Absatz, Text volle Spaltenbreite
+     (350 px in den Splits, 370 px im Support-Block), text-align center. */
+  :global(main[data-page-slug='services/implementierung']) .checkItem {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+    justify-items: center;
+    text-align: center;
+  }
+
+  :global(main[data-page-slug='services/implementierung']) .checkBody {
+    width: 100%;
+  }
 }
 
 /* fix/services2: /services/individuelle-anpassung/ "Der Customizing-Prozess" steht im
