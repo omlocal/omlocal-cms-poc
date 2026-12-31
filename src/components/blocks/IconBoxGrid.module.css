@@ -327,6 +327,28 @@
   line-height: 1.2;
 }
 
+/* fix/home5: Startseiten-Feature-Labels (<div class="IconBoxGrid__section solo">) sind im
+   Original volle Breite: Wrapper x=10 w=1420, Icon 60 + 15 px + Titel 1345x48 ab x=85
+   (POC: 48rem-Kappung + Gap 20 -> Titel nur Textbreite 466 ab x=90). */
+:global(main[data-page-type='start']) .section[data-layout='solo'] {
+  max-width: none;
+  padding-left: var(--om-pad);
+  padding-right: var(--om-pad);
+}
+
+:global(main[data-page-type='start']) .solo .grid[data-count='1'] {
+  max-width: none;
+}
+
+:global(main[data-page-type='start']) .solo .card {
+  gap: 15px;
+}
+
+:global(main[data-page-type='start']) .solo .itemTitle {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
 @media (max-width: 1024px) {
   .grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

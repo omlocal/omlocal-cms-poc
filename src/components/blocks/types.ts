@@ -104,6 +104,8 @@ export type HeadingPlan = {
   h1Source?: 'hero' | 'heading' | 'none'
   /** heading-Bloecke, die im Original ein <div> (Elementor-heading-title) sind: optisch Titel, semantisch keine Ueberschrift. */
   labelKeys?: Record<string, boolean>
+  /** heading-Bloecke, die im Original ein Premium-Dual-Header sind (Text in 2 Spans, 2. Teil rot). */
+  dualHeaderKeys?: Record<string, boolean>
 }
 
 /** logoStrip (Referenzen-Leiste) – Felder kommen aus dem Schema des Parallel-Workers, hier lokal typisiert. */

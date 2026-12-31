@@ -81,6 +81,16 @@
   color: var(--om-accent);
 }
 
+/* Dual-Header-Spans (fix/home5): Farbe/Level kommen aus den Startseiten-Regeln in globals.css. */
+.dh1,
+.dh2 {
+  font-weight: 600;
+}
+
+.dh2 {
+  color: var(--om-accent);
+}
+
 .h2token .hl,
 .kickerInk .hl {
   color: var(--om-accent);

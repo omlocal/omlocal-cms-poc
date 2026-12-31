@@ -108,7 +108,7 @@ export function CardGrid({
 
   if (carousel) {
     const head = headingBlock?.text?.trim() ? (
-      <Heading block={headingBlock} level={2} id={headingId} />
+      <Heading block={headingBlock} level={2} id={headingId} dualHeader={carousel} />
     ) : undefined
     return (
       <CardCarousel count={usable.length} labelledBy={headingId ?? labelledBy} head={head}>

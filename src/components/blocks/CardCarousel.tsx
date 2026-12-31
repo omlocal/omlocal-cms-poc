@@ -108,7 +108,7 @@ export function CardCarousel({
       {...(labelledBy ? { 'aria-labelledby': labelledBy } : { 'aria-label': 'Übersicht' })}
     >
       <div className={s.inner}>
-        <div className={s.top}>
+        <div className={s.top} data-carousel-top>
           {head ? <div className={s.head}>{head}</div> : <span />}
           <div className={s.arrows}>
             <button type="button" className={s.arrow} aria-label="Voriger" onClick={() => go(-1)}>
