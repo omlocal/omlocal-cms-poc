@@ -1001,3 +1001,29 @@
     margin-top: 20px;
   }
 }
+
+/* fix/seo1410: Prozess-Sektion ohne Akkordeon (/services/local-seo|individuelle-anpassung/,
+   Checkliste statt Akkordeon) folgt demselben Elementor-Raster wie die Akkordeon-Zone:
+   live 1440 Zeile x10 w1420 ohne Innenpadding, Bildspalte 568 (Padding 10/25/10/0, Bild
+   543 bei x10), Textspalte 852 bei x578 (Padding 10/0/10/25 -> H2/H3 ab x603 bzw. 668). */
+@media (min-width: 768px) {
+  :global(main[data-page-slug^='services/local-se']) .processSection .inner,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .processSection .inner {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  :global(main[data-page-slug^='services/local-se']) .processSection[data-media-side='left'] .media,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .processSection[data-media-side='left'] .media,
+  :global(main[data-page-slug^='services/local-se']) .processSection[data-media-side='right'] .content,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .processSection[data-media-side='right'] .content {
+    padding: 10px 25px 10px 0;
+  }
+
+  :global(main[data-page-slug^='services/local-se']) .processSection[data-media-side='left'] .content,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .processSection[data-media-side='left'] .content,
+  :global(main[data-page-slug^='services/local-se']) .processSection[data-media-side='right'] .media,
+  :global(main[data-page-slug='services/individuelle-anpassung']) .processSection[data-media-side='right'] .media {
+    padding: 10px 0 10px 25px;
+  }
+}

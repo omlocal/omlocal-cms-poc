@@ -60,6 +60,11 @@
   max-width: none;
   padding: 0;
   column-gap: 20px;
+  /* fix/seo1410: Elementor-Flex (beide 50 %, flex-shrink 1) verteilt den 20-px-Ueberhang
+     nach INNERER Basis (Copy 30 % wegen 20 % Padding, Bild 50 %): Copy -7,5, Bild -12,5
+     -> live 712,5 / 707,5 bei 1440. Mit 1fr/1fr waren es 710/710 -> H1
+     'Lebensmitteleinzelhandel' (425 vs 422 px) brach um (+45 px Hero-Hoehe). */
+  grid-template-columns: minmax(0, calc(50% - 7.5px)) minmax(0, calc(50% - 12.5px));
 }
 
 /* Startseite: etwas mehr Platz fuer den Text (1.1 : 0.9) */
@@ -89,7 +94,7 @@
 .detail .copy {
   /* 40 % der Spalte (= 710 px bei 1440) + 4 px = exakt 20 % der Zeile (288 px), weil
      die Spalte (Zeile - 20 px Gap) / 2 breit ist. */
-  padding-left: calc(40% + 4px);
+  padding-left: calc(40% + 3px); /* fix/seo1410: 40 % von 712,5 + 3 = 288 */
 }
 
 .hub .media,
@@ -109,11 +114,7 @@
 
 /* fix/localads1440 (live 1440): Original-Bildspalte 708 px -> Bild 90 % = 637x509, Hero 839;
    POC-Spalte 710 -> 639x511 (+2 px). */
-@media (min-width: 768px) {
-  :global(main[data-page-slug='features/local-ads']) .detail .media {
-    padding-left: 2px;
-  }
-}
+/* fix/seo1410: Bildspalte jetzt exakt 707,5 (s. .detail .inner) -> Sonderregel entfallen. */
 
 /* Detailseiten mit Elementor-Template 2272 (use-cases/*, services/*, pricing):
    Hero-Container padding 0 10px, Zeile max-width 1420 mit padding 150/0, Spalten 45/55,
@@ -155,6 +156,16 @@
   font-weight: 600;
   margin: 0 0 20px;
   overflow-wrap: break-word;
+}
+
+/* fix/seo1410: live 1440 bricht ueberlange Einzelwoerter im 21e02e0-Hero NICHT um
+   ('Lebensmitteleinzelhandel' 550 px laeuft ueber die 425-px-Spalte, H1 1 Zeile / 56 hoch);
+   POC brach auf 2 Zeilen (112) -> H1 y 327 statt 354, Button +29. Nur Desktop. */
+@media (min-width: 1025px) {
+  .hub .h1,
+  .detail .h1 {
+    overflow-wrap: normal;
+  }
 }
 
 .light .h1,
@@ -531,6 +542,9 @@
      (branchen/apotheken, features/local-ads: Hero 791/799, Padding 80px 0). */
   .hero.detail {
     padding: 80px 0;
+    /* 21e02e0 hat keine Mindesthoehe: Hoehe = Inhalt (features/announcements 390:
+       Bild 281 -> Hero 739, nicht 761 -> sonst +22 px Versatz der ganzen Seite). */
+    min-height: 0;
   }
 
   /* Template 2272 mobil (Original 390: Zeile padding 80/0, Bild 100 % mit Radius 20). */
