@@ -43,9 +43,12 @@
 }
 
 .summary {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
+  /* fix/cs390: Original ist ein Block-Container (div.elementor-tab-title) mit
+     gefloatetem Chevron; der Titel ist ein inline-<a>. Nur so ist die Titelbox so breit
+     wie ihre laengste Zeile (live 390: 211/225/257x38 statt POC 295x32) und der
+     Zeilenkasten 38 statt 32 hoch. Mit display:flex war das <a> ein Flex-Item und
+     fuellte die ganze Zeile. */
+  display: block;
   padding: 15px 20px;
   background: var(--om-ink);
   color: var(--om-surface);
@@ -61,12 +64,14 @@
 }
 
 .icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: flex-start;
-  flex: 0 0 auto;
+  /* fix/cs390: wie im Original (Elementor: span.elementor-accordion-icon) gefloatet,
+     damit der Titel daneben fliesst und seine Box der laengsten Zeile entspricht. */
+  float: left;
+  display: block;
   width: 1.5em;
-  height: 1em;
+  /* Live: 18 px (beide Breiten). Muss hoeher als die Titelzeile (16) sein, sonst
+     beginnt die 2. Titelzeile unter dem Chevron (live: beide Zeilen ab x 57). */
+  height: 18px;
   line-height: 1;
   color: var(--om-surface);
 }
@@ -92,8 +97,9 @@
 }
 
 .title {
-  /* Original: a.elementor-accordion-title ist so breit wie der Text (fix/services2). */
-  flex: 0 1 auto;
+  /* Original: a.elementor-accordion-title ist so breit wie der Text (fix/services2);
+     fix/cs390: inline (nicht Flex-Item) -> Box = laengste Zeile. */
+  display: inline;
   min-width: 0;
   color: inherit;
   text-decoration: none;
