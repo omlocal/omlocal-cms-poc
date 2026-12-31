@@ -1,0 +1,352 @@
+[
+ {
+  "u": "/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/apotheken/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/automobilhandel/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/autowerkstaetten/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/branchen/banken-versicherungen/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/fachhandel/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/bildungseinrichtungen/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/fashion-und-bekleidungshandel/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/gastronomie/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/gesundheitsservices/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/lebensmitteleinzelhandel/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/branchen/post-und-lieferdienste/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/spa-und-beauty-services/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/steuerberater/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/zahnaerzte/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/services/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/use-cases/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/fitnessstudios/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/terminbuchen/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/pricing/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/kontakt/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/reputation-management/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/use-cases/customer-service/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/features/announcements/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/local-ads/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/use-cases/filial-marketing/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/use-cases/news-angebotskommunikation/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/use-cases/brand-management/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/use-cases/local-recruiting/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/local-listing-management/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/storefinder/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/local-pages/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/features/monitoring-reporting/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/services/implementierung/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/services/individuelle-anpassung/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/services/local-seo/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/services/local-sea/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ },
+ {
+  "u": "/branchen/hotels/",
+  "1440": 665,
+  "btn": false,
+  "mixed": [
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-legacy-backward-compatibility.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.4",
+   "http://omlocal.de/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=3.35.1",
+   "http://omlocal.de/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=3.35.4",
+   "http://omlocal.de/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/premium-nav-menu.min.js?ver=4.11.69",
+   "http://omlocal.de/wp-includes/js/wp-emoji-release.min.js?ver=6.9.1"
+  ],
+  "390": 1396
+ },
+ {
+  "u": "/ueber-uns/",
+  "1440": 710,
+  "btn": true,
+  "mixed": [],
+  "390": 1441
+ }
+]
