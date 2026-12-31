@@ -1086,3 +1086,8 @@ main[data-page-type='start'] [data-block='cards'] [class*='_top_'] {
 @media (max-width: 767px) {
   main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
 }
+/* fix/repmgmt5: derselbe 14,4-px-Nachlauf gilt auch Desktop (live 1440: Text-Widget
+   104 hoch = 90 Text + 14,4; reputation/storefinder/monitoring fehlten je 14 px). */
+@media (min-width: 768px) {
+  main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { padding-bottom: 14.4px; }
+}

@@ -1,0 +1,1043 @@
+{
+ "pages": 12,
+ "totals": {
+  "FEHLT": 0,
+  "ZUSATZ": 79,
+  "GEOMETRIE": 131,
+  "STIL": 148
+ },
+ "results": {
+  "features_monitoring-reporting-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 11,
+    "STIL": 17
+   },
+   "pairs": 105,
+   "orig_elements": 105,
+   "poc_elements": 108,
+   "orig_height": 5545,
+   "poc_height": 5546,
+   "score": 7.9,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasi",
+     "detail": "poc y=451 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Monitoring & Reporting mit OMlocal! hilft Dir, Dein lokales Marketing effektiv z",
+     "detail": "poc y=4477 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Software Monitoring und Reporting",
+     "detail": "poc y=4241 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Echtzeit-Überwachung Deiner lokalen Kampagnen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Standortspezifische Berichte",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Optimierung der lokalen Werbeausgaben",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhung der lokalen Sichtbarkeit",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Einheitliche Daten und Vergleiche zwischen Standorten",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "features_monitoring-reporting-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 4,
+    "STIL": 14
+   },
+   "pairs": 95,
+   "orig_elements": 95,
+   "poc_elements": 98,
+   "orig_height": 9662,
+   "poc_height": 9662,
+   "score": 8.4,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 96.4,
+     "tag": "a",
+     "text": "Erhöhung der lokalen Sichtbarkeit",
+     "detail": "orig 62,5275 194x46 -> poc 62,5279 290x40 (dx+0 dy+4 dw+96 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verfolge die Performance Deiner Kampagnen an jedem Standort und treffe datenbasi",
+     "detail": "poc y=250 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Monitoring & Reporting mit OMlocal! hilft Dir, Dein lokales Marketing effektiv z",
+     "detail": "poc y=7801 296x300"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 71.4,
+     "tag": "a",
+     "text": "Optimierung der lokalen Werbeausgaben",
+     "detail": "orig 62,5208 219x46 -> poc 62,5212 290x40 (dx+0 dy+4 dw+71 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 40.0,
+     "tag": "img",
+     "text": "OMlocal! Logo weiß",
+     "detail": "orig 10,446 165x45 -> poc 10,27 165x45 (dx+0 dy-419 dw+0 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Echtzeit-Überwachung Deiner lokalen Kampagnen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Standortspezifische Berichte",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Optimierung der lokalen Werbeausgaben",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhung der lokalen Sichtbarkeit",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "features_reputation-management-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 0,
+    "STIL": 14
+   },
+   "pairs": 90,
+   "orig_elements": 90,
+   "poc_elements": 103,
+   "orig_height": 5193,
+   "poc_height": 5195,
+   "score": 15.2,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "features_reputation-management-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 1,
+    "STIL": 14
+   },
+   "pairs": 90,
+   "orig_elements": 90,
+   "poc_elements": 93,
+   "orig_height": 8541,
+   "poc_height": 8542,
+   "score": 7.0,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertr",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze OMlocal! für effektives Reputation Management und sorge dafür, dass Dein U",
+     "detail": "poc y=6710 296x270"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 60.4,
+     "tag": "a",
+     "text": "Zentrale Verwaltung aller Bewertungen",
+     "detail": "orig 62,3879 230x46 -> poc 62,3883 290x40 (dx+0 dy+4 dw+60 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Zentrale Verwaltung aller Bewertungen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Schnelle Reaktionszeiten",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Analyse und Berichterstattung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserung der lokalen SEO",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhung der Kundenbindung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "OMlocal! Software Reputation Management",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    }
+   ]
+  },
+  "features_storefinder-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 11,
+    "STIL": 19
+   },
+   "pairs": 111,
+   "orig_elements": 111,
+   "poc_elements": 114,
+   "orig_height": 5570,
+   "poc_height": 5571,
+   "score": 8.2,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Führe Deine Kunden direkt zu Deinen Standorten – schnell, einfach und mobil-opti",
+     "detail": "poc y=423 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze den OMlocal! Store Finder, um Deinen Kunden eine schnelle, komfortable und",
+     "detail": "poc y=4502 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Software Storefinder",
+     "detail": "poc y=4266 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Einfache Auffindbarkeit Deiner Filialen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Mobile-Optimierung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhte Kundenfrequenz",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserung der SEO",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Wertvolle Dateninsights",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Steigerung der Markenbindung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "IT-unabhängig",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "features_storefinder-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 4,
+    "STIL": 16
+   },
+   "pairs": 101,
+   "orig_elements": 101,
+   "poc_elements": 104,
+   "orig_height": 9324,
+   "poc_height": 9325,
+   "score": 8.2,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Verpasste Chancen",
+     "detail": "orig 20,2943 350x34 -> poc 20,2944 245x34 (dx+0 dy+1 dw-105 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Führe Deine Kunden direkt zu Deinen Standorten – schnell, einfach und mobil-opti",
+     "detail": "poc y=250 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze den OMlocal! Store Finder, um Deinen Kunden eine schnelle, komfortable und",
+     "detail": "poc y=7493 296x270"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 45.0,
+     "tag": "h3",
+     "text": "Zeitaufwand für Kunden",
+     "detail": "orig 20,3182 350x34 -> poc 20,3182 305x34 (dx+0 dy+0 dw-45 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Einfache Auffindbarkeit Deiner Filialen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Mobile-Optimierung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhte Kundenfrequenz",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserung der SEO",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Wertvolle Dateninsights",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "use-cases_customer-service-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 0,
+    "STIL": 9
+   },
+   "pairs": 92,
+   "orig_elements": 92,
+   "poc_elements": 105,
+   "orig_height": 4841,
+   "poc_height": 4841,
+   "score": 15.1,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "use-cases_customer-service-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 90,
+    "STIL": 9
+   },
+   "pairs": 92,
+   "orig_elements": 92,
+   "poc_elements": 96,
+   "orig_height": 8338,
+   "poc_height": 8310,
+   "score": 14.7,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 20,1379 155x101 -> poc 228,1364 130x71 (dx+208 dy-15 dw-25 dh-30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 228,1394 130x71 -> poc 20,1349 155x101 (dx-208 dy-45 dw+25 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.4,
+     "tag": "a",
+     "text": "Monitoring und Reporting zur Verbesserung des Service",
+     "detail": "orig 57,4643 211x38 -> poc 57,4619 295x32 (dx+0 dy-24 dw+84 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lokale Kundenbindung durch exzellenten Service Für Multi-Location-Unternehmen mi",
+     "detail": "poc y=280 370x330"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! hilft Dir dabei, den Kundenservice für all Deine Standorte effizienter ",
+     "detail": "poc y=6418 296x330"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Kundenservice",
+     "detail": "poc y=6076 370x200"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 72.8,
+     "tag": "a",
+     "text": "Zentrales Management von Kundenanfragen und Feedback",
+     "detail": "orig 57,4399 225x38 -> poc 57,4371 295x32 (dx+0 dy-28 dw+70 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "OMlocal! Kundenservice",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "OMlocal! Kundenservice",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    }
+   ]
+  },
+  "use-cases_filial-marketing-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 3,
+    "STIL": 9
+   },
+   "pairs": 94,
+   "orig_elements": 94,
+   "poc_elements": 107,
+   "orig_height": 4743,
+   "poc_height": 4749,
+   "score": 14.9,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "use-cases_filial-marketing-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 5,
+    "STIL": 9
+   },
+   "pairs": 94,
+   "orig_elements": 94,
+   "poc_elements": 98,
+   "orig_height": 8316,
+   "poc_height": 8317,
+   "score": 9.8,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Die Lösung für Multi-Location-Unternehmen Unternehmen, die Hunderte oder sogar T",
+     "detail": "poc y=280 370x420"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! ist die perfekte Lösung für Unternehmen mit großen Filialnetzen, die ei",
+     "detail": "poc y=6395 296x360"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Filialmarketing",
+     "detail": "poc y=6083 370x200"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 77.2,
+     "tag": "a",
+     "text": "Zentrale Steuerung und lokale Anpassungen für jede Filiale",
+     "detail": "orig 57,4139 218x38 -> poc 57,4141 295x32 (dx+0 dy+2 dw+77 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 75.5,
+     "tag": "a",
+     "text": "Zentrale Berichterstellung und Performance-Analysen",
+     "detail": "orig 57,4400 220x38 -> poc 57,4405 295x32 (dx+0 dy+5 dw+75 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Filialmarketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Filialmarketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 54.3,
+     "tag": "a",
+     "text": "Skalierbare Local Pages für jeden Standort",
+     "detail": "orig 57,4278 241x38 -> poc 57,4281 295x32 (dx+0 dy+3 dw+54 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 33.3,
+     "tag": "a",
+     "text": "Automatisiertes Local Listing Management für unbegrenzt viele Standorte",
+     "detail": "orig 38,4200 262x55 -> poc 57,4203 295x48 (dx+19 dy+3 dw+33 dh-7)"
+    }
+   ]
+  },
+  "use-cases_news-angebotskommunikation-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 0,
+    "STIL": 9
+   },
+   "pairs": 92,
+   "orig_elements": 92,
+   "poc_elements": 105,
+   "orig_height": 4752,
+   "poc_height": 4751,
+   "score": 15.1,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "use-cases_news-angebotskommunikation-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 2,
+    "STIL": 9
+   },
+   "pairs": 92,
+   "orig_elements": 92,
+   "poc_elements": 96,
+   "orig_height": 8199,
+   "poc_height": 8205,
+   "score": 7.6,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Effiziente Ankündigungen für jede Filiale Unternehmen mit vielen Standorten steh",
+     "detail": "poc y=320 370x420"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! bietet Dir die perfekte Lösung, um News und Angebote zentral zu steuern",
+     "detail": "poc y=6344 296x300"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Newsbereich",
+     "detail": "poc y=6002 370x200"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Newsbereich",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Newsbereich",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Newsbereich",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  }
+ }
+}
