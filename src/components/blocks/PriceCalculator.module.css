@@ -23,6 +23,7 @@
   align-items: center;
   text-align: center;
   margin: 0 0 20px;
+  color: #333; /* fix/color333: Icon-Box-Widget live #333 (Titel selbst #292929) */
 }
 
 .icon {
