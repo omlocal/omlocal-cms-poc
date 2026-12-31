@@ -18,6 +18,7 @@ export function Heading({
   styleLevel,
   id,
   asLabel,
+  dualHeader,
 }: {
   block: HeadingBlockT
   level: 1 | 2 | 3 | 4
@@ -25,6 +26,8 @@ export function Heading({
   id?: string
   /** Original ist ein <div class="elementor-heading-title">: optisch Titel, semantisch keine Ueberschrift. */
   asLabel?: boolean
+  /** Original Premium-Dual-Header (/): Text in zwei Spans, letztes Wort im Akzentrot. */
+  dualHeader?: boolean
 }) {
   const text = block.text?.trim()
   if (!text) return null
@@ -36,18 +39,30 @@ export function Heading({
   const isKicker = rawLevel === 'kicker' || rawLevel === 'kicker-ink'
   const isToken30 = rawLevel === 'h2-30'
 
-  const content =
-    hl && hlIdx >= 0 ? (
-      <>
-        {text.slice(0, hlIdx)}
-        <span className={s.hl} data-highlight>
-          {hl}
-        </span>
-        {text.slice(hlIdx + hl.length)}
-      </>
-    ) : (
-      text
-    )
+  const content = dualHeader && text.includes(' ') ? (
+    (() => {
+      // Original-Premium-Dual-Header: zwei Spans, 2. Teil im Akzentrot.
+      // <span class="premium-dual-header-first-span">Erstklassige </span>
+      // <span class="premium-dual-header-second-header">Referenzen</span>
+      const cut = hl && hlIdx >= 0 ? hlIdx : text.lastIndexOf(' ') + 1
+      return (
+        <>
+          <span className={s.dh1}>{text.slice(0, cut)}</span>
+          <span className={s.dh2}>{text.slice(cut)}</span>
+        </>
+      )
+    })()
+  ) : hl && hlIdx >= 0 ? (
+    <>
+      {text.slice(0, hlIdx)}
+      <span className={s.hl} data-highlight>
+        {hl}
+      </span>
+      {text.slice(hlIdx + hl.length)}
+    </>
+  ) : (
+    text
+  )
 
   if (isKicker) {
     const cls = `${s.kicker}${rawLevel === 'kicker-ink' ? ` ${s.kickerInk}` : ''}`
@@ -73,7 +88,7 @@ export function Heading({
       data-block="heading"
       {...(asLabel ? { 'data-heading-label': 'true' } : {})}
     >
-      <Tag id={id} className={cls}>
+      <Tag id={id} className={cls} {...(asLabel ? { 'data-heading-label': 'true' } : {})}>
         {content}
       </Tag>
     </div>

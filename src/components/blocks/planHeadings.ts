@@ -49,13 +49,17 @@ export type H1Source = 'hero' | 'heading' | 'none'
  */
 export function planHeadings(
   units: Unit[],
-  opts: { allowH1Promotion?: boolean; labelAfterHero?: boolean } = {},
+  opts: { allowH1Promotion?: boolean; labelAfterHero?: boolean; startPage?: boolean } = {},
 ): HeadingPlan {
   const allowH1Promotion = opts.allowH1Promotion ?? true
   // /kontakt/, /terminbuchen/ (fix/kontakt2): die grosse Zeile direkt unter dem Eyebrow-H1
   // ("Dein Weg zu erfolgreichem Local Marketing" / "Buche jetzt Deinen Demo-Termin") ist im
   // Original ein <div class="elementor-heading-title">, keine Ueberschrift.
   const labelAfterHero = opts.labelAfterHero ?? false
+  // Startseite (fix/home5): die rote Intro-Zeile ("OMlocal! vereinfacht das Management ...")
+  // direkt nach der Intro-Zeile 1 unter dem Logo-Band ist im Original ein
+  // <div class="elementor-heading-title">, keine Ueberschrift.
+  const startPage = opts.startPage ?? false
   const hasHero = units.some(
     (u) =>
       u.kind === 'block' &&
@@ -70,6 +74,7 @@ export function planHeadings(
   const unitLevel: Record<string, 1 | 2 | 3 | 4> = {}
   const itemLevel: Record<string, 2 | 3 | 4> = {}
   const labelKeys: Record<string, boolean> = {}
+  const dualHeaderKeys: Record<string, boolean> = {}
 
   const cap = (level: number) => Math.min(level, Math.max(2, cur + 1)) as 2 | 3 | 4
 
@@ -122,6 +127,25 @@ export function planHeadings(
         continue
       }
       const next = units[i + 1]
+      // Startseite: Ueberschrift direkt vor den Testimonials ist ein Premium-Dual-Header
+      // ("Erstklassige | Referenzen": 2 Spans, 2. Teil rot).
+      if (raw === 'h2' && startPage && next?.kind === 'testimonials') {
+        dualHeaderKeys[u.key] = true
+      }
+      // Startseite: Logo-Band -> heading (Zeile 1) -> heading (Zeile 2, rot, div-Label)
+      const prev2 = units[i - 2]
+      if (
+        raw === 'h2' &&
+        startPage &&
+        prev?.kind === 'block' &&
+        (prev.block.blockType as string) === 'heading' &&
+        prev2?.kind === 'block' &&
+        (prev2.block.blockType as string) === 'logoStrip'
+      ) {
+        labelKeys[u.key] = true
+        unitLevel[u.key] = 2
+        continue
+      }
       // fix/sektionen gruppiert Inhalte in 'split'-Einheiten: fuer die Label-Signatur
       // zaehlt dann der erste Block der Split-Einheit (z. B. Icon-Badge/iconList).
       const nextBlock =
@@ -184,5 +208,5 @@ export function planHeadings(
     }
   }
 
-  return { unitLevel, itemLevel, h1Promoted: promoted, h1Source, labelKeys }
+  return { unitLevel, itemLevel, h1Promoted: promoted, h1Source, labelKeys, dualHeaderKeys }
 }

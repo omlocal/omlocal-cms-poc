@@ -47,10 +47,13 @@
     gap: 20px;
   }
 
-  /* Original: 6 Logo-Zellen a 200 px, Abstand 40, ueber die Breite verteilt (x 20/260/.../1220),
-     nicht eng zentriert; Band 300 = 50 + 30 (H2) + 30 + 130 (Logos) + 60. */
+  /* Live 1440: 6 Logo-Zellen a 220 px (10 px Padding -> Logo 200x130), Gap 20, ueber die
+     volle Bandbreite 1420: Zellen x 10/250/490/730/970/1210, Bilder x 20/260/500/775(C&A)/
+     980/1220. fix/home5: vorher 200-px-Zellen + 40 Gap -> Logos nur 180 breit (dx -20..-100). */
   .band .list {
     display: grid;
+    /* fix/home5: statt repeat(6, minmax(0,1fr)) explizit 220 px (bei Band 1420 identisch,
+       entspricht dem live gemessenen Zellmass). */
     grid-template-columns: repeat(6, 220px);
     justify-content: center;
     justify-items: center;

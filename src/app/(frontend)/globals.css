@@ -320,18 +320,28 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
     margin-bottom: 9px;
   }
 
-  /* Intro-Zeile 1 (schwarz) / Zeile 2 (rot): 9 px dazwischen, 80 px bis zum ersten Label */
+  /* Intro-Zeile 1 (schwarz) / Zeile 2 (rot): 9 px dazwischen, 80 px bis zum ersten Label.
+     fix/home5: Intro-Ueberschriften laufen im Original ueber 1420 ab x=10 (kein 10-px-Padding
+     im Heading-Wrap). Zeile 2 ist im Original ein <div class="elementor-heading-title">
+     (planHeadings: Label) -> Selektor trifft h2 ODER das Label-div. */
   main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] {
     margin-top: 0;
     margin-bottom: 80px;
   }
 
-  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2 {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'],
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] {
+    max-width: none;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] :is(h2, [data-heading-label]) {
     font-size: 28px;
     line-height: 1;
   }
 
-  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] :is(h2, [data-heading-label]) {
     font-size: 35px;
     line-height: 1;
     color: var(--om-accent);
@@ -395,12 +405,12 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
 }
 
 @media (min-width: 1025px) {
-  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2 {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] :is(h2, [data-heading-label]) {
     font-size: 30px;
     line-height: 30px;
   }
 
-  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] :is(h2, [data-heading-label]) {
     font-size: 40px;
     line-height: 40px;
   }
@@ -421,8 +431,8 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
     margin-bottom: 9px;
   }
 
-  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] h2,
-  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] h2 {
+  main[data-page-type='start'] .blocks > [data-block='logoStrip'] + [data-block='heading'] :is(h2, [data-heading-label]),
+  main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] :is(h2, [data-heading-label]) {
     font-size: 25px;
     line-height: 25px;
   }
@@ -473,9 +483,10 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
     padding: 90px 0;
   }
 
-  main[data-page-type='start'] [data-block='cards'] [class*='__top'] {
+  main[data-page-type='start'] [data-block='cards'] [data-carousel-top] {
     display: block;
-    margin-bottom: 12px;
+    /* fix/home5: live 390 Karten bei Sektion+90+39+51 (top 73 + 17 = 90) */
+    margin-bottom: 17px;
   }
 
   main[data-page-type='start'] [data-block='cards'] [class*='__arrows'] {
@@ -972,7 +983,7 @@ main[data-page-type='start'] [data-block='ctaBanner'] li::marker {
   color: #3f444b;
 }
 
-main[data-page-type='start'] [data-block='cards'] h2 {
+main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 {
   font-weight: 500;
   line-height: 38.4px;
   color: #333333;
@@ -1011,8 +1022,10 @@ main[data-page-type='start'] .blocks > [data-block='logoStrip'] {
   }
 }
 
-/* fix/home2: "Alle Branchen" / "Erstklassige Referenzen" sind im Original Premium-Dual-Header
-   (inline-block, System-Schrift, 32/38.4, 500) -> 1440: 252x48 / 428x48, 390: 158x39 / 267x39. */
+/* fix/home5: Dual-Header ("Alle Branchen" / "Erstklassige Referenzen") ist im Original ein
+   premium-dual-header: h2 selbst 32/38.4 500 System-Stack #333 inline-block, der Text steckt
+   in zwei Spans (1. Teil #292929, 2. Teil Akzentrot) mit hk grotesk 600, Desktop 40/48,
+   mobil 25/30. Box dadurch 48 hoch (1440: 252x48 / 428x48) bzw. 39 (390: 158x39 / 267x39). */
 main[data-page-type='start'] [data-block='cards'] [class*='head'] h2,
 main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] h2 {
   display: inline-block;
@@ -1020,6 +1033,7 @@ main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='headi
   font-size: 32px;
   line-height: 38.4px;
   font-weight: 500;
+  color: #333333;
 }
 
 /* Karussell (live 1440/390): Ueberschrift bei Sektion+90, Pfeile 10 darunter, Karten 12 unter
@@ -1035,10 +1049,32 @@ main[data-page-type='start'] [data-block='cards'] li h2 {
   color: #3f444b;
 }
 
+/* fix/home5: Dual-Header-Spans (mobil 25/30, Desktop 40/48 s. unten). */
+main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 span,
+main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] h2 span {
+  font-family: var(--om-font);
+  font-size: 25px;
+  line-height: 30px;
+  font-weight: 600;
+  color: var(--om-ink);
+}
+
+main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 span + span,
+main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] h2 span + span {
+  color: var(--om-accent);
+}
+
+/* Karussell 1440: Ueberschrift bei y=Sektion+90, Karten 49 px unter der Ueberschrift
+   (live: Heading-Ende 7743 -> Widget-Rahmen 7793). */
 @media (min-width: 1025px) {
-  /* Dual-Header-Box im Original 48 hoch (1440), dadurch Karten bei Sektion+90+48+51. */
-  main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 {
-    min-height: 48px;
+  main[data-page-type='start'] [data-block='cards'] [data-carousel-top] {
+    margin-bottom: 49px;
+  }
+
+  main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 span,
+  main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] h2 span {
+    font-size: 40px;
+    line-height: 48px;
   }
 
   main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] {

@@ -39,6 +39,7 @@ function Block({
   itemLevel,
   headingId,
   headingLabel,
+  dualHeader,
   priority,
   accordionOpenFirst = true,
 }: {
@@ -47,6 +48,7 @@ function Block({
   itemLevel?: 2 | 3 | 4
   headingId?: string
   headingLabel?: boolean
+  dualHeader?: boolean
   priority?: boolean
   accordionOpenFirst?: boolean
 }) {
@@ -68,6 +70,7 @@ function Block({
           styleLevel={level === 1 && block.level !== 'h1' ? 2 : (level ?? 2)}
           id={headingId}
           asLabel={headingLabel}
+          dualHeader={dualHeader}
         />
       )
     case 'richText':
@@ -194,6 +197,7 @@ function RenderUnit({
           itemLevel={plan.itemLevel[unit.key]}
           headingId={unit.block.blockType === 'heading' ? `h-${unit.block.id}` : undefined}
           headingLabel={plan.labelKeys?.[unit.key]}
+          dualHeader={plan.dualHeaderKeys?.[unit.key]}
           priority={priority}
         />
       )
@@ -214,8 +218,11 @@ export function Blocks({
   framedCards = false,
   textSection = false,
   labelAfterHero = false,
+  startPage = false,
 }: {
   blocks: PageBlock[] | null | undefined
+  /** Die Startseite: Intro-Zeile 2 unter dem Logo-Band ist ein div-Label (fix/home5). */
+  startPage?: boolean
   /** true auf /kontakt/ + /terminbuchen/: heading direkt nach dem Hero ist im Original ein <div>. */
   labelAfterHero?: boolean
   /** false fuer Block-Inseln ohne eigene Seiten-H1 (z. B. Warteliste-Intro in /terminbuchen/). */
@@ -233,7 +240,7 @@ export function Blocks({
   if (!blocks?.length) return null
   // groupBlocks reicht unbekannte Blocktypen (z. B. logoStrip) als Einzelblock durch.
   const units = groupBlocks(blocks, { textSection })
-  const plan = planHeadings(units, { allowH1Promotion, labelAfterHero })
+  const plan = planHeadings(units, { allowH1Promotion, labelAfterHero, startPage })
 
   let lastHeadingId: string | undefined
   let anchorPending = false

@@ -70,6 +70,7 @@
 
 .track {
   display: flex;
+  align-items: flex-start;
   gap: 20px;
   margin: 0;
   padding: 0;
@@ -146,9 +147,12 @@
 .track > .slide figcaption {
   padding: 20px;
   background: #f9fafa;
-  text-align: left;
+  text-align: center;
 }
 
+/* fix/home5: Titel 23/27.6 600 #3f444b (Live) - die globale Startseiten-Regel
+   [data-block='cards'] h2 (38.4 / 500 / #333) traf auch die Kachel-Titel und machte die
+   Karte 10 px zu hoch; jetzt auf [class*='head'] h2 begrenzt. */
 .slideTitle {
   margin: 0;
   font-size: 23px;
@@ -157,9 +161,11 @@
   color: #3f444b;
 }
 
+/* fix/home5: Original <a class="elementor-cta"> traegt die Akzentfarbe (computed #e50812),
+   der Titel darin hat seine eigene Farbe. */
 .slideLink {
   display: block;
-  color: inherit;
+  color: var(--om-accent);
   text-decoration: none;
 }
 
