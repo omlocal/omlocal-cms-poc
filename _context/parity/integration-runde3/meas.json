@@ -1,0 +1,1120 @@
+{
+ "/|1440|orig": {
+  "h": 9863,
+  "h1": [
+   10,
+   290,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   878,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/|1440|poc": {
+  "h": 9875,
+  "h1": [
+   10,
+   290,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   878,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/branchen/|1440|orig": {
+  "h": 3907,
+  "h1": [
+   288,
+   375,
+   425,
+   56
+  ],
+  "h2": [
+   619,
+   110,
+   201,
+   32
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/branchen/|1440|poc": {
+  "h": 3909,
+  "h1": [
+   288,
+   375,
+   422,
+   56
+  ],
+  "h2": [
+   456,
+   -640,
+   528,
+   43
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/branchen/apotheken/|1440|orig": {
+  "h": 8926,
+  "h1": [
+   288,
+   339,
+   425,
+   56
+  ],
+  "h2": [
+   10,
+   955,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/branchen/apotheken/|1440|poc": {
+  "h": 8946,
+  "h1": [
+   288,
+   341,
+   422,
+   56
+  ],
+  "h2": [
+   10,
+   957,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/local-pages/|1440|orig": {
+  "h": 5001,
+  "h1": [
+   288,
+   347,
+   425,
+   56
+  ],
+  "h2": [
+   20,
+   979,
+   1400,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/local-pages/|1440|poc": {
+  "h": 5002,
+  "h1": [
+   288,
+   347,
+   422,
+   56
+  ],
+  "h2": [
+   10,
+   971,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/local-ads/|1440|orig": {
+  "h": 5245,
+  "h1": [
+   288,
+   347,
+   425,
+   56
+  ],
+  "h2": [
+   10,
+   969,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/local-ads/|1440|poc": {
+  "h": 5184,
+  "h1": [
+   288,
+   347,
+   422,
+   56
+  ],
+  "h2": [
+   10,
+   971,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/reputation-management/|1440|orig": {
+  "h": 5213,
+  "h1": [
+   288,
+   319,
+   425,
+   112
+  ],
+  "h2": [
+   10,
+   969,
+   1420,
+   30
+  ],
+  "footer": 665,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/reputation-management/|1440|poc": {
+  "h": 5191,
+  "h1": [
+   288,
+   319,
+   422,
+   112
+  ],
+  "h2": [
+   10,
+   971,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/services/|1440|orig": {
+  "h": 2374,
+  "h1": [
+   288,
+   375,
+   425,
+   56
+  ],
+  "h2": null,
+  "footer": 665,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/services/|1440|poc": {
+  "h": 2415,
+  "h1": [
+   294,
+   372,
+   416,
+   56
+  ],
+  "h2": [
+   456,
+   -640,
+   528,
+   43
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/services/individuelle-anpassung/|1440|orig": {
+  "h": 5721,
+  "h1": [
+   10,
+   371,
+   599,
+   224
+  ],
+  "h2": [
+   10,
+   1127,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/services/individuelle-anpassung/|1440|poc": {
+  "h": 5740,
+  "h1": [
+   10,
+   371,
+   599,
+   224
+  ],
+  "h2": [
+   10,
+   1127,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/pricing/|1440|orig": {
+  "h": 4599,
+  "h1": [
+   10,
+   409,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   1147,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/pricing/|1440|poc": {
+  "h": 4619,
+  "h1": [
+   10,
+   409,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   1147,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/pricing-rechner/|1440|orig": {
+  "h": 5694,
+  "h1": [
+   10,
+   394,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   1147,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": [
+   10,
+   2187,
+   700,
+   646
+  ],
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/pricing-rechner/|1440|poc": {
+  "h": 5715,
+  "h1": [
+   10,
+   394,
+   599,
+   168
+  ],
+  "h2": [
+   10,
+   1147,
+   1420,
+   30
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/kontakt/|1440|orig": {
+  "h": 2397,
+  "h1": [
+   20,
+   170,
+   1400,
+   20
+  ],
+  "h2": [
+   20,
+   510,
+   1400,
+   32
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/kontakt/|1440|poc": {
+  "h": 2218,
+  "h1": [
+   20,
+   170,
+   1400,
+   20
+  ],
+  "h2": [
+   20,
+   504,
+   1400,
+   32
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/use-cases/|1440|orig": {
+  "h": 2419,
+  "h1": [
+   288,
+   375,
+   425,
+   56
+  ],
+  "h2": [
+   619,
+   110,
+   201,
+   32
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/use-cases/|1440|poc": {
+  "h": 2421,
+  "h1": [
+   288,
+   375,
+   422,
+   56
+  ],
+  "h2": [
+   456,
+   -640,
+   528,
+   43
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/ueber-uns/|1440|orig": {
+  "h": 4778,
+  "h1": [
+   288,
+   230,
+   425,
+   56
+  ],
+  "h2": [
+   83,
+   1546,
+   1347,
+   38
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/ueber-uns/|1440|poc": {
+  "h": 4778,
+  "h1": [
+   298,
+   230,
+   422,
+   56
+  ],
+  "h2": [
+   83,
+   1546,
+   1347,
+   38
+  ],
+  "footer": 710,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/|390|orig": {
+  "h": 14887,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   912,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/|390|poc": {
+  "h": 14909,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   911,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/branchen/|390|orig": {
+  "h": 8205,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   94,
+   32,
+   201,
+   32
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/branchen/|390|poc": {
+  "h": 8205,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   40,
+   -1046,
+   310,
+   43
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/branchen/apotheken/|390|orig": {
+  "h": 13173,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   941,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/branchen/apotheken/|390|poc": {
+  "h": 13170,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   941,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/local-pages/|390|orig": {
+  "h": 7421,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   20,
+   929,
+   350,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/local-pages/|390|poc": {
+  "h": 7421,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   919,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/local-ads/|390|orig": {
+  "h": 8676,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   949,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/local-ads/|390|poc": {
+  "h": 8677,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   949,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/features/reputation-management/|390|orig": {
+  "h": 8561,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   949,
+   370,
+   50
+  ],
+  "footer": 1396,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/features/reputation-management/|390|poc": {
+  "h": 8607,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   949,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/services/|390|orig": {
+  "h": 3696,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": null,
+  "footer": 1396,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/services/|390|poc": {
+  "h": 3741,
+  "h1": [
+   20,
+   186,
+   360,
+   40
+  ],
+  "h2": [
+   40,
+   -1046,
+   310,
+   43
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/services/individuelle-anpassung/|390|orig": {
+  "h": 9982,
+  "h1": [
+   10,
+   180,
+   370,
+   160
+  ],
+  "h2": [
+   10,
+   1106,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/services/individuelle-anpassung/|390|poc": {
+  "h": 9992,
+  "h1": [
+   10,
+   180,
+   370,
+   160
+  ],
+  "h2": [
+   10,
+   1106,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/pricing/|390|orig": {
+  "h": 7298,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   1046,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/pricing/|390|poc": {
+  "h": 7298,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   1046,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/pricing-rechner/|390|orig": {
+  "h": 8922,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   1106,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": [
+   10,
+   2906,
+   370,
+   629
+  ],
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/pricing-rechner/|390|poc": {
+  "h": 8921,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "h2": [
+   10,
+   1106,
+   370,
+   50
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/kontakt/|390|orig": {
+  "h": 3898,
+  "h1": [
+   10,
+   190,
+   370,
+   20
+  ],
+  "h2": [
+   10,
+   644,
+   370,
+   32
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/kontakt/|390|poc": {
+  "h": 3643,
+  "h1": [
+   10,
+   190,
+   370,
+   20
+  ],
+  "h2": [
+   20,
+   638,
+   350,
+   32
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/use-cases/|390|orig": {
+  "h": 4213,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   94,
+   32,
+   201,
+   32
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/use-cases/|390|poc": {
+  "h": 4213,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   40,
+   -1046,
+   310,
+   43
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ },
+ "/ueber-uns/|390|orig": {
+  "h": 7844,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   2713,
+   370,
+   38
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "Font Awesome 5 Free",
+   "icomoon"
+  ]
+ },
+ "/ueber-uns/|390|poc": {
+  "h": 7806,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "h2": [
+   10,
+   2675,
+   370,
+   38
+  ],
+  "footer": 1441,
+  "card": null,
+  "fonts": [
+   "hk grotesk",
+   "icomoon"
+  ]
+ }
+}

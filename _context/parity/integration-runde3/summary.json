@@ -1,0 +1,2226 @@
+{
+ "pages": 26,
+ "totals": {
+  "FEHLT": 14,
+  "ZUSATZ": 169,
+  "GEOMETRIE": 1023,
+  "STIL": 294
+ },
+ "results": {
+  "branchen-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 2,
+    "GEOMETRIE": 8,
+    "STIL": 20
+   },
+   "pairs": 114,
+   "orig_elements": 116,
+   "poc_elements": 116,
+   "orig_height": 3842,
+   "poc_height": 3844,
+   "score": 7.0,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=2704 391x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=2701 270x26"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=2706 391x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=2706 270x20"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 20.8,
+     "tag": "a",
+     "text": "Features",
+     "detail": "orig 494,20 143x40 -> poc 514,28 138x24 (dx+20 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "orig 637,20 152x40 -> poc 652,28 147x24 (dx+15 dy+8 dw-5 dh-16)"
+    }
+   ]
+  },
+  "branchen-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 1,
+    "STIL": 17
+   },
+   "pairs": 104,
+   "orig_elements": 106,
+   "poc_elements": 107,
+   "orig_height": 8140,
+   "poc_height": 8140,
+   "score": 6.4,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=6271 308x20"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Steuerberatungs­unternehmen",
+     "detail": "orig y=6268 270x26"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=6271 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Steuerberatungsunternehmen",
+     "detail": "poc y=6271 270x20"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 15.2,
+     "tag": "img",
+     "text": "OMlocal! Logo weiß",
+     "detail": "orig 10,179 165x45 -> poc 10,27 165x45 (dx+0 dy-152 dw+0 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Marketing für Automobilhandel",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Marketing für Autowerkstätten",
+     "detail": "fontSize 20px -> 16px"
+    }
+   ]
+  },
+  "branchen_apotheken-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 112,
+    "STIL": 17
+   },
+   "pairs": 116,
+   "orig_elements": 116,
+   "poc_elements": 121,
+   "orig_height": 8861,
+   "poc_height": 8881,
+   "score": 11.8,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=417 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Apothekenketten",
+     "detail": "poc y=1614 968x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=1840 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lass Dich von den Vorteilen überzeugen, die OMlocal! speziell für Apotheken mit ",
+     "detail": "poc y=7797 568x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "poc y=7576 568x600"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 43.1,
+     "tag": "a",
+     "text": "Features",
+     "detail": "orig 494,259 143x40 -> poc 514,28 138x24 (dx+20 dy-231 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 39.1,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "orig 637,259 152x40 -> poc 652,28 147x24 (dx+15 dy-231 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 39.1,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "orig 789,259 149x40 -> poc 799,28 144x24 (dx+10 dy-231 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 39.1,
+     "tag": "a",
+     "text": "Services",
+     "detail": "orig 938,259 141x40 -> poc 943,28 136x24 (dx+5 dy-231 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 39.1,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "orig 1079,259 109x40 -> poc 1079,28 109x24 (dx+0 dy-231 dw+0 dh-16)"
+    }
+   ]
+  },
+  "branchen_apotheken-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 1,
+    "STIL": 14
+   },
+   "pairs": 106,
+   "orig_elements": 106,
+   "poc_elements": 112,
+   "orig_height": 13108,
+   "poc_height": 13105,
+   "score": 6.7,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Maximiere die Reichweite und Kundenbindung Deiner Apotheken mit zentral gesteuer",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Apothekenketten",
+     "detail": "poc y=2217 308x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit OMlocal! kannst Du...",
+     "detail": "poc y=2721 225x20"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Lass Dich von den Vorteilen überzeugen, die OMlocal! speziell für Apotheken mit ",
+     "detail": "poc y=11213 296x330"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "poc y=10901 370x200"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 40.0,
+     "tag": "img",
+     "text": "OMlocal! Logo weiß",
+     "detail": "orig 10,669 165x45 -> poc 10,27 165x45 (dx+0 dy-642 dw+0 dh+0)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing für Apotheken",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "fontSize 20px -> 16px"
+    }
+   ]
+  },
+  "features_local-ads-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 99,
+    "STIL": 17
+   },
+   "pairs": 106,
+   "orig_elements": 106,
+   "poc_elements": 109,
+   "orig_height": 5181,
+   "poc_height": 5119,
+   "score": 13.2,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreich",
+     "detail": "poc y=423 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Local Ads bieten eine effektive Möglichkeit, Kunden genau dort zu erreichen, wo ",
+     "detail": "poc y=4035 568x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMlocal! Software Local Ads",
+     "detail": "poc y=3814 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhte Sichtbarkeit in der lokalen Suche",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Effiziente Budgetnutzung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Mehr Ladenbesucher und Online-Konversionen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserte Markenwahrnehmung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Optimierte lokale Werbung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "features_local-ads-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 4,
+    "STIL": 14
+   },
+   "pairs": 96,
+   "orig_elements": 96,
+   "poc_elements": 99,
+   "orig_height": 8612,
+   "poc_height": 8612,
+   "score": 8.3,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 93.4,
+     "tag": "a",
+     "text": "Verbesserte Markenwahrnehmung",
+     "detail": "orig 62,4895 197x46 -> poc 62,4899 290x40 (dx+0 dy+4 dw+93 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze standortbasierte Anzeigen, um gezielt Kunden in Deiner Umgebung zu erreich",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Local Ads bieten eine effektive Möglichkeit, Kunden genau dort zu erreichen, wo ",
+     "detail": "poc y=6691 296x360"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 60.4,
+     "tag": "a",
+     "text": "Mehr Ladenbesucher und Online-Konversionen",
+     "detail": "orig 62,4828 230x46 -> poc 62,4832 290x40 (dx+0 dy+4 dw+60 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 47.3,
+     "tag": "a",
+     "text": "Erhöhte Sichtbarkeit in der lokalen Suche",
+     "detail": "orig 62,4473 243x46 -> poc 62,4476 290x40 (dx+0 dy+3 dw+47 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhte Sichtbarkeit in der lokalen Suche",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Effiziente Budgetnutzung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Mehr Ladenbesucher und Online-Konversionen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserte Markenwahrnehmung",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "features_local-pages-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 7,
+    "GEOMETRIE": 34,
+    "STIL": 19
+   },
+   "pairs": 98,
+   "orig_elements": 98,
+   "poc_elements": 105,
+   "orig_height": 4936,
+   "poc_height": 4937,
+   "score": 17.9,
+   "top10": [
+    {
+     "type": "STIL",
+     "sev": 95,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "fontWeight 500 -> 600; backgroundColor rgb(229, 8, 18) -> rgb(24, 24, 24); paddingTop 12px -> 20px; paddingBottom 12px -> 20px; paddingLeft 24px -> 30px; paddingRight 24px -> 30px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobi",
+     "detail": "poc y=423 422x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Standortbasierte Informationen (Adresse, Öffnungszeiten, Telefonnummer)",
+     "detail": "poc y=3553 1420x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Interaktive Karten für eine einfache Wegbeschreibung",
+     "detail": "poc y=3623 1420x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kundenbewertungen und Empfehlungen",
+     "detail": "poc y=3693 1420x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Buchungs- oder Kontaktmöglichkeiten für die direkte Interaktion mit Kunden",
+     "detail": "poc y=3763 1420x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Lokale Sonderangebote und Aktionen",
+     "detail": "poc y=3833 1420x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze die Vorteile von Local Pages, um Deine lokalen Standorte online sichtbarer",
+     "detail": "poc y=4009 640x180"
+    },
+    {
+     "type": "STIL",
+     "sev": 76.0,
+     "tag": "a",
+     "text": "Jetzt Demo buchen",
+     "detail": "fontWeight 400 -> 500; paddingLeft 24px -> 30px; paddingRight 24px -> 30px"
+    },
+    {
+     "type": "STIL",
+     "sev": 60,
+     "tag": "a",
+     "text": "Verbesserte lokale SEO",
+     "detail": "color rgb(41, 41, 41) -> rgb(246, 246, 246); backgroundColor rgb(255, 255, 255) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "features_local-pages-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 8,
+    "GEOMETRIE": 9,
+    "STIL": 9
+   },
+   "pairs": 88,
+   "orig_elements": 88,
+   "poc_elements": 96,
+   "orig_height": 7356,
+   "poc_height": 7356,
+   "score": 10.4,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verbessere die Auffindbarkeit und das Nutzererlebnis mit maßgeschneiderten, mobi",
+     "detail": "poc y=250 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Standortbasierte Informationen (Adresse, Öffnungszeiten, Telefonnummer)",
+     "detail": "poc y=4334 370x184"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Interaktive Karten für eine einfache Wegbeschreibung",
+     "detail": "poc y=4539 370x117"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kundenbewertungen und Empfehlungen",
+     "detail": "poc y=4676 370x117"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Buchungs- oder Kontaktmöglichkeiten für die direkte Interaktion mit Kunden",
+     "detail": "poc y=4813 370x184"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Lokale Sonderangebote und Aktionen",
+     "detail": "poc y=5018 370x117"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze die Vorteile von Local Pages, um Deine lokalen Standorte online sichtbarer",
+     "detail": "poc y=5488 300x390"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 36.3,
+     "tag": "a",
+     "text": "Erhöhte Kundenbindung und Vertrauen",
+     "detail": "orig 60,3840 258x46 -> poc 60,3843 294x40 (dx+0 dy+3 dw+36 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "OMlocal! Software Local Pages",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    }
+   ]
+  },
+  "features_reputation-management-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 13,
+    "GEOMETRIE": 83,
+    "STIL": 14
+   },
+   "pairs": 90,
+   "orig_elements": 90,
+   "poc_elements": 103,
+   "orig_height": 5193,
+   "poc_height": 5126,
+   "score": 22.2,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "features_reputation-management-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 1,
+    "STIL": 14
+   },
+   "pairs": 90,
+   "orig_elements": 90,
+   "poc_elements": 93,
+   "orig_height": 8541,
+   "poc_height": 8542,
+   "score": 7.0,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Verwalte Bewertungen zentral, reagiere schnell auf Feedback und stärke das Vertr",
+     "detail": "poc y=250 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Nutze OMlocal! für effektives Reputation Management und sorge dafür, dass Dein U",
+     "detail": "poc y=6710 296x270"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 60.4,
+     "tag": "a",
+     "text": "Zentrale Verwaltung aller Bewertungen",
+     "detail": "orig 62,3879 230x46 -> poc 62,3883 290x40 (dx+0 dy+4 dw+60 dh-6)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Zentrale Verwaltung aller Bewertungen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Schnelle Reaktionszeiten",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Analyse und Berichterstattung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Verbesserung der lokalen SEO",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Erhöhung der Kundenbindung",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "OMlocal! Software Reputation Management",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    }
+   ]
+  },
+  "home-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 31,
+    "GEOMETRIE": 100,
+    "STIL": 18
+   },
+   "pairs": 139,
+   "orig_elements": 141,
+   "poc_elements": 170,
+   "orig_height": 9798,
+   "poc_height": 9810,
+   "score": 43.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=8089 418x28"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1247 1400x80"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Banken und Versicherungen",
+     "detail": "poc y=8090 418x38"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=7794 458x343"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "orig 1220,938 200x130 -> poc 1120,938 180x130 (dx-100 dy+0 dw-20 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Listing Management",
+     "detail": "orig 85,1423 1345x48 -> poc 90,1423 466x48 (dx+5 dy+0 dw-879 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2277 1345x48 -> poc 90,2277 222x48 (dx+5 dy+0 dw-1123 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,3130 1345x48 -> poc 90,3130 211x48 (dx+5 dy+0 dw-1134 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,4032 1345x48 -> poc 90,4032 175x48 (dx+5 dy+0 dw-1170 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Reputation Management",
+     "detail": "orig 85,4886 1345x48 -> poc 90,4886 440x48 (dx+5 dy+0 dw-905 dh+0)"
+    }
+   ]
+  },
+  "home-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 28,
+    "GEOMETRIE": 79,
+    "STIL": 11
+   },
+   "pairs": 125,
+   "orig_elements": 127,
+   "poc_elements": 153,
+   "orig_height": 14822,
+   "poc_height": 14844,
+   "score": 32.1,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 150,
+     "tag": "h2",
+     "text": "Apotheken",
+     "detail": "orig y=10610 328x28"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "OMlocal! vereinfacht das Management und die Optimierung von Local Marketing für ",
+     "detail": "poc y=1573 370x125"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 120,
+     "tag": "h2",
+     "text": "Automobilhandel",
+     "detail": "poc y=10611 328x38"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "a",
+     "text": "Apotheken",
+     "detail": "orig y=10315 368x343"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Store Finder",
+     "detail": "orig 85,2932 295x30 -> poc 90,2933 139x30 (dx+5 dy+1 dw-156 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Pages",
+     "detail": "orig 85,4122 295x30 -> poc 90,4122 132x30 (dx+5 dy+0 dw-163 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Local Ads",
+     "detail": "orig 85,5372 295x30 -> poc 90,5372 109x30 (dx+5 dy+0 dw-186 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Announcements",
+     "detail": "orig 85,8970 295x30 -> poc 90,8971 183x30 (dx+5 dy+1 dw-112 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Wichtiger Partner",
+     "detail": "orig 99,11100 192x36 -> poc 50,11123 290x36 (dx-49 dy+23 dw+98 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "p",
+     "text": "Starkes Tool",
+     "detail": "orig 128,12734 134x36 -> poc 50,12757 290x36 (dx-78 dy+23 dw+156 dh+0)"
+    }
+   ]
+  },
+  "kontakt-1440": {
+   "counts": {
+    "FEHLT": 1,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 10,
+    "STIL": 5
+   },
+   "pairs": 72,
+   "orig_elements": 73,
+   "poc_elements": 77,
+   "orig_height": 2153,
+   "poc_height": 2153,
+   "score": 11.9,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=1358 147x60"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 212,1277 201x26 -> poc 20,1425 157x21 (dx-192 dy+148 dw-44 dh-5)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=678 694x124"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=826 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=904 556x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=929 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=1400 820x48"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "kontakt-390": {
+   "counts": {
+    "FEHLT": 1,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 5,
+    "STIL": 2
+   },
+   "pairs": 62,
+   "orig_elements": 63,
+   "poc_elements": 68,
+   "orig_height": 3579,
+   "poc_height": 3578,
+   "score": 11.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=2054 140x59"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=1104 370x217"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=1345 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=1423 370x72"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=1472 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=2090 370x72"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 62.9,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 10,1950 201x26 -> poc 10,2139 157x21 (dx+0 dy+189 dw-44 dh-5)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 30.6,
+     "tag": "p",
+     "text": "Sicherlich nehmen wir uns Zeit für Dich. Wo können wir Dich unterstützen?",
+     "detail": "orig 10,696 370x60 -> poc 20,690 350x90 (dx+10 dy-6 dw-20 dh+30)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "pricing-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 88,
+    "STIL": 11
+   },
+   "pairs": 95,
+   "orig_elements": 95,
+   "poc_elements": 100,
+   "orig_height": 4534,
+   "poc_height": 4554,
+   "score": 13.3,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "h3",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "orig 437,1709 631x34 -> poc 437,1729 520x34 (dx+0 dy+20 dw-111 dh+0)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=597 599x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=1721 696x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=1791 696x50"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=3485 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=3249 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "pricing-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 1,
+    "STIL": 8
+   },
+   "pairs": 85,
+   "orig_elements": 85,
+   "poc_elements": 91,
+   "orig_height": 7233,
+   "poc_height": 7233,
+   "score": 9.1,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erhalte maßgeschneiderte Lösungen zu transparenten Preisen, die Dein Budget scho",
+     "detail": "poc y=320 370x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Ab 0,99€* pro Monat und Standort/Filiale",
+     "detail": "poc y=2203 330x132"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Optional Google Maps Alternative (30% günstiger)",
+     "detail": "poc y=2355 330x166"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt eine kostenlose Demo-Session und erfahre, wie OMlocal! Dein lokales ",
+     "detail": "poc y=5431 296x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=5119 370x200"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "pricing-rechner-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 104,
+    "STIL": 11
+   },
+   "pairs": 108,
+   "orig_elements": 108,
+   "poc_elements": 111,
+   "orig_height": 5629,
+   "poc_height": 5650,
+   "score": 10.1,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=582 599x120"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt Deine kostenlose Demo-Session und erlebe, wie OMlocal! Dir den entsc",
+     "detail": "poc y=4635 568x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=4345 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "pricing-rechner-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 1,
+    "STIL": 8
+   },
+   "pairs": 98,
+   "orig_elements": 98,
+   "poc_elements": 102,
+   "orig_height": 8857,
+   "poc_height": 8856,
+   "score": 6.4,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! setzt auf eine leistungsstarke, benutzerfreundliche Plattform, die Dein",
+     "detail": "poc y=320 370x180"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Buche jetzt Deine kostenlose Demo-Session und erlebe, wie OMlocal! Dir den entsc",
+     "detail": "poc y=7144 296x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "poc y=6772 370x200"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Rabatt in Prozent - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Kaufvertrag - Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local Marketing Referenz",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "services-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 10,
+    "GEOMETRIE": 1,
+    "STIL": 5
+   },
+   "pairs": 70,
+   "orig_elements": 70,
+   "poc_elements": 80,
+   "orig_height": 2354,
+   "poc_height": 2350,
+   "score": 12.7,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Features",
+     "detail": "poc y=28 138x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "poc y=28 147x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "poc y=28 144x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Services",
+     "detail": "poc y=28 136x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "poc y=28 109x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Über uns",
+     "detail": "poc y=28 125x24"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Kontakt",
+     "detail": "poc y=20 117x40"
+    }
+   ]
+  },
+  "services-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 1,
+    "GEOMETRIE": 3,
+    "STIL": 5
+   },
+   "pairs": 70,
+   "orig_elements": 70,
+   "poc_elements": 71,
+   "orig_height": 3676,
+   "poc_height": 3676,
+   "score": 2.8,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 18.6,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "orig 20,338 351x234 -> poc 29,344 333x222 (dx+9 dy+6 dw-18 dh-12)"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Inhalte Implementierung zum System",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local Ads",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Local SEO",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 10.4,
+     "tag": "h1",
+     "text": "Services",
+     "detail": "orig 10,190 370x40 -> poc 20,186 360x40 (dx+10 dy-4 dw-10 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 10.4,
+     "tag": "a",
+     "text": "Jetzt Demo-Termin buchen",
+     "detail": "orig 10,260 370x48 -> poc 20,256 360x48 (dx+10 dy-4 dw-10 dh+0)"
+    }
+   ]
+  },
+  "services_individuelle-anpassung-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 3,
+    "GEOMETRIE": 102,
+    "STIL": 16
+   },
+   "pairs": 107,
+   "orig_elements": 107,
+   "poc_elements": 110,
+   "orig_height": 5656,
+   "poc_height": 5675,
+   "score": 13.7,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Passe OMlocal! genau an Deine Bedürfnisse an und integriere individuelle Workflo",
+     "detail": "poc y=615 599x90"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Jedes Unternehmen ist einzigartig – und mit OMlocal! kannst Du sicherstellen, da",
+     "detail": "poc y=4630 568x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "poc y=4370 568x600"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Maßgeschneiderte Workflows",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Integration von Drittanbieter-Tools",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Benutzerdefinierte Berichte und Dashboards",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Standortspezifische Anpassungen",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "services_individuelle-anpassung-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 77,
+    "STIL": 13
+   },
+   "pairs": 97,
+   "orig_elements": 97,
+   "poc_elements": 101,
+   "orig_height": 9917,
+   "poc_height": 9927,
+   "score": 10.5,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Passe OMlocal! genau an Deine Bedürfnisse an und integriere individuelle Workflo",
+     "detail": "poc y=360 370x150"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Jedes Unternehmen ist einzigartig – und mit OMlocal! kannst Du sicherstellen, da",
+     "detail": "poc y=8065 296x300"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "poc y=7693 370x200"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 70,
+     "tag": "img",
+     "text": "Local Seite personalisieren",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41); borderRadius 20px -> 0px"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 66.2,
+     "tag": "a",
+     "text": "Benutzerdefinierte Berichte und Dashboards",
+     "detail": "orig 57,3621 229x38 -> poc 57,3623 295x34 (dx+0 dy+2 dw+66 dh-4)"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Maßgeschneiderte Workflows",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Integration von Drittanbieter-Tools",
+     "detail": "fontWeight 600 -> 700"
+    },
+    {
+     "type": "STIL",
+     "sev": 40,
+     "tag": "a",
+     "text": "Benutzerdefinierte Berichte und Dashboards",
+     "detail": "fontWeight 600 -> 700"
+    }
+   ]
+  },
+  "ueber-uns-1440": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 4,
+    "GEOMETRIE": 15,
+    "STIL": 7
+   },
+   "pairs": 89,
+   "orig_elements": 91,
+   "poc_elements": 93,
+   "orig_height": 4713,
+   "poc_height": 4713,
+   "score": 13.2,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1101 685x240"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1101 682x270"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Mehr über unsere Services erfahren",
+     "detail": "orig 152,3764 322x26 -> poc 152,3762 568x30 (dx+0 dy-2 dw+246 dh+4)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 86.5,
+     "tag": "img",
+     "text": "OMfire! und OMlocal! Büro",
+     "detail": "orig 803,230 637x297 -> poc 720,265 700x326 (dx-83 dy+35 dw+63 dh+29)"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=306 422x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1101 685x240"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer von OMlocal!, kombiniert technische Expertise mit um",
+     "detail": "poc y=1101 685x270"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMfire! und OMlocal! Büro",
+     "detail": "poc y=3408 568x600"
+    }
+   ]
+  },
+  "ueber-uns-390": {
+   "counts": {
+    "FEHLT": 2,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 76,
+    "STIL": 4
+   },
+   "pairs": 79,
+   "orig_elements": 81,
+   "poc_elements": 84,
+   "orig_height": 7779,
+   "poc_height": 7741,
+   "score": 14.6,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Thorsten Loth, Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!,",
+     "detail": "orig y=1196 370x510"
+    },
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "p",
+     "text": "Christoph Ehrke, Gründer und Geschäftsführer von OMlocal!, kombiniert technische",
+     "detail": "orig y=1966 370x510"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "STIL",
+     "sev": 82.0,
+     "tag": "img",
+     "text": "Christoph Ehrke",
+     "detail": "fontSize 20px -> 16px; color rgb(229, 8, 18) -> rgb(41, 41, 41); backgroundColor rgb(255, 255, 255) -> rgb(246, 246, 246); borderRadius 50% -> 0px"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "OMlocal! und OMfire! stehen gemeinsam für umfassende Lösungen im lokalen Online-",
+     "detail": "poc y=250 370x270"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer der Online-Marketing-Agentur OMfire!, vereint fundie",
+     "detail": "poc y=1188 370x480"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Gründer und Geschäftsführer von OMlocal!, kombiniert technische Expertise mit um",
+     "detail": "poc y=1927 370x510"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "img",
+     "text": "OMfire! und OMlocal! Büro",
+     "detail": "poc y=5522 370x200"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 60.0,
+     "tag": "a",
+     "text": "Mehr über unsere Services erfahren",
+     "detail": "orig 47,6159 240x56 -> poc 47,6119 296x60 (dx+0 dy-40 dw+56 dh+4)"
+    }
+   ]
+  },
+  "use-cases-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 0,
+    "GEOMETRIE": 8,
+    "STIL": 9
+   },
+   "pairs": 83,
+   "orig_elements": 83,
+   "poc_elements": 83,
+   "orig_height": 2354,
+   "poc_height": 2356,
+   "score": 3.8,
+   "top10": [
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 20.8,
+     "tag": "a",
+     "text": "Features",
+     "detail": "orig 494,20 143x40 -> poc 514,28 138x24 (dx+20 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "orig 637,20 152x40 -> poc 652,28 147x24 (dx+15 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "orig 789,20 149x40 -> poc 799,28 144x24 (dx+10 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Services",
+     "detail": "orig 938,20 141x40 -> poc 943,28 136x24 (dx+5 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "orig 1079,20 109x40 -> poc 1079,28 109x24 (dx+0 dy+8 dw+0 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "orig 1079,20 109x40 -> poc 1079,28 109x24 (dx+0 dy+8 dw+0 dh-16)"
+    }
+   ]
+  },
+  "use-cases-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 1,
+    "GEOMETRIE": 1,
+    "STIL": 6
+   },
+   "pairs": 73,
+   "orig_elements": 73,
+   "poc_elements": 74,
+   "orig_height": 4148,
+   "poc_height": 4148,
+   "score": 3.5,
+   "top10": [
+    {
+     "type": "GEOMETRIE",
+     "sev": 84.3,
+     "tag": "a",
+     "text": "News- und Angebotskommunikation",
+     "detail": "orig 41,2628 224x46 -> poc 41,2631 308x40 (dx+0 dy+3 dw+84 dh-6)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "img",
+     "text": "Local - Digital Marketing",
+     "detail": "color rgb(51, 51, 51) -> rgb(255, 255, 255)"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Brand Marketing Konzept",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "OMlocal! Kundenservice",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Filialmarketing",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Bewerbungsgespräch - Recruiting",
+     "detail": "fontSize 20px -> 16px"
+    },
+    {
+     "type": "STIL",
+     "sev": 12.0,
+     "tag": "img",
+     "text": "Newsbereich",
+     "detail": "fontSize 20px -> 16px"
+    }
+   ]
+  }
+ }
+}
