@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T22:56:41.975Z",
+  "generatedAt": "2026-12-31T02:14:41.522Z",
   "sources": {
-    "ist": "C:\\Users\\ChristophEhrke\\cms-featuresdetail\\data\\ist-aufnahme.json",
-    "raw": "C:\\Users\\ChristophEhrke\\cms-featuresdetail\\data\\wp-pages-raw.json",
-    "parityHero": "C:\\Users\\ChristophEhrke\\cms-featuresdetail\\data\\parity-hero.json",
-    "legalOverrides": "C:\\Users\\ChristophEhrke\\cms-featuresdetail\\data\\legal-overrides.json"
+    "ist": "C:\\Users\\ChristophEhrke\\cms-cs390\\data\\ist-aufnahme.json",
+    "raw": "C:\\Users\\ChristophEhrke\\cms-cs390\\data\\wp-pages-raw.json",
+    "parityHero": "C:\\Users\\ChristophEhrke\\cms-cs390\\data\\parity-hero.json",
+    "legalOverrides": "C:\\Users\\ChristophEhrke\\cms-cs390\\data\\legal-overrides.json"
   },
   "target": "file:./omlocal-cms.db",
   "pagesExpected": 44,
@@ -3243,7 +3243,7 @@
         "heading": "Use Case: Brand Management mit OMlocal!",
         "heroImageAsImageBlock": false,
         "tone": "detailBoxed",
-        "subheading": "Konsistenz und Kontrolle über alle Filialen hinweg Für Unternehmen mit zahlreichen Standorten ist das Brand Management eine besondere Herausforderung. Es gilt, eine einheitliche Markenbotschaft und -wahrnehmung über alle Filialen hinweg zu wahren, ohne dabei die lokalen Bedürfnisse und Besonderheiten zu vernachlässigen. OMlocal! bietet eine umfassende Plattform, die es ermöglicht, Deine Marke zentral zu steuern und gleichzeitig die lokale Relevanz jeder Filiale zu gewährleisten.",
+        "subheading": "<b>Konsistenz und Kontrolle über alle Filialen hinweg</b><br>Für Unternehmen mit zahlreichen Standorten ist das Brand Management eine besondere Herausforderung. Es gilt, eine einheitliche Markenbotschaft und -wahrnehmung über alle Filialen hinweg zu wahren, ohne dabei die lokalen Bedürfnisse und Besonderheiten zu vernachlässigen. OMlocal! bietet eine umfassende Plattform, die es ermöglicht, Deine Marke zentral zu steuern und gleichzeitig die lokale Relevanz jeder Filiale zu gewährleisten.",
         "subheadingFromParity": false,
         "duplicateImageBlocksRemoved": 0,
         "override": null
@@ -3319,7 +3319,7 @@
         "heading": "Use Case: Customer Service mit OMlocal!",
         "heroImageAsImageBlock": false,
         "tone": "detailBoxed",
-        "subheading": "Lokale Kundenbindung durch exzellenten Service Für Multi-Location-Unternehmen mit zahlreichen Filialen ist ein effizienter und konsistenter Kundenservice entscheidend, um die Kundenbindung zu stärken und langfristig Erfolg zu sichern. OMlocal! bietet eine umfassende Lösung, die Unternehmen dabei unterstützt, ihren Kundenservice auf Filialebene zu optimieren und gleichzeitig zentral zu steuern.",
+        "subheading": "<b>Lokale Kundenbindung durch exzellenten Service</b><br>Für Multi-Location-Unternehmen mit zahlreichen Filialen ist ein effizienter und konsistenter Kundenservice entscheidend, um die Kundenbindung zu stärken und langfristig Erfolg zu sichern. OMlocal! bietet eine umfassende Lösung, die Unternehmen dabei unterstützt, ihren Kundenservice auf Filialebene zu optimieren und gleichzeitig zentral zu steuern.",
         "subheadingFromParity": false,
         "duplicateImageBlocksRemoved": 0,
         "override": null
@@ -3395,7 +3395,7 @@
         "heading": "Use Case: Filial-Marketing mit OMlocal!",
         "heroImageAsImageBlock": false,
         "tone": "detailBoxed",
-        "subheading": "Die Lösung für Multi-Location-Unternehmen Unternehmen, die Hunderte oder sogar Tausende von Filialen betreiben, stehen vor der Herausforderung, jede Filiale lokal sichtbar zu machen, während sie gleichzeitig eine einheitliche Markenbotschaft beibehalten. OMlocal! bietet Multi-Location-Unternehmen mit einer hohen Anzahl von Standorten eine effiziente Lösung, um das Filial-Marketing zentral zu steuern und dabei auf die Bedürfnisse jedes einzelnen Standorts gezielt einzugehen.",
+        "subheading": "<b>Die Lösung für Multi-Location-Unternehmen</b><br>Unternehmen, die Hunderte oder sogar Tausende von Filialen betreiben, stehen vor der Herausforderung, jede Filiale lokal sichtbar zu machen, während sie gleichzeitig eine einheitliche Markenbotschaft beibehalten. OMlocal! bietet Multi-Location-Unternehmen mit einer hohen Anzahl von Standorten eine effiziente Lösung, um das Filial-Marketing zentral zu steuern und dabei auf die Bedürfnisse jedes einzelnen Standorts gezielt einzugehen.",
         "subheadingFromParity": false,
         "duplicateImageBlocksRemoved": 0,
         "override": null
@@ -3471,7 +3471,7 @@
         "heading": "Use Case: Local Recruiting mit OMlocal!",
         "heroImageAsImageBlock": false,
         "tone": "detailBoxed",
-        "subheading": "Effizientes Recruiting für jede Filiale Für Multi-Location-Unternehmen ist die Rekrutierung von Mitarbeitern in verschiedenen Regionen eine zentrale Herausforderung. OMlocal! bietet eine Plattform, die es ermöglicht, standortspezifische Recruiting-Kampagnen effizient zu steuern und potenzielle Bewerber gezielt in den jeweiligen Regionen anzusprechen.",
+        "subheading": "<b>Effizientes Recruiting für jede Filiale</b><br>Für Multi-Location-Unternehmen ist die Rekrutierung von Mitarbeitern in verschiedenen Regionen eine zentrale Herausforderung. OMlocal! bietet eine Plattform, die es ermöglicht, standortspezifische Recruiting-Kampagnen effizient zu steuern und potenzielle Bewerber gezielt in den jeweiligen Regionen anzusprechen.",
         "subheadingFromParity": false,
         "duplicateImageBlocksRemoved": 0,
         "override": null
@@ -3547,7 +3547,7 @@
         "heading": "Use Case: News- und Angebotskommunikation mit OMlocal!",
         "heroImageAsImageBlock": false,
         "tone": "detailBoxed",
-        "subheading": "Effiziente Ankündigungen für jede Filiale Unternehmen mit vielen Standorten stehen vor der Herausforderung, wichtige Informationen, Neuigkeiten und Angebote gezielt und zeitnah an ihre Kunden zu kommunizieren. OMlocal! bietet eine zentrale Plattform für die effiziente News- und Angebotskommunikation (Announcements), die speziell für Multi-Location-Unternehmen entwickelt wurde. Damit kannst Du sicherstellen, dass jede Filiale standortspezifische Nachrichten veröffentlichen kann und alle Kunden stets informiert sind.",
+        "subheading": "<b>Effiziente Ankündigungen für jede Filiale</b><br>Unternehmen mit vielen Standorten stehen vor der Herausforderung, wichtige Informationen, Neuigkeiten und Angebote gezielt und zeitnah an ihre Kunden zu kommunizieren. OMlocal! bietet eine zentrale Plattform für die effiziente <b>News- und Angebotskommunikation</b> (Announcements), die speziell für Multi-Location-Unternehmen entwickelt wurde. Damit kannst Du sicherstellen, dass jede Filiale standortspezifische Nachrichten veröffentlichen kann und alle Kunden stets informiert sind.",
         "subheadingFromParity": false,
         "duplicateImageBlocksRemoved": 0,
         "override": null

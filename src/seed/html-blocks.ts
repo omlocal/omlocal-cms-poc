@@ -101,6 +101,36 @@ export function htmlToText(html: string): string {
 
 const inlineText = (html: string) => htmlToText(html).replace(/\s*\n+\s*/g, ' ').trim()
 
+/**
+ * Hero-Lead MIT Inline-Markup (fix/cs390, live omlocal.de /use-cases/*):
+ * Das Original setzt den Lead als `<b>These</b> <br>Fliesstext` (Elementor text-editor ohne
+ * Absatz-Tags). `inlineText` verwarf die Tags -> der Lead lief als ein Absatz um, der
+ * Hero-Textblock wurde 30 px kuerzer und alles darunter (Logo-Band, Akkordeon, ...) rückte
+ * 30 px hoch. Hier bleiben genau die Tags erhalten, die Hero.tsx/renderInlineMarkup
+ * rendern kann (b, strong, em, i, br); alles andere wird entfernt.
+ * Absatz-/Listen-Widgets (p, ul, li, ...) bleiben unveraendert reiner Text (inlineText):
+ * dort ist der Umbruch im Original ein Absatz-Layout, kein Inline-Lead.
+ */
+const LEAD_BLOCK_TAG = /<\/?(?:p|ul|ol|li|h[1-6]|blockquote|table|tr|td)\b/i
+const LEAD_INLINE = new Set(['b', 'strong', 'em', 'i'])
+
+export function inlineLeadMarkup(html: string): string {
+  const raw = html.trim()
+  if (LEAD_BLOCK_TAG.test(raw)) return inlineText(raw)
+  let s = raw
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
+    .replace(/<\s*(\/?)\s*([a-zA-Z][a-zA-Z0-9]*)\b[^>]*>/g, (_m, close: string, name: string) => {
+      const t = name.toLowerCase()
+      if (t === 'br') return '<br>'
+      if (LEAD_INLINE.has(t)) return close ? `</${t}>` : `<${t}>`
+      return ' '
+    })
+  s = decodeEntities(s).replace(/[ \t\r\f\v]+/g, ' ').replace(/ *\n */g, ' ').trim()
+  return s.replace(/\s+<br>/gi, '<br>')
+}
+
 const attr = (tag: string, name: string): string => {
   const m = tag.match(new RegExp(`${name}\\s*=\\s*"([^"]*)"`, 'i'))
   return m ? decodeEntities(m[1]).trim() : ''
@@ -1174,7 +1204,8 @@ export function elementorHtmlToBlocks(
               const h = parseHeading(iw.inner)
               if (h) { title = h.text; headingLevel = h.level }
             } else if (iw.type === 'text-editor.default' && !text) {
-              text = inlineText(iw.inner)
+              // fix/cs390: Inline-Markup des Leads erhalten (<b>…</b> <br>…), s. inlineLeadMarkup
+              text = inlineLeadMarkup(iw.inner)
             } else if (iw.type === 'button.default' && !buttonLabel) {
               const b = parseButton(iw.inner)
               if (b) { buttonLabel = b.label; buttonUrl = b.url }
