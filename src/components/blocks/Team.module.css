@@ -6,7 +6,12 @@
    Padding 60/0, Zelle 10 px, keine Trennlinie. */
 
 .team {
+  /* Original-Spalte erbt 20/30 und Weiss (Live 1440: Team-Container fs 20px, lh 30px;
+     die Portraits stehen auf Weiss, nicht auf der grauen Surface-Flaeche). */
   background: var(--om-white);
+  font-size: 20px;
+  line-height: 30px;
+  color: var(--om-ink);
 }
 
 .grid {
@@ -26,7 +31,8 @@
 }
 
 .member + .member {
-  padding: 10px 0 10px 25px;
+  /* Rechte Spalte: 28 px links (Original: Bio/Bild x=748 bei Spalte x=720 -> 682 breit). */
+  padding: 10px 0 10px 28px;
 }
 
 /* Vertikale Trennlinie zwischen den Spalten (Original: 3 px, #1f1f1f, volle Spaltenhoehe). */
@@ -53,7 +59,10 @@
   height: 150px;
   border-radius: 50%;
   overflow: hidden;
-  background: var(--om-surface);
+  /* Kein grauer Kasten hinter dem Portrait (Original: transparenter Link-Wrap auf Weiss,
+     Link-Farbe rot -> img erbt color rgb(229,8,18)). */
+  background: transparent;
+  color: var(--om-accent);
 }
 
 .img {
@@ -62,6 +71,7 @@
   height: 150px;
   object-fit: cover;
   object-position: center;
+  border-radius: 50%;
   filter: none;
 }
 
