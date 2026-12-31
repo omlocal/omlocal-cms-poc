@@ -1,0 +1,16 @@
+PASS  token: ts/sig/submissionId
+PASS  API: falscher Content-Type -> 415
+PASS  API: kaputtes JSON -> 400
+PASS  API: leere Pflichtfelder, zu frueh -> 422 (Zeitfenster vor Feldpruefung)
+PASS  API: Honeypot gefuellt -> 422 ohne Details
+PASS  API: falsche Signatur -> 422
+PASS  API: Absenden < 3 s -> 422 (Zeitfenster)
+PASS  API: ungueltige E-Mail/Website/Select/Consent -> 422 + Feldfehler  {"email":"Bitte gib eine gültige Business-E-Mail-Adresse an.","website":"Bitte gib eine vollständige Website-Adresse an (mit https://).","datenschutz":"Bitte bestätige die Datenschutzerklärung.","anzahl_filialen":"Bitte wähle die Anzahl Deiner Filialen aus."}
+PASS  API: leere Pflichtfelder -> 422 + Feldfehler je Pflichtfeld  {"name":"Bitte gib Deinen Namen an.","firma":"Bitte gib Dein Unternehmen an.","email":"Bitte gib eine gültige Business-E-Mail-Adresse an.","website":"Bitte gib eine vollständige Website-Adresse an (mit https://).","datenschutz":"Bitte bestätige die Datenschutzerklärung.","anzahl_filialen":"Bitte wähle die Anzahl Deiner Filialen aus."}
+PASS  UI: kein "Kontaktformular laden", kein iframe
+PASS  UI: Datenschutz-Checkbox required + Link /datenschutz/
+PASS  UI: leer absenden -> Browser-Pflichtfeldmeldung, kein POST  "Fülle dieses Feld aus."
+PASS  UI: ohne Datenschutz-Haken -> blockiert, kein POST  "Klicke dieses Kästchen an, wenn du fortfahren möchtest."
+PASS  UI: Server-Feldfehler inline + Fokus (Antwort gemockt, kein Versand)  Bitte gib eine gültige Business-E-Mail-Adresse an. / focus=form-field-email
+
+14/14 PASS

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { BrevoKontaktForm } from '@/components/forms/BrevoKontaktForm'
+import { KontaktForm } from '@/components/forms/KontaktForm'
 import { BrevoWartelisteForm } from '@/components/forms/BrevoWartelisteForm'
 import { KontaktAnsprechpartner } from '@/components/forms/KontaktAnsprechpartner'
 import { TerminChoice } from '@/components/forms/TerminChoice'
@@ -8,7 +8,8 @@ import type { ImageBlockT } from '@/components/blocks/types'
 /**
  * Formular-Insel fuer /kontakt/ und /terminbuchen/.
  *
- * Seit der Umstellung laeuft das Kontaktformular ueber das Brevo-Embed
+ * /kontakt/: natives Formular (KontaktForm.tsx, 1:1 Elementor-Original) -> POST /api/formulare
+ * (Lead + Brevo-Kontakt-Sync serverseitig). /terminbuchen/ (Warteliste) laeuft ueber das Brevo-Embed
  * ("OMlocal! Website-Kontakt", ID 6b325ffffd5fe98dccf68a83, Liste 3) - consent-gated
  * (Klick-zum-Laden, siehe BrevoKontaktForm.tsx). Das frueher hier gehaengte React-LeadForm
  * ist stillgelegt; /api/formulare + Brevo-Contacts-Sync bleiben als Fallback bestehen.
@@ -60,7 +61,7 @@ export function FormSection({
       <div className="om-kontakt">
         <div className="om-kontakt__form">
           <div className="fp">
-            <BrevoKontaktForm />
+            <KontaktForm turnstileSiteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || process.env.TURNSTILE_SITE_KEY || ''} />
           </div>
         </div>
         {ansprechpartner ? (

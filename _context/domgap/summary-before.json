@@ -1,0 +1,183 @@
+{
+ "pages": 2,
+ "totals": {
+  "FEHLT": 2,
+  "ZUSATZ": 11,
+  "GEOMETRIE": 122,
+  "STIL": 5
+ },
+ "results": {
+  "kontakt-1440": {
+   "counts": {
+    "FEHLT": 1,
+    "ZUSATZ": 5,
+    "GEOMETRIE": 63,
+    "STIL": 4
+   },
+   "pairs": 72,
+   "orig_elements": 73,
+   "poc_elements": 77,
+   "orig_height": 2153,
+   "poc_height": 2332,
+   "score": 24.8,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=1358 147x60"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 99,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 212,1277 201x26 -> poc 20,1604 157x21 (dx-192 dy+327 dw-44 dh-5)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=684 694x124"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=832 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=910 556x48"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=935 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=1579 820x48"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    }
+   ]
+  },
+  "kontakt-390": {
+   "counts": {
+    "FEHLT": 1,
+    "ZUSATZ": 6,
+    "GEOMETRIE": 59,
+    "STIL": 1
+   },
+   "pairs": 62,
+   "orig_elements": 63,
+   "poc_elements": 68,
+   "orig_height": 3579,
+   "poc_height": 3833,
+   "score": 33.5,
+   "top10": [
+    {
+     "type": "FEHLT",
+     "sev": 100,
+     "tag": "button",
+     "text": "Senden",
+     "detail": "orig y=2054 140x59"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 84.0,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "orig 10,1950 201x26 -> poc 10,2394 157x21 (dx+0 dy+444 dw-44 dh-5)"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Das Kontaktformular wird von Brevo (sibforms.com) bereitgestellt. Mit dem Laden ",
+     "detail": "poc y=1110 370x217"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Kontaktformular laden",
+     "detail": "poc y=1351 262x58"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Erst mit dem Klick wird das Formular geladen. Ohne Klick geht keine Anfrage an B",
+     "detail": "poc y=1429 370x72"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "a",
+     "text": "Datenschutzerklärung",
+     "detail": "poc y=1478 157x21"
+    },
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "p",
+     "text": "Mit dem Absenden des Formulars willigst du in die Verarbeitung deiner Daten gemä",
+     "detail": "poc y=2345 370x72"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 30.0,
+     "tag": "p",
+     "text": "Sicherlich nehmen wir uns Zeit für Dich. Wo können wir Dich unterstützen?",
+     "detail": "orig 10,696 370x60 -> poc 20,696 350x90 (dx+10 dy+0 dw-20 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 26.4,
+     "tag": "li",
+     "text": "Mit im Pott fabriziert",
+     "detail": "orig 10,3445 188x27 -> poc 10,3699 187x27 (dx+0 dy+254 dw-1 dh+0)"
+    }
+   ]
+  }
+ }
+}
