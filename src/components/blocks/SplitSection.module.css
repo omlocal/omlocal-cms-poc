@@ -83,6 +83,10 @@
   justify-content: center;
 }
 
+/* fix/stilfix6: Inhaltsteaser-Bilder (Services/Use-Cases/Pricing) sind im Original
+   radius 20 (live 2026-12-31: /services/local-seo/ 'Local SEO' 543x499 r=20px,
+   /use-cases/customer-service/ 'OMlocal! Kundenservice' r=20px) und erben color #333.
+   Branchen-/Feature-Seiten setzen color #292929 explizit (s. unten). */
 .img {
   display: block;
   width: 100%;
@@ -90,12 +94,15 @@
   max-width: 100%;
   object-fit: contain;
   filter: var(--om-shadow-image);
+  border-radius: var(--om-radius-card);
+  color: #333;
 }
 
 /* Branchen-Detailseiten: Feature-Bilder im Original border-radius 20px am img,
    drop-shadow 0 0 5px am Wrapper (orig live 1440 + 390, /branchen/apotheken/). */
 :global(main[data-page-type='branchen']) .img {
   border-radius: 20px;
+  color: var(--om-ink);
 }
 
 /* --- Inhaltsbloecke in der Textspalte: eigene Seitenraender/Max-Breiten aushebeln --- */
@@ -819,6 +826,8 @@
 :global(main[data-page-slug^='features/']) .img {
   border-radius: 20px;
   filter: none;
+  /* fix/stilfix6: Feature-Seiten erben im Original #292929 (Container-Farbe), nicht #333 */
+  color: var(--om-ink);
 }
 
 @media (min-width: 768px) {

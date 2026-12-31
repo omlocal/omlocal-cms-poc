@@ -161,6 +161,8 @@ main[data-page-slug='kontakt'] {
   height: 100%;
   object-fit: cover;
   border-radius: 50%;
+  /* fix/stilfix6: im Original erbt das Portraet die Textfarbe #333 (live /kontakt/ 1440+390) */
+  color: #333;
 }
 
 .om-kontakt-card__figcaption {

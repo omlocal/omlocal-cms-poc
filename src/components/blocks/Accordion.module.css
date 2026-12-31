@@ -169,7 +169,11 @@
 /* Akkordeon-Zone Feature-/Service-Details (fix/akkordeonzone, live omlocal.de 1440/390):
    Eintraege liegen ohne Abstand aneinander, Folge-Eintraege ohne Oberkante (Raster 53 px
    = 50 Balken + 3 Rand), Content-Panel mit 14.4 px p-Nachlauf (137 statt 123 px bei
-   3 Zeilen). Titel features 20/20 700 (auch mobil), services 16/16 700. */
+   3 Zeilen). Titel features 20/20, services 16/16.
+   fix/stilfix6: Titel-Gewicht ist 600 (nicht 700) — live gemessen 2026-12-31 auf
+   /features/storefinder/, /features/local-ads/, /services/local-seo/, /use-cases/*
+   (a.elementor-accordion-title computed fontWeight 600). Der 700-Override entfaellt;
+   der Titel erbt 600 von .summary. */
 :global(main[data-page-slug^='features/']) .list,
 :global(main[data-page-slug^='services/local-se']) .list,
 :global(main[data-page-slug='services/individuelle-anpassung']) .list,
@@ -187,7 +191,8 @@
 :global(main[data-page-slug^='features/']) .summary,
 :global(main[data-page-slug^='services/local-se']) .summary,
 :global(main[data-page-slug='services/individuelle-anpassung']) .summary {
-  font-weight: 700;
+  /* fix/stilfix6: Titel bleibt 600 wie .summary (live 2026-12-31) */
+  font-weight: 600;
 }
 
 :global(main[data-page-slug^='features/']) .content,

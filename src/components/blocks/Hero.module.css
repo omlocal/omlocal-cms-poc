@@ -332,7 +332,11 @@
 }
 
 /* Hero-Bild nie ueberdehnen: max. Spaltenbreite, Hoehe folgt dem Seitenverhaeltnis,
-   object-fit: contain, nie groesser als die natives Masse. */
+   object-fit: contain, nie groesser als die natives Masse.
+   fix/stilfix6: color #333 — im Original erbt das img die Textfarbe des Hero-Containers
+   (#333, live 2026-12-31 auf /, /services/local-seo/, /use-cases/customer-service/,
+   /pricing/, /branchen/*, /features/*). POC-Hero setzt color:white fuer die Copy, das
+   Bild darf das nicht erben. */
 .img {
   display: block;
   width: auto;
@@ -341,6 +345,7 @@
   max-height: 100%;
   object-fit: contain;
   object-position: center;
+  color: #333;
 }
 
 /* Native Masse bekannt: Breite folgt der Spalte (max. native Breite), Hoehe aus dem
