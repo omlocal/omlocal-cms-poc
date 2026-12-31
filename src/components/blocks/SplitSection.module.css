@@ -875,3 +875,31 @@
     margin-top: 20px;
   }
 }
+
+/* fix/localads1440 (live omlocal.de 1440): erste Text/Bild-Sektion wie mobil als
+   Elementor-Spalte - Sektion 60/60 (POC 40), H2 -> 20 -> Text (Absaetze 14,4) -> 20 ->
+   Icon-Boxen -> 20 + 20 -> Button. Orig Sektion 1594/874, H2 1664, H3 1946, Button 2337. */
+@media (min-width: 768px) {
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] {
+    padding: 60px 0;
+  }
+
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] .content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] .content > [data-block],
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='heading'] {
+    margin: 0;
+  }
+
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] p {
+    margin: 0 0 14.4px;
+  }
+
+  :global(main[data-page-slug='features/local-ads']) .split:not([data-has-accordion='true'])[data-media-side='right'] .content > [data-block='button'] {
+    margin-top: 20px;
+  }
+}

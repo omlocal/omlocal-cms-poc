@@ -107,6 +107,14 @@
   border-radius: 20px 0 0 20px;
 }
 
+/* fix/localads1440 (live 1440): Original-Bildspalte 708 px -> Bild 90 % = 637x509, Hero 839;
+   POC-Spalte 710 -> 639x511 (+2 px). */
+@media (min-width: 768px) {
+  :global(main[data-page-slug='features/local-ads']) .detail .media {
+    padding-left: 2px;
+  }
+}
+
 /* Detailseiten mit Elementor-Template 2272 (use-cases/*, services/*, pricing):
    Hero-Container padding 0 10px, Zeile max-width 1420 mit padding 150/0, Spalten 45/55,
    Textspalte padding-right 40 (H1 bei x=10, Textbreite 599), Bildspalte padding-left 40,

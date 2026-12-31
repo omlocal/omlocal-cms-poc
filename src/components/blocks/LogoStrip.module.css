@@ -212,3 +212,12 @@
 .band:has(+ [data-block='infoBox']) {
   margin-bottom: 0;
 }
+
+/* fix/localads1440 (live 1440): Band 300 = 50 + 30 (H2) + 20 + 150 (Logo-Zellen) + 50,
+   POC 320 (Gap 30, unten 60). */
+@media (min-width: 1025px) {
+  :global(main[data-page-slug='features/local-ads']) .band {
+    gap: 20px;
+    padding-bottom: 50px;
+  }
+}

@@ -1086,3 +1086,7 @@ main[data-page-type='start'] [data-block='cards'] [class*='_top_'] {
 @media (max-width: 767px) {
   main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
 }
+/* fix/localads1440: dasselbe bei 1440 (live P-Ende 3350 -> H3 3385; POC 20 -> -15 px). */
+@media (min-width: 768px) {
+  main[data-page-slug='features/local-ads'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
+}
