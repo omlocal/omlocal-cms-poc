@@ -1022,9 +1022,17 @@ main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='headi
   font-weight: 500;
 }
 
-/* Karussell 1440: Ueberschrift bei y=Sektion+90, Karten 51 px unter der Ueberschrift. */
+/* Karussell (live 1440/390): Ueberschrift bei Sektion+90, Pfeile 10 darunter, Karten 12 unter
+   den Pfeilen (fix/homerest: Pfeile jetzt im Fluss unter der Ueberschrift, daher 12 statt 51). */
 main[data-page-type='start'] [data-block='cards'] [class*='_top_'] {
-  margin-bottom: 51px;
+  margin-bottom: 12px;
+}
+
+/* Kartentitel 23/27.6 (die Kopf-Regel 38.4 oben gilt nur fuer die Sektions-H2). */
+main[data-page-type='start'] [data-block='cards'] li h2 {
+  line-height: 27.6px;
+  font-weight: 600;
+  color: #3f444b;
 }
 
 @media (min-width: 1025px) {

@@ -42,7 +42,9 @@
 .avatarImg {
   width: 120px;
   height: 120px;
-  border-radius: 50%;
+  /* Original: Rundung am Wrapper, <img> selbst eckig (Radius 0), Textfarbe #333. */
+  border-radius: 0;
+  color: #333333;
   object-fit: cover;
 }
 
@@ -121,4 +123,13 @@ h4.role {
 .caption:has(h3.name) {
   margin-top: 0;
   gap: 0;
+}
+
+/* fix/homerest: Original-Boxen sind inhaltsbreit (Heading 192/233/134, Name 162/171/146). */
+.quote p.heading {
+  display: inline-block;
+}
+
+.caption {
+  align-items: center;
 }

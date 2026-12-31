@@ -172,6 +172,53 @@
   color: var(--om-accent);
 }
 
+/* fix/homerest (Live 1440/390 gemessen): Ueberschrift oben, Pfeile DARUNTER rechtsbuendig
+   (+10 px), 28x28 (5 px Padding + 16 px Icon + 1 px Rand), Abstand 12, Track +12 darunter.
+   Sektion-Padding 90/90 auch mobil; Kartentitel zentriert; mobil Slide 372 hoch (Karte 345 + 27). */
+.top {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.arrows {
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.arrow {
+  width: 28px;
+  height: 28px;
+  color: #292929;
+  box-shadow: 0 0 10px -5px rgba(0, 0, 0, 0.5);
+}
+
+.arrow svg {
+  width: 16px;
+  height: 16px;
+}
+
+.track > .slide figcaption {
+  text-align: center;
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 90px 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .section {
+    padding: 90px 0;
+  }
+
+  .track {
+    padding-bottom: 27px;
+  }
+}
+
 /* Zeile im Original 1420 breit (10 px Gutter) -> Karten 460 statt 453. */
 @media (min-width: 1025px) {
   .inner {
