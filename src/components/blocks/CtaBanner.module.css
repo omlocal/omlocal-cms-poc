@@ -231,3 +231,11 @@
     display: block;
   }
 }
+
+/* /services/implementierung/ mobil (live 390): Titel bricht ohne break-word in 3 Zeilen
+   (90 px) statt 4 (120 px) - "Implementierungsberatung – Dein" passt in die 296-px-Spalte. */
+@media (max-width: 767px) {
+  :global(main[data-page-slug='services/implementierung']) .title {
+    overflow-wrap: normal;
+  }
+}

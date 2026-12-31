@@ -38,22 +38,20 @@
   .band {
     max-width: none;
     margin: 0;
-    /* fix/logoband20 (live omlocal.de 1440, /pricing/ u. a.): Band 300 = 50 + 30 (H2) + 20
-       + 150 (Zellen 220 inkl. 10 Padding) + 50. Vorher Gap 30 + Padding-Bottom 60 -> 320,
-       alles darunter +20 px. */
+    /* fix/logoband20 + fix/servimpl5 (live omlocal.de 1440, /pricing/, /services/implementierung/):
+       Band 300 = 50 + 30 (H2) + 20 + 150 (Zellen 220 inkl. 10 Padding) + 50. Vorher Gap 30 +
+       Padding-Bottom 60 -> 320, alles darunter +20 px. */
     padding: 50px 10px;
     min-height: 0;
     justify-content: flex-start;
     gap: 20px;
   }
 
-  /* Live 1440: 6 Logo-Zellen a 220 px (10 px Padding -> Logo 200x130), Gap 20, ueber die
-     volle Bandbreite 1420: Zellen x 10/250/490/730/970/1210, Bilder x 20/260/500/775(C&A)/
-     980/1220. fix/home5: vorher 200-px-Zellen + 40 Gap -> Logos nur 180 breit (dx -20..-100). */
+  /* Live 1440 (logoband20/home5/servimpl5): 6 Logo-Zellen a 220 px (10 px Padding -> Logo
+     200x130), Gap 20, ueber die volle Bandbreite 1420: Zellen x 10/250/490/730/970/1210,
+     Bilder x 20/260/500/775(C&A)/980/1220. */
   .band .list {
     display: grid;
-    /* fix/home5: statt repeat(6, minmax(0,1fr)) explizit 220 px (bei Band 1420 identisch,
-       entspricht dem live gemessenen Zellmass). */
     grid-template-columns: repeat(6, 220px);
     justify-content: center;
     justify-items: center;
