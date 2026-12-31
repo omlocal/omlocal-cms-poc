@@ -1091,10 +1091,11 @@ main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='headi
    Padding 35, H2 23/27.6 500, Button 15 px Outline-Pill).
    ========================================================================== */
 @media (min-width: 768px) {
-  main[data-page-slug='features/local-pages'] [data-block='split'] { padding-top: 6px !important; padding-bottom: 0 !important; background: transparent !important; }
-  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] { padding-top: 0 !important; }
+  main[data-page-slug='features/local-pages'] [data-block='split'] { padding-top: 10px !important; padding-bottom: 0 !important; background: transparent !important; }
+  main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] { padding-top: 0 !important; padding-bottom: 10px !important; }
   main[data-page-slug='features/local-pages'] [data-block='split'] > [class*='inner'] { padding-left: 0 !important; padding-right: 0 !important; }
   main[data-page-slug='features/local-pages'] [data-block='split'][class*='accordionSection'] [class*='media'] { padding: 20px 10px 30px !important; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='split'][class*='accordionSection'] > [class*='SplitSection_inner'] > [class*='SplitSection_media'] { padding: 20px 10px 30px !important; }
   main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']),
   main[data-page-slug='features/local-pages'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']),
   main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] { max-width: none; }
@@ -1104,14 +1105,60 @@ main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='headi
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='media'] { display: none; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='inner'] { padding: 35px; }
   /* live: Akkordeon-Ende -> "Wie"-H2 ~34, letzte H3 -> Fazit-Karte ~26, Karte inhaltshoch */
-  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 24px; }
+  main[data-page-slug='features/local-pages'] .blocks > [data-block='heading']:has(+ [data-block='richText'] + [data-block='iconBoxGrid']) { margin-top: 11px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='heading'] { margin-bottom: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='button'] { margin-top: 35px; }
   main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] { padding-top: 15px !important; padding-bottom: 10px !important; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_card_'] { min-height: 0; height: auto; align-items: start; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='btnRow'] { margin-top: 15px; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { box-shadow: none; }
   main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] h2 { font-size: 23px; line-height: 27.6px; font-weight: 500; max-width: none; }
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] [class*='CtaBanner_btn_'],
-  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { background: transparent; color: #3f444b; border: 1px solid #3f444b; border-radius: 50px; font-size: 15px; line-height: 15px; padding: 13px 30px; }
+  main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] a[class*='CtaBanner_btn_'] { background: transparent; color: #3f444b; border: 2px solid #3f444b; border-radius: 50px; font-size: 15px; line-height: 15px; font-weight: 400; padding: 12px 24px; }
+  /* fix/lpages5: "Warum"-CTA live rot 20/20 500, Padding 12/24 (POC schwarz 600, 20/30, 60 hoch) */
+  main[data-page-slug='features/local-pages'] [data-block='infoBox'] + [data-block='split'] [class*='SplitSection_content'] [data-block='button'] a { padding: 12px 24px; gap: 5px; font-size: 20px; line-height: 20px; font-weight: 500; background: #e50812; box-shadow: none; }
+}
+
+/* ==========================================================================
+   fix/lpages5: /features/local-pages/ gegen LIVE omlocal.de 1440 + 390.
+   - Akkordeon im Elementor-Standardlook wie live: 1 px #D5D8DC, transparent,
+     Titel #292929 700, Icon #292929 (POC: dunkler Balken, weisser Text, 3 px Rand).
+   - Icon-Box-Liste: Icon 50 + 0 Gap -> H3 x60 1370 (POC Gap 15 -> x75 1355).
+   - Logo-Band: x10 1420, Innen-Padding 10, Gap 20, 6 Spalten 1fr Gap 20
+     (Logo 197x128), 390: x10 370, Innen 10, 2 Spalten Gap 20 (Logo 145x94);
+     Band oben +8/+10, unten +10, damit die Folge-Sektionen auf Live-Anker bleiben.
+   ========================================================================== */
+main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_summary'] { background: transparent; color: #292929; font-weight: 700; }
+main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_icon'],
+main[data-page-slug='features/local-pages'] [data-block='accordion'] details[open] [class*='Accordion_icon'],
+main[data-page-slug='features/local-pages'] [data-block='accordion'] details[open] [class*='Accordion_icon'] svg { color: #292929; }
+main[data-page-slug='features/local-pages'] .blocks > [data-block='iconBoxGrid'] li[class*='IconBoxGrid_checkItem'] { gap: 0; }
+/* Vererbte Text-Eigenschaften der Bilder wie im Original (keine sichtbare Aenderung) */
+main[data-page-slug='features/local-pages'] [data-block='logoStrip'] img,
+main[data-page-slug='features/local-pages'] [data-block='split'] img { font-size: 20px; }
+main[data-page-slug='features/local-pages'] [data-block='ctaBanner'] img,
+main[data-page-slug='features/local-pages'] [data-block='hero'] img { color: #333333 !important; }
+
+@media (min-width: 768px) {
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] details[class*='Accordion_item'] { border: 1px solid #d5d8dc; background: transparent; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] details[class*='Accordion_item'] + details[class*='Accordion_item'] { border-top: 0; }
+  main[data-page-slug='features/local-pages'] [data-block='accordion'] [class*='Accordion_content'] { border-top: 1px solid #d5d8dc; background: transparent; }
+}
+
+@media (min-width: 1025px) {
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] { max-width: none; width: auto; margin: 8px 10px 10px; padding: 50px 10px; min-height: 0; justify-content: flex-start; gap: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] ul { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] li { padding: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] img { width: 100%; height: auto; max-height: none; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] img[src*='CA_logo'] { width: 130px; height: 71px; }
+}
+
+@media (max-width: 767px) {
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] { margin: 10px 10px; padding: 50px 10px; gap: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] + [data-block='infoBox'] { margin-top: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] ul { gap: 20px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] li { padding: 10px; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] img { width: 100%; height: auto; max-height: none; }
+  main[data-page-slug='features/local-pages'] [data-block='logoStrip'] img[src*='CA_logo'] { width: 130px; height: 71px; }
 }
 
 /* ==========================================================================

@@ -832,12 +832,17 @@
   :global(main[data-page-slug='features/local-pages']) .split .content,
   :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'] .content,
   :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'][data-media-side='left'] .content {
-    padding: 10px !important;
+    /* live omlocal.de 1440: Inhalt x20 1400 (Sektion 10 + inner 10, Spalte ohne Seiten-Padding) */
+    padding: 10px 0 !important;
   }
 
   :global(main[data-page-slug='features/local-pages']) .split .media,
   :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'][data-media-side='left'] .media {
-    padding: 20px 10px !important;
+    padding: 30px 10px 20px !important;
+  }
+
+  :global(main[data-page-slug='features/local-pages']) .split[data-has-accordion='true'] .media {
+    padding: 20px 10px 30px !important;
   }
 
   :global(main[data-page-slug='features/local-pages']) .split .img {
