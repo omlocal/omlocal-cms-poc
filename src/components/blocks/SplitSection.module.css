@@ -245,6 +245,16 @@
   margin-bottom: 20px !important;
 }
 
+/* Live: Eyebrow-Wrapper (elementor-widget / widget-container) erbt 20px/30px, 400,
+   #292929; nur das innere heading-title ist rot/600 (fix/branchen390b). */
+:global(main[data-page-type='branchen']) .eyebrow,
+:global(main[data-page-type='branchen']) .eyebrow > [data-heading-label] {
+  color: var(--om-ink);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 30px;
+}
+
 :global(main[data-page-type='branchen']) .badgeWrap {
   margin-bottom: 20px;
 }

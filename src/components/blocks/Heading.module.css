@@ -6,11 +6,11 @@
   width: 100%;
 }
 
-/* Lange Komposita (z. B. "Steuerberatungsunternehmen" auf /branchen/steuerberater/)
-   duerfen die Zeile nicht sprengen: 32-px-Wort = 432 px > 370 px bei 390-px-Viewport.
-   overflow-wrap greift nur, wenn ein Wort allein nicht in die Zeile passt. */
+/* Live (omlocal.de, 390): lange Komposita wie "Steuerberatungsunternehmen" (432 px)
+   ragen ueber die 370-px-Zeile hinaus und werden NICHT umbrochen (overflow-wrap: normal);
+   vorher break-word = +1 Zeile (+32 px) je H2 (fix/branchen390b). */
 .wrap > * {
-  overflow-wrap: break-word;
+  overflow-wrap: normal;
 }
 
 .h1 {

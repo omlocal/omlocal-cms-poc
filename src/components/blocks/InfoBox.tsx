@@ -133,7 +133,11 @@ export function InfoBox({ box }: { box: InfoBoxT }) {
   return (
     <section className={s.cardSection} data-block="infoBox" data-variant="card">
       <div className={s.card}>
-        {box.label?.trim() ? <p className={s.label}>{box.label.trim()}</p> : null}
+        {box.label?.trim() ? (
+          <div className={s.labelWrap}>
+            <div className={s.label}>{box.label.trim()}</div>
+          </div>
+        ) : null}
         <h2 id={titleId} className={s.title}>
           {title}
         </h2>
