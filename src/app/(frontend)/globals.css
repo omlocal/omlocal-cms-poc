@@ -1188,3 +1188,15 @@ main[data-page-slug='features/local-pages'] [data-block='hero'] img { color: #33
   main[data-page-slug='features/local-ads'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
   main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { padding-bottom: 14.4px; }
 }
+
+/* fix/color333: Startseite Intro-Zeile 2 ("OMlocal! vereinfacht ...") — live Elementor-
+   Widget x=10 / 1420 px ohne Innenabstand, Textfarbe #333 (die Zeile selbst bleibt rot). */
+main[data-page-type='start'] .blocks > [data-block='heading'] + [data-block='heading'] {
+  width: auto;
+  max-width: none;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding-left: 0;
+  padding-right: 0;
+  color: #333;
+}

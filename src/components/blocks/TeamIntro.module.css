@@ -47,6 +47,10 @@
   text-align: center;
 }
 
+.subWrap {
+  font-weight: 400;
+}
+
 .sub {
   font-size: 20px;
   line-height: 20px;

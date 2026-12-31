@@ -290,6 +290,7 @@ main[data-page-slug='terminbuchen'] [data-block='hero'] {
   padding-bottom: 20px;
 }
 
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type,
 main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type {
   max-width: 1400px;
   width: auto;
@@ -298,8 +299,16 @@ main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-
   color: #333;
 }
 
+main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type > *,
 main[data-page-slug='terminbuchen'] > .blocks > div[data-block='heading']:first-of-type > * {
   color: #292929;
+}
+
+/* fix/color333: /kontakt/ mobil sitzt das Widget live bei x=10 / 370 px. */
+@media (max-width: 767px) {
+  main[data-page-slug='kontakt'] > .blocks > div[data-block='heading']:first-of-type {
+    margin: 0 10px;
+  }
 }
 
 /* /terminbuchen/: Abstand Intro -> graues Band setzt der iconBoxGrid-Block (margin-top 101 px). */
@@ -791,7 +800,8 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
    unsichtbar, Zeile 0 px); Spam-Schutz hier serverseitig. */
 .om-kform {
   font-family: 'hk grotesk', sans-serif;
-  color: #292929;
+  /* fix/color333: Formular-Container erben live #333 (Labels/Felder setzen eigene Farben) */
+  color: #333;
 }
 
 .om-kform .elementor-form-fields-wrapper {
@@ -870,6 +880,10 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
 .om-kform .elementor-select-wrapper {
   position: relative;
   width: 100%;
+  /* fix/color333: live select-wrapper 20/30 #292929 (Formular-Container sonst #333) */
+  font-size: 20px;
+  line-height: 30px;
+  color: #292929;
 }
 
 .om-kform .elementor-select-wrapper select {

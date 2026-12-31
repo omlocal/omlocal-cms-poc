@@ -28,7 +28,12 @@ export function TeamIntro({
       <div className={s.inner}>
         <div className={s.copy}>
           <Heading block={heading} level={2} styleLevel={2} />
-          {sub ? <div className={s.sub}>{sub}</div> : null}
+          {/* fix/color333: live Widget-Container (400, #292929) + heading-title (600, rot) */}
+          {sub ? (
+            <div className={s.subWrap}>
+              <div className={s.sub}>{sub}</div>
+            </div>
+          ) : null}
           <div className={s.text}>
             <RichTextBlock block={text} bare />
           </div>
