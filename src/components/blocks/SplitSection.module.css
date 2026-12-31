@@ -845,20 +845,24 @@
     padding: 10px 0 10px 25px;
   }
 
-  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='heading'] {
+  /* fix/integration-r5: features/local-ads ausgenommen - fix/localads1440 (unten) setzt die
+     Widget-Abstaende dort live-genau ueber Flex-Gap 20 + `margin: 0`, hatte aber geringere
+     Spezifitaet als die :not()-Selektoren hier -> Widget-Margins (20+20+20) kamen obendrauf
+     (live 1440: H3 1946, POC 1986; Seite +60). */
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']):not([data-page-slug='features/local-ads'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='heading'] {
     margin-bottom: 20px;
   }
 
-  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']):not([data-page-slug='features/local-ads'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] {
     margin-bottom: 20px;
     padding-bottom: 14px;
   }
 
-  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] p:last-child {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']):not([data-page-slug='features/local-ads'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] p:last-child {
     margin-bottom: 0;
   }
 
-  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='button'] {
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']):not([data-page-slug='features/local-ads'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='button'] {
     margin-top: 20px;
     padding-top: 20px;
   }

@@ -483,18 +483,22 @@ main[data-page-type='branchen'] .blocks > [data-block='logoStrip'] + [data-block
     padding: 90px 0;
   }
 
+  /* fix/home5 (mobil 390): live Karten bei Sektion+90+... = y 10314; Pfeile 10 unter der
+     Ueberschrift (Regel [class*='arrows'] unten), 12 bis zum Track. */
   main[data-page-type='start'] [data-block='cards'] [data-carousel-top] {
     display: block;
-    /* fix/home5: live 390 Karten bei Sektion+90+39+51 (top 73 + 17 = 90) */
-    margin-bottom: 17px;
+    margin-bottom: 12px;
   }
 
-  main[data-page-type='start'] [data-block='cards'] [class*='__arrows'] {
+  /* fix/integration-r5: Selektor war [class*='__arrows'] und traf die CSS-Modul-Klasse
+     CardCarousel_arrows__xxxx nie (Pfeile standen ohne 10-px-Abstand unter der
+     Ueberschrift -> Track 10 px zu hoch, live 10314). */
+  main[data-page-type='start'] [data-block='cards'] [class*='arrows'] {
     justify-content: flex-end;
     margin-top: 10px;
   }
 
-  main[data-page-type='start'] [data-block='cards'] [class*='__arrows'] button {
+  main[data-page-type='start'] [data-block='cards'] [class*='arrows'] button {
     width: 28px;
     height: 28px;
   }
@@ -1064,13 +1068,12 @@ main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='headi
   color: var(--om-accent);
 }
 
-/* Karussell 1440: Ueberschrift bei y=Sektion+90, Karten 49 px unter der Ueberschrift
-   (live: Heading-Ende 7743 -> Widget-Rahmen 7793). */
+/* Karussell 1440: Ueberschrift bei y=Sektion+90, Karten bei 7793 (live). fix/home5 setzte hier
+   margin-bottom 49 fuer den frueheren Inline-Kopf (Ueberschrift+Pfeile in einer Zeile, Kopf 48
+   hoch). fix/homerest hat den Kopf auf Pfeile UNTER der Ueberschrift umgebaut (Kopf 86 hoch:
+   48 + 10 Gap + 28 Pfeile) -> 86 + 49 = 7830 (37 px zu tief). Live gemessen (Runde 5):
+   7695 + 86 + 12 = 7793, also gilt der Basiswert 12 aus [class*='_top_'] oben weiter. */
 @media (min-width: 1025px) {
-  main[data-page-type='start'] [data-block='cards'] [data-carousel-top] {
-    margin-bottom: 49px;
-  }
-
   main[data-page-type='start'] [data-block='cards'] [class*='head'] h2 span,
   main[data-page-type='start'] .blocks > [data-block='cards'] + [data-block='heading'] h2 span {
     font-size: 40px;
