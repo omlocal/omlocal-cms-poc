@@ -152,6 +152,9 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
   }, [])
 
   return (
+    // Auswahlzeile und #ctinhalt sind Geschwister (Original: Container f1602ac = nur die
+    // Select-Karte, 1420 breit; der rote Inhaltsbereich ist ein eigener Container).
+    <>
     <div className="ftermin" data-termin-choice data-consent={consent ? 'granted' : 'blocked'}>
       <div className="fp fcard">
         <div className="ff-choice">
@@ -176,9 +179,10 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
       </div>
 
       {/* Live-Region: kuendigt den eingeblendeten Bereich an, ohne Fokus zu klauen. */}
-      <p className="ff-sr" role="status" aria-live="polite" data-live-region>
+      <div className="ff-sr" role="status" aria-live="polite" data-live-region>
         {liveMsg}
-      </p>
+      </div>
+    </div>
 
       <div id="ctinhalt" ref={contentRef} data-choice={choice || 'none'}>
         <div className="fbook" data-bookings data-state={consent ? 'loaded' : 'blocked'} hidden={choice !== 'mehr'}>
@@ -250,6 +254,6 @@ export function TerminChoice({ children, intro }: { children: ReactNode; intro?:
           <div className="fp">{children}</div>
         </div>
       </div>
-    </div>
+    </>
   )
 }
