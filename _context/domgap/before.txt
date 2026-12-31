@@ -1,0 +1,5 @@
+orig 1440 /kontakt/ ok 73
+poc 1440 /kontakt/ ok 77
+orig 390 /kontakt/ ok 63
+poc 390 /kontakt/ ok 68
+totals {'FEHLT': 2, 'ZUSATZ': 11, 'GEOMETRIE': 122, 'STIL': 5}

@@ -1,0 +1,1939 @@
+{
+ "1440": {
+  "action": "http://127.0.0.1:3536/kontakt/",
+  "formbox": {
+   "x": 20,
+   "y": 657,
+   "w": 820,
+   "h": 789.6
+  },
+  "h": 2153,
+  "html": "<form class=\"elementor-form om-kform\" name=\"kontaktform\" aria-label=\"kontaktform\" method=\"post\"><div class=\"elementor-form-fields-wrapper elementor-labels-above\"><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-name\" class=\"elementor-field-label\">Dein Name<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-name\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Dein Name\" required=\"\" autocomplete=\"name\" maxlength=\"100\" name=\"form_fields[name]\"></div><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-firma elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-firma\" class=\"elementor-field-label\">Dein Unternehmen<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-firma\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Dein Unternehmen\" required=\"\" autocomplete=\"organization\" maxlength=\"120\" name=\"form_fields[firma]\"></div><div class=\"elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-email\" class=\"elementor-field-label\">Deine Business-E-Mail<!-- --> </label><input size=\"1\" type=\"email\" id=\"form-field-email\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Deine Business-E-Mail\" required=\"\" autocomplete=\"email\" maxlength=\"254\" name=\"form_fields[email]\"></div><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-telefonnummer elementor-col-50\"><label for=\"form-field-telefonnummer\" class=\"elementor-field-label\">Deine Telefonnummer<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-telefonnummer\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Deine Telefonnummer\" autocomplete=\"tel\" maxlength=\"30\" name=\"form_fields[telefonnummer]\"></div><div class=\"elementor-field-type-url elementor-field-group elementor-column elementor-field-group-website elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-website\" class=\"elementor-field-label\">Website Deines Unternehmens<!-- --> </label><input size=\"1\" type=\"url\" id=\"form-field-website\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Website Deines Unternehmens\" required=\"\" autocomplete=\"url\" maxlength=\"200\" name=\"form_fields[website]\"></div><div class=\"elementor-field-type-select elementor-field-group elementor-column elementor-field-group-anzahl_filialen elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-anzahl_filialen\" class=\"elementor-field-label\">Wie viele Filialen hat Dein Unternehmen?<!-- --> </label><div class=\"elementor-field elementor-select-wrapper remove-before\"><div class=\"select-caret-down-wrapper\" aria-hidden=\"true\"><svg class=\"e-font-icon-svg e-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg></div><select name=\"form_fields[anzahl_filialen]\" id=\"form-field-anzahl_filialen\" class=\"elementor-field-textual elementor-size-sm\" required=\"\"><option value=\"\" selected=\"\">Bitte auswählen</option><option value=\"1-10\">1-10</option><option value=\"11-100\">11-100</option><option value=\"101-500\">101-500</option><option value=\"501-1000\">501-1000</option><option value=\"mehr als 1000\">mehr als 1000</option></select></div></div><div class=\"elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100\"><label for=\"form-field-message\" class=\"elementor-field-label\">Nachricht</label><textarea class=\"elementor-field-textual elementor-field elementor-size-sm\" name=\"form_fields[message]\" id=\"form-field-message\" rows=\"4\" maxlength=\"5000\" placeholder=\"Nachricht\"></textarea></div><div class=\"elementor-field-type-html elementor-field-group elementor-column elementor-col-100\"><hr></div><div class=\"elementor-field-type-acceptance elementor-field-group elementor-column elementor-field-group-datenschutz elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-datenschutz\" class=\"elementor-field-label\">Datenschutz/Kontaktaufnahme<!-- --> </label><div class=\"elementor-field-subgroup\"><span class=\"elementor-field-option\"><input type=\"checkbox\" id=\"form-field-datenschutz\" class=\"elementor-field elementor-size-sm elementor-acceptance-field\" required=\"\" name=\"form_fields[datenschutz]\"> <label for=\"form-field-datenschutz\">Ich akzeptiere die<!-- --> <a href=\"/datenschutz/\" target=\"_blank\" rel=\"noopener\"><b>Datenschutzerklärung</b></a> <!-- -->und erlaube eine Kontaktaufnahme durch die OMlocal! GmbH</label></span></div></div><div class=\"om-kform__hp\" aria-hidden=\"true\"><label for=\"form-field-hp\">Bitte nicht ausfüllen</label><input id=\"form-field-hp\" type=\"text\" tabindex=\"-1\" autocomplete=\"off\" name=\"hp\"></div><div class=\"elementor-field-group elementor-column elementor-field-group-captcha elementor-col-100 om-kform__captcha\"></div><div class=\"elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons\"><button class=\"elementor-button elementor-size-lg\" type=\"submit\"><span class=\"elementor-button-content-wrapper\"><span class=\"elementor-button-text\">Senden</span></span></button></div></div></form>",
+  "items": [
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Name",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 657,
+     "w": 420,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Name",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 657,
+     "w": 114,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-name",
+    "name": "form_fields[name]",
+    "type": "text",
+    "ph": "Dein Name",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 682,
+     "w": 400,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-firma elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Unternehmen",
+    "opts": null,
+    "box": {
+     "x": 430,
+     "y": 657,
+     "w": 420,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Unternehmen",
+    "opts": null,
+    "box": {
+     "x": 440,
+     "y": 657,
+     "w": 183,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-firma",
+    "name": "form_fields[firma]",
+    "type": "text",
+    "ph": "Dein Unternehmen",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 440,
+     "y": 682,
+     "w": 400,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Business-E-Mail",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 752,
+     "w": 420,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Business-E-Mail",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 752,
+     "w": 212.7,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-email",
+    "name": "form_fields[email]",
+    "type": "email",
+    "ph": "Deine Business-E-Mail",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 777,
+     "w": 400,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-telefonnummer elementor-col-50",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Telefonnummer",
+    "opts": null,
+    "box": {
+     "x": 430,
+     "y": 752,
+     "w": 420,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Telefonnummer",
+    "opts": null,
+    "box": {
+     "x": 440,
+     "y": 752,
+     "w": 195.1,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-telefonnummer",
+    "name": "form_fields[telefonnummer]",
+    "type": "text",
+    "ph": "Deine Telefonnummer",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 440,
+     "y": 777,
+     "w": 400,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-url elementor-field-group elementor-column elementor-field-group-website elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Website Deines Unternehmens",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 847,
+     "w": 840,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Website Deines Unternehmens",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 847,
+     "w": 289.9,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-website",
+    "name": "form_fields[website]",
+    "type": "url",
+    "ph": "Website Deines Unternehmens",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 872,
+     "w": 820,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-select elementor-field-group elementor-column elementor-field-group-anzahl_filialen elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Wie viele Filialen hat Dein Unternehmen? \nBitte auswählen\n1-10\n11-100\n101-500\n501-1000\nmeh",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 942,
+     "w": 840,
+     "h": 67
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Wie viele Filialen hat Dein Unternehmen?",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 942,
+     "w": 381.7,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "SELECT",
+    "cls": "elementor-field-textual elementor-size-sm",
+    "id": "form-field-anzahl_filialen",
+    "name": "form_fields[anzahl_filialen]",
+    "type": "select-one",
+    "ph": null,
+    "req": true,
+    "text": "Bitte auswählen\n1-10\n11-100\n101-500\n501-1000\nmehr als 1000",
+    "opts": [
+     "Bitte auswählen|",
+     "1-10|1-10",
+     "11-100|11-100",
+     "101-500|101-500",
+     "501-1000|501-1000",
+     "mehr als 1000|mehr als 1000"
+    ],
+    "box": {
+     "x": 20,
+     "y": 967,
+     "w": 820,
+     "h": 42
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "30px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "5px 20px 5px 14px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Nachricht",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1039,
+     "w": 840,
+     "h": 149
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Nachricht",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1039,
+     "w": 86.3,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "TEXTAREA",
+    "cls": "elementor-field-textual elementor-field elementor-size-sm",
+    "id": "form-field-message",
+    "name": "form_fields[message]",
+    "type": "textarea",
+    "ph": "Nachricht",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1064,
+     "w": 820,
+     "h": 124
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "5px 14px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-html elementor-field-group elementor-column elementor-col-100",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1218,
+     "w": 840,
+     "h": 2
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-acceptance elementor-field-group elementor-column elementor-field-group-datenschutz elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Datenschutz/Kontaktaufnahme \n Ich akzeptiere die Datenschutzerklärung und erlaube eine Kon",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1250,
+     "w": 840,
+     "h": 76.6
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Datenschutz/Kontaktaufnahme",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1250,
+     "w": 294.9,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-acceptance-field",
+    "id": "form-field-datenschutz",
+    "name": "form_fields[datenschutz]",
+    "type": "checkbox",
+    "ph": "",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1277,
+     "w": 25,
+     "h": 25
+    },
+    "st": {
+     "fs": "13.3333px",
+     "fw": "400",
+     "lh": "normal",
+     "ff": "Arial",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(0, 0, 0)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Ich akzeptiere die Datenschutzerklärung und erlaube eine Kontaktaufnahme durch die OMlocal",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1276,
+     "w": 799.7,
+     "h": 52.6
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "id": "",
+    "name": "",
+    "type": "",
+    "ph": null,
+    "req": null,
+    "text": "Datenschutzerklärung",
+    "opts": null,
+    "box": {
+     "x": 212,
+     "y": 1276,
+     "w": 200.8,
+     "h": 26
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(0, 0, 0)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Bitte nicht ausfüllen",
+    "opts": null,
+    "box": {
+     "x": -10000,
+     "y": 658,
+     "w": 64.9,
+     "h": 69
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "",
+    "id": "form-field-hp",
+    "name": "hp",
+    "type": "text",
+    "ph": "",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": -10000,
+     "y": 731,
+     "w": 177,
+     "h": 21
+    },
+    "st": {
+     "fs": "13.3333px",
+     "fw": "400",
+     "lh": "normal",
+     "ff": "Arial",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "2px inset rgb(118, 118, 118)",
+     "br": "0px",
+     "pad": "1px 2px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-group elementor-column elementor-field-group-captcha elementor-col-100 om-kform__captcha",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Senden",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1357,
+     "w": 840,
+     "h": 60
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "elementor-button elementor-size-lg",
+    "id": "",
+    "name": "",
+    "type": "submit",
+    "ph": null,
+    "req": null,
+    "text": "Senden",
+    "opts": null,
+    "box": {
+     "x": 20,
+     "y": 1357,
+     "w": 146.8,
+     "h": 60
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "500",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(229, 8, 18)",
+     "border": "0px none rgb(255, 255, 255)",
+     "br": "50px",
+     "pad": "20px 40px",
+     "mb": "0px"
+    }
+   }
+  ]
+ },
+ "afterEmptySubmit": {
+  "valid": [
+   [
+    "form_fields[name]",
+    "Fülle dieses Feld aus."
+   ],
+   [
+    "form_fields[firma]",
+    "Fülle dieses Feld aus."
+   ],
+   [
+    "form_fields[email]",
+    "Fülle dieses Feld aus."
+   ],
+   [
+    "form_fields[telefonnummer]",
+    ""
+   ],
+   [
+    "form_fields[website]",
+    "Fülle dieses Feld aus."
+   ],
+   [
+    "form_fields[anzahl_filialen]",
+    "Wähle ein Element in der Liste aus."
+   ],
+   [
+    "form_fields[message]",
+    ""
+   ],
+   [
+    "form_fields[datenschutz]",
+    "Klicke dieses Kästchen an, wenn du fortfahren möchtest."
+   ],
+   [
+    "hp",
+    ""
+   ]
+  ],
+  "msgs": []
+ },
+ "390": {
+  "action": "http://127.0.0.1:3536/kontakt/",
+  "formbox": {
+   "x": 10,
+   "y": 1093,
+   "w": 370,
+   "h": 1049.6
+  },
+  "h": 3579,
+  "html": "<form class=\"elementor-form om-kform\" name=\"kontaktform\" aria-label=\"kontaktform\" method=\"post\"><div class=\"elementor-form-fields-wrapper elementor-labels-above\"><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-name\" class=\"elementor-field-label\">Dein Name<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-name\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Dein Name\" required=\"\" autocomplete=\"name\" maxlength=\"100\" name=\"form_fields[name]\"></div><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-firma elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-firma\" class=\"elementor-field-label\">Dein Unternehmen<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-firma\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Dein Unternehmen\" required=\"\" autocomplete=\"organization\" maxlength=\"120\" name=\"form_fields[firma]\"></div><div class=\"elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required elementor-mark-required\"><label for=\"form-field-email\" class=\"elementor-field-label\">Deine Business-E-Mail<!-- --> </label><input size=\"1\" type=\"email\" id=\"form-field-email\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Deine Business-E-Mail\" required=\"\" autocomplete=\"email\" maxlength=\"254\" name=\"form_fields[email]\"></div><div class=\"elementor-field-type-text elementor-field-group elementor-column elementor-field-group-telefonnummer elementor-col-50\"><label for=\"form-field-telefonnummer\" class=\"elementor-field-label\">Deine Telefonnummer<!-- --> </label><input size=\"1\" type=\"text\" id=\"form-field-telefonnummer\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Deine Telefonnummer\" autocomplete=\"tel\" maxlength=\"30\" name=\"form_fields[telefonnummer]\"></div><div class=\"elementor-field-type-url elementor-field-group elementor-column elementor-field-group-website elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-website\" class=\"elementor-field-label\">Website Deines Unternehmens<!-- --> </label><input size=\"1\" type=\"url\" id=\"form-field-website\" class=\"elementor-field elementor-size-sm elementor-field-textual\" placeholder=\"Website Deines Unternehmens\" required=\"\" autocomplete=\"url\" maxlength=\"200\" name=\"form_fields[website]\"></div><div class=\"elementor-field-type-select elementor-field-group elementor-column elementor-field-group-anzahl_filialen elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-anzahl_filialen\" class=\"elementor-field-label\">Wie viele Filialen hat Dein Unternehmen?<!-- --> </label><div class=\"elementor-field elementor-select-wrapper remove-before\"><div class=\"select-caret-down-wrapper\" aria-hidden=\"true\"><svg class=\"e-font-icon-svg e-eicon-caret-down\" viewBox=\"0 0 571.4 571.4\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z\"></path></svg></div><select name=\"form_fields[anzahl_filialen]\" id=\"form-field-anzahl_filialen\" class=\"elementor-field-textual elementor-size-sm\" required=\"\"><option value=\"\" selected=\"\">Bitte auswählen</option><option value=\"1-10\">1-10</option><option value=\"11-100\">11-100</option><option value=\"101-500\">101-500</option><option value=\"501-1000\">501-1000</option><option value=\"mehr als 1000\">mehr als 1000</option></select></div></div><div class=\"elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100\"><label for=\"form-field-message\" class=\"elementor-field-label\">Nachricht</label><textarea class=\"elementor-field-textual elementor-field elementor-size-sm\" name=\"form_fields[message]\" id=\"form-field-message\" rows=\"4\" maxlength=\"5000\" placeholder=\"Nachricht\"></textarea></div><div class=\"elementor-field-type-html elementor-field-group elementor-column elementor-col-100\"><hr></div><div class=\"elementor-field-type-acceptance elementor-field-group elementor-column elementor-field-group-datenschutz elementor-col-100 elementor-field-required elementor-mark-required\"><label for=\"form-field-datenschutz\" class=\"elementor-field-label\">Datenschutz/Kontaktaufnahme<!-- --> </label><div class=\"elementor-field-subgroup\"><span class=\"elementor-field-option\"><input type=\"checkbox\" id=\"form-field-datenschutz\" class=\"elementor-field elementor-size-sm elementor-acceptance-field\" required=\"\" name=\"form_fields[datenschutz]\"> <label for=\"form-field-datenschutz\">Ich akzeptiere die<!-- --> <a href=\"/datenschutz/\" target=\"_blank\" rel=\"noopener\"><b>Datenschutzerklärung</b></a> <!-- -->und erlaube eine Kontaktaufnahme durch die OMlocal! GmbH</label></span></div></div><div class=\"om-kform__hp\" aria-hidden=\"true\"><label for=\"form-field-hp\">Bitte nicht ausfüllen</label><input id=\"form-field-hp\" type=\"text\" tabindex=\"-1\" autocomplete=\"off\" name=\"hp\"></div><div class=\"elementor-field-group elementor-column elementor-field-group-captcha elementor-col-100 om-kform__captcha\"></div><div class=\"elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons\"><button class=\"elementor-button elementor-size-lg\" type=\"submit\"><span class=\"elementor-button-content-wrapper\"><span class=\"elementor-button-text\">Senden</span></span></button></div></div></form>",
+  "items": [
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Name",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1093,
+     "w": 390,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Name",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1093,
+     "w": 114,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-name",
+    "name": "form_fields[name]",
+    "type": "text",
+    "ph": "Dein Name",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1118,
+     "w": 370,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-firma elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Unternehmen",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1188,
+     "w": 390,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Dein Unternehmen",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1188,
+     "w": 183,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-firma",
+    "name": "form_fields[firma]",
+    "type": "text",
+    "ph": "Dein Unternehmen",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1213,
+     "w": 370,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Business-E-Mail",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1283,
+     "w": 390,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Business-E-Mail",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1283,
+     "w": 212.7,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-email",
+    "name": "form_fields[email]",
+    "type": "email",
+    "ph": "Deine Business-E-Mail",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1308,
+     "w": 370,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-text elementor-field-group elementor-column elementor-field-group-telefonnummer elementor-col-50",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Telefonnummer",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1378,
+     "w": 390,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Deine Telefonnummer",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1378,
+     "w": 195.1,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-telefonnummer",
+    "name": "form_fields[telefonnummer]",
+    "type": "text",
+    "ph": "Deine Telefonnummer",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1403,
+     "w": 370,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-url elementor-field-group elementor-column elementor-field-group-website elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Website Deines Unternehmens",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1473,
+     "w": 390,
+     "h": 65
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Website Deines Unternehmens",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1473,
+     "w": 289.9,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-field-textual",
+    "id": "form-field-website",
+    "name": "form_fields[website]",
+    "type": "url",
+    "ph": "Website Deines Unternehmens",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1498,
+     "w": 370,
+     "h": 40
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "8px 16px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-select elementor-field-group elementor-column elementor-field-group-anzahl_filialen elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Wie viele Filialen hat Dein Unternehmen? \nBitte auswählen\n1-10\n11-100\n101-500\n501-1000\nmeh",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1568,
+     "w": 390,
+     "h": 87
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Wie viele Filialen hat Dein Unternehmen?",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1568,
+     "w": 370,
+     "h": 45
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "SELECT",
+    "cls": "elementor-field-textual elementor-size-sm",
+    "id": "form-field-anzahl_filialen",
+    "name": "form_fields[anzahl_filialen]",
+    "type": "select-one",
+    "ph": null,
+    "req": true,
+    "text": "Bitte auswählen\n1-10\n11-100\n101-500\n501-1000\nmehr als 1000",
+    "opts": [
+     "Bitte auswählen|",
+     "1-10|1-10",
+     "11-100|11-100",
+     "101-500|101-500",
+     "501-1000|501-1000",
+     "mehr als 1000|mehr als 1000"
+    ],
+    "box": {
+     "x": 10,
+     "y": 1613,
+     "w": 370,
+     "h": 42
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "30px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "5px 20px 5px 14px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-message elementor-col-100",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Nachricht",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1685,
+     "w": 390,
+     "h": 149
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Nachricht",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1685,
+     "w": 86.3,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "TEXTAREA",
+    "cls": "elementor-field-textual elementor-field elementor-size-sm",
+    "id": "form-field-message",
+    "name": "form_fields[message]",
+    "type": "textarea",
+    "ph": "Nachricht",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1710,
+     "w": 370,
+     "h": 124
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "28px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "1px solid rgb(230, 230, 230)",
+     "br": "3px",
+     "pad": "5px 14px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-html elementor-field-group elementor-column elementor-col-100",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1864,
+     "w": 390,
+     "h": 2
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-type-acceptance elementor-field-group elementor-column elementor-field-group-datenschutz elementor-col-100 elementor-field-required elementor-mark-required",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Datenschutz/Kontaktaufnahme \n Ich akzeptiere die Datenschutzerklärung und erlaube eine Kon",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 1896,
+     "w": 390,
+     "h": 126.6
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "elementor-field-label",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Datenschutz/Kontaktaufnahme",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1896,
+     "w": 294.9,
+     "h": 25
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 0px 5px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "elementor-field elementor-size-sm elementor-acceptance-field",
+    "id": "form-field-datenschutz",
+    "name": "form_fields[datenschutz]",
+    "type": "checkbox",
+    "ph": "",
+    "req": true,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1923,
+     "w": 25,
+     "h": 25
+    },
+    "st": {
+     "fs": "13.3333px",
+     "fw": "400",
+     "lh": "normal",
+     "ff": "Arial",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(0, 0, 0)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Ich akzeptiere die Datenschutzerklärung und erlaube eine Kontaktaufnahme durch die OMlocal",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1922,
+     "w": 355.2,
+     "h": 102.6
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "id": "",
+    "name": "",
+    "type": "",
+    "ph": null,
+    "req": null,
+    "text": "Datenschutzerklärung",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 1949,
+     "w": 200.8,
+     "h": 26
+    },
+    "st": {
+     "fs": "20px",
+     "fw": "400",
+     "lh": "20px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(0, 0, 0)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "LABEL",
+    "cls": "",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Bitte nicht ausfüllen",
+    "opts": null,
+    "box": {
+     "x": -10000,
+     "y": 1094,
+     "w": 64.9,
+     "h": 69
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "INPUT",
+    "cls": "",
+    "id": "form-field-hp",
+    "name": "hp",
+    "type": "text",
+    "ph": "",
+    "req": false,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": -10000,
+     "y": 1167,
+     "w": 177,
+     "h": 21
+    },
+    "st": {
+     "fs": "13.3333px",
+     "fw": "400",
+     "lh": "normal",
+     "ff": "Arial",
+     "color": "rgb(0, 0, 0)",
+     "bg": "rgb(255, 255, 255)",
+     "border": "2px inset rgb(118, 118, 118)",
+     "br": "0px",
+     "pad": "1px 2px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-group elementor-column elementor-field-group-captcha elementor-col-100 om-kform__captcha",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 0,
+     "w": 0,
+     "h": 0
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "0px"
+    }
+   },
+   {
+    "tag": "DIV",
+    "cls": "elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons",
+    "id": "",
+    "name": null,
+    "type": null,
+    "ph": null,
+    "req": null,
+    "text": "Senden",
+    "opts": null,
+    "box": {
+     "x": 0,
+     "y": 2053,
+     "w": 390,
+     "h": 60
+    },
+    "st": {
+     "fs": "16px",
+     "fw": "400",
+     "lh": "24px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(41, 41, 41)",
+     "bg": "rgba(0, 0, 0, 0)",
+     "border": "0px none rgb(41, 41, 41)",
+     "br": "0px",
+     "pad": "0px 10px",
+     "mb": "30px"
+    }
+   },
+   {
+    "tag": "BUTTON",
+    "cls": "elementor-button elementor-size-lg",
+    "id": "",
+    "name": "",
+    "type": "submit",
+    "ph": null,
+    "req": null,
+    "text": "Senden",
+    "opts": null,
+    "box": {
+     "x": 10,
+     "y": 2053,
+     "w": 140.1,
+     "h": 60
+    },
+    "st": {
+     "fs": "18px",
+     "fw": "500",
+     "lh": "19px",
+     "ff": "\"hk grotesk\"",
+     "color": "rgb(255, 255, 255)",
+     "bg": "rgb(229, 8, 18)",
+     "border": "0px none rgb(255, 255, 255)",
+     "br": "50px",
+     "pad": "20px 40px",
+     "mb": "0px"
+    }
+   }
+  ]
+ }
+}

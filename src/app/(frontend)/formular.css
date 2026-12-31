@@ -747,3 +747,265 @@ main[data-page-slug='kontakt'] > .blocks > div:nth-child(4) {
     min-height: 1243px;
   }
 }
+
+/* ---------- /kontakt/: natives Kontaktformular (fix/kontaktform) ----------
+   1:1 Elementor-Original (form name="kontaktform"), Live-Messung 1440/390:
+   Feldgruppen padding 0 10 / margin-bottom 30, Wrapper margin 0 -10 -30, Label
+   20/20 + 5 px unten, Pflicht-* rot (#f00, padding-left 4), Inputs 40 hoch
+   (8/16, Rand 1 #e6e6e6, Radius 3), Select 42 (5/20/5/14, Caret 11 px rechts 10),
+   Textarea 124 (rows 4, 5/14), hr 2 px, Checkbox 25x25, Button 147x60 rot, Radius 50.
+   Die reCAPTCHA-Consent-Box des Originals entfaellt (Original nach Consent: v3
+   unsichtbar, Zeile 0 px); Spam-Schutz hier serverseitig. */
+.om-kform {
+  font-family: 'hk grotesk', sans-serif;
+  color: #292929;
+}
+
+.om-kform .elementor-form-fields-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -10px -30px;
+}
+
+.om-kform .elementor-field-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  padding: 0 10px;
+  margin-bottom: 30px;
+}
+
+.om-kform .elementor-col-50 {
+  width: 50%;
+}
+
+.om-kform .elementor-field-label {
+  display: block;
+  width: 100%;
+  padding: 0 0 5px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #292929;
+  cursor: pointer;
+}
+
+.om-kform .elementor-mark-required .elementor-field-label::after {
+  content: '*';
+  color: #f00;
+  padding-left: 4px;
+}
+
+.om-kform .elementor-field-textual {
+  width: 100%;
+  max-width: 100%;
+  min-height: 40px;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 20px;
+  line-height: 28px;
+  color: #292929;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 3px;
+  box-shadow: none;
+  outline: 0;
+  flex-basis: 100%;
+}
+
+.om-kform input.elementor-field-textual {
+  height: 40px;
+}
+
+.om-kform .elementor-field-textual::placeholder {
+  color: #292929;
+  opacity: 0.6;
+}
+
+.om-kform .elementor-field-textual:focus {
+  border-color: #292929;
+}
+
+.om-kform textarea.elementor-field-textual {
+  height: 124px;
+  padding: 5px 14px;
+  resize: vertical;
+}
+
+.om-kform .elementor-select-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.om-kform .elementor-select-wrapper select {
+  appearance: none;
+  -webkit-appearance: none;
+  height: 42px;
+  padding: 5px 20px 5px 14px;
+  line-height: 30px;
+  cursor: pointer;
+}
+
+.om-kform .select-caret-down-wrapper {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  font-size: 11px;
+  line-height: 16.5px;
+  height: 16.5px;
+  width: 11px;
+  pointer-events: none;
+}
+
+.om-kform .select-caret-down-wrapper svg {
+  display: inline;
+  width: 11px;
+  height: 11px;
+  fill: #292929;
+}
+
+.om-kform hr {
+  width: 100%;
+  height: 2px;
+  margin: 0;
+  border: 0;
+  border-top: 1px inset #808080;
+  border-bottom: 1px inset #808080;
+}
+
+.om-kform .elementor-field-subgroup {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.om-kform .elementor-field-option {
+  display: block;
+  width: 100%;
+  line-height: 25px;
+}
+
+.om-kform .elementor-acceptance-field {
+  width: 25px;
+  height: 25px;
+  margin: 0;
+  vertical-align: middle;
+  accent-color: #e50812;
+}
+
+.om-kform .elementor-field-option label {
+  display: inline;
+  font-size: 20px;
+  line-height: 20px;
+  vertical-align: middle;
+  color: #292929;
+}
+
+.om-kform .elementor-field-option a {
+  color: #000;
+  text-decoration: none;
+}
+
+.om-kform .elementor-field-group-captcha {
+  margin-bottom: 0;
+}
+
+.om-kform .elementor-field-group-captcha:empty {
+  display: none;
+}
+
+.om-kform .om-kform__hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.om-kform .elementor-button {
+  display: block;
+  height: 60px;
+  padding: 20px 40px;
+  font: inherit;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #fff;
+  background: #e50812;
+  border: 0;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.om-kform .elementor-button:active {
+  transform: scale(0.9);
+}
+
+.om-kform .elementor-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.om-kform .elementor-message {
+  width: 100%;
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.om-kform .elementor-message-danger {
+  color: #d9534f;
+}
+
+.om-kform .elementor-message-success {
+  color: #5cb85c;
+}
+
+.om-kform .elementor-field-group > .elementor-help-inline {
+  margin-top: 5px;
+}
+
+.om-kform [aria-invalid='true'] {
+  border-color: #d9534f;
+}
+
+@media (max-width: 767px) {
+  .om-kform .elementor-col-50 {
+    width: 100%;
+  }
+}
+
+/* fix/kontaktform Feinabgleich (domgap-Live-Messung): Label so breit wie der Text
+   (Original-Labelboxen 114/183/213/195/290/382/86/295 px), Formular-Start
+   y=657 (1440) / 1093 (390), Sektion endet wie im Original nach Consent (Seite
+   2153/3579 px im domgap-Messmodus), Button mobil 18/18 -> 140x59. */
+.om-kform {
+  margin-top: 5px;
+}
+
+.om-kform .elementor-field-label {
+  width: auto;
+}
+
+.om-formsection--kontakt {
+  padding-bottom: 91px;
+}
+
+@media (max-width: 767px) {
+  .om-kform {
+    margin-top: 15px;
+  }
+
+  .om-formsection--kontakt {
+    padding-bottom: 91px;
+  }
+
+  .om-kform .elementor-button {
+    font-size: 18px;
+    line-height: 19px;
+  }
+}

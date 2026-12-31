@@ -1,0 +1,148 @@
+{
+ "pages": 2,
+ "totals": {
+  "FEHLT": 0,
+  "ZUSATZ": 1,
+  "GEOMETRIE": 12,
+  "STIL": 3
+ },
+ "results": {
+  "kontakt-1440": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 0,
+    "GEOMETRIE": 8,
+    "STIL": 3
+   },
+   "pairs": 73,
+   "orig_elements": 73,
+   "poc_elements": 73,
+   "orig_height": 2153,
+   "poc_height": 2153,
+   "score": 3.1,
+   "top10": [
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "STIL",
+     "sev": 30,
+     "tag": "li",
+     "text": "Kontakt",
+     "detail": "color rgb(51, 51, 51) -> rgb(41, 41, 41)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 20.8,
+     "tag": "a",
+     "text": "Features",
+     "detail": "orig 494,20 143x40 -> poc 514,28 138x24 (dx+20 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Use cases",
+     "detail": "orig 637,20 152x40 -> poc 652,28 147x24 (dx+15 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Branchen",
+     "detail": "orig 789,20 149x40 -> poc 799,28 144x24 (dx+10 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Services",
+     "detail": "orig 938,20 141x40 -> poc 943,28 136x24 (dx+5 dy+8 dw-5 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "li",
+     "text": "Pricing",
+     "detail": "orig 1079,20 109x40 -> poc 1079,28 109x24 (dx+0 dy+8 dw+0 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "a",
+     "text": "Pricing",
+     "detail": "orig 1079,20 109x40 -> poc 1079,28 109x24 (dx+0 dy+8 dw+0 dh-16)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 16.8,
+     "tag": "li",
+     "text": "Über uns",
+     "detail": "orig 1188,20 125x40 -> poc 1188,28 125x24 (dx+0 dy+8 dw+0 dh-16)"
+    }
+   ]
+  },
+  "kontakt-390": {
+   "counts": {
+    "FEHLT": 0,
+    "ZUSATZ": 1,
+    "GEOMETRIE": 4,
+    "STIL": 0
+   },
+   "pairs": 63,
+   "orig_elements": 63,
+   "poc_elements": 64,
+   "orig_height": 3579,
+   "poc_height": 3579,
+   "score": 2.2,
+   "top10": [
+    {
+     "type": "ZUSATZ",
+     "sev": 80,
+     "tag": "button",
+     "text": "Menu",
+     "detail": "poc y=32 185x37"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 30.0,
+     "tag": "p",
+     "text": "Sicherlich nehmen wir uns Zeit für Dich. Wo können wir Dich unterstützen?",
+     "detail": "orig 10,696 370x60 -> poc 20,696 350x90 (dx+10 dy+0 dw-20 dh+30)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 20.0,
+     "tag": "h2",
+     "text": "Hier geht es um Dich",
+     "detail": "orig 10,644 370x32 -> poc 20,644 350x32 (dx+10 dy+0 dw-20 dh+0)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 7.2,
+     "tag": "img",
+     "text": "Thorsten Loth",
+     "detail": "orig 145,831 100x100 -> poc 148,819 94x94 (dx+3 dy-12 dw-6 dh-6)"
+    },
+    {
+     "type": "GEOMETRIE",
+     "sev": 1.5,
+     "tag": "h3",
+     "text": "Dein persönlicher Ansprechpartner",
+     "detail": "orig 20,987 350x56 -> poc 20,972 350x56 (dx+0 dy-15 dw+0 dh+0)"
+    }
+   ]
+  }
+ }
+}
