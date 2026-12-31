@@ -1,0 +1,782 @@
+{
+ "/|1440|orig": {
+  "h": 9863,
+  "h1": [
+   10,
+   290,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    828,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-f6931bb e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/|1440|poc": {
+  "h": 9863,
+  "h1": [
+   10,
+   290,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    828,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing/|1440|orig": {
+  "h": 4599,
+  "h1": [
+   10,
+   409,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1097,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-a4670b6 e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing/|1440|poc": {
+  "h": 4599,
+  "h1": [
+   10,
+   409,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1097,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing-rechner/|1440|orig": {
+  "h": 5694,
+  "h1": [
+   10,
+   394,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1097,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-fadff7b e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing-rechner/|1440|poc": {
+  "h": 5695,
+  "h1": [
+   10,
+   394,
+   599,
+   168
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1097,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/branchen/apotheken/|1440|orig": {
+  "h": 8926,
+  "h1": [
+   288,
+   339,
+   425,
+   56
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    905,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-049b5ee e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/branchen/apotheken/|1440|poc": {
+  "h": 8926,
+  "h1": [
+   288,
+   341,
+   422,
+   56
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    907,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/services/individuelle-anpassung/|1440|orig": {
+  "h": 5721,
+  "h1": [
+   10,
+   371,
+   599,
+   224
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1077,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-9b84f2a e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/services/individuelle-anpassung/|1440|poc": {
+  "h": 5720,
+  "h1": [
+   10,
+   371,
+   599,
+   224
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    1077,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/features/local-ads/|1440|orig": {
+  "h": 5246,
+  "h1": [
+   288,
+   347,
+   425,
+   56
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    919,
+    1440,
+    300
+   ],
+   "cls": "elementor-element elementor-element-bb49583 e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/features/local-ads/|1440|poc": {
+  "h": 5246,
+  "h1": [
+   288,
+   347,
+   422,
+   56
+  ],
+  "footer": 710,
+  "logoBand": {
+   "box": [
+    0,
+    920,
+    1440,
+    300
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "10px",
+    "50px",
+    "10px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/kontakt/|1440|orig": {
+  "h": 2397,
+  "h1": [
+   20,
+   170,
+   1400,
+   20
+  ],
+  "footer": 710,
+  "logoBand": null
+ },
+ "/kontakt/|1440|poc": {
+  "h": 2397,
+  "h1": [
+   20,
+   170,
+   1400,
+   20
+  ],
+  "footer": 710,
+  "logoBand": null
+ },
+ "/services/|1440|orig": {
+  "h": 2374,
+  "h1": [
+   288,
+   375,
+   425,
+   56
+  ],
+  "footer": 665,
+  "logoBand": null
+ },
+ "/services/|1440|poc": {
+  "h": 2415,
+  "h1": [
+   294,
+   372,
+   416,
+   56
+  ],
+  "footer": 710,
+  "logoBand": null
+ },
+ "/use-cases/|1440|orig": {
+  "h": 2419,
+  "h1": [
+   288,
+   375,
+   425,
+   56
+  ],
+  "footer": 710,
+  "logoBand": null
+ },
+ "/use-cases/|1440|poc": {
+  "h": 2421,
+  "h1": [
+   288,
+   375,
+   422,
+   56
+  ],
+  "footer": 710,
+  "logoBand": null
+ },
+ "/|390|orig": {
+  "h": 14887,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    862,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-f6931bb e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/|390|poc": {
+  "h": 14887,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    861,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing/|390|orig": {
+  "h": 7298,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    996,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-a4670b6 e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing/|390|poc": {
+  "h": 7298,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    996,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing-rechner/|390|orig": {
+  "h": 8922,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    1056,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-fadff7b e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/pricing-rechner/|390|poc": {
+  "h": 8921,
+  "h1": [
+   10,
+   180,
+   370,
+   120
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    1056,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/branchen/apotheken/|390|orig": {
+  "h": 13173,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    891,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-049b5ee e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/branchen/apotheken/|390|poc": {
+  "h": 13170,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    891,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/services/individuelle-anpassung/|390|orig": {
+  "h": 9982,
+  "h1": [
+   10,
+   180,
+   370,
+   160
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    1056,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-9b84f2a e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/services/individuelle-anpassung/|390|poc": {
+  "h": 9992,
+  "h1": [
+   10,
+   180,
+   370,
+   160
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    1056,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/features/local-ads/|390|orig": {
+  "h": 8677,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    0,
+    899,
+    390,
+    572
+   ],
+   "cls": "elementor-element elementor-element-bb49583 e-con-full e-flex e-con e-parent e-l",
+   "n": 6,
+   "pad": [
+    "0px",
+    "0px",
+    "0px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/features/local-ads/|390|poc": {
+  "h": 8677,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": {
+   "box": [
+    10,
+    899,
+    370,
+    573
+   ],
+   "cls": "LogoStrip_section__iZpIV LogoStrip_band__VzCFo",
+   "n": 6,
+   "pad": [
+    "50px",
+    "0px",
+    "50px",
+    "0px"
+   ],
+   "gap": "20px"
+  }
+ },
+ "/kontakt/|390|orig": {
+  "h": 3898,
+  "h1": [
+   10,
+   190,
+   370,
+   20
+  ],
+  "footer": 1441,
+  "logoBand": null
+ },
+ "/kontakt/|390|poc": {
+  "h": 3898,
+  "h1": [
+   10,
+   190,
+   370,
+   20
+  ],
+  "footer": 1441,
+  "logoBand": null
+ },
+ "/services/|390|orig": {
+  "h": 3696,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1396,
+  "logoBand": null
+ },
+ "/services/|390|poc": {
+  "h": 3741,
+  "h1": [
+   20,
+   186,
+   360,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": null
+ },
+ "/use-cases/|390|orig": {
+  "h": 4213,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": null
+ },
+ "/use-cases/|390|poc": {
+  "h": 4213,
+  "h1": [
+   10,
+   190,
+   370,
+   40
+  ],
+  "footer": 1441,
+  "logoBand": null
+ }
+}
