@@ -822,6 +822,14 @@
 }
 
 @media (min-width: 768px) {
+  /* fix/repmgmt5 (live 1440, reputation/storefinder/monitoring): die erste Text/Bild-Sektion
+     hat wie die Akkordeon-Zone Padding 60/60 (POC 40/40 -> -40), Text-Widget 14 px Nachlauf
+     und Button-Widget 20 px Vorlauf + 60 px Button (Widget-Hoehe 80); zusammen -74 px je
+     Sektion. */
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] {
+    padding: 60px 0;
+  }
+
   :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .inner {
     grid-template-columns: 60% 40%;
     gap: 0;
@@ -835,6 +843,24 @@
 
   :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .media {
     padding: 10px 0 10px 25px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='heading'] {
+    margin-bottom: 20px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] {
+    margin-bottom: 20px;
+    padding-bottom: 14px;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='richText'] p:last-child {
+    margin-bottom: 0;
+  }
+
+  :global(main[data-page-slug^='features/']:not([data-page-slug='features/local-pages'])) .split:not([data-has-accordion='true'])[data-media-side='right'] .content [data-block='button'] {
+    margin-top: 20px;
+    padding-top: 20px;
   }
 }
 

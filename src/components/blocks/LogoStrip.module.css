@@ -58,6 +58,14 @@
     align-items: center;
     gap: 20px;
   }
+
+  /* fix/repmgmt5: live 1440 Logos 200x130 (C&A 130x71) ohne Zellen-Padding im Band;
+     das 10-px-Padding der Zelle machte Logo 180 breit und das Band 320 statt 300 hoch.
+     local-pages bleibt aussen vor (eigene gestapelte Vorlage, Gesamthoehe war bereits
+     auf +1 px abgestimmt). */
+  :global(main:not([data-page-slug='features/local-pages'])) .band .item {
+    padding: 0;
+  }
 }
 
 .bandHeading {

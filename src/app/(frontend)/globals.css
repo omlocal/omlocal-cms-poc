@@ -1178,6 +1178,10 @@ main[data-page-slug='features/local-pages'] [data-block='hero'] img { color: #33
   main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
 }
 /* fix/localads1440: dasselbe bei 1440 (live P-Ende 3350 -> H3 3385; POC 20 -> -15 px). */
+/* fix/repmgmt5: derselbe 14,4-px-Nachlauf gilt auch Desktop fuer alle Features-Details
+   (live 1440: Text-Widget 104 hoch = 90 Text + 14,4; reputation/storefinder/monitoring
+   fehlten je 14 px). local-ads behaelt zusaetzlich margin-bottom 0 (eigener Live-Beleg). */
 @media (min-width: 768px) {
   main[data-page-slug='features/local-ads'] .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { margin-bottom: 0; padding-bottom: 14.4px; }
+  main[data-page-slug^='features/']:not([data-page-slug='features/local-pages']) .blocks > [data-block='richText']:has(+ [data-block='iconBoxGrid']) { padding-bottom: 14.4px; }
 }
